@@ -1,0 +1,117 @@
+{
+  "quarters": [
+    "2025q1",
+    "2025q2",
+    "2025q3",
+    "2025q4",
+    "2026q1",
+    "2026q2",
+    "2026q3"
+  ],
+  "source_rows": 25826602,
+  "quarantined_rows": 0,
+  "filings_in_scope": 39742,
+  "companies": 6375,
+  "comparable_facts": 7421308,
+  "values_rereported": 2238989,
+  "values_changed": 75500,
+  "material_changes": 56822,
+  "companies_with_material_change": 4101,
+  "change_types": {
+    "recast_in_later_report": 50126,
+    "minor": 18678,
+    "amendment": 4567,
+    "sign_flip": 1739,
+    "scale_error": 390
+  },
+  "concepts": [
+    {
+      "tag": "StockholdersEquity",
+      "label": "Shareholders' equity",
+      "rereported": 85181,
+      "changed": 1220,
+      "pct_changed": 1.43,
+      "median_abs_change_pct": 23.2,
+      "via_amendment": 169,
+      "scale_errors": 20,
+      "sign_flips": 76
+    },
+    {
+      "tag": "NetIncomeLoss",
+      "label": "Net income",
+      "rereported": 43101,
+      "changed": 1307,
+      "pct_changed": 3.03,
+      "median_abs_change_pct": 18.3,
+      "via_amendment": 225,
+      "scale_errors": 12,
+      "sign_flips": 36
+    },
+    {
+      "tag": "Assets",
+      "label": "Total assets",
+      "rereported": 34634,
+      "changed": 362,
+      "pct_changed": 1.05,
+      "median_abs_change_pct": 7.4,
+      "via_amendment": 75,
+      "scale_errors": 2,
+      "sign_flips": 0
+    },
+    {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "label": "Cash and equivalents",
+      "rereported": 28443,
+      "changed": 346,
+      "pct_changed": 1.22,
+      "median_abs_change_pct": 16.8,
+      "via_amendment": 17,
+      "scale_errors": 0,
+      "sign_flips": 0
+    },
+    {
+      "tag": "OperatingIncomeLoss",
+      "label": "Operating income",
+      "rereported": 20120,
+      "changed": 1462,
+      "pct_changed": 7.27,
+      "median_abs_change_pct": 22.1,
+      "via_amendment": 165,
+      "scale_errors": 4,
+      "sign_flips": 6
+    },
+    {
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "label": "Operating cash flow",
+      "rereported": 18958,
+      "changed": 692,
+      "pct_changed": 3.65,
+      "median_abs_change_pct": 16.1,
+      "via_amendment": 65,
+      "scale_errors": 4,
+      "sign_flips": 20
+    },
+    {
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "label": "Revenue from contracts with customers",
+      "rereported": 11026,
+      "changed": 488,
+      "pct_changed": 4.43,
+      "median_abs_change_pct": 18.5,
+      "via_amendment": 37,
+      "scale_errors": 0,
+      "sign_flips": 0
+    },
+    {
+      "tag": "Revenues",
+      "label": "Revenue (Revenues)",
+      "rereported": 8351,
+      "changed": 455,
+      "pct_changed": 5.45,
+      "median_abs_change_pct": 18.1,
+      "via_amendment": 35,
+      "scale_errors": 0,
+      "sign_flips": 0
+    }
+  ]
+}
