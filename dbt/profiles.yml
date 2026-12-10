@@ -1,0 +1,7 @@
+restatement_radar:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('RADAR_DB', 'target/radar.duckdb') }}"
+      threads: 8
