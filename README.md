@@ -44,7 +44,7 @@ flowchart LR
 ```bash
 python -m venv .venv && . .venv/bin/activate
 make install
-make test     # 13 tests on a real-data fixture, no download
+make test     # 14 tests on a real-data fixture, no download
 make all      # download 7 quarters (~0.6 GB), build, prove, export
 make verify   # cross-check 100 random changes with the SEC API
 python -m radar.company 1666700  # look up one company's exported changes
