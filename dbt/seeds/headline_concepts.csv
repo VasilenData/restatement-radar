@@ -1,0 +1,9 @@
+tag,label,statement
+Revenues,Revenue (Revenues),income
+RevenueFromContractWithCustomerExcludingAssessedTax,Revenue from contracts with customers,income
+OperatingIncomeLoss,Operating income,income
+NetIncomeLoss,Net income,income
+NetCashProvidedByUsedInOperatingActivities,Operating cash flow,cash_flow
+CashAndCashEquivalentsAtCarryingValue,Cash and equivalents,balance
+Assets,Total assets,balance
+StockholdersEquity,Shareholders' equity,balance
