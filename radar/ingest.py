@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import http.client
 import json
 import os
 import shutil
@@ -129,9 +130,9 @@ def download(quarter: str, dest: Path, attempts: int = 5) -> Path:
             os.replace(tmp.name, dest)
             return dest
         except (
-            urllib.error.URLError,
-            OSError,
-        ) as exc:  # network errors, 403 rate limits, 5xx
+            OSError,  # includes URLError/HTTPError: network errors, 403 rate limits, 5xx
+            http.client.HTTPException,  # includes IncompleteRead: connection cut mid-download
+        ) as exc:
             wait = 2**attempt
             print(
                 f"  {quarter}: attempt {attempt} failed ({exc}); retrying in {wait}s",
