@@ -1,0 +1,13 @@
+version: 2
+sources:
+  - name: sec
+    description: SEC Financial Statement Data Sets, landed as Parquet by radar/ingest.py.
+    tables:
+      - name: submissions
+        description: One row per filing (sub.txt).
+        config:
+          external_location: "read_parquet('{{ env_var('RADAR_DATA', '../data') }}/parquet/sub/*/data.parquet', hive_partitioning = true)"
+      - name: numbers
+        description: One row per reported value (num.txt).
+        config:
+          external_location: "read_parquet('{{ env_var('RADAR_DATA', '../data') }}/parquet/num/*/data.parquet', hive_partitioning = true)"
