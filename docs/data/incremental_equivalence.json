@@ -1,0 +1,20 @@
+{
+  "quarters_initial": [
+    "2025q1",
+    "2025q2",
+    "2025q3",
+    "2025q4",
+    "2026q1",
+    "2026q2"
+  ],
+  "quarter_added": "2026q3",
+  "incremental": {
+    "rows": 7421308,
+    "digest": "b471e1b2ec8f4dfc99644ba3c233c770"
+  },
+  "full_refresh": {
+    "rows": 7421308,
+    "digest": "b471e1b2ec8f4dfc99644ba3c233c770"
+  },
+  "identical": true
+}
