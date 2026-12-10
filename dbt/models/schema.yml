@@ -1,0 +1,65 @@
+version: 2
+models:
+  - name: stg_sec__submissions
+    columns:
+      - name: adsh
+        data_tests: [unique, not_null]
+      - name: cik
+        data_tests: [not_null]
+      - name: form
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['10-K', '10-K/A', '10-Q', '10-Q/A']
+      - name: filed_date
+        data_tests: [not_null]
+  - name: stg_sec__numbers
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [adsh, tag, period_end, duration_quarters]
+    columns:
+      - name: amount
+        data_tests: [not_null]
+  - name: int_comparable_facts
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [adsh, fact_key]
+    columns:
+      - name: adsh
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_sec__submissions')
+                field: adsh
+  - name: fct_fact_versions
+    description: Every reported version of every comparable fact, in filing order.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [fact_key, version_no]
+    columns:
+      - name: fact_key
+        data_tests: [not_null]
+      - name: version_no
+        data_tests: [not_null]
+  - name: fct_reported_changes
+    description: Values that differ from the previously reported version of the same fact.
+    columns:
+      - name: previous_adsh
+        data_tests: [not_null]
+      - name: change_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['sign_flip', 'scale_error', 'minor', 'amendment', 'recast_in_later_report']
+  - name: dim_companies
+    columns:
+      - name: cik
+        data_tests: [unique, not_null]
+  - name: mart_concept_change_rates
+    columns:
+      - name: tag
+        data_tests: [unique, not_null]
