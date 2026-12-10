@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restatement Radar: how often US companies change numbers they already reported</title>
+<meta name="description" content="56,822 material changes to previously reported figures, found by comparing every 10-K and 10-Q filed with the SEC from 2025 Q1 to 2026 Q3.">
+<meta property="og:title" content="Restatement Radar">
+<meta property="og:description" content="Every 10-K and 10-Q from 2025 Q1 to 2026 Q3, compared against what the same company reported earlier.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,750&family=JetBrains+Mono:wght@400;600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#EDF0F2;--surface:#F8FAFB;--ink:#0E1A2B;--muted:#445568;--rule:#C6D0D9;--signal:#E8470F;--signal-ink:#B93208;--teal:#0F6B6E;--teal-soft:#BFD9DA;
+--display:'Bricolage Grotesque',system-ui,sans-serif;--body:'Public Sans',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--body)}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:48px 0 28px;border-bottom:1px solid var(--rule)}
+.eyebrow{font:600 13px/1 var(--mono);letter-spacing:.04em;color:var(--muted);text-transform:uppercase;margin:0 0 14px}
+h1{font:750 clamp(30px,5vw,52px)/1.05 var(--display);margin:0 0 16px;max-width:20ch;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--signal-ink)}
+.lede{max-width:62ch;color:var(--muted);margin:0}
+h2{font:600 26px/1.15 var(--display);margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 20px;max-width:66ch}
+section{padding:40px 0;border-bottom:1px solid var(--rule)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:28px}
+.stat{background:var(--surface);padding:16px}
+.stat b{display:block;font:600 clamp(20px,3vw,28px)/1.1 var(--mono)}
+.stat span{font-size:14px;color:var(--muted)}
+.stat.hot b{color:var(--signal-ink)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font:600 12px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--muted);padding:8px 10px;border-bottom:2px solid var(--ink)}
+td{padding:10px;border-bottom:1px solid var(--rule);vertical-align:top}
+td.n{font-family:var(--mono);text-align:right;white-space:nowrap}
+.bar{height:8px;background:var(--teal-soft);margin-top:6px;max-width:220px}
+.bar i{display:block;height:100%;background:var(--teal)}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.case{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--teal);padding:20px}
+.case.err{border-left-color:var(--signal)}
+.case h3{font:600 19px/1.2 var(--display);margin:0 0 4px}
+.case .tag{font:600 12px var(--mono);color:var(--muted);text-transform:uppercase}
+.move{font-family:var(--mono);margin:14px 0;font-size:15px}
+.move s{color:var(--muted)}
+.move b{color:var(--ink)}
+.case p{margin:0;font-size:15px}
+.controls{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+label{font:600 13px var(--mono);color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:100%}
+input,select{font:16px var(--body);padding:10px 12px;border:1px solid var(--muted);background:var(--surface);color:var(--ink);min-width:220px;max-width:100%}
+.count{font:14px var(--mono);color:var(--muted);margin:0 0 10px}
+.rows td .co{font-weight:600}
+.rows td .meta{display:block;font-size:13px;color:var(--muted)}
+.old{text-decoration:line-through;color:var(--muted)}
+.pill{font:600 12px var(--mono);padding:2px 6px;border:1px solid currentColor;white-space:nowrap}
+.pill.scale_error,.pill.sign_flip{color:var(--signal-ink)}
+.pill.amendment{color:var(--teal)}
+.pill.recast_in_later_report{color:var(--muted)}
+.more{margin-top:14px;font:600 15px var(--body);padding:10px 16px;background:var(--ink);color:var(--surface);border:0;cursor:pointer}
+.scroll{overflow-x:auto}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 20px;margin:0}
+dt{font:600 14px var(--mono)}
+dd{margin:0;color:var(--muted)}
+ul.limits{margin:0;padding-left:20px;max-width:72ch}
+ul.limits li{margin-bottom:8px}
+footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.cases{grid-template-columns:1fr}dl{grid-template-columns:1fr}dd{margin-bottom:8px}
+ .rows thead{display:none}.rows tr{display:block;border-bottom:1px solid var(--rule);padding:8px 0}.rows td{display:block;border:0;padding:3px 0;text-align:left}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<p class="eyebrow">Restatement Radar · SEC data, 2025 Q1 to 2026 Q3</p>
+<h1>Companies changed <em id="h-material">56,822</em> numbers they had already reported.</h1>
+<p class="lede">Every 10-K and 10-Q in the SEC Financial Statement Data Sets, compared fact by fact against what the same company reported for the same period earlier. Most changes arrive in a later regular report rather than an amendment, and a change is not the same as an error. This page shows how often each headline figure moves and links every case back to the filing.</p>
+<div class="stats" aria-label="Key numbers">
+<div class="stat"><b id="s-rows">25.8M</b><span>source rows, 0 dropped</span></div>
+<div class="stat"><b id="s-companies">6,375</b><span>companies filing 10-K or 10-Q</span></div>
+<div class="stat"><b id="s-rereported">2.24M</b><span>values reported again later</span></div>
+<div class="stat hot"><b id="s-cos">4,101</b><span>companies with a material change</span></div>
+</div>
+</div>
+</header>
+<main>
+<section>
+<div class="wrap">
+<h2>Which headline figures move most</h2>
+<p class="sub">Share of re-reported values that changed by 0.5% or more. Operating income moves most often: about 1 in 14 re-reported values.</p>
+<div class="scroll"><table id="concepts"><thead><tr><th scope="col">Figure</th><th scope="col">Re-reported</th><th scope="col">Changed</th><th scope="col">Rate</th><th scope="col">Median move</th><th scope="col">Via amendment</th></tr></thead><tbody></tbody></table></div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Two real cases</h2>
+<p class="sub">Both checked against the filings on EDGAR.</p>
+<div class="cases">
+<article class="case">
+<span class="tag">Recast · DuPont de Nemours</span>
+<h3>2024 revenue nearly halved, correctly</h3>
+<p class="move"><s>$12,386M</s> → <b>$6,719M</b></p>
+<p>The 10-K filed Feb 2025 reported $12.4B. After the Qnity electronics business was separated on Nov 1 2025 and moved to discontinued operations, the 10-K filed Feb 2026 restated 2024 to $6.7B. <a href="https://www.sec.gov/Archives/edgar/data/1666700/000166670026000007/exhibit991enrschedules-4q25.htm">DuPont's Q4 2025 release</a> explains the change.</p>
+</article>
+<article class="case err">
+<span class="tag">Scale error · Day One Biopharmaceuticals</span>
+<h3>An amendment tagged net loss 1,000x too large</h3>
+<p class="move"><s>−$188.9M</s> → <b>−$188.9B</b></p>
+<p>The 10-K/A filed Apr 17 2026 tagged net loss for each year from 2022 to 2025 at 1,000 times the amount in the earlier filings. Shown: 2023. The radar flags any change that is an exact power of 1,000 as a scale error. <a href="https://www.sec.gov/Archives/edgar/data/1845337/000119312526161471/">Filing on EDGAR</a>.</p>
+</article>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Look up a company</h2>
+<p class="sub">6,332 material changes to the eight headline figures. Struck-through values are as first reported; links open the filing on EDGAR.</p>
+<div class="controls">
+<label for="q">Company or CIK<input id="q" type="search" placeholder="e.g. DuPont" autocomplete="off"></label>
+<label for="t">Change type<select id="t"><option value="">All types</option><option value="recast_in_later_report">Recast in later report</option><option value="amendment">Amendment (10-K/A, 10-Q/A)</option><option value="scale_error">Scale error</option><option value="sign_flip">Sign flip</option></select></label>
+<label for="c">Figure<select id="c"><option value="">All figures</option></select></label>
+</div>
+<p class="count" id="count" aria-live="polite">Loading changes…</p>
+<div class="scroll"><table class="rows"><thead><tr><th scope="col">Company and figure</th><th scope="col">Period</th><th scope="col">First reported</th><th scope="col">Re-reported</th><th scope="col">Change</th><th scope="col">Type</th></tr></thead><tbody id="rows"></tbody></table></div>
+<button class="more" id="more" type="button" hidden>Show 50 more</button>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>How a change is classified</h2>
+<dl>
+<dt>sign_flip</dt><dd>New value is the exact negative of the old one.</dd>
+<dt>scale_error</dt><dd>New value is the old one times 1,000 or 1,000,000 (or divided by it).</dd>
+<dt>amendment</dt><dd>Changed by 0.5% or more in a 10-K/A or 10-Q/A.</dd>
+<dt>recast</dt><dd>Changed by 0.5% or more in a later regular 10-K or 10-Q, for example after a spin-off, segment change or accounting change.</dd>
+<dt>minor</dt><dd>Changed by less than 0.5%. Counted, not shown here.</dd>
+</dl>
+</div>
+</section>
+<section>
+<div class="wrap">
+<h2>Limits</h2>
+<ul class="limits">
+<li>A change is not an error. Recasts after spin-offs or segment changes are required by accounting rules. Only scale errors and sign flips point to likely tagging mistakes, and even those need a human check.</li>
+<li>A change from a reported 0 always counts as material. These are listed last in the default view.</li>
+<li>Seven quarters of filings only. Figures first reported before 2025 Q1 count from the first time they appear in this window.</li>
+<li>Only consolidated, USD, standard us-gaap and srt tags. Company-specific extension tags and segment breakdowns are excluded.</li>
+<li>Cross-check: <span id="xc">92 of 100</span> randomly sampled material changes were confirmed by the SEC company-facts API. The other 8 are not in that API and are listed in <a href="data/edgar_crosscheck.json">edgar_crosscheck.json</a>.</li>
+<li>Runs locally on DuckDB and dbt. Nothing is deployed to the cloud. Built with AI assistance; every number on this page comes from the pipeline.</li>
+</ul>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">Source: <a href="https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets">SEC Financial Statement Data Sets</a>. Code and tests: <a href="https://github.com/VasilenData/restatement-radar">github.com/VasilenData/restatement-radar</a>. Built by <a href="https://vasilendata.github.io/">Vasilen Kanchev</a>.</div>
+</footer>
+<script>
+const fmt=n=>n.toLocaleString('en-US');
+const money=v=>{const a=Math.abs(v),s=v<0?'−':'';if(a>=1e9)return s+'$'+(a/1e9).toFixed(1)+'B';if(a>=1e6)return s+'$'+(a/1e6).toFixed(1)+'M';if(a>=1e3)return s+'$'+(a/1e3).toFixed(1)+'K';return s+'$'+a.toFixed(2)};
+const edgar=(cik,adsh)=>`https://www.sec.gov/Archives/edgar/data/${cik}/${adsh.replace(/-/g,'')}/`;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const label={recast_in_later_report:'recast',amendment:'amendment',scale_error:'scale error',sign_flip:'sign flip'};
+fetch('data/summary.json').then(r=>r.json()).then(s=>{
+  document.getElementById('h-material').textContent=fmt(s.material_changes);
+  document.getElementById('s-rows').textContent=(s.source_rows/1e6).toFixed(1)+'M';
+  document.getElementById('s-companies').textContent=fmt(s.companies);
+  document.getElementById('s-rereported').textContent=(s.values_rereported/1e6).toFixed(2)+'M';
+  document.getElementById('s-cos').textContent=fmt(s.companies_with_material_change);
+  const cs=[...s.concepts].sort((a,b)=>b.pct_changed-a.pct_changed),max=cs[0].pct_changed;
+  document.querySelector('#concepts tbody').innerHTML=cs.map(c=>`<tr><th scope="row" style="font:600 15px var(--body);text-transform:none;letter-spacing:0;color:var(--ink);border-bottom:1px solid var(--rule)">${esc(c.label)}<div class="bar" aria-hidden="true"><i style="width:${(c.pct_changed/max*100).toFixed(1)}%"></i></div></th><td class="n">${fmt(c.rereported)}</td><td class="n">${fmt(c.changed)}</td><td class="n"><b>${c.pct_changed.toFixed(2)}%</b></td><td class="n">${c.median_abs_change_pct}%</td><td class="n">${fmt(c.via_amendment)}</td></tr>`).join('');
+  const sel=document.getElementById('c');cs.forEach(c=>sel.insertAdjacentHTML('beforeend',`<option>${esc(c.label)}</option>`));
+});
+fetch('data/edgar_crosscheck.json').then(r=>r.json()).then(x=>{const ok=x.results.filter(r=>r.confirmed).length;document.getElementById('xc').textContent=`${ok} of ${x.results.length}`}).catch(()=>{});
+let all=[],shown=0,list=[];
+const F={};
+fetch('data/headline_changes.json').then(r=>r.json()).then(d=>{d.fields.forEach((f,i)=>F[f]=i);all=d.rows;apply()});
+function apply(){
+  const q=document.getElementById('q').value.trim().toLowerCase(),t=document.getElementById('t').value,c=document.getElementById('c').value;
+  list=all.filter(r=>(!q||r[F.company].toLowerCase().includes(q)||String(r[F.cik])===q)&&(!t||r[F.change_type]===t)&&(!c||r[F.concept]===c));
+  if(!q&&!t&&!c){const rank=r=>r[F.before_amount]===0?1:0;list=[...list].sort((a,b)=>rank(a)-rank(b)||Math.abs(b[F.after_amount]-b[F.before_amount])-Math.abs(a[F.after_amount]-a[F.before_amount]))}
+  shown=0;document.getElementById('rows').innerHTML='';more();
+}
+function more(){
+  const next=list.slice(shown,shown+50);shown+=next.length;
+  document.getElementById('rows').insertAdjacentHTML('beforeend',next.map(r=>{
+    const pct=r[F.change_pct];
+    return `<tr><td><span class="co">${esc(r[F.company])}</span><span class="meta">${esc(r[F.concept])} · CIK ${r[F.cik]}</span></td>
+<td class="n">${r[F.period_end]}<span class="meta">${r[F.quarters]?r[F.quarters]+'Q duration':'point in time'}</span></td>
+<td class="n"><a class="old" href="${edgar(r[F.cik],r[F.before_adsh])}" aria-label="First reported ${money(r[F.before_amount])} in ${r[F.before_form]}, filed ${r[F.before_filed]}">${money(r[F.before_amount])}</a><span class="meta">${r[F.before_form]} · ${r[F.before_filed]}</span></td>
+<td class="n"><a href="${edgar(r[F.cik],r[F.after_adsh])}">${money(r[F.after_amount])}</a><span class="meta">${r[F.after_form]} · ${r[F.after_filed]}</span></td>
+<td class="n">${pct==null?'from 0':(pct>0?'+':'')+fmt(pct)+'%'}</td>
+<td><span class="pill ${r[F.change_type]}">${label[r[F.change_type]]||r[F.change_type]}</span></td></tr>`}).join(''));
+  document.getElementById('count').textContent=`${fmt(list.length)} changes${list.length?`, showing ${fmt(shown)}`:''}`+(!document.getElementById('q').value&&!document.getElementById('t').value&&!document.getElementById('c').value?', largest moves first':'');
+  document.getElementById('more').hidden=shown>=list.length;
+}
+let timer;document.getElementById('q').addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(apply,150)});
+document.getElementById('t').addEventListener('change',apply);document.getElementById('c').addEventListener('change',apply);
+document.getElementById('more').addEventListener('click',more);
+</script>
+</body>
+</html>
