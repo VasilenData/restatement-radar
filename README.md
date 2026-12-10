@@ -1,5 +1,7 @@
 # Restatement Radar
 
+![Restatement Radar: 56,822 reported figures, changed later. Public SEC data.](project-cover.svg)
+
 [![ci](https://github.com/VasilenData/restatement-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/VasilenData/restatement-radar/actions/workflows/ci.yml)
 
 **Finds every number a US public company changed after it first reported it.** It compares each 10-K and 10-Q filed with the SEC from 2025 Q1 to 2026 Q3 against what the same company reported for the same period earlier.
