@@ -44,9 +44,10 @@ flowchart LR
 ```bash
 python -m venv .venv && . .venv/bin/activate
 make install
-make test     # 9 tests on a real-data fixture, no download
+make test     # 13 tests on a real-data fixture, no download
 make all      # download 7 quarters (~0.6 GB), build, prove, export
 make verify   # cross-check 100 random changes with the SEC API
+python -m radar.company 1666700  # look up one company's exported changes
 ```
 
 Set `SEC_USER_AGENT="Your Name you@example.com"` before `make ingest`; the SEC asks every client to identify itself.
@@ -63,7 +64,7 @@ Every number below comes from a command in this repo.
 | Independent oracle | material changes from dbt == same logic in plain Python `csv`, no DuckDB | `tests/test_pipeline.py` |
 | Incremental == full rebuild | 7,421,308 rows, digest `b471e1b2ec8f4dfc99644ba3c233c770` both ways | `make prove` -> [incremental_equivalence.json](docs/data/incremental_equivalence.json) |
 | SEC cross-check | 92 of 100 random material changes confirmed by the company-facts API; 8 not present in that API, listed | `make verify` -> [edgar_crosscheck.json](docs/data/edgar_crosscheck.json) |
-| pytest | 9 passed (parser edge case, header contract, quarantine, idempotency, oracle, DuPont, Day One, incremental) | `make test`, runs in CI |
+| pytest | 13 passed (parser edge case, header contract, quarantine, idempotency, oracle, DuPont, Day One, incremental, company lookup) | `make test`, runs in CI |
 
 ## Decisions
 
