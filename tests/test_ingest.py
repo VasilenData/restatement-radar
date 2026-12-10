@@ -22,14 +22,23 @@ def make_quarter(root: Path, num_lines: list[str], header: str = NUM_HEADER) -> 
 
 def test_tab_inside_quoted_field_stays_one_field(tmp_path):
     edge = (FIX / "parser" / "edge_line.tsv").read_text().rstrip("\n")
-    normal = "0001869453-25-000040\tAssets\tus-gaap/2025\t20250630\t0\tUSD\t\t\t100.0000\t"
+    normal = (
+        "0001869453-25-000040\tAssets\tus-gaap/2025\t20250630\t0\tUSD\t\t\t100.0000\t"
+    )
     src = make_quarter(tmp_path / "src", [edge, normal])
     out = tmp_path / "out"
     ingest.main(["--data", str(out), "--from-dir", str(src)])
     m = json.loads((out / "manifest.json").read_text())["2025q3"]["num"]
-    assert m == {"source_lines": 2, "accepted": 2, "quarantined": 0, "quarantine_reasons": {}}
-    seg = duckdb.sql(f"select segments from read_parquet('{out}/parquet/num/*/*.parquet') "
-                     "where segments is not null").fetchone()[0]
+    assert m == {
+        "source_lines": 2,
+        "accepted": 2,
+        "quarantined": 0,
+        "quarantine_reasons": {},
+    }
+    seg = duckdb.sql(
+        f"select segments from read_parquet('{out}/parquet/num/*/*.parquet') "
+        "where segments is not null"
+    ).fetchone()[0]
     assert "\t" in seg
 
 
@@ -43,10 +52,10 @@ def test_broken_header_is_rejected_before_reading_rows(tmp_path):
 def test_contract_violations_are_quarantined_with_reasons(tmp_path):
     # Synthetic rows, built to break one rule each.
     rows = [
-        "0001869453-25-000040\tAssets\tus-gaap/2025\t20250630\t0\tUSD\t\t\t100.0\t",   # valid
-        "0001869453-25-000040\tAssets\tus-gaap/2025\t2025-06-30\t0\tUSD\t\t\t100.0\t", # bad_ddate
-        "0001869453-25-000040\tAssets\tus-gaap/2025\t20250630\t0\tUSD\t\t\tn/a\t",      # bad_value
-        "BADADSH\tAssets\tus-gaap/2025\t20250630\t0\tUSD\t\t\t1.0\t",                    # bad_adsh
+        "0001869453-25-000040\tAssets\tus-gaap/2025\t20250630\t0\tUSD\t\t\t100.0\t",  # valid
+        "0001869453-25-000040\tAssets\tus-gaap/2025\t2025-06-30\t0\tUSD\t\t\t100.0\t",  # bad_ddate
+        "0001869453-25-000040\tAssets\tus-gaap/2025\t20250630\t0\tUSD\t\t\tn/a\t",  # bad_value
+        "BADADSH\tAssets\tus-gaap/2025\t20250630\t0\tUSD\t\t\t1.0\t",  # bad_adsh
     ]
     src = make_quarter(tmp_path / "src", rows)
     out = tmp_path / "out"
