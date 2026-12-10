@@ -79,3 +79,25 @@ def test_rerun_on_unchanged_archive_is_skipped(tmp_path, capsys):
     ingest.main(["2025q1", "--data", str(data)])
     assert "unchanged input" in capsys.readouterr().out
     assert (parquet.stat().st_mtime_ns, parquet.read_bytes()) == before
+
+
+def test_download_retries_after_a_cut_off_transfer(tmp_path, monkeypatch):
+    import http.client
+    import io
+
+    from radar import ingest
+
+    calls = []
+
+    def fake_urlopen(req, timeout):
+        calls.append(req.full_url)
+        if len(calls) == 1:
+            raise http.client.IncompleteRead(b"partial")
+        return io.BytesIO(b"zip bytes")
+
+    monkeypatch.setattr(ingest.urllib.request, "urlopen", fake_urlopen)
+    monkeypatch.setattr(ingest.time, "sleep", lambda s: None)
+    dest = tmp_path / "2025q1.zip"
+    assert ingest.download("2025q1", dest, attempts=2) == dest
+    assert dest.read_bytes() == b"zip bytes"
+    assert len(calls) == 2
