@@ -155,7 +155,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
 <li><span id="nq">7</span> quarters of filings only. Figures first reported before 2025 Q1 count from the first time they appear in this window.</li>
 <li>Only consolidated, USD, standard us-gaap and srt tags. Company-specific extension tags and segment breakdowns are excluded.</li>
 <li>Cross-check: <span id="xc">92 of 100</span> randomly sampled material changes were confirmed by the SEC company-facts API. The other 8 are not in that API and are listed in <a href="data/edgar_crosscheck.json">edgar_crosscheck.json</a>.</li>
-<li>Runs locally on DuckDB and dbt. Nothing is deployed to the cloud. Built with AI assistance; every number on this page comes from the pipeline.</li>
+<li>Runs on DuckDB and dbt, rebuilt every Monday on a GitHub-hosted runner. No cloud warehouse; this page is static. Built with AI assistance; every number on this page comes from the pipeline.</li>
 </ul>
 </div>
 </section>
