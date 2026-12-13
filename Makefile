@@ -2,7 +2,7 @@ QUARTERS ?= 2025q1 2025q2 2025q3 2025q4 2026q1 2026q2 2026q3
 export RADAR_DATA ?= $(CURDIR)/data
 export RADAR_DB ?= $(CURDIR)/dbt/target/radar.duckdb
 
-.PHONY: install ingest build test prove verify export all clean
+.PHONY: install ingest build test prove verify export refresh all clean
 
 install:
 	python -m pip install -r requirements.txt
@@ -24,6 +24,9 @@ verify:            ## cross-check 100 random material changes with the SEC compa
 
 export:            ## JSON for the explorer page in docs/
 	python -m radar.export
+
+refresh:           ## the scheduled run: find quarters, rebuild, prove, cross-check, export, gate
+	python -m radar.refresh
 
 all: ingest build prove export
 
