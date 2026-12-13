@@ -73,7 +73,7 @@ def main(
                 join dim_companies d using (cik)
                 join headline_concepts h using (tag)
                 where c.is_material
-                order by d.company_name, c.tag, c.period_end, c.version_no""")
+                order by d.company_name, c.tag, c.period_end, c.duration_quarters, c.cik, c.version_no""")
     # Compact rows for the browser: EDGAR links are rebuilt client-side from cik + accession number.
     fields = [
         "cik",
