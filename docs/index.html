@@ -56,6 +56,7 @@ td.n{font-family:var(--mono);text-align:right;white-space:nowrap}
 .controls{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 label{font:600 13px var(--mono);color:var(--muted);display:flex;flex-direction:column;gap:6px;max-width:100%}
 input,select{font:16px var(--body);padding:10px 12px;border:1px solid var(--muted);background:var(--surface);color:var(--ink);min-width:220px;max-width:100%}
+.runline{font:13px/1.6 var(--mono);color:var(--muted);margin:20px 0 0;max-width:80ch}.runline b{color:var(--teal);font-weight:600}
 .count{font:14px var(--mono);color:var(--muted);margin:0 0 10px}
 .rows td .co{font-weight:600}
 .rows td .meta{display:block;font-size:13px;color:var(--muted)}
@@ -79,7 +80,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
 <body>
 <header>
 <div class="wrap">
-<p class="eyebrow">Restatement Radar · SEC data, 2025 Q1 to 2026 Q3</p>
+<p class="eyebrow">Restatement Radar · SEC data, <span id="window">2025 Q1 to 2026 Q3</span></p>
 <h1>Companies changed <em id="h-material">56,822</em> numbers they had already reported.</h1>
 <p class="lede">Every 10-K and 10-Q in the SEC Financial Statement Data Sets, compared fact by fact against what the same company reported for the same period earlier. Most changes arrive in a later regular report rather than an amendment, and a change is not the same as an error. This page shows how often each headline figure moves and links every case back to the filing.</p>
 <div class="stats" aria-label="Key numbers">
@@ -88,13 +89,14 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
 <div class="stat"><b id="s-rereported">2.24M</b><span>values reported again later</span></div>
 <div class="stat hot"><b id="s-cos">4,101</b><span>companies with a material change</span></div>
 </div>
+<p class="runline" id="runline" hidden></p>
 </div>
 </header>
 <main>
 <section>
 <div class="wrap">
 <h2>Which headline figures move most</h2>
-<p class="sub">Share of re-reported values that changed by 0.5% or more. Operating income moves most often: about 1 in 14 re-reported values.</p>
+<p class="sub">Share of re-reported values that changed by 0.5% or more. <span id="top-mover">Operating income moves most often: about 1 in 14 re-reported values.</span></p>
 <div class="scroll"><table id="concepts"><thead><tr><th scope="col">Figure</th><th scope="col">Re-reported</th><th scope="col">Changed</th><th scope="col">Rate</th><th scope="col">Median move</th><th scope="col">Via amendment</th></tr></thead><tbody></tbody></table></div>
 </div>
 </section>
@@ -150,7 +152,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
 <ul class="limits">
 <li>A change is not an error. Recasts after spin-offs or segment changes are required by accounting rules. Only scale errors and sign flips point to likely tagging mistakes, and even those need a human check.</li>
 <li>A change from a reported 0 always counts as material. These are listed last in the default view.</li>
-<li>Seven quarters of filings only. Figures first reported before 2025 Q1 count from the first time they appear in this window.</li>
+<li><span id="nq">7</span> quarters of filings only. Figures first reported before 2025 Q1 count from the first time they appear in this window.</li>
 <li>Only consolidated, USD, standard us-gaap and srt tags. Company-specific extension tags and segment breakdowns are excluded.</li>
 <li>Cross-check: <span id="xc">92 of 100</span> randomly sampled material changes were confirmed by the SEC company-facts API. The other 8 are not in that API and are listed in <a href="data/edgar_crosscheck.json">edgar_crosscheck.json</a>.</li>
 <li>Runs locally on DuckDB and dbt. Nothing is deployed to the cloud. Built with AI assistance; every number on this page comes from the pipeline.</li>
@@ -175,9 +177,13 @@ fetch('data/summary.json').then(r=>r.json()).then(s=>{
   document.getElementById('s-cos').textContent=fmt(s.companies_with_material_change);
   const cs=[...s.concepts].sort((a,b)=>b.pct_changed-a.pct_changed),max=cs[0].pct_changed;
   document.querySelector('#concepts tbody').innerHTML=cs.map(c=>`<tr><th scope="row" style="font:600 15px var(--body);text-transform:none;letter-spacing:0;color:var(--ink);border-bottom:1px solid var(--rule)">${esc(c.label)}<div class="bar" aria-hidden="true"><i style="width:${(c.pct_changed/max*100).toFixed(1)}%"></i></div></th><td class="n">${fmt(c.rereported)}</td><td class="n">${fmt(c.changed)}</td><td class="n"><b>${c.pct_changed.toFixed(2)}%</b></td><td class="n">${c.median_abs_change_pct}%</td><td class="n">${fmt(c.via_amendment)}</td></tr>`).join('');
+  const qn=q=>q.slice(0,4)+' Q'+q[5];document.getElementById('window').textContent=`${qn(s.quarters[0])} to ${qn(s.quarters[s.quarters.length-1])}`;document.getElementById('nq').textContent=s.quarters.length;
+  document.getElementById('top-mover').textContent=`${cs[0].label} moves most often: about 1 in ${Math.round(100/cs[0].pct_changed)} re-reported values.`;
   const sel=document.getElementById('c');cs.forEach(c=>sel.insertAdjacentHTML('beforeend',`<option>${esc(c.label)}</option>`));
 });
 fetch('data/edgar_crosscheck.json').then(r=>r.json()).then(x=>{const ok=x.results.filter(r=>r.confirmed).length;document.getElementById('xc').textContent=`${ok} of ${x.results.length}`}).catch(()=>{});
+fetch('data/run.json').then(r=>r.ok?r.json():null).then(r=>{if(!r||r.status!=='pass'||!r.run_url)return;const el=document.getElementById('runline'),d=new Date(r.run_at).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+  el.innerHTML=`<b>Rebuilt ${d}</b> by a ${r.trigger==='schedule'?'scheduled':'manually started'} GitHub Actions run: ${fmt(r.dbt.pass)} dbt checks passed, incremental build equals full rebuild, ${r.crosscheck.confirmed} of ${r.crosscheck.sampled} sampled changes confirmed by the SEC. <a href="${esc(r.run_url)}">Run log</a> · <a href="data/runs.json">history</a>`;el.hidden=false}).catch(()=>{});
 let all=[],shown=0,list=[];
 const F={};
 fetch('data/headline_changes.json').then(r=>r.json()).then(d=>{d.fields.forEach((f,i)=>F[f]=i);all=d.rows;apply()});
