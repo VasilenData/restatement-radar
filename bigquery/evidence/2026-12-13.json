@@ -1,0 +1,280 @@
+{
+  "run_date": "2026-12-13",
+  "where": {
+    "project": "restatement-radar",
+    "dataset": "radar",
+    "location": "EU",
+    "mode": "BigQuery sandbox, no billing account"
+  },
+  "inputs": [
+    {
+      "file": "raw_submissions.parquet",
+      "rows": 46484,
+      "bytes": 703968,
+      "sha256": "32f56b6b440d3a2076198121715669ec704e9f0aff3cdf7009f1b7588c569b00"
+    },
+    {
+      "file": "staged_numbers_1.parquet",
+      "rows": 8143786,
+      "bytes": 36741094,
+      "sha256": "57a9bb90f2308dc022fc359e1231e1a748ae66eab60d31fc19192e091a2fea04"
+    }
+  ],
+  "fields_compared": 15,
+  "fields_matching": 15,
+  "duckdb": {
+    "raw_submission_rows": 46484,
+    "staged_number_rows": 8143786,
+    "filings_in_scope": 39742,
+    "companies": 6375,
+    "comparable_facts": 7421308,
+    "values_rereported": 2238989,
+    "values_changed": 75500,
+    "material_changes": 56822,
+    "companies_with_material_change": 4101,
+    "change_types": "amendment=4567,minor=18678,recast_in_later_report=50126,scale_error=390,sign_flip=1739",
+    "versions_fingerprint": "ae5ea0607bc89bfe7b1cea366fb6766e",
+    "changes_fingerprint": "ffc1c46b838120e6a421d0fc31956ae9",
+    "concept_mart_fingerprint": "cbc6916419a5403be3db8b9138ce7a85",
+    "company_mart_fingerprint": "e63a891bdf7201284b210a0e6b8b3f56",
+    "companies_fingerprint": "b755ff7d9151116fd82132abc2238941"
+  },
+  "bigquery": {
+    "raw_submission_rows": 46484,
+    "staged_number_rows": 8143786,
+    "filings_in_scope": 39742,
+    "companies": 6375,
+    "comparable_facts": 7421308,
+    "values_rereported": 2238989,
+    "values_changed": 75500,
+    "material_changes": 56822,
+    "companies_with_material_change": 4101,
+    "change_types": "amendment=4567,minor=18678,recast_in_later_report=50126,scale_error=390,sign_flip=1739",
+    "versions_fingerprint": "ae5ea0607bc89bfe7b1cea366fb6766e",
+    "changes_fingerprint": "ffc1c46b838120e6a421d0fc31956ae9",
+    "concept_mart_fingerprint": "cbc6916419a5403be3db8b9138ce7a85",
+    "company_mart_fingerprint": "e63a891bdf7201284b210a0e6b8b3f56",
+    "companies_fingerprint": "b755ff7d9151116fd82132abc2238941"
+  },
+  "jobs": [
+    {
+      "step": "create dataset radar (EU)",
+      "job_id": "job_D_fhGrJMqEc3WKSIAtyWrZLPrFfe",
+      "parent_job_id": null,
+      "statement_type": "CREATE_SCHEMA",
+      "destination": null,
+      "bytes_processed": 0,
+      "bytes_billed": 0,
+      "slot_ms": null,
+      "elapsed_ms": 3846,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "load raw_submissions from local Parquet",
+      "job_id": "bquxjob_405b41a1_1a270c55cd7",
+      "parent_job_id": null,
+      "statement_type": null,
+      "destination": "raw_submissions",
+      "bytes_processed": 5751733,
+      "bytes_billed": null,
+      "slot_ms": 345,
+      "elapsed_ms": 1677,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "load staged_numbers from local Parquet",
+      "job_id": "bquxjob_29397230_1a270c63120",
+      "parent_job_id": null,
+      "statement_type": null,
+      "destination": "staged_numbers",
+      "bytes_processed": 688593372,
+      "bytes_billed": null,
+      "slot_ms": 14351,
+      "elapsed_ms": 10927,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "build.sql (parent script, 8 statements)",
+      "job_id": "job_dUBcRIHk11TrkvW8uCfMxq27ze2r",
+      "parent_job_id": null,
+      "statement_type": "SCRIPT",
+      "destination": null,
+      "bytes_processed": 1959660472,
+      "bytes_billed": 1968177152,
+      "slot_ms": 150915,
+      "elapsed_ms": 45171,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "build.sql: CREATE_VIEW stg_sec__submissions",
+      "job_id": "script_job_2ea0266b7143a4d723221539b8e9b1cf_0",
+      "parent_job_id": "job_dUBcRIHk11TrkvW8uCfMxq27ze2r",
+      "statement_type": "CREATE_VIEW",
+      "destination": "stg_sec__submissions",
+      "bytes_processed": 0,
+      "bytes_billed": 0,
+      "slot_ms": null,
+      "elapsed_ms": 147,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "build.sql: CREATE_TABLE_AS_SELECT headline_concepts",
+      "job_id": "script_job_7385d7e8671c3a0a6e84b6c42c695047_1",
+      "parent_job_id": "job_dUBcRIHk11TrkvW8uCfMxq27ze2r",
+      "statement_type": "CREATE_TABLE_AS_SELECT",
+      "destination": "headline_concepts",
+      "bytes_processed": 0,
+      "bytes_billed": 0,
+      "slot_ms": 737,
+      "elapsed_ms": 793,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "build.sql: CREATE_VIEW int_comparable_facts",
+      "job_id": "script_job_305f4e73ab7b0a9a85fd53bf15b534bf_2",
+      "parent_job_id": "job_dUBcRIHk11TrkvW8uCfMxq27ze2r",
+      "statement_type": "CREATE_VIEW",
+      "destination": "int_comparable_facts",
+      "bytes_processed": 0,
+      "bytes_billed": 0,
+      "slot_ms": null,
+      "elapsed_ms": 107,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "build.sql: CREATE_VIEW fct_fact_versions",
+      "job_id": "script_job_3388f943c9248ef3f5e12d4ca6f20e3c_3",
+      "parent_job_id": "job_dUBcRIHk11TrkvW8uCfMxq27ze2r",
+      "statement_type": "CREATE_VIEW",
+      "destination": "fct_fact_versions",
+      "bytes_processed": 0,
+      "bytes_billed": 0,
+      "slot_ms": null,
+      "elapsed_ms": 72,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "build.sql: CREATE_TABLE_AS_SELECT fct_reported_changes",
+      "job_id": "script_job_c4db0ef548fb6490cd883eeb31a924c0_4",
+      "parent_job_id": "job_dUBcRIHk11TrkvW8uCfMxq27ze2r",
+      "statement_type": "CREATE_TABLE_AS_SELECT",
+      "destination": "fct_reported_changes",
+      "bytes_processed": 692206521,
+      "bytes_billed": 693108736,
+      "slot_ms": 47107,
+      "elapsed_ms": 9939,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "build.sql: CREATE_TABLE_AS_SELECT mart_concept_change_rates",
+      "job_id": "script_job_f9ed556b222fb5349296ab9ee86867e3_5",
+      "parent_job_id": "job_dUBcRIHk11TrkvW8uCfMxq27ze2r",
+      "statement_type": "CREATE_TABLE_AS_SELECT",
+      "destination": "mart_concept_change_rates",
+      "bytes_processed": 631570490,
+      "bytes_billed": 632291328,
+      "slot_ms": 60936,
+      "elapsed_ms": 17910,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "build.sql: CREATE_TABLE_AS_SELECT dim_companies",
+      "job_id": "script_job_ebdcc6aa8aa73f2843de7ff0b68d8aa7_6",
+      "parent_job_id": "job_dUBcRIHk11TrkvW8uCfMxq27ze2r",
+      "statement_type": "CREATE_TABLE_AS_SELECT",
+      "destination": "dim_companies",
+      "bytes_processed": 4340585,
+      "bytes_billed": 10485760,
+      "slot_ms": 5894,
+      "elapsed_ms": 885,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "build.sql: CREATE_TABLE_AS_SELECT mart_company_changes",
+      "job_id": "script_job_9d6e079e10fc45a2706c74893067ead8_7",
+      "parent_job_id": "job_dUBcRIHk11TrkvW8uCfMxq27ze2r",
+      "statement_type": "CREATE_TABLE_AS_SELECT",
+      "destination": "mart_company_changes",
+      "bytes_processed": 631542876,
+      "bytes_billed": 632291328,
+      "slot_ms": 36241,
+      "elapsed_ms": 8233,
+      "state": "DONE",
+      "error": null
+    },
+    {
+      "step": "reconcile.sql",
+      "job_id": "job_Vh6J7KvlpnzO4qgT5et4hoAQGaD_",
+      "parent_job_id": null,
+      "statement_type": "SELECT",
+      "destination": "anonba7d5f4a440d43fc0ccb0e446231c87336da9229fe6869269408b76f66ae59bb",
+      "bytes_processed": 632555150,
+      "bytes_billed": 633339904,
+      "slot_ms": 135206,
+      "elapsed_ms": 17945,
+      "state": "DONE",
+      "error": null
+    }
+  ],
+  "stored_tables": [
+    {
+      "table": "staged_numbers",
+      "rows": 8143786,
+      "bytes": 688593372
+    },
+    {
+      "table": "fct_reported_changes",
+      "rows": 75500,
+      "bytes": 18999043
+    },
+    {
+      "table": "raw_submissions",
+      "rows": 46484,
+      "bytes": 5751733
+    },
+    {
+      "table": "mart_company_changes",
+      "rows": 6367,
+      "bytes": 458192
+    },
+    {
+      "table": "dim_companies",
+      "rows": 6375,
+      "bytes": 305809
+    },
+    {
+      "table": "mart_concept_change_rates",
+      "rows": 8,
+      "bytes": 896
+    },
+    {
+      "table": "headline_concepts",
+      "rows": 8,
+      "bytes": 448
+    }
+  ],
+  "totals": {
+    "query_bytes_billed": 2601517056,
+    "query_share_of_1_TiB_monthly_free": 0.24,
+    "stored_bytes": 714109493,
+    "storage_share_of_10_GiB_sandbox": 6.7,
+    "cost_eur": 0
+  },
+  "sources": {
+    "jobs": "bigquery/job_stats.sql (region-eu INFORMATION_SCHEMA.JOBS_BY_USER)",
+    "storage": "bigquery/storage.sql (radar.__TABLES__)",
+    "bigquery_values": "bigquery/reconcile.sql",
+    "duckdb_values": "bigquery/reconcile_duckdb.py"
+  }
+}
