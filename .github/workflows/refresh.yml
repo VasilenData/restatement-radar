@@ -1,0 +1,69 @@
+name: refresh
+# Weekly production run: rebuild from the SEC, prove it, publish it to the explorer, alert on failure.
+on:
+  schedule:
+    - cron: "17 6 * * 1"  # Mondays 06:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write  # commit the refreshed explorer data
+  issues: write    # open an alert issue when a gate fails
+  pages: write     # rebuild the explorer after the data commit
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Find published SEC quarters
+        id: q
+        run: echo "list=$(python -m radar.quarters | tr ' ' '-')" >> "$GITHUB_OUTPUT"
+      - name: Reuse downloaded SEC archives (published quarters never change)
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: sec-raw-v1-${{ steps.q.outputs.list }}
+          restore-keys: sec-raw-v1-
+      - name: Rebuild, prove, cross-check and export
+        run: python -m radar.refresh
+      - name: Publish to the explorer
+        run: |
+          git config user.name "radar-refresh[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          python -c "import json;r=json.load(open('docs/data/run.json'));print('Scheduled refresh: {:,} material changes, {} quarters, all gates passed'.format(r['material_changes'], len(r['quarters'])))" > "$RUNNER_TEMP/msg"
+          git commit -F "$RUNNER_TEMP/msg"
+          git pull --rebase
+          git push
+      - name: Rebuild the explorer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" > /dev/null || echo "Pages rebuild request was not accepted; the next push will publish it"
+      - name: Keep the run log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-log-${{ github.run_id }}
+          path: docs/data/run.json
+          if-no-files-found: ignore
+          retention-days: 90
+      - name: Alert on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          open=$(gh issue list --label refresh-failure --state open --json number --jq '.[0].number')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body "Failed again: $url"
+          else
+            gh label create refresh-failure --color B93208 --description "Scheduled refresh failed" 2>/dev/null || true
+            gh issue create --title "Scheduled refresh failed" --label refresh-failure --body "The weekly refresh failed a gate or a step. Run log: $url"
+          fi
