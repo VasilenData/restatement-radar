@@ -5,9 +5,8 @@ on:
     - cron: "17 6 * * 1"  # Mondays 06:17 UTC
   workflow_dispatch:
 permissions:
-  contents: write  # commit the refreshed explorer data
+  contents: write  # commit the refreshed explorer data (the push also redeploys Pages)
   issues: write    # open an alert issue when a gate fails
-  pages: write     # rebuild the explorer after the data commit
 concurrency:
   group: refresh
   cancel-in-progress: false
@@ -42,10 +41,6 @@ jobs:
           git commit -F "$RUNNER_TEMP/msg"
           git pull --rebase
           git push
-      - name: Rebuild the explorer
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" > /dev/null || echo "Pages rebuild request was not accepted; the next push will publish it"
       - name: Keep the run log
         if: always()
         uses: actions/upload-artifact@v4
