@@ -67,6 +67,7 @@ Every number below comes from a command in this repo.
 | SEC cross-check | 92 of 100 random material changes confirmed by the company-facts API; 8 not present in that API, listed | `make verify` -> [edgar_crosscheck.json](docs/data/edgar_crosscheck.json) |
 | pytest | 27 passed (parser edge case, header contract, quarantine, idempotency, oracle, DuPont, Day One, incremental, company lookup, retry, refresh gates, quarter discovery, stable export) | `make test`, runs in CI |
 | Weekly rebuild | A scheduled GitHub Actions run downloads every published quarter from the SEC, rebuilds all 25.8M rows and publishes only if 5 gates pass (quarantine, dbt, volume, incremental == full, SEC cross-check). First run: 167 s, all gates passed, same digest as above ([run](https://github.com/VasilenData/restatement-radar/actions/runs/49110204245)). A failed gate keeps the last good data and opens an issue | `make refresh` -> [run.json](docs/data/run.json), [refresh.yml](.github/workflows/refresh.yml) |
+| BigQuery port | The dbt chain re-run in the BigQuery free sandbox: 15 of 15 checks match DuckDB, including 5 row fingerprints. 2.6 GB of queries, €0 | [bigquery/README.md](bigquery/README.md) -> [evidence](bigquery/evidence/2026-12-13.json) |
 
 ## Decisions
 
@@ -80,7 +81,7 @@ Every number below comes from a command in this repo.
 - Seven quarters only. A value first reported before 2025 Q1 counts from its first appearance in this window.
 - The 0.5% threshold is a choice (`materiality_threshold` in `dbt_project.yml`). A change from a reported 0 always counts as material.
 - The SEC company-facts API does not hold every value in the quarterly data sets, so 8 of 100 sampled changes could not be confirmed there.
-- Runs on DuckDB and dbt, locally or on a GitHub-hosted runner every Monday. No cloud warehouse; the explorer is a static page.
+- Runs on DuckDB and dbt, locally or on a GitHub-hosted runner every Monday. The models were re-run once in the BigQuery free sandbox (13 Dec 2026) with the same result, but the weekly run stays on DuckDB. The explorer is a static page.
 - Built with AI assistance. All figures come from the pipeline and the checks above.
 
 ## Layout
@@ -92,6 +93,7 @@ radar/verify_edgar.py    SEC company-facts cross-check
 radar/export.py          JSON for the explorer
 dbt/models/              staging -> intermediate -> marts
 dbt/tests/               4 singular tests (version order, contiguity, coverage, change consistency)
+bigquery/                the models in GoogleSQL, reconcile queries and job evidence
 tests/                   pytest + real-data fixture (9 companies, 7 quarters, 2.1 MB)
 docs/                    explorer page (GitHub Pages)
 ```
