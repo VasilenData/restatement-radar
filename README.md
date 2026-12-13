@@ -2,7 +2,7 @@
 
 ![Restatement Radar: 56,822 reported figures, changed later. Public SEC data.](project-cover.svg)
 
-[![ci](https://github.com/VasilenData/restatement-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/VasilenData/restatement-radar/actions/workflows/ci.yml)
+[![ci](https://github.com/VasilenData/restatement-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/VasilenData/restatement-radar/actions/workflows/ci.yml) [![weekly refresh](https://github.com/VasilenData/restatement-radar/actions/workflows/refresh.yml/badge.svg)](https://github.com/VasilenData/restatement-radar/actions/workflows/refresh.yml)
 
 **Finds every number a US public company changed after it first reported it.** It compares each 10-K and 10-Q filed with the SEC from 2025 Q1 to 2026 Q3 against what the same company reported for the same period earlier.
 
@@ -44,9 +44,10 @@ flowchart LR
 ```bash
 python -m venv .venv && . .venv/bin/activate
 make install
-make test     # 14 tests on a real-data fixture, no download
+make test     # 27 tests on a real-data fixture, no download
 make all      # download 7 quarters (~0.6 GB), build, prove, export
 make verify   # cross-check 100 random changes with the SEC API
+make refresh  # the weekly run: find quarters, rebuild, prove, cross-check, gate, export
 python -m radar.company 1666700  # look up one company's exported changes
 ```
 
@@ -64,7 +65,8 @@ Every number below comes from a command in this repo.
 | Independent oracle | material changes from dbt == same logic in plain Python `csv`, no DuckDB | `tests/test_pipeline.py` |
 | Incremental == full rebuild | 7,421,308 rows, digest `b471e1b2ec8f4dfc99644ba3c233c770` both ways | `make prove` -> [incremental_equivalence.json](docs/data/incremental_equivalence.json) |
 | SEC cross-check | 92 of 100 random material changes confirmed by the company-facts API; 8 not present in that API, listed | `make verify` -> [edgar_crosscheck.json](docs/data/edgar_crosscheck.json) |
-| pytest | 13 passed (parser edge case, header contract, quarantine, idempotency, oracle, DuPont, Day One, incremental, company lookup) | `make test`, runs in CI |
+| pytest | 27 passed (parser edge case, header contract, quarantine, idempotency, oracle, DuPont, Day One, incremental, company lookup, retry, refresh gates, quarter discovery, stable export) | `make test`, runs in CI |
+| Weekly rebuild | A scheduled GitHub Actions run downloads every published quarter from the SEC, rebuilds all 25.8M rows and publishes only if 5 gates pass (quarantine, dbt, volume, incremental == full, SEC cross-check). First run: 167 s, all gates passed, same digest as above ([run](https://github.com/VasilenData/restatement-radar/actions/runs/49110204245)). A failed gate keeps the last good data and opens an issue | `make refresh` -> [run.json](docs/data/run.json), [refresh.yml](.github/workflows/refresh.yml) |
 
 ## Decisions
 
@@ -78,7 +80,7 @@ Every number below comes from a command in this repo.
 - Seven quarters only. A value first reported before 2025 Q1 counts from its first appearance in this window.
 - The 0.5% threshold is a choice (`materiality_threshold` in `dbt_project.yml`). A change from a reported 0 always counts as material.
 - The SEC company-facts API does not hold every value in the quarterly data sets, so 8 of 100 sampled changes could not be confirmed there.
-- Runs locally on DuckDB and dbt. Nothing is deployed to the cloud.
+- Runs on DuckDB and dbt, locally or on a GitHub-hosted runner every Monday. No cloud warehouse; the explorer is a static page.
 - Built with AI assistance. All figures come from the pipeline and the checks above.
 
 ## Layout
