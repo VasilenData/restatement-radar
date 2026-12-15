@@ -72,5 +72,79 @@
     },
     "status": "pass",
     "total_seconds": 167.1
+  },
+  {
+    "run_at": "2026-12-15T01:34:21Z",
+    "trigger": "schedule",
+    "run_url": "https://github.com/VasilenData/restatement-radar/actions/runs/49438975500",
+    "commit": "4a0e803",
+    "quarters": [
+      "2025q1",
+      "2025q2",
+      "2025q3",
+      "2025q4",
+      "2026q1",
+      "2026q2",
+      "2026q3"
+    ],
+    "quarter_rows": {
+      "2025q1": 3658551,
+      "2025q2": 3409930,
+      "2025q3": 3720081,
+      "2025q4": 3832977,
+      "2026q1": 3690955,
+      "2026q2": 3608711,
+      "2026q3": 3905397
+    },
+    "source_rows": 25826602,
+    "quarantined_rows": 0,
+    "material_changes": 56822,
+    "companies_with_material_change": 4101,
+    "dbt": {
+      "pass": 32,
+      "warn": 0,
+      "error": 0
+    },
+    "equivalence": {
+      "rows": 7421308,
+      "digest": "b471e1b2ec8f4dfc99644ba3c233c770",
+      "identical": true
+    },
+    "crosscheck": {
+      "sampled": 100,
+      "confirmed": 92
+    },
+    "step_seconds": {
+      "discover": 0.5,
+      "ingest": 32.4,
+      "dbt_build": 19.3,
+      "equivalence": 46.4,
+      "crosscheck": 52.7,
+      "export": 0.2
+    },
+    "gates": {
+      "quarantine": {
+        "pass": true,
+        "detail": "0 rows (0.0000%)"
+      },
+      "dbt": {
+        "pass": true,
+        "detail": "PASS=32 ERROR=0"
+      },
+      "volume": {
+        "pass": true,
+        "detail": "unchanged for quarters seen before"
+      },
+      "equivalence": {
+        "pass": true,
+        "detail": "7,421,308 rows, digest b471e1b2ec8f4dfc99644ba3c233c770"
+      },
+      "crosscheck": {
+        "pass": true,
+        "detail": "92 of 100 confirmed"
+      }
+    },
+    "status": "pass",
+    "total_seconds": 151.5
   }
 ]
