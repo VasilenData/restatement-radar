@@ -39,6 +39,8 @@ flowchart LR
   F --> H[export.py -> docs/ explorer]
 ```
 
+**Data model:** grain, keys, the fact-version history and the incremental strategy for every model are in [docs/DATA_MODEL.md](docs/DATA_MODEL.md).
+
 ## Run it
 
 ```bash
