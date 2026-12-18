@@ -8,3 +8,5 @@ __pycache__/
 .venv/
 dbt/.user.yml
 bigquery/upload/
+snowflake/upload/
+dbt/target_snowflake/
