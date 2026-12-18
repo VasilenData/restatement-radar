@@ -2,11 +2,11 @@
 select
     d.cik,
     d.company_name,
-    count(*) filter (where v.version_no > 1)                                    as values_rereported,
-    count(c.fact_key) filter (where c.is_material)                              as material_changes,
-    count(c.fact_key) filter (where c.change_type = 'amendment')                as amendment_changes,
-    count(c.fact_key) filter (where c.change_type = 'scale_error')              as scale_errors,
-    count(c.fact_key) filter (where c.change_type = 'sign_flip')                as sign_flips
+    {{ count_where('v.version_no > 1') }}                                    as values_rereported,
+    {{ count_where('c.is_material', 'c.fact_key') }}                              as material_changes,
+    {{ count_where("c.change_type = 'amendment'", 'c.fact_key') }}                as amendment_changes,
+    {{ count_where("c.change_type = 'scale_error'", 'c.fact_key') }}              as scale_errors,
+    {{ count_where("c.change_type = 'sign_flip'", 'c.fact_key') }}                as sign_flips
 from {{ ref('dim_companies') }} d
 join {{ ref('fct_fact_versions') }} v on v.cik = d.cik
 left join {{ ref('fct_reported_changes') }} c
