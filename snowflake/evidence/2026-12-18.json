@@ -1,0 +1,388 @@
+{
+  "run_date": "2026-12-18",
+  "where": {
+    "warehouse": "Snowflake, 30-day free trial account (no payment method)",
+    "region": "AWS_EU_WEST_3",
+    "snowflake_version": "10.44.107",
+    "virtual_warehouse": "RADAR_WH, X-Small, auto-suspend 60 s, capped by a 5-credit resource monitor",
+    "dbt": "dbt-core 1.12.8, dbt-snowflake, target `snowflake` in dbt/profiles.yml"
+  },
+  "fields_compared": 16,
+  "fields_matching": 16,
+  "mismatches": [],
+  "duckdb": {
+    "raw_submission_rows": 46484,
+    "raw_number_rows": 25826602,
+    "staged_number_rows": 8143786,
+    "filings_in_scope": 39742,
+    "companies": 6375,
+    "comparable_facts": 7421308,
+    "values_rereported": 2238989,
+    "values_changed": 75500,
+    "material_changes": 56822,
+    "companies_with_material_change": 4101,
+    "change_types": "amendment=4567,minor=18678,recast_in_later_report=50126,scale_error=390,sign_flip=1739",
+    "versions_fingerprint": "ae5ea0607bc89bfe7b1cea366fb6766e",
+    "changes_fingerprint": "ffc1c46b838120e6a421d0fc31956ae9",
+    "concept_mart_fingerprint": "cbc6916419a5403be3db8b9138ce7a85",
+    "company_mart_fingerprint": "e63a891bdf7201284b210a0e6b8b3f56",
+    "companies_fingerprint": "b755ff7d9151116fd82132abc2238941"
+  },
+  "snowflake": {
+    "raw_submission_rows": 46484,
+    "raw_number_rows": 25826602,
+    "staged_number_rows": 8143786,
+    "filings_in_scope": 39742,
+    "companies": 6375,
+    "comparable_facts": 7421308,
+    "values_rereported": 2238989,
+    "values_changed": 75500,
+    "material_changes": 56822,
+    "companies_with_material_change": 4101,
+    "change_types": "amendment=4567,minor=18678,recast_in_later_report=50126,scale_error=390,sign_flip=1739",
+    "versions_fingerprint": "ae5ea0607bc89bfe7b1cea366fb6766e",
+    "changes_fingerprint": "ffc1c46b838120e6a421d0fc31956ae9",
+    "concept_mart_fingerprint": "cbc6916419a5403be3db8b9138ce7a85",
+    "company_mart_fingerprint": "e63a891bdf7201284b210a0e6b8b3f56",
+    "companies_fingerprint": "b755ff7d9151116fd82132abc2238941"
+  },
+  "load": {
+    "submissions": {
+      "files": [
+        {
+          "quarter": "2025q1",
+          "file": "2025q1.parquet",
+          "rows": 6231,
+          "rows_loaded": 6231
+        },
+        {
+          "quarter": "2025q2",
+          "file": "2025q2.parquet",
+          "rows": 7009,
+          "rows_loaded": 7009
+        },
+        {
+          "quarter": "2025q3",
+          "file": "2025q3.parquet",
+          "rows": 6541,
+          "rows_loaded": 6541
+        },
+        {
+          "quarter": "2025q4",
+          "file": "2025q4.parquet",
+          "rows": 6304,
+          "rows_loaded": 6304
+        },
+        {
+          "quarter": "2026q1",
+          "file": "2026q1.parquet",
+          "rows": 6169,
+          "rows_loaded": 6169
+        },
+        {
+          "quarter": "2026q2",
+          "file": "2026q2.parquet",
+          "rows": 7714,
+          "rows_loaded": 7714
+        },
+        {
+          "quarter": "2026q3",
+          "file": "2026q3.parquet",
+          "rows": 6516,
+          "rows_loaded": 6516
+        }
+      ],
+      "rows_in_files": 46484,
+      "rows_in_table": 46484
+    },
+    "numbers": {
+      "files": [
+        {
+          "quarter": "2025q1",
+          "file": "2025q1.parquet",
+          "rows": 3658551,
+          "rows_loaded": 3658551
+        },
+        {
+          "quarter": "2025q2",
+          "file": "2025q2.parquet",
+          "rows": 3409930,
+          "rows_loaded": 3409930
+        },
+        {
+          "quarter": "2025q3",
+          "file": "2025q3.parquet",
+          "rows": 3720081,
+          "rows_loaded": 3720081
+        },
+        {
+          "quarter": "2025q4",
+          "file": "2025q4.parquet",
+          "rows": 3832977,
+          "rows_loaded": 3832977
+        },
+        {
+          "quarter": "2026q1",
+          "file": "2026q1.parquet",
+          "rows": 3690955,
+          "rows_loaded": 3690955
+        },
+        {
+          "quarter": "2026q2",
+          "file": "2026q2.parquet",
+          "rows": 3608711,
+          "rows_loaded": 3608711
+        },
+        {
+          "quarter": "2026q3",
+          "file": "2026q3.parquet",
+          "rows": 3905397,
+          "rows_loaded": 3905397
+        }
+      ],
+      "rows_in_files": 25826602,
+      "rows_in_table": 25826602
+    }
+  },
+  "dbt_build": {
+    "elapsed_seconds": 21.35,
+    "passed": 32,
+    "total": 32,
+    "nodes": [
+      {
+        "node": "stg_sec__numbers",
+        "status": "success",
+        "seconds": 0.46,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25b05"
+      },
+      {
+        "node": "stg_sec__submissions",
+        "status": "success",
+        "seconds": 0.93,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25b21"
+      },
+      {
+        "node": "accepted_values_stg_sec__submissions_form__10_K__10_K_A__10_Q__10_Q_A.132a9be43d",
+        "status": "pass",
+        "seconds": 0.36,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a90-0000-000313e24181"
+      },
+      {
+        "node": "not_null_stg_sec__submissions_adsh.09d1975ef2",
+        "status": "pass",
+        "seconds": 0.28,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25b41"
+      },
+      {
+        "node": "not_null_stg_sec__submissions_cik.9d5371d8b6",
+        "status": "pass",
+        "seconds": 0.21,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a90-0000-000313e24185"
+      },
+      {
+        "node": "headline_concepts",
+        "status": "success",
+        "seconds": 2.0,
+        "rows": 8,
+        "query_id": null
+      },
+      {
+        "node": "not_null_stg_sec__numbers_amount.fe9d6b47b4",
+        "status": "pass",
+        "seconds": 1.56,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25b31"
+      },
+      {
+        "node": "not_null_stg_sec__submissions_filed_date.098034273c",
+        "status": "pass",
+        "seconds": 0.24,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a90-0000-000313e2418d"
+      },
+      {
+        "node": "unique_stg_sec__submissions_adsh.843131af45",
+        "status": "pass",
+        "seconds": 0.26,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25b5d"
+      },
+      {
+        "node": "unique_combination_stg_sec__numbers_adsh__tag__period_end__duration_quarters.80e8b69753",
+        "status": "pass",
+        "seconds": 1.86,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a90-0000-000313e24175"
+      },
+      {
+        "node": "dim_companies",
+        "status": "success",
+        "seconds": 0.81,
+        "rows": 6375,
+        "query_id": "01c92907-0002-8a90-0000-000313e24191"
+      },
+      {
+        "node": "not_null_dim_companies_cik.805da4c0e2",
+        "status": "pass",
+        "seconds": 0.3,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a90-0000-000313e24195"
+      },
+      {
+        "node": "unique_dim_companies_cik.12bd36e194",
+        "status": "pass",
+        "seconds": 0.3,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25b8d"
+      },
+      {
+        "node": "int_comparable_facts",
+        "status": "success",
+        "seconds": 5.03,
+        "rows": 7421308,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25b6d"
+      },
+      {
+        "node": "relationships_int_comparable_facts_adsh__adsh__ref_stg_sec__submissions_.dedb6c32a4",
+        "status": "pass",
+        "seconds": 0.55,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25c69"
+      },
+      {
+        "node": "unique_combination_int_comparable_facts_adsh__fact_key.4243f81df8",
+        "status": "pass",
+        "seconds": 0.77,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a90-0000-000313e24199"
+      },
+      {
+        "node": "fct_fact_versions",
+        "status": "success",
+        "seconds": 6.62,
+        "rows": 7421308,
+        "query_id": "01c92907-0002-8a90-0000-000313e2419d"
+      },
+      {
+        "node": "not_null_fct_fact_versions_fact_key.e03c9b3332",
+        "status": "pass",
+        "seconds": 0.35,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a90-0000-000313e241a5"
+      },
+      {
+        "node": "assert_every_fact_versioned_once",
+        "status": "pass",
+        "seconds": 0.39,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a90-0000-000313e241a1"
+      },
+      {
+        "node": "assert_versions_in_filing_order",
+        "status": "pass",
+        "seconds": 0.45,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a90-0000-000313e241a9"
+      },
+      {
+        "node": "not_null_fct_fact_versions_version_no.dcd8a1e963",
+        "status": "pass",
+        "seconds": 0.19,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25ddd"
+      },
+      {
+        "node": "assert_versions_contiguous",
+        "status": "pass",
+        "seconds": 0.7,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25dcd"
+      },
+      {
+        "node": "unique_combination_fct_fact_versions_fact_key__version_no.237fa2e42b",
+        "status": "pass",
+        "seconds": 0.56,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25de5"
+      },
+      {
+        "node": "fct_reported_changes",
+        "status": "success",
+        "seconds": 0.86,
+        "rows": 75500,
+        "query_id": "01c92907-0002-8a90-0000-000313e241ad"
+      },
+      {
+        "node": "not_null_fct_reported_changes_previous_adsh.e3fc5d6bfd",
+        "status": "pass",
+        "seconds": 0.28,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25e15"
+      },
+      {
+        "node": "not_null_fct_reported_changes_change_type.ac0f41202e",
+        "status": "pass",
+        "seconds": 0.29,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a90-0000-000313e241b9"
+      },
+      {
+        "node": "accepted_values_fct_reported_changes_change_type__sign_flip__scale_error__minor__amendment__recast_in_later_report.41f2b4f98d",
+        "status": "pass",
+        "seconds": 0.32,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a90-0000-000313e241b5"
+      },
+      {
+        "node": "assert_changes_match_versions",
+        "status": "pass",
+        "seconds": 0.44,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25e11"
+      },
+      {
+        "node": "mart_concept_change_rates",
+        "status": "success",
+        "seconds": 1.08,
+        "rows": 8,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25e25"
+      },
+      {
+        "node": "mart_company_changes",
+        "status": "success",
+        "seconds": 1.13,
+        "rows": 6367,
+        "query_id": "01c92907-0002-8a90-0000-000313e241bd"
+      },
+      {
+        "node": "not_null_mart_concept_change_rates_tag.d2dd7574cc",
+        "status": "pass",
+        "seconds": 0.25,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25e61"
+      },
+      {
+        "node": "unique_mart_concept_change_rates_tag.c26a604d4f",
+        "status": "pass",
+        "seconds": 0.26,
+        "rows": 1,
+        "query_id": "01c92907-0002-8a8f-0000-000313e25e65"
+      }
+    ]
+  },
+  "queries": {
+    "count": 41,
+    "total_elapsed_seconds": 54.4,
+    "bytes_scanned": 7449112064,
+    "reconcile_query_id": "01c9290b-0002-8a90-0000-000313e24231"
+  },
+  "credits_used_last_24h": {
+    "total": 0.109861111,
+    "compute": 0.109861111
+  }
+}
