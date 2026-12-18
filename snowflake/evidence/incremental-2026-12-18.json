@@ -1,0 +1,28 @@
+{
+  "quarters_initial": [
+    "2025q1",
+    "2025q2",
+    "2025q3",
+    "2025q4",
+    "2026q1",
+    "2026q2"
+  ],
+  "quarter_added": "2026q3",
+  "first_run_seconds": 20.4,
+  "incremental_run_seconds": 22.4,
+  "raw_rows_restored": {
+    "submissions": 46484,
+    "numbers": 25826602
+  },
+  "incremental": {
+    "rows": 7421308,
+    "hash_agg": "7810880861306599923"
+  },
+  "full_build": {
+    "rows": 7421308,
+    "hash_agg": "7810880861306599923"
+  },
+  "rows_only_in_incremental": 0,
+  "rows_only_in_full": 0,
+  "identical": true
+}
