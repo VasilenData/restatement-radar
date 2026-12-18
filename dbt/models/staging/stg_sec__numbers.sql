@@ -4,7 +4,7 @@
 select
     adsh,
     tag,
-    cast(strptime(ddate, '%Y%m%d') as date) as period_end,
+    {{ parse_yyyymmdd('ddate') }} as period_end,
     cast(qtrs as integer)                   as duration_quarters,
     cast(value as double)                   as amount,
     quarter                                 as source_quarter
