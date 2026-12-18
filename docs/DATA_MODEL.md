@@ -63,6 +63,7 @@ Change types come from simple, ordered rules in [fct_reported_changes.sql](../db
 | `python -m radar.company <cik>` | exported JSON | one company's changes from the command line |
 | `radar/verify_edgar.py` | `fct_reported_changes` | sample 100 changes and confirm them with the SEC API (92 of 100 on 15 Dec) |
 | Weekly refresh gates | all marts | publish only if quarantine, dbt, volume, equivalence and cross-check pass |
+| [Snowflake run](../snowflake/README.md) | the same dbt models (`--target snowflake`) | built once on a free trial from the raw rows; 16 of 16 checks match DuckDB, incremental == full rebuild |
 | [BigQuery port](../bigquery/README.md) | same models in GoogleSQL | re-run once in the free sandbox; 15 of 15 checks match DuckDB |
 
 ## Limits
