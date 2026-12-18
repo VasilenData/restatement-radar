@@ -11,13 +11,13 @@ with scope as (
     )
     {% endif %}
 )
+{%- set w = 'partition by fact_key order by filed_date, accepted_at, adsh' %}
 select
     fact_key, cik, tag, period_end, duration_quarters, adsh, form, is_amendment,
     filed_date, accepted_at, source_quarter, amount,
-    row_number() over w     as version_no,
-    lag(amount) over w      as previous_amount,
-    lag(adsh) over w        as previous_adsh,
-    lag(form) over w        as previous_form,
-    lag(filed_date) over w  as previous_filed_date
+    row_number() over ({{ w }}) as version_no,
+    lag(amount) over ({{ w }})      as previous_amount,
+    lag(adsh) over ({{ w }})        as previous_adsh,
+    lag(form) over ({{ w }})        as previous_form,
+    lag(filed_date) over ({{ w }})  as previous_filed_date
 from scope
-window w as (partition by fact_key order by filed_date, accepted_at, adsh)
