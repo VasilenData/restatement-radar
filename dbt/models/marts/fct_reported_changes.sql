@@ -6,7 +6,7 @@ with diffs as (
         case when previous_amount <> 0
              then (amount - previous_amount) / abs(previous_amount) end as change_pct,
         case when previous_amount <> 0 and amount <> 0
-             then log10(abs(amount / previous_amount)) end            as log_ratio
+             then {{ log10('abs(amount / previous_amount)') }} end            as log_ratio
     from {{ ref('fct_fact_versions') }}
     where version_no > 1 and amount <> previous_amount
 )
