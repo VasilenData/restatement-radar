@@ -10,9 +10,9 @@ changed as (
         tag,
         count(*)                                        as values_changed,
         median(abs(change_pct))                         as median_abs_change_pct,
-        count(*) filter (where change_type = 'amendment')   as via_amendment,
-        count(*) filter (where change_type = 'scale_error') as scale_errors,
-        count(*) filter (where change_type = 'sign_flip')   as sign_flips
+        {{ count_where("change_type = 'amendment'") }}   as via_amendment,
+        {{ count_where("change_type = 'scale_error'") }} as scale_errors,
+        {{ count_where("change_type = 'sign_flip'") }}   as sign_flips
     from {{ ref('fct_reported_changes') }}
     where is_material
     group by tag
