@@ -5,3 +5,14 @@ restatement_radar:
       type: duckdb
       path: "{{ env_var('RADAR_DB', 'target/radar.duckdb') }}"
       threads: 8
+    # One-off cloud run (snowflake/README.md). Key-pair auth; nothing secret is stored here.
+    snowflake:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', '') }}"
+      user: "{{ env_var('SNOWFLAKE_USER', 'RADAR_DBT') }}"
+      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH', '') }}"
+      role: "{{ env_var('SNOWFLAKE_ROLE', 'RADAR_ROLE') }}"
+      warehouse: "{{ env_var('SNOWFLAKE_WAREHOUSE', 'RADAR_WH') }}"
+      database: "{{ env_var('SNOWFLAKE_DATABASE', 'RADAR') }}"
+      schema: "{{ env_var('SNOWFLAKE_SCHEMA', 'ANALYTICS') }}"
+      threads: 4
