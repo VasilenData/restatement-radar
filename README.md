@@ -46,7 +46,7 @@ flowchart LR
 ```bash
 python -m venv .venv && . .venv/bin/activate
 make install
-make test     # 27 tests on a real-data fixture, no download
+make test     # 31 tests on a real-data fixture, no download
 make all      # download 7 quarters (~0.6 GB), build, prove, export
 make verify   # cross-check 100 random changes with the SEC API
 make refresh  # the weekly run: find quarters, rebuild, prove, cross-check, gate, export
@@ -67,7 +67,7 @@ Every number below comes from a command in this repo.
 | Independent oracle | material changes from dbt == same logic in plain Python `csv`, no DuckDB | `tests/test_pipeline.py` |
 | Incremental == full rebuild | 7,421,308 rows, digest `b471e1b2ec8f4dfc99644ba3c233c770` both ways | `make prove` -> [incremental_equivalence.json](docs/data/incremental_equivalence.json) |
 | SEC cross-check | 92 of 100 random material changes confirmed by the company-facts API; 8 not present in that API, listed | `make verify` -> [edgar_crosscheck.json](docs/data/edgar_crosscheck.json) |
-| pytest | 27 passed (parser edge case, header contract, quarantine, idempotency, oracle, DuPont, Day One, incremental, company lookup, retry, refresh gates, quarter discovery, stable export) | `make test`, runs in CI |
+| pytest | 31 passed (parser edge case, header contract, quarantine, idempotency, oracle, DuPont, Day One, incremental, company lookup, retry, refresh gates, quarter discovery, stable export) | `make test`, runs in CI |
 | Weekly rebuild | A scheduled GitHub Actions run downloads every published quarter from the SEC, rebuilds all 25.8M rows and publishes only if 5 gates pass (quarantine, dbt, volume, incremental == full, SEC cross-check). First run: 167 s, all gates passed, same digest as above ([run](https://github.com/VasilenData/restatement-radar/actions/runs/49110204245)). A failed gate keeps the last good data and opens an issue | `make refresh` -> [run.json](docs/data/run.json), [refresh.yml](.github/workflows/refresh.yml) |
 | Snowflake run | The same dbt project built on a Snowflake free trial from all 25,826,602 raw rows: PASS=32 in 21 s, 16 of 16 checks match DuckDB including 5 row fingerprints. Incremental == full rebuild there too, 0 rows differ either way. €0 | [snowflake/README.md](snowflake/README.md) -> [evidence](snowflake/evidence/2026-12-18.json) |
 | BigQuery port | The dbt chain re-run in the BigQuery free sandbox: 15 of 15 checks match DuckDB, including 5 row fingerprints. 2.6 GB of queries, €0 | [bigquery/README.md](bigquery/README.md) -> [evidence](bigquery/evidence/2026-12-13.json) |
