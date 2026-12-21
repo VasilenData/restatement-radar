@@ -108,3 +108,73 @@ def test_export_order_is_fully_determined():
         "c.version_no",
     ):
         assert col in order, col
+
+
+def test_empty_download_fails_loudly():
+    """An empty SEC download has no rows, no sampled changes and no dbt passes: the run must not pass."""
+    empty = log(
+        source_rows=0,
+        quarantined_rows=0,
+        quarter_rows={"2025q1": 0, "2025q2": 0},
+        dbt={"pass": 0, "warn": 0, "error": 0},
+        equivalence={"rows": 0, "digest": "e3b0c442", "identical": True},
+        crosscheck={"sampled": 0, "confirmed": 0},
+    )
+    g = refresh.gates(empty, {"quarter_rows": {"2025q1": 600, "2025q2": 400}})
+    failed = {k for k, v in g.items() if not v["pass"]}
+    assert {"dbt", "volume", "crosscheck"} <= failed
+
+
+def test_truncated_quarter_fails_the_volume_gate_and_names_it():
+    truncated = log(quarter_rows={"2025q1": 300, "2025q2": 400}, source_rows=700)
+    g = refresh.gates(truncated, {"quarter_rows": {"2025q1": 600, "2025q2": 400}})
+    assert not g["volume"]["pass"]
+    assert "2025q1" in g["volume"]["detail"]
+    assert "(600, 300)" in g["volume"]["detail"]
+
+
+def test_missing_dbt_summary_counts_as_a_failed_build():
+    """refresh.main records pass=0 error=1 when dbt prints no summary line; that must fail the dbt gate."""
+    g = refresh.gates(log(dbt={"pass": 0, "warn": 0, "error": 1}), None)
+    assert not g["dbt"]["pass"]
+
+
+def test_gate_failure_makes_the_run_exit_nonzero(monkeypatch, tmp_path):
+    """The workflow alerts only when the step fails, so a failed gate has to return exit code 1."""
+    import json
+
+    out = tmp_path / "out"
+    out.mkdir()
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "manifest.json").write_text(
+        json.dumps({"2025q1": {"num": {"source_lines": 0}}})
+    )
+    (out / "summary.json").write_text(
+        json.dumps(
+            {
+                "source_rows": 0,
+                "quarantined_rows": 0,
+                "material_changes": 0,
+                "companies_with_material_change": 0,
+            }
+        )
+    )
+    (out / "edgar_crosscheck.json").write_text(
+        json.dumps({"sampled": 0, "confirmed_by_companyfacts_api": 0})
+    )
+    eq = {"identical": True, "full_refresh": {"rows": 0, "digest": "x"}}
+
+    def fake_run(cmd, cwd=None, env=None):
+        return "PASS=0 WARN=0 ERROR=0" if cmd[0] == "dbt" else json.dumps(eq)
+
+    monkeypatch.setattr(refresh, "run", fake_run)
+    monkeypatch.setattr(refresh, "OUT", out)
+    monkeypatch.setattr(quarters, "available", lambda *a, **k: ["2025q1"])
+    monkeypatch.setenv("RADAR_DATA", str(data))
+    monkeypatch.setenv("RADAR_DB", str(tmp_path / "radar.duckdb"))
+
+    assert refresh.main() == 1
+    run_log = json.loads((out / "run.json").read_text())
+    assert run_log["status"] == "fail"
+    assert not (out / "runs.json").exists()
