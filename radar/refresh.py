@@ -1,13 +1,16 @@
 """Scheduled refresh: find the published SEC quarters, rebuild everything, check it, publish it, log it.
 
-Steps: discover quarters, ingest (cached downloads are reused), dbt build, incremental-vs-full proof,
-SEC company-facts cross-check, export for the explorer. Each step is timed. The run fails if any gate fails:
+Steps: discover quarters, ingest (cached downloads are reused), fetch the SEC's Item 4.02 restatement notices,
+dbt build, incremental-vs-full proof, SEC company-facts cross-check, recall against the notices, export for the
+explorer. Each step is timed. The run fails if any gate fails:
 
 - quarantine: at most 0.1% of source rows rejected by the contract
 - dbt: every model and data test passes
 - volume: a quarter seen in an earlier run has exactly the same row count (published quarters do not change)
 - equivalence: the incremental build equals a full rebuild
 - cross-check: at least 85% of sampled material changes are confirmed by the SEC company-facts API
+- restatement recall: the radar flags at least 80% of the companies that filed an Item 4.02 notice and
+  re-reported afterwards (the SEC's own list, independent of the radar)
 
 The run log goes to docs/data/run.json (latest) and docs/data/runs.json (last 26 runs), which the explorer shows.
 """
@@ -28,6 +31,7 @@ OUT = ROOT / "docs" / "data"
 KEEP_RUNS = 26
 MAX_QUARANTINE_SHARE = 0.001
 MIN_CONFIRMED_SHARE = 0.85
+MIN_RECALL_SHARE = 0.80
 
 
 def run(cmd: list[str], cwd: Path = ROOT, env: dict | None = None) -> str:
@@ -85,6 +89,17 @@ def gates(log: dict, previous: dict | None) -> dict:
         "pass": ok,
         "detail": f"{x['confirmed']} of {x['sampled']} confirmed",
     }
+    r = log["restatement_recall"]
+    ok = r["detectable"] > 0 and r["caught"] / r["detectable"] >= MIN_RECALL_SHARE
+    g["restatement_recall"] = {
+        "pass": ok,
+        "detail": f"{r['caught']} of {r['detectable']} Item 4.02 companies flagged"
+        + (
+            ""
+            if r.get("source", "sec_full_text_search") == "sec_full_text_search"
+            else f" ({r['source']})"
+        ),
+    }
     return g
 
 
@@ -113,6 +128,12 @@ def main() -> int:
             [sys.executable, "-m", "radar.ingest", "--data", str(data), *qs], env=env
         ),
     )
+    notices = step(
+        "notices",
+        lambda: run(
+            [sys.executable, "-m", "radar.restatements", "fetch", str(data)], env=env
+        ),
+    )
     dbt_log = step(
         "dbt_build",
         lambda: run(["dbt", "build", "--profiles-dir", "."], cwd=ROOT / "dbt", env=env),
@@ -124,6 +145,20 @@ def main() -> int:
     step(
         "crosscheck",
         lambda: run([sys.executable, "-m", "radar.verify_edgar", str(db)], env=env),
+    )
+    step(
+        "recall",
+        lambda: run(
+            [
+                sys.executable,
+                "-m",
+                "radar.restatements",
+                "measure",
+                str(db),
+                str(OUT / "restatement_recall.json"),
+            ],
+            env=env,
+        ),
     )
     step(
         "export",
@@ -144,6 +179,10 @@ def main() -> int:
     summary = json.loads((OUT / "summary.json").read_text())
     xc = json.loads((OUT / "edgar_crosscheck.json").read_text())
     eq = json.loads(proof[proof.index("{") :])
+    recall = json.loads((OUT / "restatement_recall.json").read_text())["summary"]
+    notice_info = (
+        json.loads(notices.strip().splitlines()[-1]) if notices.strip() else {}
+    )
     (OUT / "incremental_equivalence.json").write_text(json.dumps(eq, indent=2) + "\n")
     m = re.search(r"PASS=(\d+) WARN=(\d+) ERROR=(\d+)", dbt_log)
     runs_path = OUT / "runs.json"
@@ -179,6 +218,13 @@ def main() -> int:
         "crosscheck": {
             "sampled": xc["sampled"],
             "confirmed": xc["confirmed_by_companyfacts_api"],
+        },
+        "restatement_recall": {
+            "detectable": recall["detectable"],
+            "caught": recall["caught"],
+            "recall_pct": recall["recall_pct"],
+            "amendment_recall_pct": recall["amendment_recall_pct"],
+            "source": notice_info.get("source", "unknown"),
         },
         "step_seconds": seconds,
     }
