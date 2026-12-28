@@ -13,6 +13,11 @@ def log(**over):
         "dbt": {"pass": 32, "warn": 0, "error": 0},
         "equivalence": {"rows": 10, "digest": "abc", "identical": True},
         "crosscheck": {"sampled": 100, "confirmed": 92},
+        "restatement_recall": {
+            "detectable": 175,
+            "caught": 160,
+            "source": "sec_full_text_search",
+        },
     }
     base.update(over)
     return base
@@ -36,6 +41,16 @@ def test_healthy_run_passes_every_gate():
         ),
         ({"crosscheck": {"sampled": 100, "confirmed": 84}}, None, "crosscheck"),
         ({"crosscheck": {"sampled": 0, "confirmed": 0}}, None, "crosscheck"),
+        (
+            {"restatement_recall": {"detectable": 175, "caught": 139}},
+            None,
+            "restatement_recall",
+        ),
+        (
+            {"restatement_recall": {"detectable": 0, "caught": 0}},
+            None,
+            "restatement_recall",
+        ),
     ],
 )
 def test_each_gate_fails_on_its_own_problem(over, previous, gate):
@@ -163,10 +178,28 @@ def test_gate_failure_makes_the_run_exit_nonzero(monkeypatch, tmp_path):
     (out / "edgar_crosscheck.json").write_text(
         json.dumps({"sampled": 0, "confirmed_by_companyfacts_api": 0})
     )
+    (out / "restatement_recall.json").write_text(
+        json.dumps(
+            {
+                "summary": {
+                    "detectable": 0,
+                    "caught": 0,
+                    "recall_pct": None,
+                    "amendment_recall_pct": None,
+                }
+            }
+        )
+    )
     eq = {"identical": True, "full_refresh": {"rows": 0, "digest": "x"}}
 
     def fake_run(cmd, cwd=None, env=None):
-        return "PASS=0 WARN=0 ERROR=0" if cmd[0] == "dbt" else json.dumps(eq)
+        if cmd[0] == "dbt":
+            return "PASS=0 WARN=0 ERROR=0"
+        if "radar.restatements" in cmd:
+            return (
+                json.dumps({"source": "sec_full_text_search"}) if "fetch" in cmd else ""
+            )
+        return json.dumps(eq)
 
     monkeypatch.setattr(refresh, "run", fake_run)
     monkeypatch.setattr(refresh, "OUT", out)
@@ -177,4 +210,5 @@ def test_gate_failure_makes_the_run_exit_nonzero(monkeypatch, tmp_path):
     assert refresh.main() == 1
     run_log = json.loads((out / "run.json").read_text())
     assert run_log["status"] == "fail"
+    assert not run_log["gates"]["restatement_recall"]["pass"]
     assert not (out / "runs.json").exists()
