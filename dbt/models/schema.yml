@@ -1,65 +1,178 @@
 version: 2
 models:
   - name: stg_sec__submissions
+    description: >
+      Periodic reports only: 10-K, 10-Q and their amendments, one row per filing,
+      from the SEC submissions file (sub.txt).
     columns:
       - name: adsh
+        description: SEC accession number, the filing's unique ID.
         data_tests: [unique, not_null]
       - name: cik
+        description: SEC company ID (Central Index Key).
         data_tests: [not_null]
+      - name: company_name
+        description: Company name as written on this filing.
       - name: form
+        description: Report type. A trailing /A marks an amendment.
         data_tests:
           - accepted_values:
               arguments:
                 values: ['10-K', '10-K/A', '10-Q', '10-Q/A']
+      - name: is_amendment
+        description: True for 10-K/A and 10-Q/A.
       - name: filed_date
+        description: Date the filing was made.
         data_tests: [not_null]
+      - name: accepted_at
+        description: Time the SEC accepted the filing. Breaks ties between filings made on the same day.
+      - name: period_end
+        description: Balance sheet date of the report.
+      - name: fiscal_year
+        description: Fiscal year the company assigned to the report.
+      - name: fiscal_period
+        description: Fiscal period the company assigned to the report (FY, Q1, Q2, Q3).
+      - name: was_later_amended
+        description: SEC flag (prevrpt) set when this filing was later amended.
+      - name: source_quarter
+        description: SEC quarterly data set the row was loaded from.
   - name: stg_sec__numbers
+    description: >
+      Company-level US-dollar values on the us-gaap and srt taxonomies, one row per reported value (num.txt).
+      Segment breakdowns, co-registrant values, non-USD units and company-specific extension tags
+      are left out on purpose because they are not comparable across filings.
     data_tests:
       - unique_combination:
           arguments:
             columns: [adsh, tag, period_end, duration_quarters]
     columns:
+      - name: adsh
+        description: Accession number of the filing that reported the value.
+      - name: tag
+        description: XBRL concept name, for example Revenues or NetIncomeLoss.
+      - name: period_end
+        description: End date of the period the value covers.
+      - name: duration_quarters
+        description: Length of that period in quarters. 0 means a point-in-time balance.
       - name: amount
+        description: Reported value in US dollars.
         data_tests: [not_null]
+      - name: source_quarter
+        description: SEC quarterly data set the row was loaded from.
   - name: int_comparable_facts
+    description: >
+      One row per filing and fact. A fact is a company, concept, period end and duration,
+      so the same fact reported again in a later filing can be compared value to value.
     data_tests:
       - unique_combination:
           arguments:
             columns: [adsh, fact_key]
     columns:
+      - name: fact_key
+        description: MD5 of cik, tag, period_end and duration_quarters. The same key across filings means the same fact.
       - name: adsh
+        description: Filing that reported this version of the fact.
         data_tests:
           - relationships:
               arguments:
                 to: ref('stg_sec__submissions')
                 field: adsh
   - name: fct_fact_versions
-    description: Every reported version of every comparable fact, in filing order.
+    description: >
+      Every reported version of every comparable fact, in filing order, with the value it replaced.
+      Incremental (delete+insert on fact_key): when a new quarter lands, every version of each
+      touched fact is rebuilt so the ordering stays correct.
     data_tests:
       - unique_combination:
           arguments:
             columns: [fact_key, version_no]
     columns:
       - name: fact_key
+        description: The fact this row is a version of.
         data_tests: [not_null]
       - name: version_no
+        description: 1 for the first report of the fact, then 2, 3 and so on, ordered by filed_date, accepted_at and adsh.
         data_tests: [not_null]
+      - name: previous_amount
+        description: Value in the version before. Null for version 1.
+      - name: previous_adsh
+        description: Filing of the version before. Null for version 1.
+      - name: previous_form
+        description: Report type of the version before.
+      - name: previous_filed_date
+        description: Filing date of the version before.
   - name: fct_reported_changes
-    description: Values that differ from the previously reported version of the same fact.
+    description: Values that differ from the previously reported version of the same fact, each with a plain-English reason.
     columns:
       - name: previous_adsh
+        description: Filing whose value was replaced.
         data_tests: [not_null]
+      - name: change_amount
+        description: New value minus previous value, in US dollars.
+      - name: change_pct
+        description: Change as a share of the absolute previous value (0.05 = 5%). Null when the previous value was 0.
       - name: change_type
+        description: >
+          sign_flip: same size, opposite sign.
+          scale_error: off by a factor of 1,000 or 1,000,000.
+          minor: moved by less than the materiality threshold (0.5%).
+          amendment: changed in a 10-K/A or 10-Q/A.
+          recast_in_later_report: changed in a later regular report.
         data_tests:
           - not_null
           - accepted_values:
               arguments:
                 values: ['sign_flip', 'scale_error', 'minor', 'amendment', 'recast_in_later_report']
+      - name: is_material
+        description: True when the value moved by 0.5% or more, or the previous value was 0.
   - name: dim_companies
+    description: Latest known name per company in the loaded quarters, with its filing count.
     columns:
       - name: cik
+        description: SEC company ID.
         data_tests: [unique, not_null]
+      - name: company_name
+        description: Name on the company's latest filing.
+      - name: last_filed_date
+        description: Date of that latest filing.
+      - name: filings
+        description: Periodic reports the company filed in the loaded quarters.
+  - name: mart_company_changes
+    description: Per company, how many reported values were reported again and how many came back materially different, by cause.
+    columns:
+      - name: values_rereported
+        description: Versions after the first (version_no greater than 1).
+      - name: material_changes
+        description: Re-reported versions that moved by 0.5% or more.
+      - name: amendment_changes
+        description: Changes made in an amendment.
+      - name: scale_errors
+        description: Changes off by a factor of 1,000 or 1,000,000.
+      - name: sign_flips
+        description: Changes with the same size and the opposite sign.
   - name: mart_concept_change_rates
+    description: For the headline concepts in the headline_concepts seed, how often a value reported again comes back materially different.
     columns:
       - name: tag
+        description: XBRL concept name.
         data_tests: [unique, not_null]
+      - name: values_rereported
+        description: Versions after the first.
+      - name: values_changed
+        description: Re-reported versions that moved by 0.5% or more.
+      - name: pct_changed
+        description: values_changed as a percent of values_rereported.
+      - name: median_abs_change_pct
+        description: Median absolute change among those material changes, as a share (0.05 = 5%).
+seeds:
+  - name: headline_concepts
+    description: The income, balance sheet and cash flow concepts the concept-level mart reports on, with readable labels.
+data_tests:
+  - name: assert_changes_match_versions
+    description: Every change row equals an independent recomputation from the versions table.
+  - name: assert_every_fact_versioned_once
+    description: Incremental builds never lose or duplicate facts. Versions reconcile 1 to 1 with the input.
+  - name: assert_versions_contiguous
+    description: Every fact's versions are numbered 1 to n with no gaps or duplicates.
+  - name: assert_versions_in_filing_order
+    description: A later version is never filed before the one it replaced.
