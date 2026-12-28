@@ -28,6 +28,25 @@ Two cases, checked on EDGAR:
 - **DuPont, recast.** 2024 revenue was $12,386M in the 10-K filed Feb 2025 and $6,719M in the 10-K filed Feb 2026, after the Qnity electronics business was separated on Nov 1 2025 and moved to discontinued operations ([DuPont Q4 2025 release](https://www.sec.gov/Archives/edgar/data/1666700/000166670026000007/exhibit991enrschedules-4q25.htm)).
 - **Day One Biopharmaceuticals, scale error.** Its 10-K/A filed Apr 17 2026 tagged net loss for 2022 to 2025 at 1,000x the earlier amounts, for example 2023 went from -$188.9M to -$188.9B.
 
+## Checked against the SEC's restatement notices
+
+A company that tells investors its earlier financial statements "should no longer be relied upon" must file an 8-K under Item 4.02. That list is independent of the radar, so it measures recall: of the companies that formally said their numbers were wrong, how many did the radar flag?
+
+195 companies filed their first Item 4.02 notice between 2 Jan 2025 and 30 Sep 2026. 175 of them later filed a 10-K or 10-Q the radar could check (6 have no periodic report in the data, 14 have not filed one since).
+
+| Of the 175 | Companies | Share |
+|---|---:|---:|
+| **Flagged:** a material change to an earlier period in a report filed after the notice | **160** | **91.4%** |
+| of which in a 10-K/A or 10-Q/A | 83 | 47.4% |
+| Missed | 15 | 8.6% |
+
+- **Lead time.** Median 30.5 days from the notice to the first flagged report.
+- **Base rate.** At the same 144 notice dates, the rule also flags 54.7% of companies that filed no notice, because recasts are common. A material change made in an amendment is rare there: 0.7%, against 47.4% for notice filers. That is the sharp signal.
+- **Precision of that signal.** 179 companies have a material change in a 10-K/A or 10-Q/A anywhere in the data; 99 of them (55.3%) filed an Item 4.02 notice.
+- **Every miss has a reason**, checked against the SEC company-facts API: 11 restated values first filed before 2025, outside the loaded quarters; 1 reports in Canadian dollars and the radar keeps USD only; 3 show no changed value in the API either.
+
+Per-company status and the reason for each miss: [restatement_recall.json](docs/data/restatement_recall.json). Notice list: [item_402_notices.csv](docs/data/item_402_notices.csv) (334 filings by 273 companies, from EDGAR full-text search on 28 Dec 2026).
+
 ```mermaid
 flowchart LR
   A[SEC quarterly ZIPs] -->|ingest.py: sha256, header contract,<br>quote-aware parse, quarantine| B[(Parquet by quarter)]
@@ -37,6 +56,8 @@ flowchart LR
   E --> F[fct_reported_changes]
   F --> G[mart_concept_change_rates<br>mart_company_changes]
   F --> H[export.py -> docs/ explorer]
+  N[SEC 8-K Item 4.02 notices] -->|restatements.py| R[mart_restatement_recall]
+  F --> R
 ```
 
 **Data model:** grain, keys, the fact-version history and the incremental strategy for every model are in [docs/DATA_MODEL.md](docs/DATA_MODEL.md). The same models, with their lineage graph, tests and column descriptions, are browsable as [dbt docs](https://vasilendata.github.io/restatement-radar/lineage/), regenerated against the real database on every weekly refresh.
@@ -46,10 +67,11 @@ flowchart LR
 ```bash
 python -m venv .venv && . .venv/bin/activate
 make install
-make test     # 33 tests on a real-data fixture, no download
+make test     # 53 tests on a real-data fixture, no download
 make all      # download 7 quarters (~0.6 GB), build, prove, export
 make verify   # cross-check 100 random changes with the SEC API
-make refresh  # the weekly run: find quarters, rebuild, prove, cross-check, gate, export
+make recall   # recall against the SEC's Item 4.02 restatement notices
+make refresh  # the weekly run: find quarters, rebuild, prove, cross-check, recall, gate, export
 python -m radar.company 1666700  # look up one company's exported changes
 ```
 
@@ -63,12 +85,13 @@ Every number below comes from a command in this repo.
 |---|---|---|
 | Rows reconciled | 25,826,602 source lines = accepted + quarantined, 0 quarantined | `make ingest` (writes `data/manifest.json`) |
 | Rerun on unchanged data | skipped by sha256, 0.2 s vs 27 s | `make ingest` twice |
-| dbt build | 8 models, 1 seed, 23 data tests: PASS=32, about 9 s | `make build` |
+| dbt build | 10 models, 1 seed, 34 data tests: PASS=45, about 6 s on all 25.8M rows | `make build` |
 | Independent oracle | material changes from dbt == same logic in plain Python `csv`, no DuckDB | `tests/test_pipeline.py` |
 | Incremental == full rebuild | 7,421,308 rows, digest `b471e1b2ec8f4dfc99644ba3c233c770` both ways | `make prove` -> [incremental_equivalence.json](docs/data/incremental_equivalence.json) |
 | SEC cross-check | 92 of 100 random material changes confirmed by the company-facts API; 8 not present in that API, listed | `make verify` -> [edgar_crosscheck.json](docs/data/edgar_crosscheck.json) |
-| pytest | 33 passed (parser edge case, header contract, quarantine, line reconciliation, idempotency, oracle, DuPont, Day One, incremental, company lookup, retry, refresh gates, quarter discovery, stable export) | `make test`, runs in CI |
-| Weekly rebuild | A scheduled GitHub Actions run downloads every published quarter from the SEC, rebuilds all 25.8M rows and publishes only if 5 gates pass (quarantine, dbt, volume, incremental == full, SEC cross-check). First run: 167 s, all gates passed, same digest as above ([run](https://github.com/VasilenData/restatement-radar/actions/runs/49110204245)). A failed gate keeps the last good data and opens an issue | `make refresh` -> [run.json](docs/data/run.json), [refresh.yml](.github/workflows/refresh.yml) |
+| Recall vs SEC restatement notices | 160 of 175 companies with an 8-K Item 4.02 notice flagged (91.4%); each of the 15 misses explained; a stdlib verifier recomputes the summary from the per-company rows | `make recall` -> [restatement_recall.json](docs/data/restatement_recall.json) |
+| pytest | 53 passed (parser edge case, header contract, quarantine, line reconciliation, idempotency, oracle, DuPont, Day One, incremental, company lookup, retry, refresh gates, quarter discovery, stable export, notice list, miss reasons, recall oracle) | `make test`, runs in CI |
+| Weekly rebuild | A scheduled GitHub Actions run downloads every published quarter from the SEC, rebuilds all 25.8M rows and publishes only if 6 gates pass (quarantine, dbt, volume, incremental == full, SEC cross-check, recall of at least 80% against the Item 4.02 notices). First run: 167 s, all gates passed, same digest as above ([run](https://github.com/VasilenData/restatement-radar/actions/runs/49110204245)). A failed gate keeps the last good data and opens an issue | `make refresh` -> [run.json](docs/data/run.json), [refresh.yml](.github/workflows/refresh.yml) |
 | Snowflake run | The same dbt project built on a Snowflake free trial from all 25,826,602 raw rows: PASS=32 in 21 s, 16 of 16 checks match DuckDB including 5 row fingerprints. Incremental == full rebuild there too, 0 rows differ either way. €0 | [snowflake/README.md](snowflake/README.md) -> [evidence](snowflake/evidence/2026-12-18.json) |
 | BigQuery port | The dbt chain re-run in the BigQuery free sandbox: 15 of 15 checks match DuckDB, including 5 row fingerprints. 2.6 GB of queries, €0 | [bigquery/README.md](bigquery/README.md) -> [evidence](bigquery/evidence/2026-12-13.json) |
 
@@ -84,7 +107,8 @@ Every number below comes from a command in this repo.
 - Seven quarters only. A value first reported before 2025 Q1 counts from its first appearance in this window.
 - The 0.5% threshold is a choice (`materiality_threshold` in `dbt_project.yml`). A change from a reported 0 always counts as material.
 - The SEC company-facts API does not hold every value in the quarterly data sets, so 8 of 100 sampled changes could not be confirmed there.
-- Runs on DuckDB and dbt, locally or on a GitHub-hosted runner every Monday. The same dbt project was built once on a Snowflake free trial (18 Dec 2026) and the models were ported to the BigQuery free sandbox (13 Dec 2026), both with the same result, but the weekly run stays on DuckDB. The explorer is a static page.
+- The Item 4.02 list comes from EDGAR full-text search with three phrasings, kept only where the filer's own Items field says 4.02. A notice that uses none of those phrases would be missing. Recall counts a company as flagged when any material change to an earlier period follows the notice, which is why the base rate is reported next to it.
+- Runs on DuckDB and dbt, locally or on a GitHub-hosted runner every Monday. The same dbt project was built once on a Snowflake free trial (18 Dec 2026) and the models were ported to the BigQuery free sandbox (13 Dec 2026), both with the same result, but the weekly run stays on DuckDB. The two recall models were added later (28 Dec 2026) and run on DuckDB only. The explorer is a static page.
 - Built with AI assistance. All figures come from the pipeline and the checks above.
 
 ## Layout
@@ -93,9 +117,11 @@ Every number below comes from a command in this repo.
 radar/ingest.py          download, contract, parse, quarantine, manifest
 radar/equivalence.py     incremental vs full rebuild proof
 radar/verify_edgar.py    SEC company-facts cross-check
+radar/restatements.py    Item 4.02 notice list, recall, a reason for every miss, verifier
+radar/refresh.py         the weekly run and its 6 publish gates
 radar/export.py          JSON for the explorer
 dbt/models/              staging -> intermediate -> marts
-dbt/tests/               4 singular tests (version order, contiguity, coverage, change consistency)
+dbt/tests/               5 singular tests (version order, contiguity, coverage, change consistency, recall status)
 dbt/macros/              portable_sql.sql: the 4 spots where DuckDB and Snowflake SQL differ
 snowflake/               setup, raw load, reconcile and incremental proof for the dbt project on Snowflake
 bigquery/                the models in GoogleSQL, reconcile queries and job evidence
