@@ -237,6 +237,75 @@ models:
         description: "{{ doc('scale_errors') }}"
       - name: sign_flips
         description: "{{ doc('sign_flips') }}"
+  - name: stg_sec__item_402_notices
+    description: "SEC 8-K Item 4.02 non-reliance notices: a company telling investors its earlier statements should no longer be relied upon. One row per filing and company, from EDGAR full-text search filtered on the filer-set Items field."
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [notice_adsh, cik]
+    columns:
+      - name: notice_adsh
+        description: Accession number of the 8-K or 8-K/A that carries Item 4.02.
+        data_tests: [not_null]
+      - name: cik
+        description: "{{ doc('cik') }}"
+        data_tests: [not_null]
+      - name: notice_date
+        description: Date the notice was filed.
+        data_tests: [not_null]
+      - name: notice_form
+        description: 8-K or 8-K/A.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [8-K, 8-K/A]
+  - name: mart_restatement_recall
+    description: "Recall against the SEC's own record. One row per company whose first Item 4.02 notice was filed inside the filing window, with whether the radar flagged a material change to an earlier period in a later report, and what the data shows when it did not."
+    columns:
+      - name: cik
+        description: "{{ doc('cik') }}"
+        data_tests: [unique, not_null]
+      - name: company_name
+        description: Latest company name in the loaded quarters. Null when the company has no periodic report in the data.
+      - name: notice_date
+        description: Filing date of the company's first Item 4.02 notice in the window.
+        data_tests: [not_null]
+      - name: notice_adsh
+        description: Accession number of that notice.
+      - name: notice_form
+        description: 8-K or 8-K/A.
+      - name: notices_in_window
+        description: Item 4.02 notices the company filed in the window.
+      - name: first_later_report
+        description: Filing date of its first 10-K or 10-Q (or amendment) on or after the notice.
+      - name: later_reports
+        description: Periodic reports filed on or after the notice.
+      - name: material_changes
+        description: Material changes (0.5% or more) in those reports to periods that ended before the notice.
+      - name: amendment_changes
+        description: The subset of those changes made in a 10-K/A or 10-Q/A.
+      - name: first_flag_date
+        description: Filing date of the first such material change. Null when none.
+      - name: days_to_flag
+        description: Days from the notice to the first flagged report.
+      - name: rereported_values
+        description: Values for earlier periods that later reports re-reported, whether or not they changed.
+      - name: changed_values
+        description: Re-reported values that changed by any amount.
+      - name: status
+        description: >
+          caught_via_amendment: a material change in a 10-K/A or 10-Q/A.
+          caught_via_later_report: a material change in a regular 10-K or 10-Q.
+          changed_below_threshold: values changed, all by less than 0.5%.
+          rereported_unchanged: earlier periods were re-reported with the same values.
+          nothing_rereported: later reports re-report no earlier value seen in the loaded quarters.
+          no_later_report: no periodic report filed on or after the notice yet.
+          not_in_data: no 10-K or 10-Q in the loaded quarters.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [caught_via_amendment, caught_via_later_report, changed_below_threshold, rereported_unchanged, nothing_rereported, no_later_report, not_in_data]
 seeds:
   - name: headline_concepts
     description: The income, balance sheet and cash flow concepts the concept-level mart reports on, with readable labels.
@@ -256,3 +325,5 @@ data_tests:
     description: Every fact's versions are numbered 1 to n with no gaps or duplicates.
   - name: assert_versions_in_filing_order
     description: A later version is never filed before the one it replaced.
+  - name: assert_recall_statuses_consistent
+    description: A caught company has a flag date on or after its notice; every other company has none.
