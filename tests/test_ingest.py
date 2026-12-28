@@ -101,3 +101,29 @@ def test_download_retries_after_a_cut_off_transfer(tmp_path, monkeypatch):
     assert ingest.download("2025q1", dest, attempts=2) == dest
     assert dest.read_bytes() == b"zip bytes"
     assert len(calls) == 2
+
+
+def test_manifest_source_lines_equal_accepted_plus_quarantined(tmp_path):
+    rows = [
+        "0001869453-25-000040\tAssets\tus-gaap/2025\t20250630\t0\tUSD\t\t\t100.0\t",  # valid
+        "BADADSH\tAssets\tus-gaap/2025\t20250630\t0\tUSD\t\t\t1.0\t",  # bad_adsh
+    ]
+    src = make_quarter(tmp_path / "src", rows)
+    out = tmp_path / "out"
+    ingest.main(["--data", str(out), "--from-dir", str(src)])
+    m = json.loads((out / "manifest.json").read_text())["2025q3"]["num"]
+    assert m["source_lines"] == 2
+    assert m["source_lines"] == m["accepted"] + m["quarantined"]
+
+
+def test_line_with_too_few_columns_aborts_the_load(tmp_path):
+    # A line the CSV parser cannot map to the contract is never dropped silently.
+    rows = [
+        "0001869453-25-000040\tAssets\tus-gaap/2025\t20250630\t0\tUSD\t\t\t100.0\t",  # valid
+        "0001869453-25-000040\tAssets",  # too few columns
+    ]
+    src = make_quarter(tmp_path / "src", rows)
+    out = tmp_path / "out"
+    with pytest.raises(ValueError, match="reconciliation failed|could not be parsed"):
+        ingest.main(["--data", str(out), "--from-dir", str(src)])
+    assert not (out / "manifest.json").exists()
