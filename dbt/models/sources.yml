@@ -11,3 +11,7 @@ sources:
         description: One row per reported value (num.txt).
         config:
           external_location: "read_parquet('{{ env_var('RADAR_DATA', '../data') }}/parquet/num/*/data.parquet', hive_partitioning = true)"
+      - name: item_402_notices
+        description: SEC 8-K Item 4.02 non-reliance notices (one row per filing and company), fetched by radar/restatements.py.
+        config:
+          external_location: "read_csv('{{ env_var('RADAR_DATA', '../data') }}/item_402_notices.csv', header = true, all_varchar = true)"
