@@ -1,9 +1,7 @@
 version: 2
 models:
   - name: stg_sec__submissions
-    description: >
-      Periodic reports only: 10-K, 10-Q and their amendments, one row per filing,
-      from the SEC submissions file (sub.txt).
+    description: "Periodic reports only: 10-K, 10-Q and their amendments, one row per filing, from the SEC submissions file (sub.txt)."
     columns:
       - name: adsh
         description: SEC accession number, the filing's unique ID.
@@ -18,7 +16,7 @@ models:
         data_tests:
           - accepted_values:
               arguments:
-                values: ['10-K', '10-K/A', '10-Q', '10-Q/A']
+                values: [10-K, 10-K/A, 10-Q, 10-Q/A]
       - name: is_amendment
         description: True for 10-K/A and 10-Q/A.
       - name: filed_date
@@ -37,10 +35,7 @@ models:
       - name: source_quarter
         description: SEC quarterly data set the row was loaded from.
   - name: stg_sec__numbers
-    description: >
-      Company-level US-dollar values on the us-gaap and srt taxonomies, one row per reported value (num.txt).
-      Segment breakdowns, co-registrant values, non-USD units and company-specific extension tags
-      are left out on purpose because they are not comparable across filings.
+    description: Company-level US-dollar values on the us-gaap and srt taxonomies, one row per reported value (num.txt). Segment breakdowns, co-registrant values, non-USD units and company-specific extension tags are left out on purpose because they are not comparable across filings.
     data_tests:
       - unique_combination:
           arguments:
@@ -60,9 +55,7 @@ models:
       - name: source_quarter
         description: SEC quarterly data set the row was loaded from.
   - name: int_comparable_facts
-    description: >
-      One row per filing and fact. A fact is a company, concept, period end and duration,
-      so the same fact reported again in a later filing can be compared value to value.
+    description: One row per filing and fact. A fact is a company, concept, period end and duration, so the same fact reported again in a later filing can be compared value to value.
     data_tests:
       - unique_combination:
           arguments:
@@ -70,18 +63,33 @@ models:
     columns:
       - name: fact_key
         description: MD5 of cik, tag, period_end and duration_quarters. The same key across filings means the same fact.
+      - name: cik
+        description: "{{ doc('cik') }}"
+      - name: tag
+        description: "{{ doc('tag') }}"
+      - name: period_end
+        description: "{{ doc('period_end') }}"
+      - name: duration_quarters
+        description: "{{ doc('duration_quarters') }}"
+      - name: amount
+        description: "{{ doc('amount') }}"
       - name: adsh
         description: Filing that reported this version of the fact.
         data_tests:
           - relationships:
-              arguments:
-                to: ref('stg_sec__submissions')
-                field: adsh
+              arguments: {to: ref('stg_sec__submissions'), field: adsh}
+      - name: form
+        description: "{{ doc('form') }}"
+      - name: is_amendment
+        description: "{{ doc('is_amendment') }}"
+      - name: filed_date
+        description: "{{ doc('filed_date') }}"
+      - name: accepted_at
+        description: "{{ doc('accepted_at') }}"
+      - name: source_quarter
+        description: "{{ doc('source_quarter') }}"
   - name: fct_fact_versions
-    description: >
-      Every reported version of every comparable fact, in filing order, with the value it replaced.
-      Incremental (delete+insert on fact_key): when a new quarter lands, every version of each
-      touched fact is rebuilt so the ordering stays correct.
+    description: "Every reported version of every comparable fact, in filing order, with the value it replaced. Incremental (delete+insert on fact_key): when a new quarter lands, every version of each touched fact is rebuilt so the ordering stays correct."
     data_tests:
       - unique_combination:
           arguments:
@@ -90,6 +98,28 @@ models:
       - name: fact_key
         description: The fact this row is a version of.
         data_tests: [not_null]
+      - name: cik
+        description: "{{ doc('cik') }}"
+      - name: tag
+        description: "{{ doc('tag') }}"
+      - name: period_end
+        description: "{{ doc('period_end') }}"
+      - name: duration_quarters
+        description: "{{ doc('duration_quarters') }}"
+      - name: adsh
+        description: "{{ doc('adsh') }}"
+      - name: form
+        description: "{{ doc('form') }}"
+      - name: is_amendment
+        description: "{{ doc('is_amendment') }}"
+      - name: filed_date
+        description: "{{ doc('filed_date') }}"
+      - name: accepted_at
+        description: "{{ doc('accepted_at') }}"
+      - name: source_quarter
+        description: "{{ doc('source_quarter') }}"
+      - name: amount
+        description: "{{ doc('amount') }}"
       - name: version_no
         description: 1 for the first report of the fact, then 2, 3 and so on, ordered by filed_date, accepted_at and adsh.
         data_tests: [not_null]
@@ -104,25 +134,54 @@ models:
   - name: fct_reported_changes
     description: Values that differ from the previously reported version of the same fact, each with a plain-English reason.
     columns:
+      - name: fact_key
+        description: "{{ doc('fact_key') }}"
+      - name: cik
+        description: "{{ doc('cik') }}"
+      - name: tag
+        description: "{{ doc('tag') }}"
+      - name: period_end
+        description: "{{ doc('period_end') }}"
+      - name: duration_quarters
+        description: "{{ doc('duration_quarters') }}"
+      - name: adsh
+        description: "{{ doc('adsh') }}"
+      - name: form
+        description: "{{ doc('form') }}"
+      - name: is_amendment
+        description: "{{ doc('is_amendment') }}"
+      - name: filed_date
+        description: "{{ doc('filed_date') }}"
+      - name: accepted_at
+        description: "{{ doc('accepted_at') }}"
+      - name: source_quarter
+        description: "{{ doc('source_quarter') }}"
+      - name: amount
+        description: "{{ doc('amount') }}"
+      - name: version_no
+        description: "{{ doc('version_no') }}"
+      - name: previous_amount
+        description: "{{ doc('previous_amount') }}"
       - name: previous_adsh
         description: Filing whose value was replaced.
         data_tests: [not_null]
+      - name: previous_form
+        description: "{{ doc('previous_form') }}"
+      - name: previous_filed_date
+        description: "{{ doc('previous_filed_date') }}"
       - name: change_amount
         description: New value minus previous value, in US dollars.
       - name: change_pct
         description: Change as a share of the absolute previous value (0.05 = 5%). Null when the previous value was 0.
+      - name: log_ratio
+        description: "{{ doc('log_ratio') }}"
       - name: change_type
-        description: >
-          sign_flip: same size, opposite sign.
-          scale_error: off by a factor of 1,000 or 1,000,000.
-          minor: moved by less than the materiality threshold (0.5%).
-          amendment: changed in a 10-K/A or 10-Q/A.
-          recast_in_later_report: changed in a later regular report.
+        description: "sign_flip: same size, opposite sign. scale_error: off by a factor of 1,000 or 1,000,000. minor: moved by less than the materiality threshold (0.5%). amendment: changed in a 10-K/A or 10-Q/A. recast_in_later_report: changed in a later regular report."
         data_tests:
           - not_null
           - accepted_values:
               arguments:
-                values: ['sign_flip', 'scale_error', 'minor', 'amendment', 'recast_in_later_report']
+                values: [sign_flip, scale_error, minor, amendment, recast_in_later_report]
       - name: is_material
         description: True when the value moved by 0.5% or more, or the previous value was 0.
   - name: dim_companies
@@ -140,6 +199,10 @@ models:
   - name: mart_company_changes
     description: Per company, how many reported values were reported again and how many came back materially different, by cause.
     columns:
+      - name: cik
+        description: "{{ doc('cik') }}"
+      - name: company_name
+        description: "{{ doc('company_name_latest') }}"
       - name: values_rereported
         description: Versions after the first (version_no greater than 1).
       - name: material_changes
@@ -156,6 +219,10 @@ models:
       - name: tag
         description: XBRL concept name.
         data_tests: [unique, not_null]
+      - name: label
+        description: "{{ doc('label') }}"
+      - name: statement
+        description: "{{ doc('statement') }}"
       - name: values_rereported
         description: Versions after the first.
       - name: values_changed
@@ -164,9 +231,22 @@ models:
         description: values_changed as a percent of values_rereported.
       - name: median_abs_change_pct
         description: Median absolute change among those material changes, as a share (0.05 = 5%).
+      - name: via_amendment
+        description: "{{ doc('via_amendment') }}"
+      - name: scale_errors
+        description: "{{ doc('scale_errors') }}"
+      - name: sign_flips
+        description: "{{ doc('sign_flips') }}"
 seeds:
   - name: headline_concepts
     description: The income, balance sheet and cash flow concepts the concept-level mart reports on, with readable labels.
+    columns:
+      - name: tag
+        description: "{{ doc('tag') }}"
+      - name: label
+        description: "{{ doc('label') }}"
+      - name: statement
+        description: "{{ doc('statement') }}"
 data_tests:
   - name: assert_changes_match_versions
     description: Every change row equals an independent recomputation from the versions table.
