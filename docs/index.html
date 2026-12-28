@@ -67,6 +67,8 @@ input,select{font:16px var(--body);padding:10px 12px;border:1px solid var(--mute
 .pill.recast_in_later_report{color:var(--muted)}
 .more{margin-top:14px;font:600 15px var(--body);padding:10px 16px;background:var(--ink);color:var(--surface);border:0;cursor:pointer}
 .scroll{overflow-x:auto}
+.recall{margin-top:0}
+.why{font-size:13px;color:var(--muted);display:block;margin-top:2px;overflow-wrap:anywhere}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 20px;margin:0}
 dt{font:600 14px var(--mono)}
 dd{margin:0;color:var(--muted)}
@@ -120,6 +122,21 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
 </div>
 </div>
 </section>
+<section aria-labelledby="recall-h">
+<div class="wrap">
+<h2 id="recall-h">Checked against the SEC's own restatement list</h2>
+<p class="sub">A company that tells investors its earlier statements "should no longer be relied upon" must file an 8-K under Item 4.02. <span id="r-cohort">195 companies filed their first such notice in the filing window; 175 filed a 10-K or 10-Q afterwards that the radar could check.</span> A company counts as flagged when a report filed after the notice changed an earlier period by 0.5% or more.</p>
+<div class="stats recall" aria-label="Recall against Item 4.02 notices">
+<div class="stat hot"><b id="r-recall">91.4%</b><span>of those companies flagged (<span id="r-caught">160 of 175</span>)</span></div>
+<div class="stat"><b id="r-amend">47.4%</b><span>flagged through a 10-K/A or 10-Q/A, against <span id="r-base">0.7%</span> of companies with no notice</span></div>
+<div class="stat"><b id="r-prec">55.3%</b><span>of companies with an amendment change filed a notice (<span id="r-prec-n">99 of 179</span>)</span></div>
+<div class="stat"><b id="r-lag">30.5 days</b><span>median from notice to the first flagged report</span></div>
+</div>
+<h3 style="font:600 19px/1.2 var(--display);margin:28px 0 4px">The <span id="r-missed">15</span> misses, each explained</h3>
+<p class="sub">Reasons come from the SEC company-facts API, which also holds values filed before the loaded quarters. Full per-company data: <a href="data/restatement_recall.json">restatement_recall.json</a>.</p>
+<div class="scroll"><table class="rows"><thead><tr><th scope="col">Company</th><th scope="col">Notice</th><th scope="col">In the loaded filings</th><th scope="col">Why it was missed</th></tr></thead><tbody id="misses"><tr><td colspan="4">Loading…</td></tr></tbody></table></div>
+</div>
+</section>
 <section>
 <div class="wrap">
 <h2>Look up a company</h2>
@@ -155,6 +172,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
 <li><span id="nq">7</span> quarters of filings only. Figures first reported before 2025 Q1 count from the first time they appear in this window.</li>
 <li>Only consolidated, USD, standard us-gaap and srt tags. Company-specific extension tags and segment breakdowns are excluded.</li>
 <li>Cross-check: <span id="xc">92 of 100</span> randomly sampled material changes were confirmed by the SEC company-facts API. The other 8 are not in that API and are listed in <a href="data/edgar_crosscheck.json">edgar_crosscheck.json</a>.</li>
+<li>The Item 4.02 list comes from EDGAR full-text search with three phrasings, kept only where the filer's own Items field says 4.02. Because recasts are common, the same rule also flags <span id="r-base-any">54.7%</span> of companies with no notice; a change made in an amendment is the sharper signal.</li>
 <li>Runs on DuckDB and dbt, rebuilt every Monday on a GitHub-hosted runner. No cloud warehouse; this page is static. Built with AI assistance; every number on this page comes from the pipeline.</li>
 </ul>
 </div>
@@ -181,9 +199,27 @@ fetch('data/summary.json').then(r=>r.json()).then(s=>{
   document.getElementById('top-mover').textContent=`${cs[0].label} moves most often: about 1 in ${Math.round(100/cs[0].pct_changed)} re-reported values.`;
   const sel=document.getElementById('c');cs.forEach(c=>sel.insertAdjacentHTML('beforeend',`<option>${esc(c.label)}</option>`));
 });
+fetch('data/restatement_recall.json').then(r=>r.json()).then(R=>{
+  const s=R.summary,set=(id,v)=>{document.getElementById(id).textContent=v};
+  const st={changed_below_threshold:'changed by less than 0.5%',rereported_unchanged:'re-reported, unchanged',nothing_rereported:'no earlier value re-reported'};
+  set('r-recall',s.recall_pct+'%');set('r-caught',`${s.caught} of ${s.detectable}`);set('r-amend',s.amendment_recall_pct+'%');
+  set('r-base',R.base_rate.amendment_change_pct+'%');set('r-base-any',R.base_rate.any_change_pct+'%');
+  set('r-prec',R.amendment_signal_precision.pct+'%');set('r-prec-n',`${R.amendment_signal_precision.with_item_402_notice} of ${R.amendment_signal_precision.companies_flagged}`);
+  set('r-lag',s.median_days_notice_to_flag+' days');set('r-missed',s.missed);
+  set('r-cohort',`${fmt(s.companies_with_notice)} companies filed their first such notice in the filing window; ${fmt(s.detectable)} filed a 10-K or 10-Q afterwards that the radar could check.`);
+  const val=(v,u)=>u==='USD'?money(v):u==='USD/shares'?'$'+v:fmt(v)+' '+u;
+  const pair=(e)=>{let x=val(e.original[0],e.unit),y=val(e.restated[0],e.unit);if(x===y&&e.unit==='USD'){x=(e.original[0]<0?'−$':'$')+fmt(Math.abs(e.original[0]));y=(e.restated[0]<0?'−$':'$')+fmt(Math.abs(e.restated[0]))}return [x,y]};
+  const why=c=>{const e=c.miss_example;
+    if(c.miss_reason==='original_before_window')return `Restated a value first filed before 2025, outside the loaded quarters<span class="why">${esc(e.tag.split(':')[1])}, period to ${e.period_end}: <s>${pair(e)[0]}</s> (${e.original[1]}, ${e.original[2]}) to ${pair(e)[1]} (${e.restated[1]}, ${e.restated[2]})</span>`;
+    if(c.miss_reason==='non_usd_values')return `Restated values are in ${esc(e.unit)}; the radar keeps USD only<span class="why">${esc(e.tag.split(':')[1])}: <s>${pair(e)[0]}</s> to ${pair(e)[1]}</span>`;
+    if(c.miss_reason==='no_changed_value_found')return 'No changed value in the SEC API either';
+    return 'SEC API unavailable at run time'};
+  const m=R.companies.filter(c=>st[c.status]).sort((a,b)=>a.notice_date.localeCompare(b.notice_date));
+  document.getElementById('misses').innerHTML=m.map(c=>`<tr><td><span class="co">${esc(c.company_name)}</span><span class="meta">CIK ${c.cik}</span></td><td class="n"><a href="${edgar(c.cik,c.notice_adsh)}">${c.notice_date}</a><span class="meta">${c.notice_form}</span></td><td>${st[c.status]}</td><td>${why(c)}</td></tr>`).join('');
+}).catch(()=>{document.getElementById('misses').innerHTML='<tr><td colspan="4"><a href="data/restatement_recall.json">restatement_recall.json</a></td></tr>'});
 fetch('data/edgar_crosscheck.json').then(r=>r.json()).then(x=>{const ok=x.results.filter(r=>r.confirmed).length;document.getElementById('xc').textContent=`${ok} of ${x.results.length}`}).catch(()=>{});
 fetch('data/run.json').then(r=>r.ok?r.json():null).then(r=>{if(!r||r.status!=='pass'||!r.run_url)return;const el=document.getElementById('runline'),d=new Date(r.run_at).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
-  el.innerHTML=`<b>Rebuilt ${d}</b> by a ${r.trigger==='schedule'?'scheduled':'manually started'} GitHub Actions run: ${fmt(r.dbt.pass)} dbt checks passed, incremental build equals full rebuild, ${r.crosscheck.confirmed} of ${r.crosscheck.sampled} sampled changes confirmed by the SEC. <a href="${esc(r.run_url)}">Run log</a> · <a href="data/runs.json">history</a>`;el.hidden=false}).catch(()=>{});
+  el.innerHTML=`<b>Rebuilt ${d}</b> by a ${r.trigger==='schedule'?'scheduled':'manually started'} GitHub Actions run: ${fmt(r.dbt.pass)} dbt checks passed, incremental build equals full rebuild, ${r.crosscheck.confirmed} of ${r.crosscheck.sampled} sampled changes confirmed by the SEC${r.restatement_recall?`, ${r.restatement_recall.caught} of ${r.restatement_recall.detectable} companies with an Item 4.02 notice flagged`:''}. <a href="${esc(r.run_url)}">Run log</a> · <a href="data/runs.json">history</a>`;el.hidden=false}).catch(()=>{});
 let all=[],shown=0,list=[];
 const F={};
 fetch('data/headline_changes.json').then(r=>r.json()).then(d=>{d.fields.forEach((f,i)=>F[f]=i);all=d.rows;apply()});
