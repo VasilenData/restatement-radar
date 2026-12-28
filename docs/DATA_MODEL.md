@@ -15,6 +15,8 @@ erDiagram
   dim_companies ||--o{ fct_fact_versions : "cik"
   dim_companies ||--|| mart_company_changes : "cik"
   headline_concepts ||--|| mart_concept_change_rates : "tag"
+  stg_sec__item_402_notices ||--o| mart_restatement_recall : "cik"
+  fct_reported_changes ||--o{ mart_restatement_recall : "cik"
 ```
 
 ## The key idea: a fact key
@@ -35,13 +37,22 @@ Comparing versions only makes sense if the fact means the same thing each time, 
 | `dim_companies` | company (CIK), latest name in the window | `cik` unique, not null | table |
 | `mart_company_changes` | company | `cik` | table |
 | `mart_concept_change_rates` | headline concept from the seed | `tag` unique, not null | table |
+| `stg_sec__item_402_notices` | 8-K Item 4.02 notice and company | `notice_adsh, cik` unique | view |
+| `mart_restatement_recall` | company whose first Item 4.02 notice is in the window | `cik` unique; `status` in an accepted list | table |
 
-Keys and tests: [schema.yml](../dbt/models/schema.yml). Four singular tests check what column tests cannot ([dbt/tests](../dbt/tests/)):
+Keys and tests: [schema.yml](../dbt/models/schema.yml). Five singular tests check what column tests cannot ([dbt/tests](../dbt/tests/)):
 
 - versions reconcile 1:1 with `int_comparable_facts`, so an incremental run cannot lose or duplicate a fact;
 - each fact's versions are numbered 1 to n with no gaps;
 - a later version is never filed before the one it replaced;
-- every change row matches an independent recomputation from the versions table.
+- every change row matches an independent recomputation from the versions table;
+- a company marked as caught has a flag date on or after its notice, and no other company has one.
+
+## Recall against the SEC's own restatement list
+
+`stg_sec__item_402_notices` holds the 8-K filings in which a company said its earlier statements should no longer be relied upon (Item 4.02), fetched by [radar/restatements.py](../radar/restatements.py). `mart_restatement_recall` takes each company's first notice inside the filing window and looks forward: a material change, in a report filed on or after the notice, to a period that ended before it, counts as caught. Companies that were not caught get the most specific status the data supports: `changed_below_threshold`, `rereported_unchanged` or `nothing_rereported`; `no_later_report` and `not_in_data` are left out of the recall denominator.
+
+On 28 Dec 2026: 160 of 175 detectable companies caught (91.4%), 83 of them through a 10-K/A or 10-Q/A. The script then asks the SEC company-facts API why each of the 15 misses happened and writes the answer next to the row ([restatement_recall.json](data/restatement_recall.json)).
 
 ## How history is kept
 
@@ -64,8 +75,9 @@ Change types come from simple, ordered rules in [fct_reported_changes.sql](../db
 | [Explorer](https://vasilendata.github.io/restatement-radar/) | JSON from `radar/export.py` | browse changes by concept and company |
 | `python -m radar.company <cik>` | exported JSON | one company's changes from the command line |
 | `radar/verify_edgar.py` | `fct_reported_changes` | sample 100 changes and confirm them with the SEC API (92 of 100 on 15 Dec) |
-| Weekly refresh gates | all marts | publish only if quarantine, dbt, volume, equivalence and cross-check pass |
-| [Snowflake run](../snowflake/README.md) | the same dbt models (`--target snowflake`) | built once on a free trial from the raw rows; 16 of 16 checks match DuckDB, incremental == full rebuild |
+| `radar/restatements.py` | `mart_restatement_recall`, `fct_reported_changes` | recall, base rate and amendment-signal precision; a reason for every miss |
+| Weekly refresh gates | all marts | publish only if quarantine, dbt, volume, equivalence, cross-check and restatement recall pass |
+| [Snowflake run](../snowflake/README.md) | the same dbt models (`--target snowflake`), before the recall models existed | built once on a free trial from the raw rows; 16 of 16 checks match DuckDB, incremental == full rebuild |
 | [BigQuery port](../bigquery/README.md) | same models in GoogleSQL | re-run once in the free sandbox; 15 of 15 checks match DuckDB |
 
 ## Limits
