@@ -1,4 +1,5 @@
 import os
+import shutil
 import subprocess
 from pathlib import Path
 
@@ -16,6 +17,8 @@ def built(tmp_path_factory):
 
     data = tmp_path_factory.mktemp("data")
     assert ingest.main(["--data", str(data), "--from-dir", str(FIXTURES / "sec")]) == 0
+    # The SEC's Item 4.02 notice list as fetched on 2026-12-28 (radar/restatements.py fetch).
+    shutil.copyfile(FIXTURES / "item_402_notices.csv", data / "item_402_notices.csv")
     db = data / "radar.duckdb"
     env = {**os.environ, "RADAR_DATA": str(data), "RADAR_DB": str(db)}
     r = subprocess.run(
