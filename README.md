@@ -45,6 +45,8 @@ A company that tells investors its earlier financial statements "should no longe
 - **Precision of that signal.** 179 companies have a material change in a 10-K/A or 10-Q/A anywhere in the data; 99 of them (55.3%) filed an Item 4.02 notice.
 - **Every miss has a reason**, checked against the SEC company-facts API: 11 restated values first filed before 2025, outside the loaded quarters; 1 reports in Canadian dollars and the radar keeps USD only; 3 show no changed value in the API either.
 
+The weekly refresh now recomputes this and refuses to publish below 80% recall; its 28 Dec 2026 run reproduced 160 of 175 in a 170.8-second rebuild ([run](https://github.com/VasilenData/restatement-radar/actions/runs/52402706973)).
+
 Per-company status and the reason for each miss: [restatement_recall.json](docs/data/restatement_recall.json). Notice list: [item_402_notices.csv](docs/data/item_402_notices.csv) (334 filings by 273 companies, from EDGAR full-text search on 28 Dec 2026).
 
 ```mermaid
