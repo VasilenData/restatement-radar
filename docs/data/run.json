@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-28T07:44:06Z",
+  "run_at": "2026-12-28T07:58:55Z",
   "trigger": "workflow_dispatch",
-  "run_url": "https://github.com/VasilenData/restatement-radar/actions/runs/52249857827",
-  "commit": "9bc39be",
+  "run_url": "https://github.com/VasilenData/restatement-radar/actions/runs/52251953585",
+  "commit": "bb87189",
   "quarters": [
     "2025q1",
     "2025q2",
@@ -40,11 +40,11 @@
     "confirmed": 92
   },
   "step_seconds": {
-    "discover": 0.3,
-    "ingest": 39.8,
-    "dbt_build": 22.6,
-    "equivalence": 55.1,
-    "crosscheck": 48.4,
+    "discover": 0.2,
+    "ingest": 46.1,
+    "dbt_build": 25.6,
+    "equivalence": 60.0,
+    "crosscheck": 30.6,
     "export": 0.2
   },
   "gates": {
@@ -70,5 +70,5 @@
     }
   },
   "status": "pass",
-  "total_seconds": 166.5
+  "total_seconds": 162.8
 }
