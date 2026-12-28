@@ -6,7 +6,7 @@
 
 **Finds every number a US public company changed after it first reported it.** It compares each 10-K and 10-Q filed with the SEC from 2025 Q1 to 2026 Q3 against what the same company reported for the same period earlier.
 
-**Explorer:** https://vasilendata.github.io/restatement-radar/
+**Explorer:** https://vasilendata.github.io/restatement-radar/ · **dbt docs:** [lineage, tests and every column](https://vasilendata.github.io/restatement-radar/lineage/), rebuilt by the weekly refresh
 
 ## Result
 
@@ -39,7 +39,7 @@ flowchart LR
   F --> H[export.py -> docs/ explorer]
 ```
 
-**Data model:** grain, keys, the fact-version history and the incremental strategy for every model are in [docs/DATA_MODEL.md](docs/DATA_MODEL.md).
+**Data model:** grain, keys, the fact-version history and the incremental strategy for every model are in [docs/DATA_MODEL.md](docs/DATA_MODEL.md). The same models, with their lineage graph, tests and column descriptions, are browsable as [dbt docs](https://vasilendata.github.io/restatement-radar/lineage/), regenerated against the real database on every weekly refresh.
 
 ## Run it
 
