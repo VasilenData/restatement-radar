@@ -2,7 +2,7 @@ QUARTERS ?= 2025q1 2025q2 2025q3 2025q4 2026q1 2026q2 2026q3
 export RADAR_DATA ?= $(CURDIR)/data
 export RADAR_DB ?= $(CURDIR)/dbt/target/radar.duckdb
 
-.PHONY: install ingest build test prove verify export refresh all clean
+.PHONY: install ingest build test prove verify recall export refresh all clean
 
 install:
 	python -m pip install -r requirements.txt
@@ -10,7 +10,7 @@ install:
 ingest:            ## download, validate and land the SEC quarters as Parquet
 	python -m radar.ingest $(QUARTERS)
 
-build:             ## dbt models + 32 data tests
+build:             ## dbt models + 34 data tests
 	cd dbt && dbt build --profiles-dir .
 
 test:              ## pytest on the real-data fixture (no download needed)
@@ -22,10 +22,16 @@ prove:             ## incremental build == full rebuild
 verify:            ## cross-check 100 random material changes with the SEC company-facts API
 	python -m radar.verify_edgar
 
+recall:            ## recall against the SEC's 8-K Item 4.02 restatement notices (after make build)
+	python -m radar.restatements fetch
+	cd dbt && dbt build --profiles-dir . --select stg_sec__item_402_notices+
+	python -m radar.restatements measure
+	python -m radar.restatements verify
+
 export:            ## JSON for the explorer page in docs/
 	python -m radar.export
 
-refresh:           ## the scheduled run: find quarters, rebuild, prove, cross-check, export, gate
+refresh:           ## the scheduled run: find quarters, rebuild, prove, cross-check, recall, export, gate
 	python -m radar.refresh
 
 all: ingest build prove export
