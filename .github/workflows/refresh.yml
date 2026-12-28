@@ -1,5 +1,5 @@
 name: refresh
-# Weekly production run: rebuild from the SEC, prove it, publish it to the explorer, alert on failure.
+# Weekly production run: rebuild from the SEC, prove it, publish it to the explorer and the dbt docs, alert on failure.
 on:
   schedule:
     - cron: "17 6 * * 1"  # Mondays 06:17 UTC
@@ -32,11 +32,19 @@ jobs:
           restore-keys: sec-raw-v1-
       - name: Rebuild, prove, cross-check and export
         run: python -m radar.refresh
+      - name: Build the browsable dbt docs (lineage, tests, column descriptions)
+        continue-on-error: true  # never block the data refresh on docs
+        working-directory: dbt
+        run: |
+          dbt docs generate --static --profiles-dir .
+          mkdir -p ../docs/lineage
+          cp target/static_index.html ../docs/lineage/index.html
       - name: Publish to the explorer
         run: |
           git config user.name "radar-refresh[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data
+          if [ -f docs/lineage/index.html ]; then git add docs/lineage; fi
           python -c "import json;r=json.load(open('docs/data/run.json'));print('Scheduled refresh: {:,} material changes, {} quarters, all gates passed'.format(r['material_changes'], len(r['quarters'])))" > "$RUNNER_TEMP/msg"
           git commit -F "$RUNNER_TEMP/msg"
           git pull --rebase
