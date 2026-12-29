@@ -18,6 +18,11 @@ def log(**over):
             "caught": 160,
             "source": "sec_full_text_search",
         },
+        "api": {
+            "pass": True,
+            "counts": {"parquet_rows": 120, "company_files": 9, "sampled_companies": 9},
+            "problems": [],
+        },
     }
     base.update(over)
     return base
@@ -50,6 +55,17 @@ def test_healthy_run_passes_every_gate():
             {"restatement_recall": {"detectable": 0, "caught": 0}},
             None,
             "restatement_recall",
+        ),
+        (
+            {
+                "api": {
+                    "pass": False,
+                    "counts": {},
+                    "problems": ["meta.json: sha256 mismatch"],
+                }
+            },
+            None,
+            "api_contract",
         ),
     ],
 )
@@ -201,8 +217,22 @@ def test_gate_failure_makes_the_run_exit_nonzero(monkeypatch, tmp_path):
             )
         return json.dumps(eq)
 
+    from radar import publish
+
     monkeypatch.setattr(refresh, "run", fake_run)
     monkeypatch.setattr(refresh, "OUT", out)
+    monkeypatch.setattr(
+        publish,
+        "build",
+        lambda *a, **k: {
+            "new_since_previous": None,
+            "withdrawn_since_previous": None,
+            "label_source": "x",
+        },
+    )
+    monkeypatch.setattr(
+        publish, "check", lambda *a, **k: {"pass": True, "counts": {}, "problems": []}
+    )
     monkeypatch.setattr(quarters, "available", lambda *a, **k: ["2025q1"])
     monkeypatch.setenv("RADAR_DATA", str(data))
     monkeypatch.setenv("RADAR_DB", str(tmp_path / "radar.duckdb"))
@@ -211,4 +241,5 @@ def test_gate_failure_makes_the_run_exit_nonzero(monkeypatch, tmp_path):
     run_log = json.loads((out / "run.json").read_text())
     assert run_log["status"] == "fail"
     assert not run_log["gates"]["restatement_recall"]["pass"]
+    assert run_log["gates"]["api_contract"]["pass"]
     assert not (out / "runs.json").exists()
