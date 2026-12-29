@@ -75,6 +75,44 @@ dd{margin:0;color:var(--muted)}
 ul.limits{margin:0;padding-left:20px;max-width:72ch}
 ul.limits li{margin-bottom:8px}
 footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
+.jump{display:flex;gap:8px 22px;flex-wrap:wrap;margin:18px 0 0;font:600 15px var(--body)}
+.combo{position:relative;max-width:560px}
+.combo label{max-width:none}
+.combo input{width:100%;min-width:0}
+.opts{position:absolute;z-index:5;left:0;right:0;top:100%;margin:4px 0 0;padding:0;list-style:none;background:var(--surface);border:1px solid var(--muted);max-height:340px;overflow-y:auto;box-shadow:0 8px 24px rgba(14,26,43,.12)}
+.opts li{padding:10px 12px;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule)}
+.opts li:last-child{border-bottom:0}
+.opts li[aria-selected=true]{background:var(--teal-soft)}
+.opts .tk{font:600 13px var(--mono);color:var(--teal);margin-left:6px}
+.opts .k{font:13px var(--mono);color:var(--muted);white-space:nowrap}
+.profile{margin-top:22px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--teal);padding:20px}
+.profile.hasnotice{border-left-color:var(--signal)}
+.profile h3{font:600 22px/1.2 var(--display);margin:0 0 4px}
+.profile .meta{font:13px var(--mono);color:var(--muted);margin:0}
+.profile td .meta{overflow-wrap:anywhere}
+.profile td:first-child{min-width:14ch}
+.headline{margin:16px 0 10px;font-size:17px}
+.headline b{font:600 28px/1 var(--mono);margin-right:6px}
+.types{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.notice{border-left:3px solid var(--signal);padding:8px 12px;background:var(--paper);margin:0 0 14px;font-size:15px;max-width:72ch}
+.links{display:flex;gap:8px 20px;flex-wrap:wrap;margin:16px 0 0;font:600 15px var(--body)}
+.hint{font-size:14px;color:var(--muted);margin:10px 0 0}
+.files td code,.feeds code{font:13px var(--mono);overflow-wrap:anywhere}
+.code{margin-top:28px;max-width:860px}
+.tabbar{display:flex;justify-content:space-between;align-items:end;gap:12px;border-bottom:2px solid var(--ink)}
+[role=tablist]{display:flex;gap:2px;flex-wrap:wrap}
+[role=tab]{font:600 14px var(--mono);padding:10px 14px;background:transparent;color:var(--muted);border:0;border-bottom:3px solid transparent;margin-bottom:-2px;cursor:pointer}
+[role=tab][aria-selected=true]{color:var(--ink);border-bottom-color:var(--signal)}
+[role=tab]:hover{color:var(--ink)}
+[role=tab]:focus-visible{outline:3px solid var(--signal);outline-offset:-3px}
+.cap{font-size:14px;color:var(--muted);margin:12px 0 8px}
+.copy{font:600 13px var(--mono);padding:6px 12px;margin-bottom:6px;background:transparent;color:var(--teal);border:1px solid var(--teal);cursor:pointer}
+.copy:focus-visible,pre:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+pre{margin:0;background:var(--ink);color:#E6EDF3;padding:16px;overflow-x:auto;font:13px/1.65 var(--mono);tab-size:2}
+pre .c{color:#9FB3C8}
+.feeds{margin:28px 0 0;padding:0;list-style:none;max-width:80ch}
+.feeds li{margin:0 0 10px}
+@media (prefers-reduced-motion:no-preference){.opts li{transition:background-color .12s ease-out}}
 @media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.cases{grid-template-columns:1fr}dl{grid-template-columns:1fr}dd{margin-bottom:8px}
  .rows thead{display:none}.rows tr{display:block;border-bottom:1px solid var(--rule);padding:8px 0}.rows td{display:block;border:0;padding:3px 0;text-align:left}}
 </style>
@@ -92,6 +130,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
 <div class="stat hot"><b id="s-cos">4,101</b><span>companies with a material change</span></div>
 </div>
 <p class="runline" id="runline" hidden></p>
+<nav class="jump" aria-label="Use it"><a href="#check">Check a company</a><a href="#browse">Browse the largest changes</a><a href="#data">Download the data</a><a href="feeds/latest.xml">Alerts feed</a></nav>
 </div>
 </header>
 <main>
@@ -137,10 +176,22 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
 <div class="scroll"><table class="rows"><thead><tr><th scope="col">Company</th><th scope="col">Notice</th><th scope="col">In the loaded filings</th><th scope="col">Why it was missed</th></tr></thead><tbody id="misses"><tr><td colspan="4">Loading…</td></tr></tbody></table></div>
 </div>
 </section>
-<section>
+<section id="check" aria-labelledby="check-h">
 <div class="wrap">
-<h2>Look up a company</h2>
-<p class="sub">6,332 material changes to the eight headline figures. Struck-through values are as first reported; links open the filing on EDGAR.</p>
+<h2 id="check-h">Check a company</h2>
+<p class="sub">Every figure the radar compares, not only the headline eight, for any of the <span id="n-cos">6,375</span> companies. Search by ticker, name or CIK.</p>
+<div class="combo">
+<label for="co-q" id="co-l">Ticker, company or CIK<input id="co-q" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="co-opts" placeholder="e.g. DD, Apple or 320193" autocomplete="off" spellcheck="false"></label>
+<ul class="opts" id="co-opts" role="listbox" aria-labelledby="co-l" hidden></ul>
+</div>
+<p class="hint" id="co-status" aria-live="polite">Try <a href="#company=1666700" data-cik="1666700">DuPont</a>, <a href="#company=1845337" data-cik="1845337">Day One Biopharmaceuticals</a> or <a href="#company=320193" data-cik="320193">Apple</a>.</p>
+<div id="profile"></div>
+</div>
+</section>
+<section id="browse" aria-labelledby="browse-h">
+<div class="wrap">
+<h2 id="browse-h">Browse the largest changes</h2>
+<p class="sub">6,332 material changes to the eight headline figures, across all companies. Struck-through values are as first reported; links open the filing on EDGAR.</p>
 <div class="controls">
 <label for="q">Company or CIK<input id="q" type="search" placeholder="e.g. DuPont" autocomplete="off"></label>
 <label for="t">Change type<select id="t"><option value="">All types</option><option value="recast_in_later_report">Recast in later report</option><option value="amendment">Amendment (10-K/A, 10-Q/A)</option><option value="scale_error">Scale error</option><option value="sign_flip">Sign flip</option></select></label>
@@ -149,6 +200,49 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
 <p class="count" id="count" aria-live="polite">Loading changes…</p>
 <div class="scroll"><table class="rows"><thead><tr><th scope="col">Company and figure</th><th scope="col">Period</th><th scope="col">First reported</th><th scope="col">Re-reported</th><th scope="col">Change</th><th scope="col">Type</th></tr></thead><tbody id="rows"></tbody></table></div>
 <button class="more" id="more" type="button" hidden>Show 50 more</button>
+</div>
+</section>
+<section id="data" aria-labelledby="data-h">
+<div class="wrap">
+<h2 id="data-h">Use the data</h2>
+<p class="sub">Every material change is open data: no key, no sign-up, free to reuse. The files are rebuilt every Monday and published only when the run passes its checks, including a contract that validates each file against its schema and checksum and re-derives 25 random companies from the warehouse. <span id="pub-line"></span></p>
+<div class="scroll"><table class="files"><thead><tr><th scope="col">File</th><th scope="col">What it holds</th><th scope="col">Size</th></tr></thead><tbody>
+<tr><td><a href="api/v1/changes.parquet"><code>api/v1/changes.parquet</code></a></td><td>All <span class="n-changes">56,822</span> material changes, one row each, 21 columns</td><td class="n" data-size="changes.parquet">2.3 MB</td></tr>
+<tr><td><a href="api/v1/changes.csv.gz"><code>api/v1/changes.csv.gz</code></a></td><td>The same rows as gzipped CSV</td><td class="n" data-size="changes.csv.gz">2.7 MB</td></tr>
+<tr><td><a href="api/v1/companies.json"><code>api/v1/companies.json</code></a></td><td>Index of all companies: CIK, name, tickers, number of changes, notice status</td><td class="n" data-size="companies.json">397 KB</td></tr>
+<tr><td><a href="api/v1/companies/1666700.json"><code>api/v1/companies/{cik}.json</code></a></td><td>One company: every change with both filings and links to EDGAR</td><td class="n">varies</td></tr>
+<tr><td><a href="api/v1/latest.json"><code>api/v1/latest.json</code></a></td><td>Changes first published by the latest weekly run</td><td class="n" data-size="latest.json">&nbsp;</td></tr>
+<tr><td><a href="api/v1/meta.json"><code>api/v1/meta.json</code></a></td><td>Publish date, counts and the SHA-256 of each file</td><td class="n">1 KB</td></tr>
+<tr><td><a href="https://github.com/VasilenData/restatement-radar/tree/main/docs/api/v1/schema"><code>api/v1/schema/</code></a></td><td>JSON Schemas (draft 2020-12) for every JSON file</td><td class="n">&nbsp;</td></tr>
+</tbody></table></div>
+<div class="code">
+<div class="tabbar"><div role="tablist" aria-label="Code examples"><button role="tab" type="button" id="tab-sn-sql" aria-controls="sn-sql-panel" aria-selected="true" tabindex="0">SQL</button><button role="tab" type="button" id="tab-sn-py" aria-controls="sn-py-panel" aria-selected="false" tabindex="-1">Python</button><button role="tab" type="button" id="tab-sn-curl" aria-controls="sn-curl-panel" aria-selected="false" tabindex="-1">curl</button><button role="tab" type="button" id="tab-sn-new" aria-controls="sn-new-panel" aria-selected="false" tabindex="-1">This week</button></div><button class="copy" type="button" id="copy-code">Copy</button></div>
+<div role="tabpanel" id="sn-sql-panel" aria-labelledby="tab-sn-sql"><p class="cap">DuckDB reads the Parquet file over HTTPS. Nothing to download first.</p><pre id="sn-sql" tabindex="0">SELECT company, label, period_end,
+       before_amount, after_amount, change_type
+FROM 'https://vasilendata.github.io/restatement-radar/api/v1/changes.parquet'
+WHERE change_type IN ('scale_error', 'sign_flip')
+ORDER BY after_filed DESC
+LIMIT 20;</pre></div>
+<div role="tabpanel" id="sn-py-panel" aria-labelledby="tab-sn-py" hidden><p class="cap">pandas reads the same file.</p><pre id="sn-py" tabindex="0">import pandas as pd
+
+url = "https://vasilendata.github.io/restatement-radar/api/v1/changes.parquet"
+df = pd.read_parquet(url)
+
+<span class="c"># which figures change most often</span>
+df.groupby("label").size().nlargest(10)</pre></div>
+<div role="tabpanel" id="sn-curl-panel" aria-labelledby="tab-sn-curl" hidden><p class="cap">One company, every change, both filings. Swap in any CIK.</p><pre id="sn-curl" tabindex="0">curl -s https://vasilendata.github.io/restatement-radar/api/v1/companies/1666700.json \
+  | jq '.changes[] | {label: .concept.label, period_end,
+         before: .before.amount, after: .after.amount}'</pre></div>
+<div role="tabpanel" id="sn-new-panel" aria-labelledby="tab-sn-new" hidden><p class="cap"><code>first_published</code> stays fixed from week to week, so new changes are easy to pick out.</p><pre id="sn-new" tabindex="0">SELECT first_published, count(*) AS changes
+FROM 'https://vasilendata.github.io/restatement-radar/api/v1/changes.parquet'
+GROUP BY ALL
+ORDER BY first_published DESC;</pre></div>
+</div>
+<ul class="feeds">
+<li><b>Alerts in any feed reader.</b> <a href="feeds/latest.xml"><code>feeds/latest.xml</code></a> carries the 200 filings the radar published most recently. Each company has its own feed at <code>feeds/companies/{cik}.xml</code>, linked from its result above.</li>
+<li><b>Stable IDs.</b> Each change has a <code>change_id</code> (<code>id</code> in the JSON files) built from the company, figure, period and both filings, so it stays the same from week to week. <code>change_pct</code> is a fraction: 0.05 means up 5%.</li>
+<li><b>Source and licence.</b> Derived from SEC EDGAR public data. Code under MIT. Column notes in the <a href="https://github.com/VasilenData/restatement-radar#use-the-data">README</a>.</li>
+</ul>
 </div>
 </section>
 <section>
@@ -245,6 +339,80 @@ function more(){
 let timer;document.getElementById('q').addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(apply,150)});
 document.getElementById('t').addEventListener('change',apply);document.getElementById('c').addEventListener('change',apply);
 document.getElementById('more').addEventListener('click',more);
+/* Check a company: index from the open data API, one JSON file per company */
+const API='api/v1/';
+const kb=b=>b>=1e6?(b/1e6).toFixed(1)+' MB':Math.max(1,Math.round(b/1e3))+' KB';
+fetch(API+'meta.json').then(r=>r.json()).then(m=>{
+  Object.entries(m.files).forEach(([f,v])=>document.querySelectorAll(`[data-size="${f}"]`).forEach(el=>el.textContent=kb(v.bytes)));
+  document.querySelectorAll('.n-changes').forEach(el=>el.textContent=fmt(m.material_changes));
+  document.getElementById('n-cos').textContent=fmt(m.companies);
+  const d=new Date(m.published+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+  document.getElementById('pub-line').textContent=`Last published ${d}${m.new_since_previous==null?'':`, with ${fmt(m.new_since_previous)} new changes since the run before`}.`;
+}).catch(()=>{});
+const typeName={recast_in_later_report:'Recast in later report',amendment:'Amendment',scale_error:'Scale error',sign_flip:'Sign flip'};
+const noticeName={caught_via_amendment:'The radar flagged it through an amendment.',caught_via_later_report:'The radar flagged it through a later report.',no_later_report:'No 10-K or 10-Q filed since, so nothing to compare yet.',rereported_unchanged:'Later reports repeated the earlier values unchanged.',nothing_rereported:'No earlier value was reported again.',changed_below_threshold:'Values changed by less than 0.5%.'};
+let IDX=null,idxP=null,cur=[],act=-1;
+const ci=document.getElementById('co-q'),ol=document.getElementById('co-opts'),cstat=document.getElementById('co-status'),prof=document.getElementById('profile');
+const loadIdx=()=>idxP||(idxP=fetch(API+'companies.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>IDX=d.rows.map(r=>({cik:r[0],name:r[1],tk:r[2],n:r[3],key:r[1].toLowerCase()}))));
+function find(q){
+  q=q.trim();if(!q||!IDX)return [];const u=q.toUpperCase(),l=q.toLowerCase(),num=/^\d+$/.test(q)?String(+q):null;
+  const score=c=>num&&String(c.cik)===num?0:c.tk.includes(u)?0:c.key.startsWith(l)?1:c.tk.some(t=>t.startsWith(u))&&u.length>1?2:l.length>2&&c.key.includes(l)?3:9;
+  return IDX.map(c=>[score(c),c]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||b[1].n-a[1].n||a[1].name.localeCompare(b[1].name)).slice(0,8).map(x=>x[1]);
+}
+function closeList(){ol.hidden=true;ci.setAttribute('aria-expanded','false');ci.removeAttribute('aria-activedescendant');act=-1}
+function showList(){
+  cur=find(ci.value);act=cur.length?0:-1;
+  if(!cur.length){closeList();if(ci.value.trim().length>1&&IDX)cstat.textContent='No company matches that. Try the CIK from EDGAR.';return}
+  ol.innerHTML=cur.map((c,i)=>`<li role="option" id="co-o${i}" aria-selected="${i===act}" data-i="${i}"><span>${esc(c.name)}${c.tk.length?`<span class="tk">${esc(c.tk.slice(0,3).join(' '))}</span>`:''}</span><span class="k">${c.n?fmt(c.n)+' change'+(c.n===1?'':'s'):'no changes'}</span></li>`).join('');
+  ol.hidden=false;ci.setAttribute('aria-expanded','true');ci.setAttribute('aria-activedescendant','co-o0');cstat.textContent=`${cur.length} match${cur.length===1?'':'es'}. Use the arrow keys and Enter.`;
+}
+function move(d){if(!cur.length)return;act=(act+d+cur.length)%cur.length;ol.querySelectorAll('li').forEach((li,i)=>li.setAttribute('aria-selected',String(i===act)));ci.setAttribute('aria-activedescendant','co-o'+act);ol.children[act].scrollIntoView({block:'nearest'})}
+function pick(c){closeList();ci.value=c.name;history.replaceState(null,'','#company='+c.cik);showCompany(c.cik)}
+ci.addEventListener('focus',loadIdx,{once:true});
+let ctimer;ci.addEventListener('input',()=>{clearTimeout(ctimer);ctimer=setTimeout(()=>loadIdx().then(showList).catch(()=>{cstat.textContent='The company index did not load. Reload the page to try again.'}),120)});
+ci.addEventListener('keydown',e=>{
+  if(e.key==='ArrowDown'){e.preventDefault();if(ol.hidden)showList();else move(1)}
+  else if(e.key==='ArrowUp'){e.preventDefault();move(-1)}
+  else if(e.key==='Enter'){if(cur.length&&!ol.hidden){e.preventDefault();pick(cur[Math.max(act,0)])}}
+  else if(e.key==='Escape'){closeList()}
+});
+ol.addEventListener('mousedown',e=>{const li=e.target.closest('li');if(li){e.preventDefault();pick(cur[+li.dataset.i])}});
+ci.addEventListener('blur',()=>setTimeout(closeList,100));
+document.querySelectorAll('[data-cik]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();history.replaceState(null,'','#company='+a.dataset.cik);showCompany(+a.dataset.cik)}));
+const pctTxt=p=>p==null?'from 0':(p>0?'+':p<0?'−':'')+fmt(Math.abs(Math.round(p*1000)/10))+'%';
+function changeRow(x){
+  return `<tr><td><span class="co">${esc(x.concept.label)}</span><span class="meta">${esc(x.concept.tag)}</span></td>
+<td class="n">${x.period_end}<span class="meta">${x.duration_quarters?x.duration_quarters+'Q duration':'point in time'}</span></td>
+<td class="n"><a class="old" href="${esc(x.before.url)}" aria-label="First reported ${money(x.before.amount)} in ${x.before.form}, filed ${x.before.filed}">${money(x.before.amount)}</a><span class="meta">${x.before.form} · ${x.before.filed}</span></td>
+<td class="n"><a href="${esc(x.after.url)}">${money(x.after.amount)}</a><span class="meta">${x.after.form} · ${x.after.filed}</span></td>
+<td class="n">${pctTxt(x.change.pct)}</td>
+<td><span class="pill ${x.change.type}">${label[x.change.type]||x.change.type}</span></td></tr>`}
+let ctoken=0;
+function showCompany(cik){
+  const t=++ctoken;prof.innerHTML='';cstat.textContent='Loading…';
+  fetch(`${API}companies/${cik}.json`).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+    if(t!==ctoken)return;cstat.textContent='';if(!ci.value)ci.value=d.name;
+    const n=d.restatement_notice,first=25,ch=[...d.changes].sort((a,b)=>b.after.filed.localeCompare(a.after.filed)||Math.abs(b.change.amount)-Math.abs(a.change.amount));
+    const types=Object.entries(d.changes_by_type).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<span class="pill ${k}">${fmt(v)} ${(typeName[k]||k).toLowerCase()}</span>`).join('');
+    prof.innerHTML=`<article class="profile${n?' hasnotice':''}" aria-labelledby="pf-h">
+<h3 id="pf-h" tabindex="-1">${esc(d.name)}</h3>
+<p class="meta">${d.tickers.length?esc(d.tickers.join(' '))+' · ':''}CIK ${d.cik}${d.last_filed?' · last 10-K or 10-Q filed '+d.last_filed:''}</p>
+<p class="headline"><b>${fmt(d.material_changes)}</b> ${d.material_changes===1?'material change':'material changes'} to figures it had already reported</p>
+${types?`<div class="types">${types}</div>`:''}
+${n?`<p class="notice">Filed an Item 4.02 non-reliance notice on <a href="${esc(n.url)}">${n.date}</a>. ${noticeName[n.radar_status]||''}</p>`:''}
+${ch.length?`<div class="scroll"><table class="rows"><thead><tr><th scope="col">Figure</th><th scope="col">Period</th><th scope="col">First reported</th><th scope="col">Re-reported</th><th scope="col">Change</th><th scope="col">Type</th></tr></thead><tbody id="pf-rows">${ch.slice(0,first).map(changeRow).join('')}</tbody></table></div>
+${ch.length>first?`<button class="more" id="pf-more" type="button">Show all ${fmt(ch.length)}</button>`:''}`:`<p>No material changes in the filings from 2025 Q1 to 2026 Q3.</p>`}
+<p class="links"><a href="feeds/companies/${d.cik}.xml">Follow in a feed reader</a><a href="${API}companies/${d.cik}.json">JSON</a><a href="${esc(d.sec_url)}">Filings on EDGAR</a></p>
+</article>`;
+    const b=document.getElementById('pf-more');if(b)b.addEventListener('click',()=>{document.getElementById('pf-rows').insertAdjacentHTML('beforeend',ch.slice(first).map(changeRow).join(''));b.remove()});
+  }).catch(()=>{if(t===ctoken)cstat.textContent='No published file for that company. Check the CIK on EDGAR.'});
+}
+const hc=location.hash.match(/^#company=(\d+)$/);if(hc){showCompany(+hc[1]);document.getElementById('check').scrollIntoView()}
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function selectTab(t,focus){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});if(focus)t.focus()}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>selectTab(t));t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();selectTab(tabs[(i+k+tabs.length)%tabs.length],true)}else if(e.key==='Home'){e.preventDefault();selectTab(tabs[0],true)}else if(e.key==='End'){e.preventDefault();selectTab(tabs[tabs.length-1],true)}})});
+const cb=document.getElementById('copy-code');
+cb.addEventListener('click',()=>{const t=tabs.find(x=>x.getAttribute('aria-selected')==='true'),txt=document.querySelector('#'+t.getAttribute('aria-controls')+' pre').textContent;navigator.clipboard.writeText(txt).then(()=>{cb.textContent='Copied';setTimeout(()=>cb.textContent='Copy',1600)},()=>{cb.textContent='Select the text to copy'})});
 </script>
 </body>
 </html>
