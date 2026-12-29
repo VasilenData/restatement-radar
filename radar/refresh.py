@@ -2,7 +2,7 @@
 
 Steps: discover quarters, ingest (cached downloads are reused), fetch the SEC's Item 4.02 restatement notices,
 dbt build, incremental-vs-full proof, SEC company-facts cross-check, recall against the notices, export for the
-explorer. Each step is timed. The run fails if any gate fails:
+explorer, publish the open data API and alert feeds. Each step is timed. The run fails if any gate fails:
 
 - quarantine: at most 0.1% of source rows rejected by the contract
 - dbt: every model and data test passes
@@ -11,8 +11,12 @@ explorer. Each step is timed. The run fails if any gate fails:
 - cross-check: at least 85% of sampled material changes are confirmed by the SEC company-facts API
 - restatement recall: the radar flags at least 80% of the companies that filed an Item 4.02 notice and
   re-reported afterwards (the SEC's own list, independent of the radar)
+- api contract: every published API file matches its JSON Schema and its checksum, the Parquet, CSV, per-company
+  files, index and feeds all hold exactly the warehouse's material changes, and 25 seeded-random companies
+  re-derived from the warehouse match their published file field by field
 
 The run log goes to docs/data/run.json (latest) and docs/data/runs.json (last 26 runs), which the explorer shows.
+The API goes to docs/api/v1 and the Atom feeds to docs/feeds (see radar/publish.py).
 """
 
 from __future__ import annotations
@@ -100,6 +104,18 @@ def gates(log: dict, previous: dict | None) -> dict:
             else f" ({r['source']})"
         ),
     }
+    a = log["api"]
+    c = a.get("counts", {})
+    g["api_contract"] = {
+        "pass": bool(a["pass"]),
+        "detail": f"{c.get('parquet_rows', 0):,} changes, {c.get('company_files', 0):,} company files, "
+        f"{c.get('sampled_companies', 0)} re-derived"
+        + (
+            ""
+            if a["pass"]
+            else f"; {len(a.get('problems', []))} problems: {'; '.join(a.get('problems', [])[:3])}"
+        ),
+    }
     return g
 
 
@@ -175,6 +191,12 @@ def main() -> int:
         ),
     )
 
+    from radar import publish
+
+    docs = OUT.parent  # docs/: the API goes to docs/api/v1, the feeds to docs/feeds
+    published = step("publish", lambda: publish.build(str(db), str(docs), str(data)))
+    api_check = step("api_contract", lambda: publish.check(str(db), str(docs)))
+
     manifest = json.loads((data / "manifest.json").read_text())
     summary = json.loads((OUT / "summary.json").read_text())
     xc = json.loads((OUT / "edgar_crosscheck.json").read_text())
@@ -225,6 +247,14 @@ def main() -> int:
             "recall_pct": recall["recall_pct"],
             "amendment_recall_pct": recall["amendment_recall_pct"],
             "source": notice_info.get("source", "unknown"),
+        },
+        "api": {
+            "pass": api_check["pass"],
+            "counts": api_check["counts"],
+            "problems": api_check["problems"][:20],
+            "new_since_previous": published["new_since_previous"],
+            "withdrawn_since_previous": published["withdrawn_since_previous"],
+            "label_source": published["label_source"],
         },
         "step_seconds": seconds,
     }
