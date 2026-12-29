@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1879293</id>
+  <title>Restatement Radar: MAG MILE CAPITAL, INC.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1879293.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1879293.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1879293:0001493152-26-038184</id>
+    <title>MAG MILE CAPITAL, INC.: 1 reported figure changed in a 10-Q filed 2026-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1879293/000149315226038184/0001493152-26-038184-index.htm" />
+    <published>2026-08-14T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Operating cash flow for 2025-06-30, $287,906 to $342,906.</summary>
+    <content type="html">&lt;p&gt;MAG MILE CAPITAL, INC. filed a 10-Q on 2026-08-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$287,906&lt;/td&gt;&lt;td&gt;$342,906&lt;/td&gt;&lt;td&gt;+19.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1879293.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1879293:0001493152-26-022917</id>
+    <title>MAG MILE CAPITAL, INC.: 1 reported figure changed in a 10-Q filed 2026-05-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1879293/000149315226022917/0001493152-26-022917-index.htm" />
+    <published>2026-05-14T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Operating cash flow for 2025-03-31, $84,650 to $139,650.</summary>
+    <content type="html">&lt;p&gt;MAG MILE CAPITAL, INC. filed a 10-Q on 2026-05-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$84,650&lt;/td&gt;&lt;td&gt;$139,650&lt;/td&gt;&lt;td&gt;+65.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1879293.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1879293:0001493152-26-016615</id>
+    <title>MAG MILE CAPITAL, INC.: 4 reported figures changed in a 10-K filed 2026-04-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1879293/000149315226016615/0001493152-26-016615-index.htm" />
+    <published>2026-04-14T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Operating cash flow for 2024-12-31, -$210,738 to -$55,738.</summary>
+    <content type="html">&lt;p&gt;MAG MILE CAPITAL, INC. filed a 10-K on 2026-04-14 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$210,738&lt;/td&gt;&lt;td&gt;-$55,738&lt;/td&gt;&lt;td&gt;+73.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$55,825&lt;/td&gt;&lt;td&gt;$38,523&lt;/td&gt;&lt;td&gt;-31.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Loans Payable&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$139,362&lt;/td&gt;&lt;td&gt;$141,228&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$369,045&lt;/td&gt;&lt;td&gt;$370,911&lt;/td&gt;&lt;td&gt;+0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1879293.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

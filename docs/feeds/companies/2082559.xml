@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:2082559</id>
+  <title>Restatement Radar: GOLUB CAPITAL PRIVATE INCOME FUND I</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/2082559.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/2082559.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:2082559:0002082559-26-000086</id>
+    <title>GOLUB CAPITAL PRIVATE INCOME FUND I: 2 reported figures changed in a 10-Q filed 2026-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/2082559/000208255926000086/0002082559-26-000086-index.htm" />
+    <published>2026-08-14T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Shareholders' equity for 2025-12-31, $171.06M to $29.51M.</summary>
+    <content type="html">&lt;p&gt;GOLUB CAPITAL PRIVATE INCOME FUND I filed a 10-Q on 2026-08-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$171.06M&lt;/td&gt;&lt;td&gt;$29.51M&lt;/td&gt;&lt;td&gt;-82.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Asset Value Per Share&lt;/td&gt;&lt;td&gt;2026-03-31&lt;/td&gt;&lt;td&gt;$24&lt;/td&gt;&lt;td&gt;$24&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/2082559.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:2082559:0002082559-26-000051</id>
+    <title>GOLUB CAPITAL PRIVATE INCOME FUND I: 1 reported figure changed in a 10-Q filed 2026-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/2082559/000208255926000051/0002082559-26-000051-index.htm" />
+    <published>2026-05-15T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation for 2025-12-31, $115.73M to $29.51M.</summary>
+    <content type="html">&lt;p&gt;GOLUB CAPITAL PRIVATE INCOME FUND I filed a 10-Q on 2026-05-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$115.73M&lt;/td&gt;&lt;td&gt;$29.51M&lt;/td&gt;&lt;td&gt;-74.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/2082559.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

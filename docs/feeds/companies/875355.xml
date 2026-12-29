@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:875355</id>
+  <title>Restatement Radar: BLOOMIA HOLDINGS, INC.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/875355.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/875355.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:875355:0001104659-26-109274</id>
+    <title>BLOOMIA HOLDINGS, INC.: 1 reported figure changed in a 10-K filed 2026-09-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/875355/000110465926109274/0001104659-26-109274-index.htm" />
+    <published>2026-09-21T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (scale_error). Largest: Accounts Receivable, Allowance for Credit Loss for 2025-06-30, $122.00M to $122,000.</summary>
+    <content type="html">&lt;p&gt;BLOOMIA HOLDINGS, INC. filed a 10-K on 2026-09-21 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$122.00M&lt;/td&gt;&lt;td&gt;$122,000&lt;/td&gt;&lt;td&gt;-99.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/875355.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:875355:0001104659-26-059920</id>
+    <title>BLOOMIA HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2026-05-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/875355/000110465926059920/0001104659-26-059920-index.htm" />
+    <published>2026-05-13T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (scale_error). Largest: Accounts Receivable, Allowance for Credit Loss for 2025-06-30, $122,000 to $122.00M.</summary>
+    <content type="html">&lt;p&gt;BLOOMIA HOLDINGS, INC. filed a 10-Q on 2026-05-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$122,000&lt;/td&gt;&lt;td&gt;$122.00M&lt;/td&gt;&lt;td&gt;+99900.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/875355.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:875355:0001104659-26-014724</id>
+    <title>BLOOMIA HOLDINGS, INC.: 7 reported figures changed in a 10-Q filed 2026-02-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/875355/000110465926014724/0001104659-26-014724-index.htm" />
+    <published>2026-02-13T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Operating Lease, Liability, Noncurrent for 2025-06-30, $31.90M to $33.71M.</summary>
+    <content type="html">&lt;p&gt;BLOOMIA HOLDINGS, INC. filed a 10-Q on 2026-02-13 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Liability, Noncurrent&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$31.90M&lt;/td&gt;&lt;td&gt;$33.71M&lt;/td&gt;&lt;td&gt;+5.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Right-of-Use Asset&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$32.31M&lt;/td&gt;&lt;td&gt;$34.13M&lt;/td&gt;&lt;td&gt;+5.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$67.51M&lt;/td&gt;&lt;td&gt;$69.33M&lt;/td&gt;&lt;td&gt;+2.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$81.25M&lt;/td&gt;&lt;td&gt;$83.08M&lt;/td&gt;&lt;td&gt;+2.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$96.10M&lt;/td&gt;&lt;td&gt;$97.92M&lt;/td&gt;&lt;td&gt;+1.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$96.10M&lt;/td&gt;&lt;td&gt;$97.92M&lt;/td&gt;&lt;td&gt;+1.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Liability, Current&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$1.18M&lt;/td&gt;&lt;td&gt;$1.19M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/875355.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

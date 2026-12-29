@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1514743</id>
+  <title>Restatement Radar: IF BANCORP, INC.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1514743.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1514743.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1514743:0001193125-26-048083</id>
+    <title>IF BANCORP, INC.: 5 reported figures changed in a 10-Q filed 2026-02-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1514743/000119312526048083/0001193125-26-048083-index.htm" />
+    <published>2026-02-12T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>5 changes (scale_error). Largest: Other Comprehensive Income (Loss), Available-for-Sale Securities, Tax, Portion Attributable to Parent for 2024-12-31, $1,683 to -$1.68M.</summary>
+    <content type="html">&lt;p&gt;IF BANCORP, INC. filed a 10-Q on 2026-02-12 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Available-for-Sale Securities, Tax, Portion Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1,683&lt;/td&gt;&lt;td&gt;-$1.68M&lt;/td&gt;&lt;td&gt;-100100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-$1,000&lt;/td&gt;&lt;td&gt;-100100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-$1,000&lt;/td&gt;&lt;td&gt;-100100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$20&lt;/td&gt;&lt;td&gt;-$20,000&lt;/td&gt;&lt;td&gt;-100100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Available-for-Sale Securities, Tax, Portion Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$192&lt;/td&gt;&lt;td&gt;$192,000&lt;/td&gt;&lt;td&gt;+99900.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1514743.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

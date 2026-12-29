@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1993400</id>
+  <title>Restatement Radar: FATPIPE INC/UT</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1993400.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1993400.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1993400:0001493152-26-024184</id>
+    <title>FATPIPE INC/UT: 2 reported figures changed in a 10-K filed 2026-05-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1993400/000149315226024184/0001493152-26-024184-index.htm" />
+    <published>2026-05-18T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Stock Issued for 2025-03-31, $76,124 to $17,124.</summary>
+    <content type="html">&lt;p&gt;FATPIPE INC/UT filed a 10-K on 2026-05-18 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$76,124&lt;/td&gt;&lt;td&gt;$17,124&lt;/td&gt;&lt;td&gt;-77.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$16,762&lt;/td&gt;&lt;td&gt;$19,762&lt;/td&gt;&lt;td&gt;+17.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1993400.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1993400:0001641172-25-021487</id>
+    <title>FATPIPE INC/UT: 1 reported figure changed in a 10-Q filed 2025-07-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1993400/000164117225021487/0001641172-25-021487-index.htm" />
+    <published>2025-07-30T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Common Stock, Par or Stated Value Per Share for 2025-03-31, $0 to $0.</summary>
+    <content type="html">&lt;p&gt;FATPIPE INC/UT filed a 10-Q on 2025-07-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1993400.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

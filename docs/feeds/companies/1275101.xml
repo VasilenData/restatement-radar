@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1275101</id>
+  <title>Restatement Radar: BANK OF THE JAMES FINANCIAL GROUP INC</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1275101.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1275101.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1275101:0001275101-26-000025</id>
+    <title>BANK OF THE JAMES FINANCIAL GROUP INC: 2 reported figures changed in a 10-Q filed 2026-08-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1275101/000127510126000025/0001275101-26-000025-index.htm" />
+    <published>2026-08-12T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Interest Income, Securities, State and Municipal for 2025-06-30, $354,000 to $330,000.</summary>
+    <content type="html">&lt;p&gt;BANK OF THE JAMES FINANCIAL GROUP INC filed a 10-Q on 2026-08-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income, Securities, State and Municipal&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$354,000&lt;/td&gt;&lt;td&gt;$330,000&lt;/td&gt;&lt;td&gt;-6.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income, Securities, State and Municipal&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$683,000&lt;/td&gt;&lt;td&gt;$641,000&lt;/td&gt;&lt;td&gt;-6.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1275101.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1275101:0001275101-26-000010</id>
+    <title>BANK OF THE JAMES FINANCIAL GROUP INC: 3 reported figures changed in a 10-K filed 2026-03-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1275101/000127510126000010/0001275101-26-000010-index.htm" />
+    <published>2026-03-27T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Interest Expense, Other Long-Term Debt for 2024-12-31, $327,000 to $376,000.</summary>
+    <content type="html">&lt;p&gt;BANK OF THE JAMES FINANCIAL GROUP INC filed a 10-K on 2026-03-27 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Other Long-Term Debt&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$327,000&lt;/td&gt;&lt;td&gt;$376,000&lt;/td&gt;&lt;td&gt;+15.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Medium-Term Note&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$376,000&lt;/td&gt;&lt;td&gt;$327,000&lt;/td&gt;&lt;td&gt;-13.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Restricted Investments&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$251,000&lt;/td&gt;&lt;td&gt;$280,000&lt;/td&gt;&lt;td&gt;+11.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1275101.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1275101:0001275101-25-000007</id>
+    <title>BANK OF THE JAMES FINANCIAL GROUP INC: 2 reported figures changed in a 10-Q filed 2025-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1275101/000127510125000007/0001275101-25-000007-index.htm" />
+    <published>2025-11-14T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other assets for 2024-12-31, $9.42M to $18.36M.</summary>
+    <content type="html">&lt;p&gt;BANK OF THE JAMES FINANCIAL GROUP INC filed a 10-Q on 2025-11-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$9.42M&lt;/td&gt;&lt;td&gt;$18.36M&lt;/td&gt;&lt;td&gt;+94.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$11.82M&lt;/td&gt;&lt;td&gt;$11.90M&lt;/td&gt;&lt;td&gt;+0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1275101.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1275101:0001562762-25-000212</id>
+    <title>BANK OF THE JAMES FINANCIAL GROUP INC: 3 reported figures changed in a 10-Q filed 2025-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1275101/000156276225000212/0001562762-25-000212-index.htm" />
+    <published>2025-08-13T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other assets for 2024-12-31, $18.71M to $9.42M.</summary>
+    <content type="html">&lt;p&gt;BANK OF THE JAMES FINANCIAL GROUP INC filed a 10-Q on 2025-08-13 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$18.71M&lt;/td&gt;&lt;td&gt;$9.42M&lt;/td&gt;&lt;td&gt;-49.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Property, Plant and Equipment, Net&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$18.96M&lt;/td&gt;&lt;td&gt;$19.31M&lt;/td&gt;&lt;td&gt;+1.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$11.90M&lt;/td&gt;&lt;td&gt;$11.82M&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1275101.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

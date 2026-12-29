@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:92122</id>
+  <title>Restatement Radar: SOUTHERN CO</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/92122.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/92122.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:92122:0000092122-26-000054</id>
+    <title>SOUTHERN CO: 4 reported figures changed in a 10-Q filed 2026-07-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/92122/000009212226000054/0000092122-26-000054-index.htm" />
+    <published>2026-07-30T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Liabilities for 2025-06-30, $26.00M to -$141.00M.</summary>
+    <content type="html">&lt;p&gt;SOUTHERN CO filed a 10-Q on 2026-07-30 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$26.00M&lt;/td&gt;&lt;td&gt;-$141.00M&lt;/td&gt;&lt;td&gt;-642.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$153.00M&lt;/td&gt;&lt;td&gt;$193.00M&lt;/td&gt;&lt;td&gt;+26.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$424.00M&lt;/td&gt;&lt;td&gt;$487.00M&lt;/td&gt;&lt;td&gt;+14.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$5.24B&lt;/td&gt;&lt;td&gt;$5.46B&lt;/td&gt;&lt;td&gt;+4.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/92122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:92122:0000092122-26-000034</id>
+    <title>SOUTHERN CO: 4 reported figures changed in a 10-Q filed 2026-04-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/92122/000009212226000034/0000092122-26-000034-index.htm" />
+    <published>2026-04-30T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2025-03-31, -$67.00M to $1.00M.</summary>
+    <content type="html">&lt;p&gt;SOUTHERN CO filed a 10-Q on 2026-04-30 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$67.00M&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;+101.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$119.00M&lt;/td&gt;&lt;td&gt;-$37.00M&lt;/td&gt;&lt;td&gt;+68.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$283.00M&lt;/td&gt;&lt;td&gt;$351.00M&lt;/td&gt;&lt;td&gt;+24.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$84.00M&lt;/td&gt;&lt;td&gt;-$66.00M&lt;/td&gt;&lt;td&gt;+21.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/92122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:92122:0000092122-26-000006</id>
+    <title>SOUTHERN CO: 7 reported figures changed in a 10-K filed 2026-02-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/92122/000009212226000006/0000092122-26-000006-index.htm" />
+    <published>2026-02-19T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Deferred Income Tax Expense (Benefit) for 2023-12-31, $63.00M to $416.00M.</summary>
+    <content type="html">&lt;p&gt;SOUTHERN CO filed a 10-K on 2026-02-19 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$63.00M&lt;/td&gt;&lt;td&gt;$416.00M&lt;/td&gt;&lt;td&gt;+560.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$39.00M&lt;/td&gt;&lt;td&gt;$60.00M&lt;/td&gt;&lt;td&gt;+53.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$138.00M&lt;/td&gt;&lt;td&gt;$206.00M&lt;/td&gt;&lt;td&gt;+49.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$191.00M&lt;/td&gt;&lt;td&gt;$149.00M&lt;/td&gt;&lt;td&gt;-22.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$145.00M&lt;/td&gt;&lt;td&gt;$115.00M&lt;/td&gt;&lt;td&gt;-20.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$536.00M&lt;/td&gt;&lt;td&gt;$626.00M&lt;/td&gt;&lt;td&gt;+16.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Utilities Operating Expense, Maintenance and Operations&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$6.09B&lt;/td&gt;&lt;td&gt;$6.03B&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/92122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

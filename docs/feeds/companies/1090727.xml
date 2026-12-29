@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1090727</id>
+  <title>Restatement Radar: UNITED PARCEL SERVICE INC</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1090727.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1090727.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1090727:0001628280-25-049661</id>
+    <title>UNITED PARCEL SERVICE INC: 1 reported figure changed in a 10-Q filed 2025-11-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1090727/000162828025049661/0001628280-25-049661-index.htm" />
+    <published>2025-11-05T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Current for 2024-12-31, $2.12B to $2.33B.</summary>
+    <content type="html">&lt;p&gt;UNITED PARCEL SERVICE INC filed a 10-Q on 2025-11-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$2.12B&lt;/td&gt;&lt;td&gt;$2.33B&lt;/td&gt;&lt;td&gt;+9.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1090727.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1090727:0001090727-25-000064</id>
+    <title>UNITED PARCEL SERVICE INC: 1 reported figure changed in a 10-Q filed 2025-08-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1090727/000109072725000064/0001090727-25-000064-index.htm" />
+    <published>2025-08-06T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2024-12-31, $735.00M to $1.44B.</summary>
+    <content type="html">&lt;p&gt;UNITED PARCEL SERVICE INC filed a 10-Q on 2025-08-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$735.00M&lt;/td&gt;&lt;td&gt;$1.44B&lt;/td&gt;&lt;td&gt;+95.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1090727.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1090727:0001090727-25-000049</id>
+    <title>UNITED PARCEL SERVICE INC: 1 reported figure changed in a 10-Q filed 2025-05-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1090727/000109072725000049/0001090727-25-000049-index.htm" />
+    <published>2025-05-07T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2024-12-31, $1.44B to $735.00M.</summary>
+    <content type="html">&lt;p&gt;UNITED PARCEL SERVICE INC filed a 10-Q on 2025-05-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.44B&lt;/td&gt;&lt;td&gt;$735.00M&lt;/td&gt;&lt;td&gt;-48.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1090727.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

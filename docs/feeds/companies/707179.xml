@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:707179</id>
+  <title>Restatement Radar: OLD NATIONAL BANCORP /IN/</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/707179.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/707179.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:707179:0000707179-26-000038</id>
+    <title>OLD NATIONAL BANCORP /IN/: 1 reported figure changed in a 10-Q filed 2026-04-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/707179/000070717926000038/0000707179-26-000038-index.htm" />
+    <published>2026-04-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Investment Income, Net, Amortization of Discount and Premium for 2025-03-31, -$2.63M to $8.36M.</summary>
+    <content type="html">&lt;p&gt;OLD NATIONAL BANCORP /IN/ filed a 10-Q on 2026-04-29 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Net, Amortization of Discount and Premium&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$2.63M&lt;/td&gt;&lt;td&gt;$8.36M&lt;/td&gt;&lt;td&gt;+417.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/707179.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:707179:0000707179-26-000010</id>
+    <title>OLD NATIONAL BANCORP /IN/: 3 reported figures changed in a 10-K filed 2026-02-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/707179/000070717926000010/0000707179-26-000010-index.htm" />
+    <published>2026-02-19T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Investment Income, Net, Amortization of Discount and Premium for 2024-12-31, -$9.88M to $33.07M.</summary>
+    <content type="html">&lt;p&gt;OLD NATIONAL BANCORP /IN/ filed a 10-K on 2026-02-19 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Net, Amortization of Discount and Premium&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$9.88M&lt;/td&gt;&lt;td&gt;$33.07M&lt;/td&gt;&lt;td&gt;+434.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Net, Amortization of Discount and Premium&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$7.42M&lt;/td&gt;&lt;td&gt;$14.78M&lt;/td&gt;&lt;td&gt;+299.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$79.12M&lt;/td&gt;&lt;td&gt;$80.68M&lt;/td&gt;&lt;td&gt;+2.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/707179.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

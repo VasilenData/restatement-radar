@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1734342</id>
+  <title>Restatement Radar: AMERANT BANCORP INC.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1734342.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1734342.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1734342:0001734342-26-000079</id>
+    <title>AMERANT BANCORP INC.: 2 reported figures changed in a 10-Q filed 2026-07-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1734342/000173434226000079/0001734342-26-000079-index.htm" />
+    <published>2026-07-31T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Noninterest Expense for 2025-06-30, $5.42M to $6.53M.</summary>
+    <content type="html">&lt;p&gt;AMERANT BANCORP INC. filed a 10-Q on 2026-07-31 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$5.42M&lt;/td&gt;&lt;td&gt;$6.53M&lt;/td&gt;&lt;td&gt;+20.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$10.35M&lt;/td&gt;&lt;td&gt;$11.82M&lt;/td&gt;&lt;td&gt;+14.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1734342.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1734342:0001734342-26-000017</id>
+    <title>AMERANT BANCORP INC.: 2 reported figures changed in a 10-K filed 2026-02-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1734342/000173434226000017/0001734342-26-000017-index.htm" />
+    <published>2026-02-27T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Cash and Due from Banks for 2024-12-31, $39.20M to $63.56M.</summary>
+    <content type="html">&lt;p&gt;AMERANT BANCORP INC. filed a 10-K on 2026-02-27 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and Due from Banks&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$39.20M&lt;/td&gt;&lt;td&gt;$63.56M&lt;/td&gt;&lt;td&gt;+62.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Investment Income Receivable&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$178.97M&lt;/td&gt;&lt;td&gt;$210.78M&lt;/td&gt;&lt;td&gt;+17.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1734342.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

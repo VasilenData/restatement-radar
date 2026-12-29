@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1371128</id>
+  <title>Restatement Radar: NEWHYDROGEN, INC.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1371128.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1371128.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1371128:0001493152-26-013575</id>
+    <title>NEWHYDROGEN, INC.: 3 reported figures changed in a 10-K filed 2026-03-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1371128/000149315226013575/0001493152-26-013575-index.htm" />
+    <published>2026-03-30T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Finite-Lived Intangible Assets, Accumulated Amortization for 2024-12-31, $24,935 to $27,201.</summary>
+    <content type="html">&lt;p&gt;NEWHYDROGEN, INC. filed a 10-K on 2026-03-30 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finite-Lived Intangible Assets, Accumulated Amortization&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$24,935&lt;/td&gt;&lt;td&gt;$27,201&lt;/td&gt;&lt;td&gt;+9.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2025-09-30&lt;/td&gt;&lt;td&gt;-$2.11M&lt;/td&gt;&lt;td&gt;-$2.15M&lt;/td&gt;&lt;td&gt;-1.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;-$2.28M&lt;/td&gt;&lt;td&gt;-$2.32M&lt;/td&gt;&lt;td&gt;-1.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1371128.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1371128:0001641172-25-009465</id>
+    <title>NEWHYDROGEN, INC.: 1 reported figure changed in a 10-Q filed 2025-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1371128/000164117225009465/0001641172-25-009465-index.htm" />
+    <published>2025-05-09T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Finite-Lived Intangible Assets, Accumulated Amortization for 2024-12-31, $27,201 to $24,935.</summary>
+    <content type="html">&lt;p&gt;NEWHYDROGEN, INC. filed a 10-Q on 2025-05-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finite-Lived Intangible Assets, Accumulated Amortization&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$27,201&lt;/td&gt;&lt;td&gt;$24,935&lt;/td&gt;&lt;td&gt;-8.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1371128.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

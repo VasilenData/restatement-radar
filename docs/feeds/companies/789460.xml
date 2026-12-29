@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:789460</id>
+  <title>Restatement Radar: WORLD KINECT CORP</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/789460.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/789460.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:789460:0000789460-26-000040</id>
+    <title>WORLD KINECT CORP: 1 reported figure changed in a 10-Q filed 2026-07-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/789460/000078946026000040/0000789460-26-000040-index.htm" />
+    <published>2026-07-24T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2025-06-30, -$7.60M to -$8.00M.</summary>
+    <content type="html">&lt;p&gt;WORLD KINECT CORP filed a 10-Q on 2026-07-24 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;-$7.60M&lt;/td&gt;&lt;td&gt;-$8.00M&lt;/td&gt;&lt;td&gt;-5.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/789460.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:789460:0000789460-26-000028</id>
+    <title>WORLD KINECT CORP: 1 reported figure changed in a 10-Q filed 2026-04-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/789460/000078946026000028/0000789460-26-000028-index.htm" />
+    <published>2026-04-24T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2025-03-31, -$4.00M to -$4.40M.</summary>
+    <content type="html">&lt;p&gt;WORLD KINECT CORP filed a 10-Q on 2026-04-24 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$4.00M&lt;/td&gt;&lt;td&gt;-$4.40M&lt;/td&gt;&lt;td&gt;-10.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/789460.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1803901</id>
+  <title>Restatement Radar: TALKSPACE, INC.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1803901.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1803901.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1803901:0001193125-26-217060</id>
+    <title>TALKSPACE, INC.: 2 reported figures changed in a 10-Q filed 2026-05-11</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1803901/000119312526217060/0001193125-26-217060-index.htm" />
+    <published>2026-05-11T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Operating Expenses for 2025-03-31, $24.37M to $53.27M.</summary>
+    <content type="html">&lt;p&gt;TALKSPACE, INC. filed a 10-Q on 2026-05-11 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$24.37M&lt;/td&gt;&lt;td&gt;$53.27M&lt;/td&gt;&lt;td&gt;+118.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$3.32M&lt;/td&gt;&lt;td&gt;$2.84M&lt;/td&gt;&lt;td&gt;-14.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1803901.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1803901:0001193125-26-105146</id>
+    <title>TALKSPACE, INC.: 8 reported figures changed in a 10-K filed 2026-03-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1803901/000119312526105146/0001193125-26-105146-index.htm" />
+    <published>2026-03-13T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report). Largest: Operating Expenses for 2024-12-31, $90.33M to $192.09M.</summary>
+    <content type="html">&lt;p&gt;TALKSPACE, INC. filed a 10-K on 2026-03-13 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$90.33M&lt;/td&gt;&lt;td&gt;$192.09M&lt;/td&gt;&lt;td&gt;+112.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$97.59M&lt;/td&gt;&lt;td&gt;$173.25M&lt;/td&gt;&lt;td&gt;+77.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$11.70M&lt;/td&gt;&lt;td&gt;$11.29M&lt;/td&gt;&lt;td&gt;-3.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$17.57M&lt;/td&gt;&lt;td&gt;$17.07M&lt;/td&gt;&lt;td&gt;-2.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$10.51M&lt;/td&gt;&lt;td&gt;$10.28M&lt;/td&gt;&lt;td&gt;-2.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Marketable Securities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$41.12M&lt;/td&gt;&lt;td&gt;$40.70M&lt;/td&gt;&lt;td&gt;-1.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$46.73M&lt;/td&gt;&lt;td&gt;-$46.31M&lt;/td&gt;&lt;td&gt;+0.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling and Marketing Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$52.54M&lt;/td&gt;&lt;td&gt;$52.22M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1803901.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1803901:0001193125-25-268231</id>
+    <title>TALKSPACE, INC.: 1 reported figure changed in a 10-Q filed 2025-11-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1803901/000119312525268231/0001193125-25-268231-index.htm" />
+    <published>2025-11-06T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2024-12-31, $569,000 to $2.26M.</summary>
+    <content type="html">&lt;p&gt;TALKSPACE, INC. filed a 10-Q on 2025-11-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$569,000&lt;/td&gt;&lt;td&gt;$2.26M&lt;/td&gt;&lt;td&gt;+297.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1803901.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1803901:0000950170-25-067550</id>
+    <title>TALKSPACE, INC.: 1 reported figure changed in a 10-Q filed 2025-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1803901/000095017025067550/0000950170-25-067550-index.htm" />
+    <published>2025-05-09T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Noncurrent for 2024-12-31, $8.49M to $2.24M.</summary>
+    <content type="html">&lt;p&gt;TALKSPACE, INC. filed a 10-Q on 2025-05-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$8.49M&lt;/td&gt;&lt;td&gt;$2.24M&lt;/td&gt;&lt;td&gt;-73.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1803901.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1532619</id>
+  <title>Restatement Radar: POWER REIT</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1532619.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1532619.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1532619:0001493152-26-037387</id>
+    <title>POWER REIT: 13 reported figures changed in a 10-Q filed 2026-08-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1532619/000149315226037387/0001493152-26-037387-index.htm" />
+    <published>2026-08-12T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>13 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2025-06-30, -$0 to -$4.</summary>
+    <content type="html">&lt;p&gt;POWER REIT filed a 10-Q on 2026-08-12 that changed 13 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$4&lt;/td&gt;&lt;td&gt;-897.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$4&lt;/td&gt;&lt;td&gt;-897.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+840.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+840.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Carrying Costs, Property and Exploration Rights&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$109,185&lt;/td&gt;&lt;td&gt;$250,202&lt;/td&gt;&lt;td&gt;+129.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$3,661&lt;/td&gt;&lt;td&gt;$366&lt;/td&gt;&lt;td&gt;-90.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Carrying Costs, Property and Exploration Rights&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$528,600&lt;/td&gt;&lt;td&gt;$734,628&lt;/td&gt;&lt;td&gt;+39.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$188,812&lt;/td&gt;&lt;td&gt;$130,155&lt;/td&gt;&lt;td&gt;-31.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Asset, Held-for-Sale, Not Part of Disposal Group&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$6.38M&lt;/td&gt;&lt;td&gt;$6.79M&lt;/td&gt;&lt;td&gt;+6.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Real Estate Liabilities Associated with Assets Held for Development and Sale&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$1.41M&lt;/td&gt;&lt;td&gt;$1.47M&lt;/td&gt;&lt;td&gt;+4.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$310,376&lt;/td&gt;&lt;td&gt;$298,813&lt;/td&gt;&lt;td&gt;-3.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Real Estate Investments, Net&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$14.50M&lt;/td&gt;&lt;td&gt;$14.11M&lt;/td&gt;&lt;td&gt;-2.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;1 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1532619.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1532619:0001493152-26-023524</id>
+    <title>POWER REIT: 6 reported figures changed in a 10-Q filed 2026-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1532619/000149315226023524/0001493152-26-023524-index.htm" />
+    <published>2026-05-15T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Accrued Liabilities for 2025-12-31, $234,701 to $188,812.</summary>
+    <content type="html">&lt;p&gt;POWER REIT filed a 10-Q on 2026-05-15 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$234,701&lt;/td&gt;&lt;td&gt;$188,812&lt;/td&gt;&lt;td&gt;-19.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Carrying Costs, Property and Exploration Rights&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$419,415&lt;/td&gt;&lt;td&gt;$484,426&lt;/td&gt;&lt;td&gt;+15.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Asset, Held-for-Sale, Not Part of Disposal Group&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$5.89M&lt;/td&gt;&lt;td&gt;$6.38M&lt;/td&gt;&lt;td&gt;+8.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Real Estate Liabilities Associated with Assets Held for Development and Sale&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$1.36M&lt;/td&gt;&lt;td&gt;$1.41M&lt;/td&gt;&lt;td&gt;+3.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Real Estate Investments, Net&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$15.00M&lt;/td&gt;&lt;td&gt;$14.50M&lt;/td&gt;&lt;td&gt;-3.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Land&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$4.73M&lt;/td&gt;&lt;td&gt;$4.63M&lt;/td&gt;&lt;td&gt;-2.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1532619.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1532619:0001493152-26-014062</id>
+    <title>POWER REIT: 1 reported figure changed in a 10-K filed 2026-03-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1532619/000149315226014062/0001493152-26-014062-index.htm" />
+    <published>2026-03-31T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Carrying Costs, Property and Exploration Rights for 2024-12-31, $1.58M to $2.00M.</summary>
+    <content type="html">&lt;p&gt;POWER REIT filed a 10-K on 2026-03-31 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Carrying Costs, Property and Exploration Rights&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.58M&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;+26.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1532619.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1532619:0001641172-25-022295</id>
+    <title>POWER REIT: 6 reported figures changed in a 10-Q filed 2025-08-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1532619/000164117225022295/0001641172-25-022295-index.htm" />
+    <published>2025-08-05T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Other assets for 2024-12-31, $9,831 to $21,395.</summary>
+    <content type="html">&lt;p&gt;POWER REIT filed a 10-Q on 2025-08-05 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$9,831&lt;/td&gt;&lt;td&gt;$21,395&lt;/td&gt;&lt;td&gt;+117.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$95,699&lt;/td&gt;&lt;td&gt;$166,320&lt;/td&gt;&lt;td&gt;+73.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Real Estate Investments, Net&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$13.62M&lt;/td&gt;&lt;td&gt;$15.09M&lt;/td&gt;&lt;td&gt;+10.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Land&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$4.47M&lt;/td&gt;&lt;td&gt;$4.75M&lt;/td&gt;&lt;td&gt;+6.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Asset, Held-for-Sale, Not Part of Disposal Group&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$25.82M&lt;/td&gt;&lt;td&gt;$24.34M&lt;/td&gt;&lt;td&gt;-5.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Real Estate Liabilities Associated with Assets Held for Development and Sale&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.67M&lt;/td&gt;&lt;td&gt;$1.60M&lt;/td&gt;&lt;td&gt;-4.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1532619.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

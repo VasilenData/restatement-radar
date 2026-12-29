@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1696411</id>
+  <title>Restatement Radar: CRONA CORP.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1696411.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1696411.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1696411:0001477932-26-005753</id>
+    <title>CRONA CORP.: 2 reported figures changed in a 10-K filed 2026-09-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1696411/000147793226005753/0001477932-26-005753-index.htm" />
+    <published>2026-09-23T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Earnings Per Share, Diluted for 2024-12-31, -$0 to $0.</summary>
+    <content type="html">&lt;p&gt;CRONA CORP. filed a 10-K on 2026-09-23 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$4,779&lt;/td&gt;&lt;td&gt;$2,779&lt;/td&gt;&lt;td&gt;-41.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1696411.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1696411:0001477932-25-006260</id>
+    <title>CRONA CORP.: 13 reported figures changed in a 10-Q/A filed 2025-08-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1696411/000147793225006260/0001477932-25-006260-index.htm" />
+    <published>2025-08-26T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>13 changes (amendment). Largest: Cash Provided by (Used in) Financing Activity, Including Discontinued Operation for 2025-03-31, $27,581 to -$6,143.</summary>
+    <content type="html">&lt;p&gt;CRONA CORP. filed a 10-Q/A on 2025-08-26 that changed 13 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$27,581&lt;/td&gt;&lt;td&gt;-$6,143&lt;/td&gt;&lt;td&gt;-122.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$27,581&lt;/td&gt;&lt;td&gt;$6,143&lt;/td&gt;&lt;td&gt;+122.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Related Party Debt&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$27,581&lt;/td&gt;&lt;td&gt;-$6,143&lt;/td&gt;&lt;td&gt;-122.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$4,530&lt;/td&gt;&lt;td&gt;$520&lt;/td&gt;&lt;td&gt;+111.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$4,530&lt;/td&gt;&lt;td&gt;$520&lt;/td&gt;&lt;td&gt;+111.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$4,530&lt;/td&gt;&lt;td&gt;$520&lt;/td&gt;&lt;td&gt;+111.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$4,530&lt;/td&gt;&lt;td&gt;$520&lt;/td&gt;&lt;td&gt;+111.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$5,050&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Preferred Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$100&lt;/td&gt;&lt;td&gt;$50&lt;/td&gt;&lt;td&gt;-50.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$5,081&lt;/td&gt;&lt;td&gt;-$7,323&lt;/td&gt;&lt;td&gt;-44.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$11,588&lt;/td&gt;&lt;td&gt;$6,588&lt;/td&gt;&lt;td&gt;-43.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$34,849&lt;/td&gt;&lt;td&gt;$29,799&lt;/td&gt;&lt;td&gt;-14.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;1 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1696411.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

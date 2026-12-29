@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:711669</id>
+  <title>Restatement Radar: COLONY BANKCORP INC</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/711669.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/711669.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:711669:0001104659-26-091111</id>
+    <title>COLONY BANKCORP INC: 2 reported figures changed in a 10-Q filed 2026-08-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/711669/000110465926091111/0001104659-26-091111-index.htm" />
+    <published>2026-08-05T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Noninterest Income, Other Operating Income for 2025-06-30, $1.08M to $488,000.</summary>
+    <content type="html">&lt;p&gt;COLONY BANKCORP INC filed a 10-Q on 2026-08-05 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$1.08M&lt;/td&gt;&lt;td&gt;$488,000&lt;/td&gt;&lt;td&gt;-54.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$2.54M&lt;/td&gt;&lt;td&gt;$1.29M&lt;/td&gt;&lt;td&gt;-49.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/711669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:711669:0001104659-26-057671</id>
+    <title>COLONY BANKCORP INC: 30 reported figures changed in a 10-Q filed 2026-05-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/711669/000110465926057671/0001104659-26-057671-index.htm" />
+    <published>2026-05-08T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>30 changes (recast_in_later_report). Largest: Noninterest Income, Other Operating Income for 2025-12-31, $5.62M to $799,000.</summary>
+    <content type="html">&lt;p&gt;COLONY BANKCORP INC filed a 10-Q on 2026-05-08 that changed 30 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$5.62M&lt;/td&gt;&lt;td&gt;$799,000&lt;/td&gt;&lt;td&gt;-85.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Insurance Commissions and Fees&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$2.86M&lt;/td&gt;&lt;td&gt;$469,000&lt;/td&gt;&lt;td&gt;-83.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Marketing and Advertising Expense&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$4.28M&lt;/td&gt;&lt;td&gt;$805,000&lt;/td&gt;&lt;td&gt;-81.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Sales of Loans, Net&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$5.37M&lt;/td&gt;&lt;td&gt;$1.03M&lt;/td&gt;&lt;td&gt;-80.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$12.07M&lt;/td&gt;&lt;td&gt;$2.50M&lt;/td&gt;&lt;td&gt;-79.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$3.51M&lt;/td&gt;&lt;td&gt;$748,000&lt;/td&gt;&lt;td&gt;-78.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Expense&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$92.55M&lt;/td&gt;&lt;td&gt;$20.22M&lt;/td&gt;&lt;td&gt;-78.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Bank Owned Life Insurance Income&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$1.79M&lt;/td&gt;&lt;td&gt;$396,000&lt;/td&gt;&lt;td&gt;-77.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), after Provision for Loan Loss&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$87.40M&lt;/td&gt;&lt;td&gt;$19.45M&lt;/td&gt;&lt;td&gt;-77.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$40.28M&lt;/td&gt;&lt;td&gt;$9.04M&lt;/td&gt;&lt;td&gt;-77.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest and Fee Income, Loan and Lease, Held-in-Portfolio&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$124.33M&lt;/td&gt;&lt;td&gt;$27.98M&lt;/td&gt;&lt;td&gt;-77.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Labor and Related Expense&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$52.42M&lt;/td&gt;&lt;td&gt;$11.90M&lt;/td&gt;&lt;td&gt;-77.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;18 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/711669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:711669:0000711669-25-000158</id>
+    <title>COLONY BANKCORP INC: 1 reported figure changed in a 10-Q filed 2025-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/711669/000071166925000158/0000711669-25-000158-index.htm" />
+    <published>2025-11-07T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Preferred Stock, Par or Stated Value Per Share for 2024-12-31, $1,000 to $0.</summary>
+    <content type="html">&lt;p&gt;COLONY BANKCORP INC filed a 10-Q on 2025-11-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Preferred Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/711669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

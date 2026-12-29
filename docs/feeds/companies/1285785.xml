@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1285785</id>
+  <title>Restatement Radar: MOSAIC CO</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1285785.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1285785.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1285785:0001285785-26-000112</id>
+    <title>MOSAIC CO: 5 reported figures changed in a 10-Q filed 2026-08-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1285785/000128578526000112/0001285785-26-000112-index.htm" />
+    <published>2026-08-05T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Increase (Decrease) in Accounts Payable and Accrued Liabilities for 2025-06-30, $118.70M to $273.50M.</summary>
+    <content type="html">&lt;p&gt;MOSAIC CO filed a 10-Q on 2026-08-05 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$118.70M&lt;/td&gt;&lt;td&gt;$273.50M&lt;/td&gt;&lt;td&gt;+130.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;-$6.30M&lt;/td&gt;&lt;td&gt;-$500,000&lt;/td&gt;&lt;td&gt;+92.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Asset Retirement Obligation, Accretion Expense&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$129.70M&lt;/td&gt;&lt;td&gt;$64.80M&lt;/td&gt;&lt;td&gt;-50.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Asset Retirement Obligation, Accretion Expense&lt;/td&gt;&lt;td&gt;2025-09-30&lt;/td&gt;&lt;td&gt;$97.50M&lt;/td&gt;&lt;td&gt;$129.70M&lt;/td&gt;&lt;td&gt;+33.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$53.00M&lt;/td&gt;&lt;td&gt;$41.80M&lt;/td&gt;&lt;td&gt;-21.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1285785.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1285785:0001285785-26-000067</id>
+    <title>MOSAIC CO: 4 reported figures changed in a 10-Q filed 2026-05-11</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1285785/000128578526000067/0001285785-26-000067-index.htm" />
+    <published>2026-05-11T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2025-03-31, -$5.40M to $400,000.</summary>
+    <content type="html">&lt;p&gt;MOSAIC CO filed a 10-Q on 2026-05-11 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$5.40M&lt;/td&gt;&lt;td&gt;$400,000&lt;/td&gt;&lt;td&gt;+107.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Asset Retirement Obligation, Accretion Expense&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$64.80M&lt;/td&gt;&lt;td&gt;$129.70M&lt;/td&gt;&lt;td&gt;+100.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$11.90M&lt;/td&gt;&lt;td&gt;-$17.70M&lt;/td&gt;&lt;td&gt;-48.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$331.90M&lt;/td&gt;&lt;td&gt;-$259.80M&lt;/td&gt;&lt;td&gt;+21.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1285785.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1285785:0001285785-26-000017</id>
+    <title>MOSAIC CO: 5 reported figures changed in a 10-K filed 2026-02-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1285785/000128578526000017/0001285785-26-000017-index.htm" />
+    <published>2026-02-27T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2023-12-31, $500,000 to $5.30M.</summary>
+    <content type="html">&lt;p&gt;MOSAIC CO filed a 10-K on 2026-02-27 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$500,000&lt;/td&gt;&lt;td&gt;$5.30M&lt;/td&gt;&lt;td&gt;+960.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$19.40M&lt;/td&gt;&lt;td&gt;-$2.60M&lt;/td&gt;&lt;td&gt;+86.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$95.90M&lt;/td&gt;&lt;td&gt;-$115.30M&lt;/td&gt;&lt;td&gt;-20.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$372.00M&lt;/td&gt;&lt;td&gt;-$428.50M&lt;/td&gt;&lt;td&gt;-15.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$71.80M&lt;/td&gt;&lt;td&gt;-$69.40M&lt;/td&gt;&lt;td&gt;+3.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1285785.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1285785:0001628280-25-049494</id>
+    <title>MOSAIC CO: 1 reported figure changed in a 10-Q filed 2025-11-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1285785/000162828025049494/0001628280-25-049494-index.htm" />
+    <published>2025-11-05T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Asset Retirement Obligation, Accretion Expense for 2024-09-30, $111.20M to $80.90M.</summary>
+    <content type="html">&lt;p&gt;MOSAIC CO filed a 10-Q on 2025-11-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Asset Retirement Obligation, Accretion Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$111.20M&lt;/td&gt;&lt;td&gt;$80.90M&lt;/td&gt;&lt;td&gt;-27.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1285785.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1285785:0001628280-25-038265</id>
+    <title>MOSAIC CO: 1 reported figure changed in a 10-Q filed 2025-08-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1285785/000162828025038265/0001628280-25-038265-index.htm" />
+    <published>2025-08-06T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Asset Retirement Obligation, Accretion Expense for 2024-06-30, $111.20M to $54.10M.</summary>
+    <content type="html">&lt;p&gt;MOSAIC CO filed a 10-Q on 2025-08-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Asset Retirement Obligation, Accretion Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$111.20M&lt;/td&gt;&lt;td&gt;$54.10M&lt;/td&gt;&lt;td&gt;-51.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1285785.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

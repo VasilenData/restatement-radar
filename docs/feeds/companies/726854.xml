@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:726854</id>
+  <title>Restatement Radar: CITY HOLDING CO</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/726854.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/726854.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:726854:0000726854-26-000164</id>
+    <title>CITY HOLDING CO: 15 reported figures changed in a 10-Q filed 2026-08-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/726854/000072685426000164/0000726854-26-000164-index.htm" />
+    <published>2026-08-05T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>15 changes (recast_in_later_report). Largest: Financing Receivable, Credit Loss, Expense (Reversal) for 2025-06-30, -$2.00M to -$1.79M.</summary>
+    <content type="html">&lt;p&gt;CITY HOLDING CO filed a 10-Q on 2026-08-05 that changed 15 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Financing Receivable, Credit Loss, Expense (Reversal)&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;-$2.00M&lt;/td&gt;&lt;td&gt;-$1.79M&lt;/td&gt;&lt;td&gt;+10.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$5.94M&lt;/td&gt;&lt;td&gt;$6.43M&lt;/td&gt;&lt;td&gt;+8.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$11.69M&lt;/td&gt;&lt;td&gt;$12.35M&lt;/td&gt;&lt;td&gt;+5.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Financing Receivable, Credit Loss, Expense (Reversal)&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;-$2.00M&lt;/td&gt;&lt;td&gt;-$1.91M&lt;/td&gt;&lt;td&gt;+4.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Financing Receivable, Allowance for Credit Loss&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$21.92M&lt;/td&gt;&lt;td&gt;$21.13M&lt;/td&gt;&lt;td&gt;-3.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Financing Receivable, Allowance for Credit Loss&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$21.67M&lt;/td&gt;&lt;td&gt;$20.96M&lt;/td&gt;&lt;td&gt;-3.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Financing Receivable, Allowance for Credit Loss&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$19.72M&lt;/td&gt;&lt;td&gt;$19.10M&lt;/td&gt;&lt;td&gt;-3.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$108.03M&lt;/td&gt;&lt;td&gt;$111.17M&lt;/td&gt;&lt;td&gt;+2.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Financing Receivable, Allowance for Credit Loss&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$19.86M&lt;/td&gt;&lt;td&gt;$19.33M&lt;/td&gt;&lt;td&gt;-2.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Financing Receivable, Allowance for Credit Loss&lt;/td&gt;&lt;td&gt;2026-03-31&lt;/td&gt;&lt;td&gt;$19.71M&lt;/td&gt;&lt;td&gt;$19.20M&lt;/td&gt;&lt;td&gt;-2.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$11.54M&lt;/td&gt;&lt;td&gt;$11.83M&lt;/td&gt;&lt;td&gt;+2.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$37.97M&lt;/td&gt;&lt;td&gt;$38.62M&lt;/td&gt;&lt;td&gt;+1.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;3 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/726854.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:726854:0000726854-26-000122</id>
+    <title>CITY HOLDING CO: 1 reported figure changed in a 10-Q filed 2026-05-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/726854/000072685426000122/0000726854-26-000122-index.htm" />
+    <published>2026-05-06T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Noninterest Expense for 2025-03-31, $5.75M to $5.68M.</summary>
+    <content type="html">&lt;p&gt;CITY HOLDING CO filed a 10-Q on 2026-05-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$5.75M&lt;/td&gt;&lt;td&gt;$5.68M&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/726854.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:726854:0000726854-26-000062</id>
+    <title>CITY HOLDING CO: 4 reported figures changed in a 10-K filed 2026-02-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/726854/000072685426000062/0000726854-26-000062-index.htm" />
+    <published>2026-02-25T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Noninterest Expense for 2023-12-31, $15.13M to $22.40M.</summary>
+    <content type="html">&lt;p&gt;CITY HOLDING CO filed a 10-K on 2026-02-25 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$15.13M&lt;/td&gt;&lt;td&gt;$22.40M&lt;/td&gt;&lt;td&gt;+48.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$15.93M&lt;/td&gt;&lt;td&gt;$23.18M&lt;/td&gt;&lt;td&gt;+45.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Occupancy, Net&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$9.62M&lt;/td&gt;&lt;td&gt;$9.22M&lt;/td&gt;&lt;td&gt;-4.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Occupancy, Net&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$9.83M&lt;/td&gt;&lt;td&gt;$9.45M&lt;/td&gt;&lt;td&gt;-3.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/726854.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

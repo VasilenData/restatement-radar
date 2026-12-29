@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:896878</id>
+  <title>Restatement Radar: INTUIT INC.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/896878.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/896878.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:896878:0000896878-26-000037</id>
+    <title>INTUIT INC.: 3 reported figures changed in a 10-K filed 2026-09-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/0000896878-26-000037-index.htm" />
+    <published>2026-09-09T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2024-07-31, -$92.00M to $26.00M.</summary>
+    <content type="html">&lt;p&gt;INTUIT INC. filed a 10-K on 2026-09-09 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$92.00M&lt;/td&gt;&lt;td&gt;$26.00M&lt;/td&gt;&lt;td&gt;+128.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2025-07-31&lt;/td&gt;&lt;td&gt;-$127.00M&lt;/td&gt;&lt;td&gt;$7.00M&lt;/td&gt;&lt;td&gt;+105.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2025-07-31&lt;/td&gt;&lt;td&gt;$308.00M&lt;/td&gt;&lt;td&gt;$288.00M&lt;/td&gt;&lt;td&gt;-6.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/896878.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:896878:0000896878-26-000025</id>
+    <title>INTUIT INC.: 2 reported figures changed in a 10-Q filed 2026-05-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/896878/000089687826000025/0000896878-26-000025-index.htm" />
+    <published>2026-05-20T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Liabilities for 2025-04-30, $49.00M to $655.00M.</summary>
+    <content type="html">&lt;p&gt;INTUIT INC. filed a 10-Q on 2026-05-20 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;$49.00M&lt;/td&gt;&lt;td&gt;$655.00M&lt;/td&gt;&lt;td&gt;+1236.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;-$114.00M&lt;/td&gt;&lt;td&gt;-$13.00M&lt;/td&gt;&lt;td&gt;+88.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/896878.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:896878:0000896878-26-000014</id>
+    <title>INTUIT INC.: 1 reported figure changed in a 10-Q filed 2026-02-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/896878/000089687826000014/0000896878-26-000014-index.htm" />
+    <published>2026-02-26T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2025-01-31, -$99.00M to -$34.00M.</summary>
+    <content type="html">&lt;p&gt;INTUIT INC. filed a 10-Q on 2026-02-26 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2025-01-31&lt;/td&gt;&lt;td&gt;-$99.00M&lt;/td&gt;&lt;td&gt;-$34.00M&lt;/td&gt;&lt;td&gt;+65.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/896878.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:896878:0000896878-25-000035</id>
+    <title>INTUIT INC.: 1 reported figure changed in a 10-K filed 2025-09-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/896878/000089687825000035/0000896878-25-000035-index.htm" />
+    <published>2025-09-03T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2024-07-31, $549.00M to $557.00M.</summary>
+    <content type="html">&lt;p&gt;INTUIT INC. filed a 10-K on 2025-09-03 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$549.00M&lt;/td&gt;&lt;td&gt;$557.00M&lt;/td&gt;&lt;td&gt;+1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/896878.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:896878:0000896878-25-000022</id>
+    <title>INTUIT INC.: 1 reported figure changed in a 10-Q filed 2025-05-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/896878/000089687825000022/0000896878-25-000022-index.htm" />
+    <published>2025-05-22T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2024-07-31, $557.00M to $549.00M.</summary>
+    <content type="html">&lt;p&gt;INTUIT INC. filed a 10-Q on 2025-05-22 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$557.00M&lt;/td&gt;&lt;td&gt;$549.00M&lt;/td&gt;&lt;td&gt;-1.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/896878.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

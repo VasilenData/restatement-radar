@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:107833</id>
+  <title>Restatement Radar: WISCONSIN PUBLIC SERVICE CORP</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/107833.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/107833.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:107833:0000107833-26-000010</id>
+    <title>WISCONSIN PUBLIC SERVICE CORP: 1 reported figure changed in a 10-Q filed 2026-08-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/107833/000010783326000010/0000107833-26-000010-index.htm" />
+    <published>2026-08-04T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2025-12-31, $29.30M to $40.10M.</summary>
+    <content type="html">&lt;p&gt;WISCONSIN PUBLIC SERVICE CORP filed a 10-Q on 2026-08-04 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$29.30M&lt;/td&gt;&lt;td&gt;$40.10M&lt;/td&gt;&lt;td&gt;+36.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/107833.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:107833:0000107833-26-000006</id>
+    <title>WISCONSIN PUBLIC SERVICE CORP: 1 reported figure changed in a 10-Q filed 2026-05-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/107833/000010783326000006/0000107833-26-000006-index.htm" />
+    <published>2026-05-07T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2025-12-31, $40.10M to $29.30M.</summary>
+    <content type="html">&lt;p&gt;WISCONSIN PUBLIC SERVICE CORP filed a 10-Q on 2026-05-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$40.10M&lt;/td&gt;&lt;td&gt;$29.30M&lt;/td&gt;&lt;td&gt;-26.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/107833.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:107833:0000107833-26-000003</id>
+    <title>WISCONSIN PUBLIC SERVICE CORP: 5 reported figures changed in a 10-K filed 2026-02-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/107833/000010783326000003/0000107833-26-000003-index.htm" />
+    <published>2026-02-20T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Current Liabilities for 2024-12-31, $1.00M to $9.20M.</summary>
+    <content type="html">&lt;p&gt;WISCONSIN PUBLIC SERVICE CORP filed a 10-K on 2026-02-20 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Current Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;$9.20M&lt;/td&gt;&lt;td&gt;+820.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$12.40M&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;-108.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$15.00M&lt;/td&gt;&lt;td&gt;$27.90M&lt;/td&gt;&lt;td&gt;+86.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Current Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$3.60M&lt;/td&gt;&lt;td&gt;$5.00M&lt;/td&gt;&lt;td&gt;+38.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$23.40M&lt;/td&gt;&lt;td&gt;$24.90M&lt;/td&gt;&lt;td&gt;+6.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/107833.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:107833:0000107833-25-000009</id>
+    <title>WISCONSIN PUBLIC SERVICE CORP: 2 reported figures changed in a 10-Q filed 2025-10-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/107833/000010783325000009/0000107833-25-000009-index.htm" />
+    <published>2025-10-31T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Current for 2024-12-31, $53.00M to $15.00M.</summary>
+    <content type="html">&lt;p&gt;WISCONSIN PUBLIC SERVICE CORP filed a 10-Q on 2025-10-31 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$53.00M&lt;/td&gt;&lt;td&gt;$15.00M&lt;/td&gt;&lt;td&gt;-71.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Employee-related Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$33.70M&lt;/td&gt;&lt;td&gt;$25.10M&lt;/td&gt;&lt;td&gt;-25.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/107833.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:107833:0000107833-25-000006</id>
+    <title>WISCONSIN PUBLIC SERVICE CORP: 1 reported figure changed in a 10-Q filed 2025-08-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/107833/000010783325000006/0000107833-25-000006-index.htm" />
+    <published>2025-08-01T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2024-12-31, $40.10M to $53.00M.</summary>
+    <content type="html">&lt;p&gt;WISCONSIN PUBLIC SERVICE CORP filed a 10-Q on 2025-08-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$40.10M&lt;/td&gt;&lt;td&gt;$53.00M&lt;/td&gt;&lt;td&gt;+32.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/107833.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:107833:0000107815-25-000186</id>
+    <title>WISCONSIN PUBLIC SERVICE CORP: 1 reported figure changed in a 10-Q filed 2025-05-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/107833/000010781525000186/0000107815-25-000186-index.htm" />
+    <published>2025-05-07T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2024-12-31, $53.00M to $40.10M.</summary>
+    <content type="html">&lt;p&gt;WISCONSIN PUBLIC SERVICE CORP filed a 10-Q on 2025-05-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$53.00M&lt;/td&gt;&lt;td&gt;$40.10M&lt;/td&gt;&lt;td&gt;-24.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/107833.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

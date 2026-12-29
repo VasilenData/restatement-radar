@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1987221</id>
+  <title>Restatement Radar: JOHN HANCOCK COMVEST PRIVATE INCOME FUND</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1987221.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1987221.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1987221:0001193125-26-349413</id>
+    <title>JOHN HANCOCK COMVEST PRIVATE INCOME FUND: 5 reported figures changed in a 10-Q filed 2026-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1987221/000119312526349413/0001193125-26-349413-index.htm" />
+    <published>2026-08-13T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Interest Income, Operating, Paid in Kind for 2025-06-30, $303,000 to $697,000.</summary>
+    <content type="html">&lt;p&gt;JOHN HANCOCK COMVEST PRIVATE INCOME FUND filed a 10-Q on 2026-08-13 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income, Operating, Paid in Kind&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$303,000&lt;/td&gt;&lt;td&gt;$697,000&lt;/td&gt;&lt;td&gt;+130.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments of Capital Distribution&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$13.99M&lt;/td&gt;&lt;td&gt;$10.96M&lt;/td&gt;&lt;td&gt;-21.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$2.44M&lt;/td&gt;&lt;td&gt;$2.75M&lt;/td&gt;&lt;td&gt;+12.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$279.23M&lt;/td&gt;&lt;td&gt;$281.95M&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;-$291.52M&lt;/td&gt;&lt;td&gt;-$294.24M&lt;/td&gt;&lt;td&gt;-0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1987221.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1987221:0001193125-26-217152</id>
+    <title>JOHN HANCOCK COMVEST PRIVATE INCOME FUND: 5 reported figures changed in a 10-Q filed 2026-05-11</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1987221/000119312526217152/0001193125-26-217152-index.htm" />
+    <published>2026-05-11T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Management Fee Expense for 2025-12-31, $4.58M to $1.44M.</summary>
+    <content type="html">&lt;p&gt;JOHN HANCOCK COMVEST PRIVATE INCOME FUND filed a 10-Q on 2026-05-11 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Management Fee Expense&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$4.58M&lt;/td&gt;&lt;td&gt;$1.44M&lt;/td&gt;&lt;td&gt;-68.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments of Capital Distribution&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$5.65M&lt;/td&gt;&lt;td&gt;$3.52M&lt;/td&gt;&lt;td&gt;-37.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$2.60M&lt;/td&gt;&lt;td&gt;$2.75M&lt;/td&gt;&lt;td&gt;+5.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$131.74M&lt;/td&gt;&lt;td&gt;-$133.73M&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$132.36M&lt;/td&gt;&lt;td&gt;$134.35M&lt;/td&gt;&lt;td&gt;+1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1987221.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1987221:0001193125-26-124287</id>
+    <title>JOHN HANCOCK COMVEST PRIVATE INCOME FUND: 1 reported figure changed in a 10-K filed 2026-03-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1987221/000119312526124287/0001193125-26-124287-index.htm" />
+    <published>2026-03-25T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Gains (Losses) on Sales of Credit Card Portfolio for 2024-12-31, -$6.03M to -$6.07M.</summary>
+    <content type="html">&lt;p&gt;JOHN HANCOCK COMVEST PRIVATE INCOME FUND filed a 10-K on 2026-03-25 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gains (Losses) on Sales of Credit Card Portfolio&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$6.03M&lt;/td&gt;&lt;td&gt;-$6.07M&lt;/td&gt;&lt;td&gt;-0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1987221.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

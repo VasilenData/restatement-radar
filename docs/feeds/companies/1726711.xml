@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1726711</id>
+  <title>Restatement Radar: ADITXT, INC.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1726711.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1726711.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1726711:0001213900-26-059562</id>
+    <title>ADITXT, INC.: 4 reported figures changed in a 10-Q filed 2026-05-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1726711/000121390026059562/0001213900-26-059562-index.htm" />
+    <published>2026-05-20T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2025-03-31, -$8 to -$198,073.</summary>
+    <content type="html">&lt;p&gt;ADITXT, INC. filed a 10-Q on 2026-05-20 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$8&lt;/td&gt;&lt;td&gt;-$198,073&lt;/td&gt;&lt;td&gt;-2439222.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$8&lt;/td&gt;&lt;td&gt;-$198,073&lt;/td&gt;&lt;td&gt;-2439222.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$412&lt;/td&gt;&lt;td&gt;$15&lt;/td&gt;&lt;td&gt;-96.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$18.47M&lt;/td&gt;&lt;td&gt;$4.58M&lt;/td&gt;&lt;td&gt;-75.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1726711.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1726711:0001213900-26-037529</id>
+    <title>ADITXT, INC.: 4 reported figures changed in a 10-K filed 2026-03-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1726711/000121390026037529/0001213900-26-037529-index.htm" />
+    <published>2026-03-31T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2024-12-31, -$3,063 to -$22.15M.</summary>
+    <content type="html">&lt;p&gt;ADITXT, INC. filed a 10-K on 2026-03-31 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$3,063&lt;/td&gt;&lt;td&gt;-$22.15M&lt;/td&gt;&lt;td&gt;-723078.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$3,063&lt;/td&gt;&lt;td&gt;-$22.15M&lt;/td&gt;&lt;td&gt;-723078.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$532,160&lt;/td&gt;&lt;td&gt;$3.02M&lt;/td&gt;&lt;td&gt;+668.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$21&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-95.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1726711.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1726711:0001213900-25-111638</id>
+    <title>ADITXT, INC.: 7 reported figures changed in a 10-Q filed 2025-11-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1726711/000121390025111638/0001213900-25-111638-index.htm" />
+    <published>2025-11-18T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Equity, Including Portion Attributable to Noncontrolling Interest for 2024-12-31, -$86,604 to $1.09M.</summary>
+    <content type="html">&lt;p&gt;ADITXT, INC. filed a 10-Q on 2025-11-18 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$86,604&lt;/td&gt;&lt;td&gt;$1.09M&lt;/td&gt;&lt;td&gt;+1360.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$496,576&lt;/td&gt;&lt;td&gt;$1.67M&lt;/td&gt;&lt;td&gt;+237.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$130&lt;/td&gt;&lt;td&gt;$21&lt;/td&gt;&lt;td&gt;-83.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Carrying Amount, Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$8.37M&lt;/td&gt;&lt;td&gt;$7.20M&lt;/td&gt;&lt;td&gt;-14.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$11.99M&lt;/td&gt;&lt;td&gt;$13.35M&lt;/td&gt;&lt;td&gt;+11.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$15.76M&lt;/td&gt;&lt;td&gt;$17.12M&lt;/td&gt;&lt;td&gt;+8.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$168.79M&lt;/td&gt;&lt;td&gt;$169.97M&lt;/td&gt;&lt;td&gt;+0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1726711.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

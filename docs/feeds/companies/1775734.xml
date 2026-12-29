@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1775734</id>
+  <title>Restatement Radar: BENEFICIENT</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1775734.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1775734.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1775734:0001775734-26-000030</id>
+    <title>BENEFICIENT: 2 reported figures changed in a 10-Q filed 2026-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1775734/000177573426000030/0001775734-26-000030-index.htm" />
+    <published>2026-08-14T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Comprehensive Income (Loss), Available-for-Sale Securities Adjustment, Net of Tax, Portion Attributable to Noncontrolling Interest for 2025-06-30, $0 to -$27.57M.</summary>
+    <content type="html">&lt;p&gt;BENEFICIENT filed a 10-Q on 2026-08-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Available-for-Sale Securities Adjustment, Net of Tax, Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$27.57M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;-$65.08M&lt;/td&gt;&lt;td&gt;-$92.65M&lt;/td&gt;&lt;td&gt;-42.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1775734.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1775734:0001775734-26-000018</id>
+    <title>BENEFICIENT: 5 reported figures changed in a 10-K filed 2026-06-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1775734/000177573426000018/0001775734-26-000018-index.htm" />
+    <published>2026-06-30T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Other Comprehensive Income (Loss), Available-for-Sale Securities Adjustment, Net of Tax, Portion Attributable to Noncontrolling Interest for 2025-03-31, -$278,000 to -$52.24M.</summary>
+    <content type="html">&lt;p&gt;BENEFICIENT filed a 10-K on 2026-06-30 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Available-for-Sale Securities Adjustment, Net of Tax, Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$278,000&lt;/td&gt;&lt;td&gt;-$52.24M&lt;/td&gt;&lt;td&gt;-18692.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$24.38M&lt;/td&gt;&lt;td&gt;$80.81M&lt;/td&gt;&lt;td&gt;+231.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$50.88M&lt;/td&gt;&lt;td&gt;-$1.08M&lt;/td&gt;&lt;td&gt;-102.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Equity Method Investment, Distribution, Return of Capital&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$85.90M&lt;/td&gt;&lt;td&gt;$30.37M&lt;/td&gt;&lt;td&gt;-64.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$156.77M&lt;/td&gt;&lt;td&gt;$100.34M&lt;/td&gt;&lt;td&gt;-36.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1775734.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1775734:0001775734-26-000012</id>
+    <title>BENEFICIENT: 1 reported figure changed in a 10-Q filed 2026-02-17</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1775734/000177573426000012/0001775734-26-000012-index.htm" />
+    <published>2026-02-17T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Equity Method Investment, Distribution, Return of Capital for 2025-03-31, $47.80M to $85.90M.</summary>
+    <content type="html">&lt;p&gt;BENEFICIENT filed a 10-Q on 2026-02-17 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Equity Method Investment, Distribution, Return of Capital&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$47.80M&lt;/td&gt;&lt;td&gt;$85.90M&lt;/td&gt;&lt;td&gt;+79.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1775734.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1775734:0001775734-25-000049</id>
+    <title>BENEFICIENT: 1 reported figure changed in a 10-Q filed 2025-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1775734/000177573425000049/0001775734-25-000049-index.htm" />
+    <published>2025-11-14T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Equity Method Investment, Distribution, Return of Capital for 2025-03-31, $27.60M to $47.80M.</summary>
+    <content type="html">&lt;p&gt;BENEFICIENT filed a 10-Q on 2025-11-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Equity Method Investment, Distribution, Return of Capital&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$27.60M&lt;/td&gt;&lt;td&gt;$47.80M&lt;/td&gt;&lt;td&gt;+73.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1775734.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1775734:0001775734-25-000038</id>
+    <title>BENEFICIENT: 1 reported figure changed in a 10-Q filed 2025-10-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1775734/000177573425000038/0001775734-25-000038-index.htm" />
+    <published>2025-10-20T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Equity Method Investment, Distribution, Return of Capital for 2025-03-31, $30.37M to $27.60M.</summary>
+    <content type="html">&lt;p&gt;BENEFICIENT filed a 10-Q on 2025-10-20 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Equity Method Investment, Distribution, Return of Capital&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$30.37M&lt;/td&gt;&lt;td&gt;$27.60M&lt;/td&gt;&lt;td&gt;-9.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1775734.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

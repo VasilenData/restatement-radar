@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:82473</id>
+  <title>Restatement Radar: INNSUITES HOSPITALITY TRUST</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/82473.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/82473.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:82473:0001493152-26-042806</id>
+    <title>INNSUITES HOSPITALITY TRUST: 1 reported figure changed in a 10-Q filed 2026-09-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/82473/000149315226042806/0001493152-26-042806-index.htm" />
+    <published>2026-09-16T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Related Party Debt for 2025-07-31, $79,878 to $564,525.</summary>
+    <content type="html">&lt;p&gt;INNSUITES HOSPITALITY TRUST filed a 10-Q on 2026-09-16 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Related Party Debt&lt;/td&gt;&lt;td&gt;2025-07-31&lt;/td&gt;&lt;td&gt;$79,878&lt;/td&gt;&lt;td&gt;$564,525&lt;/td&gt;&lt;td&gt;+606.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/82473.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:82473:0001493152-26-029173</id>
+    <title>INNSUITES HOSPITALITY TRUST: 3 reported figures changed in a 10-K/A filed 2026-06-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/82473/000149315226029173/0001493152-26-029173-index.htm" />
+    <published>2026-06-18T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>3 changes (amendment). Largest: Convertible Notes Payable, Current for 2026-01-31, $1.32M to $261,000.</summary>
+    <content type="html">&lt;p&gt;INNSUITES HOSPITALITY TRUST filed a 10-K/A on 2026-06-18 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Current&lt;/td&gt;&lt;td&gt;2026-01-31&lt;/td&gt;&lt;td&gt;$1.32M&lt;/td&gt;&lt;td&gt;$261,000&lt;/td&gt;&lt;td&gt;-80.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2026-01-31&lt;/td&gt;&lt;td&gt;$2.67M&lt;/td&gt;&lt;td&gt;$1.61M&lt;/td&gt;&lt;td&gt;-39.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Loans Payable, Noncurrent&lt;/td&gt;&lt;td&gt;2026-01-31&lt;/td&gt;&lt;td&gt;$7.49M&lt;/td&gt;&lt;td&gt;$8.55M&lt;/td&gt;&lt;td&gt;+14.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/82473.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

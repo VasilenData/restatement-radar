@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1816554</id>
+  <title>Restatement Radar: EVENTIKO INC.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1816554.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1816554.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1816554:0001683168-25-006607</id>
+    <title>EVENTIKO INC.: 2 reported figures changed in a 10-Q filed 2025-09-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1816554/000168316825006607/0001683168-25-006607-index.htm" />
+    <published>2025-09-02T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Net income for 2024-04-30, -$14,260 to $4,225.</summary>
+    <content type="html">&lt;p&gt;EVENTIKO INC. filed a 10-Q on 2025-09-02 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$14,260&lt;/td&gt;&lt;td&gt;$4,225&lt;/td&gt;&lt;td&gt;+129.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;-$23,867&lt;/td&gt;&lt;td&gt;-$9,607&lt;/td&gt;&lt;td&gt;+59.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1816554.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1816554:0001683168-25-005216</id>
+    <title>EVENTIKO INC.: 1 reported figure changed in a 10-K filed 2025-07-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1816554/000168316825005216/0001683168-25-005216-index.htm" />
+    <published>2025-07-18T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Adjustments to Additional Paid in Capital, Other for 2024-04-30, $32,745 to $18,485.</summary>
+    <content type="html">&lt;p&gt;EVENTIKO INC. filed a 10-K on 2025-07-18 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustments to Additional Paid in Capital, Other&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$32,745&lt;/td&gt;&lt;td&gt;$18,485&lt;/td&gt;&lt;td&gt;-43.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1816554.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

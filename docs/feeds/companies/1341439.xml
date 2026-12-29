@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1341439</id>
+  <title>Restatement Radar: ORACLE CORP</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1341439.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1341439.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1341439:0001193125-26-389274</id>
+    <title>ORACLE CORP: 2 reported figures changed in a 10-Q filed 2026-09-11</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm" />
+    <published>2026-09-11T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2025-08-31, $1.85B to -$198.00M.</summary>
+    <content type="html">&lt;p&gt;ORACLE CORP filed a 10-Q on 2026-09-11 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2025-08-31&lt;/td&gt;&lt;td&gt;$1.85B&lt;/td&gt;&lt;td&gt;-$198.00M&lt;/td&gt;&lt;td&gt;-110.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2025-08-31&lt;/td&gt;&lt;td&gt;$1.17B&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1341439.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1341439:0001193125-26-277521</id>
+    <title>ORACLE CORP: 5 reported figures changed in a 10-K filed 2026-06-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm" />
+    <published>2026-06-22T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2025-05-31, $1.09B to -$330.00M.</summary>
+    <content type="html">&lt;p&gt;ORACLE CORP filed a 10-K on 2026-06-22 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2025-05-31&lt;/td&gt;&lt;td&gt;$1.09B&lt;/td&gt;&lt;td&gt;-$330.00M&lt;/td&gt;&lt;td&gt;-130.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stockholders&amp;#x27; Equity, Other&lt;/td&gt;&lt;td&gt;2025-05-31&lt;/td&gt;&lt;td&gt;$265.00M&lt;/td&gt;&lt;td&gt;-$19.00M&lt;/td&gt;&lt;td&gt;-107.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stockholders&amp;#x27; Equity, Other&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;$110.00M&lt;/td&gt;&lt;td&gt;$55.00M&lt;/td&gt;&lt;td&gt;-50.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2025-05-31&lt;/td&gt;&lt;td&gt;$21.59B&lt;/td&gt;&lt;td&gt;$13.03B&lt;/td&gt;&lt;td&gt;-39.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Investments&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;$1.00B&lt;/td&gt;&lt;td&gt;$1.07B&lt;/td&gt;&lt;td&gt;+6.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1341439.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1341439:0000950170-25-087926</id>
+    <title>ORACLE CORP: 1 reported figure changed in a 10-K filed 2025-06-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/0000950170-25-087926-index.htm" />
+    <published>2025-06-18T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2024-05-31, $9.42B to $6.86B.</summary>
+    <content type="html">&lt;p&gt;ORACLE CORP filed a 10-K on 2025-06-18 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;$9.42B&lt;/td&gt;&lt;td&gt;$6.86B&lt;/td&gt;&lt;td&gt;-27.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1341439.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

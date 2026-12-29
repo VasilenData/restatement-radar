@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1880431</id>
+  <title>Restatement Radar: VOCODIA HOLDINGS CORP</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1880431.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1880431.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1880431:0001493152-25-015962</id>
+    <title>VOCODIA HOLDINGS CORP: 1 reported figure changed in a 10-Q filed 2025-09-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1880431/000149315225015962/0001493152-25-015962-index.htm" />
+    <published>2025-09-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Prepaid Expense, Current for 2024-12-31, $77,076 to $78,076.</summary>
+    <content type="html">&lt;p&gt;VOCODIA HOLDINGS CORP filed a 10-Q on 2025-09-29 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$77,076&lt;/td&gt;&lt;td&gt;$78,076&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1880431.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1880431:0001213900-25-055553</id>
+    <title>VOCODIA HOLDINGS CORP: 16 reported figures changed in a 10-K/A filed 2025-06-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1880431/000121390025055553/0001213900-25-055553-index.htm" />
+    <published>2025-06-18T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>16 changes (amendment). Largest: Assets, Current for 2024-12-31, $78,357 to $128,357.</summary>
+    <content type="html">&lt;p&gt;VOCODIA HOLDINGS CORP filed a 10-K/A on 2025-06-18 that changed 16 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$78,357&lt;/td&gt;&lt;td&gt;$128,357&lt;/td&gt;&lt;td&gt;+63.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$97,982&lt;/td&gt;&lt;td&gt;$147,982&lt;/td&gt;&lt;td&gt;+51.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$97,982&lt;/td&gt;&lt;td&gt;$147,982&lt;/td&gt;&lt;td&gt;+51.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Fair Value Adjustment of Warrants&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$115,296&lt;/td&gt;&lt;td&gt;-$59,787&lt;/td&gt;&lt;td&gt;+48.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Convertible Debt&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$134,000&lt;/td&gt;&lt;td&gt;$184,000&lt;/td&gt;&lt;td&gt;+37.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$142,538&lt;/td&gt;&lt;td&gt;$157,871&lt;/td&gt;&lt;td&gt;+10.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Amortization of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$173,620&lt;/td&gt;&lt;td&gt;$188,953&lt;/td&gt;&lt;td&gt;+8.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$2.24M&lt;/td&gt;&lt;td&gt;$2.36M&lt;/td&gt;&lt;td&gt;+5.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$2.24M&lt;/td&gt;&lt;td&gt;$2.36M&lt;/td&gt;&lt;td&gt;+5.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Nonoperating&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$433,153&lt;/td&gt;&lt;td&gt;$449,636&lt;/td&gt;&lt;td&gt;+3.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$2.14M&lt;/td&gt;&lt;td&gt;-$2.22M&lt;/td&gt;&lt;td&gt;-3.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$4.13M&lt;/td&gt;&lt;td&gt;-$4.20M&lt;/td&gt;&lt;td&gt;-1.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;4 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1880431.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1880431:0001213900-25-037129</id>
+    <title>VOCODIA HOLDINGS CORP: 1 reported figure changed in a 10-K filed 2025-04-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1880431/000121390025037129/0001213900-25-037129-index.htm" />
+    <published>2025-04-30T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accrued Liabilities, Current for 2023-12-31, $903,849 to $2.06M.</summary>
+    <content type="html">&lt;p&gt;VOCODIA HOLDINGS CORP filed a 10-K on 2025-04-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$903,849&lt;/td&gt;&lt;td&gt;$2.06M&lt;/td&gt;&lt;td&gt;+127.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1880431.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

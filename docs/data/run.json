@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-28T22:54:11Z",
+  "run_at": "2026-12-29T06:14:21Z",
   "trigger": "workflow_dispatch",
-  "run_url": "https://github.com/VasilenData/restatement-radar/actions/runs/52402706973",
-  "commit": "816e59f",
+  "run_url": "https://github.com/VasilenData/restatement-radar/actions/runs/52462122883",
+  "commit": "c783ac9",
   "quarters": [
     "2025q1",
     "2025q2",
@@ -46,15 +46,39 @@
     "amendment_recall_pct": 47.4,
     "source": "sec_full_text_search"
   },
+  "api": {
+    "pass": true,
+    "counts": {
+      "mart_material_changes": 56822,
+      "parquet_rows": 56822,
+      "parquet_distinct_ids": 56822,
+      "csv_rows": 56822,
+      "company_files": 6375,
+      "mart_companies": 6375,
+      "company_file_changes": 56822,
+      "index_changes": 56822,
+      "feed_files": 6375,
+      "feeds_with_wrong_entry_count": 0,
+      "latest_feed_entries": 200,
+      "sampled_companies": 25,
+      "sample_mismatches": 0
+    },
+    "problems": [],
+    "new_since_previous": null,
+    "withdrawn_since_previous": null,
+    "label_source": "SEC tag.txt (2026q3), majority label across taxonomy years"
+  },
   "step_seconds": {
-    "discover": 0.9,
-    "ingest": 35.7,
-    "notices": 17.8,
-    "dbt_build": 18.8,
-    "equivalence": 42.6,
-    "crosscheck": 46.2,
-    "recall": 8.5,
-    "export": 0.1
+    "discover": 0.4,
+    "ingest": 35.3,
+    "notices": 26.1,
+    "dbt_build": 18.6,
+    "equivalence": 42.9,
+    "crosscheck": 54.5,
+    "recall": 10.9,
+    "export": 0.1,
+    "publish": 4.1,
+    "api_contract": 7.0
   },
   "gates": {
     "quarantine": {
@@ -80,8 +104,12 @@
     "restatement_recall": {
       "pass": true,
       "detail": "160 of 175 Item 4.02 companies flagged"
+    },
+    "api_contract": {
+      "pass": true,
+      "detail": "56,822 changes, 6,375 company files, 25 re-derived"
     }
   },
   "status": "pass",
-  "total_seconds": 170.8
+  "total_seconds": 199.8
 }

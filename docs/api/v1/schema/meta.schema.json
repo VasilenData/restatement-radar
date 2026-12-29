@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vasilendata.github.io/restatement-radar/api/v1/schema/meta.schema.json",
+  "title": "Restatement Radar: publication metadata",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "published",
+    "material_changes",
+    "companies",
+    "files"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "published": {
+      "type": "string",
+      "format": "date"
+    },
+    "material_changes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "companies": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "bytes",
+          "sha256"
+        ],
+        "properties": {
+          "bytes": {
+            "type": "integer"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vasilendata.github.io/restatement-radar/api/v1/schema/companies.schema.json",
+  "title": "Restatement Radar: company index",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "fields",
+    "rows"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "fields": {
+      "const": [
+        "cik",
+        "name",
+        "tickers",
+        "material_changes",
+        "last_change_filed",
+        "notice_status"
+      ]
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          {
+            "type": "integer",
+            "minimum": 0
+          },
+          {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        ],
+        "minItems": 6,
+        "maxItems": 6
+      }
+    }
+  }
+}

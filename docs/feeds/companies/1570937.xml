@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1570937</id>
+  <title>Restatement Radar: PREMIER AIR CHARTER HOLDINGS INC.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1570937.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1570937.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1570937:0001683168-26-006482</id>
+    <title>PREMIER AIR CHARTER HOLDINGS INC.: 1 reported figure changed in a 10-Q filed 2026-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1570937/000168316826006482/0001683168-26-006482-index.htm" />
+    <published>2026-08-14T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Shareholders' equity for 2025-03-31, $2.78M to -$2.78M.</summary>
+    <content type="html">&lt;p&gt;PREMIER AIR CHARTER HOLDINGS INC. filed a 10-Q on 2026-08-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$2.78M&lt;/td&gt;&lt;td&gt;-$2.78M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1570937.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1570937:0001683168-26-004025</id>
+    <title>PREMIER AIR CHARTER HOLDINGS INC.: 1 reported figure changed in a 10-Q filed 2026-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1570937/000168316826004025/0001683168-26-004025-index.htm" />
+    <published>2026-05-15T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Shareholders' equity for 2025-03-31, -$2.78M to $2.78M.</summary>
+    <content type="html">&lt;p&gt;PREMIER AIR CHARTER HOLDINGS INC. filed a 10-Q on 2026-05-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$2.78M&lt;/td&gt;&lt;td&gt;$2.78M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1570937.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1570937:0001683168-26-003005</id>
+    <title>PREMIER AIR CHARTER HOLDINGS INC.: 1 reported figure changed in a 10-K filed 2026-04-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1570937/000168316826003005/0001683168-26-003005-index.htm" />
+    <published>2026-04-15T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accounts Receivable, after Allowance for Credit Loss, Current for 2024-12-31, $121,833 to $352,944.</summary>
+    <content type="html">&lt;p&gt;PREMIER AIR CHARTER HOLDINGS INC. filed a 10-K on 2026-04-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$121,833&lt;/td&gt;&lt;td&gt;$352,944&lt;/td&gt;&lt;td&gt;+189.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1570937.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1570937:0001683168-25-008436</id>
+    <title>PREMIER AIR CHARTER HOLDINGS INC.: 3 reported figures changed in a 10-Q filed 2025-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1570937/000168316825008436/0001683168-25-008436-index.htm" />
+    <published>2025-11-14T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Net income for 2024-09-30, -$39,148 to -$1.18M.</summary>
+    <content type="html">&lt;p&gt;PREMIER AIR CHARTER HOLDINGS INC. filed a 10-Q on 2025-11-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$39,148&lt;/td&gt;&lt;td&gt;-$1.18M&lt;/td&gt;&lt;td&gt;-2925.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$229,625&lt;/td&gt;&lt;td&gt;-$1.04M&lt;/td&gt;&lt;td&gt;-351.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$643,720&lt;/td&gt;&lt;td&gt;$146,588&lt;/td&gt;&lt;td&gt;-77.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1570937.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1570937:0001683168-25-006197</id>
+    <title>PREMIER AIR CHARTER HOLDINGS INC.: 2 reported figures changed in a 10-Q filed 2025-08-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1570937/000168316825006197/0001683168-25-006197-index.htm" />
+    <published>2025-08-15T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Net income for 2024-06-30, -$43,343 to -$497,539.</summary>
+    <content type="html">&lt;p&gt;PREMIER AIR CHARTER HOLDINGS INC. filed a 10-Q on 2025-08-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$43,343&lt;/td&gt;&lt;td&gt;-$497,539&lt;/td&gt;&lt;td&gt;-1047.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$206,147&lt;/td&gt;&lt;td&gt;$643,720&lt;/td&gt;&lt;td&gt;+412.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1570937.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1570937:0001683168-25-003676</id>
+    <title>PREMIER AIR CHARTER HOLDINGS INC.: 14 reported figures changed in a 10-Q filed 2025-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1570937/000168316825003676/0001683168-25-003676-index.htm" />
+    <published>2025-05-15T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>14 changes (recast_in_later_report). Largest: Total assets for 2024-12-31, $76 to $27.75M.</summary>
+    <content type="html">&lt;p&gt;PREMIER AIR CHARTER HOLDINGS INC. filed a 10-Q on 2025-05-15 that changed 14 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$76&lt;/td&gt;&lt;td&gt;$27.75M&lt;/td&gt;&lt;td&gt;+36515765.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$76&lt;/td&gt;&lt;td&gt;$27.75M&lt;/td&gt;&lt;td&gt;+36515765.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$76&lt;/td&gt;&lt;td&gt;$997,117&lt;/td&gt;&lt;td&gt;+1311896.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$76&lt;/td&gt;&lt;td&gt;$225,228&lt;/td&gt;&lt;td&gt;+296252.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$260,766&lt;/td&gt;&lt;td&gt;$29.31M&lt;/td&gt;&lt;td&gt;+11140.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$4,298&lt;/td&gt;&lt;td&gt;$325,716&lt;/td&gt;&lt;td&gt;+7478.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$260,766&lt;/td&gt;&lt;td&gt;$5.36M&lt;/td&gt;&lt;td&gt;+1955.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$182,630&lt;/td&gt;&lt;td&gt;$1.54M&lt;/td&gt;&lt;td&gt;+941.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$12,594&lt;/td&gt;&lt;td&gt;$129,871&lt;/td&gt;&lt;td&gt;+931.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$262,228&lt;/td&gt;&lt;td&gt;$1.48M&lt;/td&gt;&lt;td&gt;+666.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$32,804&lt;/td&gt;&lt;td&gt;$237,871&lt;/td&gt;&lt;td&gt;+625.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$260,690&lt;/td&gt;&lt;td&gt;-$1.56M&lt;/td&gt;&lt;td&gt;-498.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;2 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1570937.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

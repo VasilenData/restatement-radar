@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vasilendata.github.io/restatement-radar/api/v1/schema/latest.schema.json",
+  "title": "Restatement Radar: changes first published by the latest refresh",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "published",
+    "new_changes",
+    "truncated",
+    "changes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "published": {
+      "type": "string",
+      "format": "date"
+    },
+    "new_changes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "truncated": {
+      "type": "boolean"
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "concept",
+          "period_end",
+          "duration_quarters",
+          "before",
+          "after",
+          "change",
+          "first_published",
+          "cik",
+          "company"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{16}$"
+          },
+          "concept": {
+            "type": "object",
+            "required": [
+              "tag",
+              "label"
+            ],
+            "properties": {
+              "tag": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              }
+            }
+          },
+          "period_end": {
+            "type": "string",
+            "format": "date"
+          },
+          "duration_quarters": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "before": {
+            "type": "object",
+            "required": [
+              "amount",
+              "form",
+              "filed",
+              "accession",
+              "url"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "amount": {
+                "type": "number"
+              },
+              "form": {
+                "type": "string"
+              },
+              "filed": {
+                "type": "string",
+                "format": "date"
+              },
+              "accession": {
+                "type": "string",
+                "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+              },
+              "url": {
+                "type": "string"
+              }
+            }
+          },
+          "after": {
+            "type": "object",
+            "required": [
+              "amount",
+              "form",
+              "filed",
+              "accession",
+              "url"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "amount": {
+                "type": "number"
+              },
+              "form": {
+                "type": "string"
+              },
+              "filed": {
+                "type": "string",
+                "format": "date"
+              },
+              "accession": {
+                "type": "string",
+                "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+              },
+              "url": {
+                "type": "string"
+              }
+            }
+          },
+          "change": {
+            "type": "object",
+            "required": [
+              "amount",
+              "pct",
+              "type"
+            ],
+            "properties": {
+              "amount": {
+                "type": "number"
+              },
+              "pct": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "type": {
+                "enum": [
+                  "recast_in_later_report",
+                  "amendment",
+                  "scale_error",
+                  "sign_flip"
+                ]
+              }
+            }
+          },
+          "first_published": {
+            "type": "string",
+            "format": "date"
+          },
+          "cik": {
+            "type": "integer"
+          },
+          "company": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

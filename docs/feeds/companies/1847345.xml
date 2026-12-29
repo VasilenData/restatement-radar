@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1847345</id>
+  <title>Restatement Radar: ASPIRE BIOPHARMA HOLDINGS, INC.</title>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1847345.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1847345.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1847345:0001493152-26-023802</id>
+    <title>ASPIRE BIOPHARMA HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2026-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226023802/0001493152-26-023802-index.htm" />
+    <published>2026-05-15T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Common Stock, Value, Issued for 2025-12-31, $353 to $12.</summary>
+    <content type="html">&lt;p&gt;ASPIRE BIOPHARMA HOLDINGS, INC. filed a 10-Q on 2026-05-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$353&lt;/td&gt;&lt;td&gt;$12&lt;/td&gt;&lt;td&gt;-96.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1847345.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1847345:0001493152-26-013682</id>
+    <title>ASPIRE BIOPHARMA HOLDINGS, INC.: 7 reported figures changed in a 10-K filed 2026-03-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226013682/0001493152-26-013682-index.htm" />
+    <published>2026-03-30T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Cash Provided by (Used in) Financing Activity, Including Discontinued Operation for 2024-12-31, -$11.73M to $257,645.</summary>
+    <content type="html">&lt;p&gt;ASPIRE BIOPHARMA HOLDINGS, INC. filed a 10-K on 2026-03-30 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$11.73M&lt;/td&gt;&lt;td&gt;$257,645&lt;/td&gt;&lt;td&gt;+102.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$9.45M&lt;/td&gt;&lt;td&gt;-$97,988&lt;/td&gt;&lt;td&gt;+99.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$2,760&lt;/td&gt;&lt;td&gt;$69&lt;/td&gt;&lt;td&gt;-97.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$12.54M&lt;/td&gt;&lt;td&gt;-$1.31M&lt;/td&gt;&lt;td&gt;+89.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$2.05M&lt;/td&gt;&lt;td&gt;-$265,186&lt;/td&gt;&lt;td&gt;+87.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$3.09M&lt;/td&gt;&lt;td&gt;$940,421&lt;/td&gt;&lt;td&gt;-69.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$3.09M&lt;/td&gt;&lt;td&gt;$1.21M&lt;/td&gt;&lt;td&gt;-60.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1847345.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1847345:0001641172-25-023573</id>
+    <title>ASPIRE BIOPHARMA HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2025-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1847345/000164117225023573/0001641172-25-023573-index.htm" />
+    <published>2025-08-13T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2024-12-31, $358,939 to $111,026.</summary>
+    <content type="html">&lt;p&gt;ASPIRE BIOPHARMA HOLDINGS, INC. filed a 10-Q on 2025-08-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$358,939&lt;/td&gt;&lt;td&gt;$111,026&lt;/td&gt;&lt;td&gt;-69.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1847345.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1847345:0001641172-25-023566</id>
+    <title>ASPIRE BIOPHARMA HOLDINGS, INC.: 5 reported figures changed in a 10-Q/A filed 2025-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1847345/000164117225023566/0001641172-25-023566-index.htm" />
+    <published>2025-08-13T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>5 changes (amendment). Largest: Stock Issued During Period, Value, Acquisitions for 2025-03-31, $3.60M to $4.60M.</summary>
+    <content type="html">&lt;p&gt;ASPIRE BIOPHARMA HOLDINGS, INC. filed a 10-Q/A on 2025-08-13 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Acquisitions&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$3.60M&lt;/td&gt;&lt;td&gt;$4.60M&lt;/td&gt;&lt;td&gt;+27.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$6.95M&lt;/td&gt;&lt;td&gt;-$7.95M&lt;/td&gt;&lt;td&gt;-14.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$8.87M&lt;/td&gt;&lt;td&gt;$9.87M&lt;/td&gt;&lt;td&gt;+11.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$8.92M&lt;/td&gt;&lt;td&gt;$9.92M&lt;/td&gt;&lt;td&gt;+11.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$11.76M&lt;/td&gt;&lt;td&gt;$10.76M&lt;/td&gt;&lt;td&gt;-8.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1847345.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1847345:0001641172-25-010316</id>
+    <title>ASPIRE BIOPHARMA HOLDINGS, INC.: 10 reported figures changed in a 10-Q filed 2025-05-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1847345/000164117225010316/0001641172-25-010316-index.htm" />
+    <published>2025-05-14T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>10 changes (recast_in_later_report). Largest: Prepaid Expense and Other Assets, Current for 2024-12-31, $9,339 to $144,356.</summary>
+    <content type="html">&lt;p&gt;ASPIRE BIOPHARMA HOLDINGS, INC. filed a 10-Q on 2025-05-14 that changed 10 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$9,339&lt;/td&gt;&lt;td&gt;$144,356&lt;/td&gt;&lt;td&gt;+1445.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$45,842&lt;/td&gt;&lt;td&gt;$147,989&lt;/td&gt;&lt;td&gt;+222.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$6.71M&lt;/td&gt;&lt;td&gt;$147,989&lt;/td&gt;&lt;td&gt;-97.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$6.71M&lt;/td&gt;&lt;td&gt;$147,989&lt;/td&gt;&lt;td&gt;-97.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$15.57M&lt;/td&gt;&lt;td&gt;-$1.54M&lt;/td&gt;&lt;td&gt;+90.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$15.62M&lt;/td&gt;&lt;td&gt;$1.69M&lt;/td&gt;&lt;td&gt;-89.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$15.62M&lt;/td&gt;&lt;td&gt;$1.69M&lt;/td&gt;&lt;td&gt;-89.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$24.37M&lt;/td&gt;&lt;td&gt;-$2.78M&lt;/td&gt;&lt;td&gt;+88.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$8.80M&lt;/td&gt;&lt;td&gt;$1.23M&lt;/td&gt;&lt;td&gt;-86.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$322,105&lt;/td&gt;&lt;td&gt;-$487,861&lt;/td&gt;&lt;td&gt;-51.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1847345.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>
