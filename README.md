@@ -6,7 +6,7 @@
 
 **Finds every number a US public company changed after it first reported it.** It compares each 10-K and 10-Q filed with the SEC from 2025 Q1 to 2026 Q3 against what the same company reported for the same period earlier.
 
-**Explorer:** https://vasilendata.github.io/restatement-radar/ · **dbt docs:** [lineage, tests and every column](https://vasilendata.github.io/restatement-radar/lineage/), rebuilt by the weekly refresh
+**Explorer:** https://vasilendata.github.io/restatement-radar/ (check any company by ticker) · **Open data:** [Parquet, CSV, JSON API and alert feeds](#use-the-data) · **dbt docs:** [lineage, tests and every column](https://vasilendata.github.io/restatement-radar/lineage/), rebuilt by the weekly refresh
 
 ## Result
 
@@ -27,6 +27,41 @@ Two cases, checked on EDGAR:
 
 - **DuPont, recast.** 2024 revenue was $12,386M in the 10-K filed Feb 2025 and $6,719M in the 10-K filed Feb 2026, after the Qnity electronics business was separated on Nov 1 2025 and moved to discontinued operations ([DuPont Q4 2025 release](https://www.sec.gov/Archives/edgar/data/1666700/000166670026000007/exhibit991enrschedules-4q25.htm)).
 - **Day One Biopharmaceuticals, scale error.** Its 10-K/A filed Apr 17 2026 tagged net loss for 2022 to 2025 at 1,000x the earlier amounts, for example 2023 went from -$188.9M to -$188.9B.
+
+## Use the data
+
+Every material change is published as open data next to the explorer: no key, no sign-up. The files are rebuilt every Monday and published only when the run passes all 7 gates. Base URL: `https://vasilendata.github.io/restatement-radar/`
+
+| Path | What it holds |
+|---|---|
+| `api/v1/changes.parquet` | all 56,822 material changes, one row each, 21 columns (2.3 MB) |
+| `api/v1/changes.csv.gz` | the same rows as gzipped CSV (2.6 MB) |
+| `api/v1/companies.json` | index of all 6,375 companies: CIK, name, tickers, number of changes, Item 4.02 status |
+| `api/v1/companies/{cik}.json` | one company: every change with both filings and EDGAR links |
+| `api/v1/latest.json` | changes first published by the latest weekly run |
+| `api/v1/meta.json` | publish date, counts and the SHA-256 of each bulk file |
+| `api/v1/schema/*.schema.json` | JSON Schema (draft 2020-12) for each JSON file |
+| `feeds/latest.xml`, `feeds/companies/{cik}.xml` | Atom feeds, for alerts in any feed reader (the 200 most recent filings overall, the latest 20 per company) |
+
+```sql
+-- DuckDB reads the file over HTTPS, nothing to download first
+SELECT company, label, period_end, before_amount, after_amount, change_type
+FROM 'https://vasilendata.github.io/restatement-radar/api/v1/changes.parquet'
+WHERE change_type IN ('scale_error', 'sign_flip')
+ORDER BY after_filed DESC
+LIMIT 20;
+```
+
+```bash
+curl -s https://vasilendata.github.io/restatement-radar/api/v1/companies/1666700.json \
+  | jq '.changes[] | {label: .concept.label, period_end, before: .before.amount, after: .after.amount}'
+```
+
+- **Stable ids.** `change_id` is the first 16 hex characters of sha256(fact key | earlier accession | later accession), so a change keeps its id from week to week. `first_published` is carried over from the previous publication, so "new this week" is one filter.
+- **Units.** Amounts are USD as filed. `change_pct` is the change divided by the absolute earlier value (0.05 means up 5%), null when the earlier value was 0.
+- **Labels.** Each tag gets the SEC's standard label from `tag.txt` in the newest quarterly archive. That file disagrees with itself: in 2026 Q3, 434 of 4,936 standard tags have a different label under us-gaap/2026 than under 2024 and 2025, often a filer's own wording (`ShareBasedCompensation` reads "Stock issued for compensation - RSUs"). 273 of the 1,579 tags with material changes are affected, so the label most taxonomy years agree on is used.
+- **Contract.** `python -m radar.publish check` validates every JSON file against its schema, matches each file to its checksum in `meta.json`, requires Parquet rows = distinct ids = CSV rows = per-company totals = index total = the dbt mart, one company file and one feed per company, and re-derives 25 seeded-random companies from the warehouse field by field. The weekly run fails its `api_contract` gate if any of that breaks, and the last good files stay up.
+- **Reproducible.** Two builds of the same data on the same day give byte-identical files. A week with no new filings changes only `latest.json`, `meta.json` and `feeds/latest.xml`.
 
 ## Checked against the SEC's restatement notices
 
@@ -69,11 +104,12 @@ flowchart LR
 ```bash
 python -m venv .venv && . .venv/bin/activate
 make install
-make test     # 53 tests on a real-data fixture, no download
+make test     # 67 tests on a real-data fixture, no download
 make all      # download 7 quarters (~0.6 GB), build, prove, export
 make verify   # cross-check 100 random changes with the SEC API
 make recall   # recall against the SEC's Item 4.02 restatement notices
-make refresh  # the weekly run: find quarters, rebuild, prove, cross-check, recall, gate, export
+make refresh  # the weekly run: find quarters, rebuild, prove, cross-check, recall, export, publish, gate
+make publish  # build the open data API and feeds from the warehouse, then check the contract
 python -m radar.company 1666700  # look up one company's exported changes
 ```
 
@@ -92,8 +128,9 @@ Every number below comes from a command in this repo.
 | Incremental == full rebuild | 7,421,308 rows, digest `b471e1b2ec8f4dfc99644ba3c233c770` both ways | `make prove` -> [incremental_equivalence.json](docs/data/incremental_equivalence.json) |
 | SEC cross-check | 92 of 100 random material changes confirmed by the company-facts API; 8 not present in that API, listed | `make verify` -> [edgar_crosscheck.json](docs/data/edgar_crosscheck.json) |
 | Recall vs SEC restatement notices | 160 of 175 companies with an 8-K Item 4.02 notice flagged (91.4%); each of the 15 misses explained; a stdlib verifier recomputes the summary from the per-company rows | `make recall` -> [restatement_recall.json](docs/data/restatement_recall.json) |
-| pytest | 53 passed (parser edge case, header contract, quarantine, line reconciliation, idempotency, oracle, DuPont, Day One, incremental, company lookup, retry, refresh gates, quarter discovery, stable export, notice list, miss reasons, recall oracle) | `make test`, runs in CI |
-| Weekly rebuild | A scheduled GitHub Actions run downloads every published quarter from the SEC, rebuilds all 25.8M rows and publishes only if 6 gates pass (quarantine, dbt, volume, incremental == full, SEC cross-check, recall of at least 80% against the Item 4.02 notices). First run: 167 s, all gates passed, same digest as above ([run](https://github.com/VasilenData/restatement-radar/actions/runs/49110204245)). A failed gate keeps the last good data and opens an issue | `make refresh` -> [run.json](docs/data/run.json), [refresh.yml](.github/workflows/refresh.yml) |
+| pytest | 67 passed (parser edge case, header contract, quarantine, line reconciliation, idempotency, oracle, DuPont, Day One, incremental, company lookup, retry, refresh gates, quarter discovery, stable export, notice list, miss reasons, recall oracle, API contract, byte-identical rebuild, first-published carry-over, new and withdrawn changes, tamper detection, JSON Schemas, Atom feeds, label vote) | `make test`, runs in CI |
+| Open data API | 56,822 changes in Parquet, CSV and 6,375 per-company JSON files plus 6,376 Atom feeds; the contract passes with 0 problems and 25 of 25 re-derived companies identical; same-day rebuild byte-identical | `make publish` -> [meta.json](https://vasilendata.github.io/restatement-radar/api/v1/meta.json) |
+| Weekly rebuild | A scheduled GitHub Actions run downloads every published quarter from the SEC, rebuilds all 25.8M rows and publishes only if 7 gates pass (quarantine, dbt, volume, incremental == full, SEC cross-check, recall of at least 80% against the Item 4.02 notices, and, since 29 Dec 2026, the open data API contract). First run: 167 s, all gates passed, same digest as above ([run](https://github.com/VasilenData/restatement-radar/actions/runs/49110204245)). A failed gate keeps the last good data and opens an issue | `make refresh` -> [run.json](docs/data/run.json), [refresh.yml](.github/workflows/refresh.yml) |
 | Snowflake run | The same dbt project built on a Snowflake free trial from all 25,826,602 raw rows: PASS=32 in 21 s, 16 of 16 checks match DuckDB including 5 row fingerprints. Incremental == full rebuild there too, 0 rows differ either way. €0 | [snowflake/README.md](snowflake/README.md) -> [evidence](snowflake/evidence/2026-12-18.json) |
 | BigQuery port | The dbt chain re-run in the BigQuery free sandbox: 15 of 15 checks match DuckDB, including 5 row fingerprints. 2.6 GB of queries, €0 | [bigquery/README.md](bigquery/README.md) -> [evidence](bigquery/evidence/2026-12-13.json) |
 
@@ -110,7 +147,7 @@ Every number below comes from a command in this repo.
 - The 0.5% threshold is a choice (`materiality_threshold` in `dbt_project.yml`). A change from a reported 0 always counts as material.
 - The SEC company-facts API does not hold every value in the quarterly data sets, so 8 of 100 sampled changes could not be confirmed there.
 - The Item 4.02 list comes from EDGAR full-text search with three phrasings, kept only where the filer's own Items field says 4.02. A notice that uses none of those phrases would be missing. Recall counts a company as flagged when any material change to an earlier period follows the notice, which is why the base rate is reported next to it.
-- Runs on DuckDB and dbt, locally or on a GitHub-hosted runner every Monday. The same dbt project was built once on a Snowflake free trial (18 Dec 2026) and the models were ported to the BigQuery free sandbox (13 Dec 2026), both with the same result, but the weekly run stays on DuckDB. The two recall models were added later (28 Dec 2026) and run on DuckDB only. The explorer is a static page.
+- Runs on DuckDB and dbt, locally or on a GitHub-hosted runner every Monday. The same dbt project was built once on a Snowflake free trial (18 Dec 2026) and the models were ported to the BigQuery free sandbox (13 Dec 2026), both with the same result, but the weekly run stays on DuckDB. The two recall models were added later (28 Dec 2026) and run on DuckDB only. The explorer and the API are static files on GitHub Pages, so the API has no query endpoint: filter the Parquet file or fetch one company's JSON.
 - Built with AI assistance. All figures come from the pipeline and the checks above.
 
 ## Layout
@@ -120,15 +157,16 @@ radar/ingest.py          download, contract, parse, quarantine, manifest
 radar/equivalence.py     incremental vs full rebuild proof
 radar/verify_edgar.py    SEC company-facts cross-check
 radar/restatements.py    Item 4.02 notice list, recall, a reason for every miss, verifier
-radar/refresh.py         the weekly run and its 6 publish gates
+radar/refresh.py         the weekly run and its 7 publish gates
 radar/export.py          JSON for the explorer
+radar/publish.py         open data API (Parquet, CSV, JSON), Atom feeds, JSON Schemas and the publish contract
 dbt/models/              staging -> intermediate -> marts
 dbt/tests/               5 singular tests (version order, contiguity, coverage, change consistency, recall status)
 dbt/macros/              portable_sql.sql: the 4 spots where DuckDB and Snowflake SQL differ
 snowflake/               setup, raw load, reconcile and incremental proof for the dbt project on Snowflake
 bigquery/                the models in GoogleSQL, reconcile queries and job evidence
 tests/                   pytest + real-data fixture (9 companies, 7 quarters, 2.1 MB)
-docs/                    explorer page (GitHub Pages)
+docs/                    explorer page (GitHub Pages); docs/api and docs/feeds are written by the weekly run
 ```
 
 Data: [SEC Financial Statement Data Sets](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets), public domain. Code: MIT.
