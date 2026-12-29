@@ -1,5 +1,5 @@
 name: refresh
-# Weekly production run: rebuild from the SEC, prove it, publish it to the explorer and the dbt docs, alert on failure.
+# Weekly production run: rebuild from the SEC, prove it, publish it to the explorer, the open data API and feeds, and the dbt docs, alert on failure.
 on:
   schedule:
     - cron: "17 6 * * 1"  # Mondays 06:17 UTC
@@ -30,7 +30,7 @@ jobs:
           path: data/raw
           key: sec-raw-v1-${{ steps.q.outputs.list }}
           restore-keys: sec-raw-v1-
-      - name: Rebuild, prove, cross-check and export
+      - name: Rebuild, prove, cross-check, export and publish the API
         run: python -m radar.refresh
       - name: Build the browsable dbt docs (lineage, tests, column descriptions)
         continue-on-error: true  # never block the data refresh on docs
@@ -43,9 +43,9 @@ jobs:
         run: |
           git config user.name "radar-refresh[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data
+          git add docs/data docs/api docs/feeds
           if [ -f docs/lineage/index.html ]; then git add docs/lineage; fi
-          python -c "import json;r=json.load(open('docs/data/run.json'));print('Scheduled refresh: {:,} material changes, {} quarters, all gates passed'.format(r['material_changes'], len(r['quarters'])))" > "$RUNNER_TEMP/msg"
+          python -c "import json;r=json.load(open('docs/data/run.json'));print('Scheduled refresh: {:,} material changes, {} quarters, all gates passed, API and feeds republished'.format(r['material_changes'], len(r['quarters'])))" > "$RUNNER_TEMP/msg"
           git commit -F "$RUNNER_TEMP/msg"
           git pull --rebase
           git push
