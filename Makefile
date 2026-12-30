@@ -2,7 +2,7 @@ QUARTERS ?= 2025q1 2025q2 2025q3 2025q4 2026q1 2026q2 2026q3
 export RADAR_DATA ?= $(CURDIR)/data
 export RADAR_DB ?= $(CURDIR)/dbt/target/radar.duckdb
 
-.PHONY: install ingest build test prove verify recall export publish refresh all clean
+.PHONY: install ingest build test prove verify recall export publish refresh dag all clean
 
 install:
 	python -m pip install -r requirements.txt
@@ -37,6 +37,11 @@ publish:           ## open data API, Atom feeds and JSON Schemas into docs/, the
 
 refresh:           ## the scheduled run: find quarters, rebuild, prove, cross-check, recall, export, gate
 	python -m radar.refresh
+
+AIRFLOW ?= .venv-airflow/bin/airflow
+dag:               ## the same run as the Airflow 3 DAG, one task per step (never pushes; see orchestration/requirements-airflow.txt)
+	RADAR_PYTHON=$$(command -v python) AIRFLOW__CORE__DAGS_FOLDER=$(CURDIR)/orchestration/dags \
+	AIRFLOW__CORE__LOAD_EXAMPLES=False sh -c '$(AIRFLOW) db migrate >/dev/null && $(AIRFLOW) dags test radar_weekly'
 
 all: ingest build prove export
 
