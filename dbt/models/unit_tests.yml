@@ -1,0 +1,133 @@
+version: 2
+
+# dbt unit tests: the rules behind every published number, run on small hand-made inputs
+# before the models build on real data (`dbt build` runs them first). Each case is named
+# for the rule it holds, and tests/test_unit_tests.py checks that a broken rule fails them.
+unit_tests:
+  - name: classifies_each_kind_of_change
+    description: >
+      One reported value per rule: sign flips, thousand and million scale errors (up and down),
+      a near miss that is not a scale error, minor moves under 0.5%, exactly 0.5% (material),
+      amendments, and changes from or to zero. First reports and unchanged values are not changes.
+    model: fct_reported_changes
+    given:
+      - input: ref('fct_fact_versions')
+        rows:
+          - {fact_key: first_report, version_no: 1, amount: 100, previous_amount: null, is_amendment: false}
+          - {fact_key: unchanged, version_no: 2, amount: 1000, previous_amount: 1000, is_amendment: false}
+          - {fact_key: sign_flip, version_no: 2, amount: -2500, previous_amount: 2500, is_amendment: false}
+          - {fact_key: thousand_up, version_no: 2, amount: 1234000, previous_amount: 1234, is_amendment: false}
+          - {fact_key: thousand_down, version_no: 3, amount: 4200, previous_amount: 4200000, is_amendment: true}
+          - {fact_key: million_up, version_no: 2, amount: 7000000, previous_amount: 7, is_amendment: false}
+          - {fact_key: near_thousand, version_no: 2, amount: 1100000, previous_amount: 1000, is_amendment: false}
+          - {fact_key: minor, version_no: 2, amount: 1004, previous_amount: 1000, is_amendment: false}
+          - {fact_key: minor_amendment, version_no: 2, amount: 999, previous_amount: 1000, is_amendment: true}
+          - {fact_key: exactly_half_pct, version_no: 2, amount: 1005, previous_amount: 1000, is_amendment: false}
+          - {fact_key: amendment, version_no: 2, amount: 1100, previous_amount: 1000, is_amendment: true}
+          - {fact_key: from_zero, version_no: 2, amount: 50, previous_amount: 0, is_amendment: false}
+          - {fact_key: to_zero, version_no: 4, amount: 0, previous_amount: 300, is_amendment: false}
+    expect:
+      rows:
+        - {fact_key: sign_flip, change_type: sign_flip, is_material: true, change_amount: -5000}
+        - {fact_key: thousand_up, change_type: scale_error, is_material: true, change_amount: 1232766}
+        - {fact_key: thousand_down, change_type: scale_error, is_material: true, change_amount: -4195800}
+        - {fact_key: million_up, change_type: scale_error, is_material: true, change_amount: 6999993}
+        - {fact_key: near_thousand, change_type: recast_in_later_report, is_material: true, change_amount: 1099000}
+        - {fact_key: minor, change_type: minor, is_material: false, change_amount: 4}
+        - {fact_key: minor_amendment, change_type: minor, is_material: false, change_amount: -1}
+        - {fact_key: exactly_half_pct, change_type: recast_in_later_report, is_material: true, change_amount: 5}
+        - {fact_key: amendment, change_type: amendment, is_material: true, change_amount: 100}
+        - {fact_key: from_zero, change_type: recast_in_later_report, is_material: true, change_amount: 50}
+        - {fact_key: to_zero, change_type: recast_in_later_report, is_material: true, change_amount: -300}
+
+  - name: orders_versions_by_filing_time
+    description: >
+      Versions follow filed_date, then the SEC acceptance time for filings made the same day, then
+      the accession number. Each version carries the value and filing it replaced; facts never mix.
+    model: fct_fact_versions
+    overrides:
+      macros:
+        is_incremental: false
+    given:
+      - input: ref('int_comparable_facts')
+        rows:
+          - {fact_key: a, adsh: a_feb26, filed_date: 2026-02-10, accepted_at: "2026-02-10 16:00:00", amount: 130, source_quarter: 2026q1}
+          - {fact_key: a, adsh: a_may25, filed_date: 2025-05-01, accepted_at: "2025-05-01 09:00:00", amount: 100, source_quarter: 2025q2}
+          - {fact_key: a, adsh: a_aug25_z, filed_date: 2025-08-01, accepted_at: "2025-08-01 08:00:00", amount: 110, source_quarter: 2025q3}
+          - {fact_key: a, adsh: a_aug25_a, filed_date: 2025-08-01, accepted_at: "2025-08-01 17:00:00", amount: 120, source_quarter: 2025q3}
+          - {fact_key: a, adsh: a_feb26_b, filed_date: 2026-02-10, accepted_at: "2026-02-10 16:00:00", amount: 140, source_quarter: 2026q1}
+          - {fact_key: b, adsh: b_nov25, filed_date: 2025-11-01, accepted_at: "2025-11-01 10:00:00", amount: 7, source_quarter: 2025q4}
+    expect:
+      rows:
+        - {fact_key: a, adsh: a_may25, version_no: 1, previous_amount: null, previous_adsh: null}
+        - {fact_key: a, adsh: a_aug25_z, version_no: 2, previous_amount: 100, previous_adsh: a_may25}
+        - {fact_key: a, adsh: a_aug25_a, version_no: 3, previous_amount: 110, previous_adsh: a_aug25_z}
+        - {fact_key: a, adsh: a_feb26, version_no: 4, previous_amount: 120, previous_adsh: a_aug25_a}
+        - {fact_key: a, adsh: a_feb26_b, version_no: 5, previous_amount: 130, previous_adsh: a_feb26}
+        - {fact_key: b, adsh: b_nov25, version_no: 1, previous_amount: null, previous_adsh: null}
+
+  - name: incremental_run_rebuilds_only_touched_facts
+    description: >
+      On a weekly run, a fact reported in a quarter newer than the table rebuilds with all of its
+      versions, old ones included, so numbering stays right. Facts the new quarter did not touch
+      are left alone (delete+insert on fact_key keeps their existing rows).
+    model: fct_fact_versions
+    overrides:
+      macros:
+        is_incremental: true
+    given:
+      - input: this
+        # The table may not exist yet on a fresh build, so this input is plain SQL too.
+        format: sql
+        rows: |
+          select 'a' as fact_key, '2025q4' as source_quarter
+      - input: ref('int_comparable_facts')
+        rows:
+          - {fact_key: a, adsh: a_old, filed_date: 2025-08-01, accepted_at: "2025-08-01 08:00:00", amount: 100, source_quarter: 2025q3}
+          - {fact_key: a, adsh: a_new, filed_date: 2026-02-10, accepted_at: "2026-02-10 08:00:00", amount: 105, source_quarter: 2026q1}
+          - {fact_key: c, adsh: c_latest_loaded, filed_date: 2025-11-01, accepted_at: "2025-11-01 08:00:00", amount: 7, source_quarter: 2025q4}
+    expect:
+      rows:
+        - {fact_key: a, adsh: a_old, version_no: 1, previous_amount: null}
+        - {fact_key: a, adsh: a_new, version_no: 2, previous_amount: 100}
+
+  - name: keeps_only_comparable_us_dollar_values
+    description: >
+      Only company-level US-dollar values on the us-gaap and srt taxonomies are compared. Segment
+      breakdowns, co-registrant values, other units, company extension tags and empty values are dropped.
+    model: stg_sec__numbers
+    given:
+      - input: source('sec', 'numbers')
+        # Parquet sources can't be introspected for column types, so this input is plain SQL.
+        format: sql
+        rows: |
+          select 'kept_gaap' as adsh, 'Revenues' as tag, '20251231' as ddate, '4' as qtrs, '1000' as value, 'USD' as uom, 'us-gaap/2025' as version, null::varchar as segments, null::varchar as coreg, '2026q1' as quarter
+          union all select 'kept_srt', 'Revenues', '20250930', '1', '-25.5', 'USD', 'srt/2025', null, null, '2026q1'
+          union all select 'segment', 'Revenues', '20251231', '4', '400', 'USD', 'us-gaap/2025', 'BusinessSegments=Cloud;', null, '2026q1'
+          union all select 'coregistrant', 'Revenues', '20251231', '4', '900', 'USD', 'us-gaap/2025', null, 'SubsidiaryLlc', '2026q1'
+          union all select 'shares', 'CommonStockSharesOutstanding', '20251231', '0', '5000', 'shares', 'us-gaap/2025', null, null, '2026q1'
+          union all select 'euros', 'Revenues', '20251231', '4', '800', 'EUR', 'us-gaap/2025', null, null, '2026q1'
+          union all select 'extension', 'AdjustedRevenue', '20251231', '4', '1100', 'USD', '0000320193-26-000006', null, null, '2026q1'
+          union all select 'empty', 'Revenues', '20251231', '4', null, 'USD', 'us-gaap/2025', null, null, '2026q1'
+    expect:
+      rows:
+        - {adsh: kept_gaap, tag: Revenues, period_end: 2025-12-31, duration_quarters: 4, amount: 1000}
+        - {adsh: kept_srt, tag: Revenues, period_end: 2025-09-30, duration_quarters: 1, amount: -25.5}
+
+  - name: keeps_only_periodic_reports
+    description: >
+      Only 10-K and 10-Q filings and their amendments are in scope. A trailing /A marks an
+      amendment; dates are parsed from the SEC's YYYYMMDD text.
+    model: stg_sec__submissions
+    given:
+      - input: source('sec', 'submissions')
+        format: sql
+        rows: |
+          select 'annual' as adsh, '320193' as cik, 'ACME CORP' as name, '10-K' as form, '20251031' as filed, '2025-10-31 06:01:36.0' as accepted, '20250930' as period, '2025' as fy, 'FY' as fp, '0' as prevrpt, '2025q4' as quarter
+          union all select 'quarterly_amended', '320193', 'ACME CORP', '10-Q/A', '20260115', '2026-01-15 16:30:00.0', '20251231', '2026', 'Q1', '1', '2026q1'
+          union all select 'current_report', '320193', 'ACME CORP', '8-K', '20251105', '2025-11-05 08:00:00.0', '20251105', '2025', null, '0', '2025q4'
+          union all select 'foreign_annual', '1000045', 'GLOBEX PLC', '20-F', '20251201', '2025-12-01 09:00:00.0', '20250630', '2025', 'FY', '0', '2025q4'
+    expect:
+      rows:
+        - {adsh: annual, cik: 320193, form: 10-K, is_amendment: false, filed_date: 2025-10-31, period_end: 2025-09-30, was_later_amended: false}
+        - {adsh: quarterly_amended, cik: 320193, form: 10-Q/A, is_amendment: true, filed_date: 2026-01-15, period_end: 2025-12-31, was_later_amended: true}
