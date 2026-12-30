@@ -1,5 +1,6 @@
 name: refresh
-# Weekly production run: rebuild from the SEC, prove it, publish it to the explorer, the open data API and feeds, and the dbt docs, alert on failure.
+# Weekly production run, orchestrated by Airflow 3 (orchestration/dags/radar_weekly.py): rebuild from the SEC, prove it,
+# gate it, publish the explorer, the open data API and feeds, and the dbt docs; alert on failure.
 on:
   schedule:
     - cron: "17 6 * * 1"  # Mondays 06:17 UTC
@@ -20,7 +21,15 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            orchestration/requirements-airflow.txt
       - run: pip install -r requirements.txt
+      - name: Install Airflow 3 in its own environment (its constraints pin DuckDB 2, the project pins 1.5)
+        run: |
+          python -m venv "$RUNNER_TEMP/airflow"
+          "$RUNNER_TEMP/airflow/bin/pip" install -q -r orchestration/requirements-airflow.txt \
+            --constraint https://raw.githubusercontent.com/apache/airflow/constraints-3.4.1/constraints-3.12.txt
       - name: Find published SEC quarters
         id: q
         run: echo "list=$(python -m radar.quarters | tr ' ' '-')" >> "$GITHUB_OUTPUT"
@@ -30,25 +39,16 @@ jobs:
           path: data/raw
           key: sec-raw-v1-${{ steps.q.outputs.list }}
           restore-keys: sec-raw-v1-
-      - name: Rebuild, prove, cross-check, export and publish the API
-        run: python -m radar.refresh
-      - name: Build the browsable dbt docs (lineage, tests, column descriptions)
-        continue-on-error: true  # never block the data refresh on docs
-        working-directory: dbt
+      - name: Run the radar_weekly DAG (rebuild, prove, cross-check, gate, then publish)
+        env:
+          AIRFLOW_HOME: ${{ runner.temp }}/airflow-home
+          AIRFLOW__CORE__DAGS_FOLDER: ${{ github.workspace }}/orchestration/dags
+          AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+          RADAR_GIT_PUSH: "1"  # publish_site commits and pushes only after all seven gates pass
         run: |
-          dbt docs generate --static --profiles-dir .
-          mkdir -p ../docs/lineage
-          cp target/static_index.html ../docs/lineage/index.html
-      - name: Publish to the explorer
-        run: |
-          git config user.name "radar-refresh[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data docs/api docs/feeds
-          if [ -f docs/lineage/index.html ]; then git add docs/lineage; fi
-          python -c "import json;r=json.load(open('docs/data/run.json'));print('Scheduled refresh: {:,} material changes, {} quarters, all gates passed, API and feeds republished'.format(r['material_changes'], len(r['quarters'])))" > "$RUNNER_TEMP/msg"
-          git commit -F "$RUNNER_TEMP/msg"
-          git pull --rebase
-          git push
+          export RADAR_PYTHON="$(command -v python)"
+          "$RUNNER_TEMP/airflow/bin/airflow" db migrate > /dev/null
+          "$RUNNER_TEMP/airflow/bin/airflow" dags test radar_weekly
       - name: Keep the run log
         if: always()
         uses: actions/upload-artifact@v4
