@@ -1,8 +1,9 @@
 {
-  "run_at": "2026-12-29T06:14:21Z",
+  "run_at": "2026-12-30T05:46:39Z",
   "trigger": "workflow_dispatch",
-  "run_url": "https://github.com/VasilenData/restatement-radar/actions/runs/52462122883",
-  "commit": "c783ac9",
+  "orchestrator": "airflow",
+  "run_url": "https://github.com/VasilenData/restatement-radar/actions/runs/52688685613",
+  "commit": "236c759",
   "quarters": [
     "2025q1",
     "2025q2",
@@ -64,21 +65,21 @@
       "sample_mismatches": 0
     },
     "problems": [],
-    "new_since_previous": null,
-    "withdrawn_since_previous": null,
+    "new_since_previous": 0,
+    "withdrawn_since_previous": 0,
     "label_source": "SEC tag.txt (2026q3), majority label across taxonomy years"
   },
   "step_seconds": {
-    "discover": 0.4,
-    "ingest": 35.3,
-    "notices": 26.1,
-    "dbt_build": 18.6,
-    "equivalence": 42.9,
-    "crosscheck": 54.5,
-    "recall": 10.9,
-    "export": 0.1,
-    "publish": 4.1,
-    "api_contract": 7.0
+    "discover": 0.6,
+    "ingest": 46.3,
+    "notices": 24.8,
+    "dbt_build": 26.1,
+    "equivalence": 60.2,
+    "crosscheck": 45.5,
+    "recall": 7.7,
+    "export": 0.2,
+    "publish": 7.5,
+    "api_contract": 11.7
   },
   "gates": {
     "quarantine": {
@@ -111,5 +112,5 @@
     }
   },
   "status": "pass",
-  "total_seconds": 199.8
+  "total_seconds": 231.7
 }
