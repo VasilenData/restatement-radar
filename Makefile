@@ -10,7 +10,7 @@ install:
 ingest:            ## download, validate and land the SEC quarters as Parquet
 	python -m radar.ingest $(QUARTERS)
 
-build:             ## dbt models + 34 data tests
+build:             ## dbt models + 34 data tests + 5 unit tests
 	cd dbt && dbt build --profiles-dir .
 
 test:              ## pytest on the real-data fixture (no download needed)
