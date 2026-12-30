@@ -15,6 +15,10 @@ explorer, publish the open data API and alert feeds. Each step is timed. The run
   files, index and feeds all hold exactly the warehouse's material changes, and 25 seeded-random companies
   re-derived from the warehouse match their published file field by field
 
+Every Monday the steps run as tasks of the Airflow 3 DAG in orchestration/dags/radar_weekly.py
+(`python -m radar.refresh step NAME`, then `finalize` for the gates); `python -m radar.refresh` runs the same
+steps in one process.
+
 The run log goes to docs/data/run.json (latest) and docs/data/runs.json (last 26 runs), which the explorer shows.
 The API goes to docs/api/v1 and the Atom feeds to docs/feeds (see radar/publish.py).
 """
@@ -119,83 +123,125 @@ def gates(log: dict, previous: dict | None) -> dict:
     return g
 
 
-def main() -> int:
-    started = time.monotonic()
+def _paths() -> tuple[Path, Path, dict[str, str]]:
     data = Path(os.environ.get("RADAR_DATA", ROOT / "data")).resolve()
     db = Path(
         os.environ.get("RADAR_DB", ROOT / "dbt" / "target" / "radar.duckdb")
     ).resolve()
-    env = {"RADAR_DATA": str(data), "RADAR_DB": str(db)}
-    seconds: dict[str, float] = {}
+    return data, db, {"RADAR_DATA": str(data), "RADAR_DB": str(db)}
 
-    def step(name, fn):
-        t = time.monotonic()
-        out = fn()
-        seconds[name] = round(time.monotonic() - t, 1)
-        print(f"{name}: {seconds[name]}s", flush=True)
-        return out
 
+# Each step takes (data, db, env, outputs of the earlier steps) and returns something JSON can hold.
+# `python -m radar.refresh` runs them in order in one process; the Airflow DAG in orchestration/dags runs
+# each one as its own task (`python -m radar.refresh step NAME`) and passes outputs through RADAR_STATE.
+
+
+def _discover(data, db, env, done):
     from radar import quarters
 
-    qs = step("discover", quarters.available)
-    step(
-        "ingest",
-        lambda: run(
-            [sys.executable, "-m", "radar.ingest", "--data", str(data), *qs], env=env
-        ),
-    )
-    notices = step(
-        "notices",
-        lambda: run(
-            [sys.executable, "-m", "radar.restatements", "fetch", str(data)], env=env
-        ),
-    )
-    dbt_log = step(
-        "dbt_build",
-        lambda: run(["dbt", "build", "--profiles-dir", "."], cwd=ROOT / "dbt", env=env),
-    )
-    proof = step(
-        "equivalence",
-        lambda: run([sys.executable, "-m", "radar.equivalence", str(data)], env=env),
-    )
-    step(
-        "crosscheck",
-        lambda: run([sys.executable, "-m", "radar.verify_edgar", str(db)], env=env),
-    )
-    step(
-        "recall",
-        lambda: run(
-            [
-                sys.executable,
-                "-m",
-                "radar.restatements",
-                "measure",
-                str(db),
-                str(OUT / "restatement_recall.json"),
-            ],
-            env=env,
-        ),
-    )
-    step(
-        "export",
-        lambda: run(
-            [
-                sys.executable,
-                "-m",
-                "radar.export",
-                str(db),
-                str(OUT),
-                str(data / "manifest.json"),
-            ],
-            env=env,
-        ),
+    return quarters.available()
+
+
+def _ingest(data, db, env, done):
+    return run(
+        [sys.executable, "-m", "radar.ingest", "--data", str(data), *done["discover"]],
+        env=env,
     )
 
+
+def _notices(data, db, env, done):
+    return run(
+        [sys.executable, "-m", "radar.restatements", "fetch", str(data)], env=env
+    )
+
+
+def _dbt_build(data, db, env, done):
+    return run(["dbt", "build", "--profiles-dir", "."], cwd=ROOT / "dbt", env=env)
+
+
+def _equivalence(data, db, env, done):
+    return run([sys.executable, "-m", "radar.equivalence", str(data)], env=env)
+
+
+def _crosscheck(data, db, env, done):
+    return run([sys.executable, "-m", "radar.verify_edgar", str(db)], env=env)
+
+
+def _recall(data, db, env, done):
+    return run(
+        [
+            sys.executable,
+            "-m",
+            "radar.restatements",
+            "measure",
+            str(db),
+            str(OUT / "restatement_recall.json"),
+        ],
+        env=env,
+    )
+
+
+def _export(data, db, env, done):
+    return run(
+        [
+            sys.executable,
+            "-m",
+            "radar.export",
+            str(db),
+            str(OUT),
+            str(data / "manifest.json"),
+        ],
+        env=env,
+    )
+
+
+def _publish(data, db, env, done):
     from radar import publish
 
-    docs = OUT.parent  # docs/: the API goes to docs/api/v1, the feeds to docs/feeds
-    published = step("publish", lambda: publish.build(str(db), str(docs), str(data)))
-    api_check = step("api_contract", lambda: publish.check(str(db), str(docs)))
+    # docs/: the API goes to docs/api/v1, the feeds to docs/feeds
+    return publish.build(str(db), str(OUT.parent), str(data))
+
+
+def _api_contract(data, db, env, done):
+    from radar import publish
+
+    return publish.check(str(db), str(OUT.parent))
+
+
+STEPS = {
+    "discover": _discover,
+    "ingest": _ingest,
+    "notices": _notices,
+    "dbt_build": _dbt_build,
+    "equivalence": _equivalence,
+    "crosscheck": _crosscheck,
+    "recall": _recall,
+    "export": _export,
+    "publish": _publish,
+    "api_contract": _api_contract,
+}
+
+
+def run_step(name: str, done: dict, seconds: dict) -> object:
+    data, db, env = _paths()
+    t = time.monotonic()
+    out = STEPS[name](data, db, env, done)
+    seconds[name] = round(time.monotonic() - t, 1)
+    done[name] = out
+    print(f"{name}: {seconds[name]}s", flush=True)
+    return out
+
+
+def finalize(done: dict, seconds: dict, total_seconds: float) -> int:
+    """Assemble the run log from the step outputs, apply the gates, write run.json (and runs.json on a pass)."""
+    data = _paths()[0]
+    qs, notices, dbt_log, proof = (
+        done["discover"],
+        done["notices"],
+        done["dbt_build"],
+        done["equivalence"],
+    )
+    published, api_check = done["publish"], done["api_contract"]
 
     manifest = json.loads((data / "manifest.json").read_text())
     summary = json.loads((OUT / "summary.json").read_text())
@@ -217,6 +263,7 @@ def main() -> int:
     log = {
         "run_at": now_utc(),
         "trigger": os.environ.get("GITHUB_EVENT_NAME", "local"),
+        "orchestrator": os.environ.get("RADAR_ORCHESTRATOR", "script"),
         "run_url": f"{server}/{repo}/actions/runs/{run_id}" if run_id else None,
         "commit": os.environ.get("GITHUB_SHA", "")[:7] or None,
         "quarters": qs,
@@ -256,11 +303,11 @@ def main() -> int:
             "withdrawn_since_previous": published["withdrawn_since_previous"],
             "label_source": published["label_source"],
         },
-        "step_seconds": seconds,
+        "step_seconds": {k: seconds[k] for k in STEPS if k in seconds},
     }
     log["gates"] = gates(log, runs[-1] if runs else None)
     log["status"] = "pass" if all(v["pass"] for v in log["gates"].values()) else "fail"
-    log["total_seconds"] = round(time.monotonic() - started, 1)
+    log["total_seconds"] = round(total_seconds, 1)
 
     (OUT / "run.json").write_text(json.dumps(log, indent=2) + "\n")
     if log["status"] == "pass":
@@ -271,5 +318,82 @@ def main() -> int:
     return 0 if log["status"] == "pass" else 1
 
 
+def main() -> int:
+    started = time.monotonic()
+    done: dict = {}
+    seconds: dict[str, float] = {}
+    for name in STEPS:
+        run_step(name, done, seconds)
+    return finalize(done, seconds, time.monotonic() - started)
+
+
+# What each step reads from earlier steps (files on disk or returned outputs). The Airflow DAG must
+# have exactly these upstream tasks; orchestration/tests checks it, and STEPS above is one valid order.
+NEEDS = {
+    "discover": [],
+    "ingest": ["discover"],
+    "notices": [],
+    "dbt_build": ["ingest", "notices"],
+    "equivalence": ["dbt_build"],
+    "crosscheck": ["dbt_build"],
+    "recall": ["dbt_build"],
+    "export": ["equivalence", "crosscheck", "recall"],
+    "publish": ["export"],
+    "api_contract": ["publish"],
+}
+
+
+def _state_dir() -> Path:
+    state = os.environ.get("RADAR_STATE")
+    if not state:
+        raise SystemExit("set RADAR_STATE to a folder for this run's step outputs")
+    path = Path(state)
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
+def _load_state(state: Path) -> tuple[dict, dict, list[float]]:
+    done, seconds, starts = {}, {}, []
+    for name in STEPS:
+        f = state / f"{name}.json"
+        if f.exists():
+            saved = json.loads(f.read_text())
+            done[name], seconds[name] = saved["output"], saved["seconds"]
+            starts.append(saved["started"])
+    return done, seconds, starts
+
+
+def cli(argv: list[str]) -> int:
+    """`refresh` runs everything in one process; `refresh step NAME` and `refresh finalize` are DAG tasks.
+
+    A DAG run gives each run its own RADAR_STATE folder, so parallel tasks never share or clear state.
+    """
+    if not argv:
+        return main()
+    if argv[0] == "steps":
+        print(" ".join(STEPS))
+        return 0
+    state = _state_dir()
+    done, seconds, starts = _load_state(state)
+    if argv[0] == "step" and len(argv) == 2 and argv[1] in STEPS:
+        name = argv[1]
+        missing = [n for n in NEEDS[name] if n not in done]
+        if missing:
+            raise SystemExit(f"{name} needs {missing} to finish first")
+        started = time.time()
+        out = run_step(name, done, seconds)
+        (state / f"{name}.json").write_text(
+            json.dumps({"started": started, "seconds": seconds[name], "output": out})
+            + "\n"
+        )
+        return 0
+    if argv[0] == "finalize":
+        missing = [n for n in STEPS if n not in done]
+        if missing:
+            raise SystemExit(f"cannot finalize, steps not run: {missing}")
+        return finalize(done, seconds, time.time() - min(starts))
+    raise SystemExit("usage: python -m radar.refresh [steps | step NAME | finalize]")
+
+
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(cli(sys.argv[1:]))
