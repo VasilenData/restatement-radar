@@ -109,6 +109,7 @@ make all      # download 7 quarters (~0.6 GB), build, prove, export
 make verify   # cross-check 100 random changes with the SEC API
 make recall   # recall against the SEC's Item 4.02 restatement notices
 make refresh  # the weekly run: find quarters, rebuild, prove, cross-check, recall, export, publish, gate
+make dag      # the same run as the Airflow 3 DAG, one task per step (Airflow in its own venv; never pushes)
 make publish  # build the open data API and feeds from the warehouse, then check the contract
 python -m radar.company 1666700  # look up one company's exported changes
 ```
@@ -130,6 +131,7 @@ Every number below comes from a command in this repo.
 | Recall vs SEC restatement notices | 160 of 175 companies with an 8-K Item 4.02 notice flagged (91.4%); each of the 15 misses explained; a stdlib verifier recomputes the summary from the per-company rows | `make recall` -> [restatement_recall.json](docs/data/restatement_recall.json) |
 | pytest | 67 passed (parser edge case, header contract, quarantine, line reconciliation, idempotency, oracle, DuPont, Day One, incremental, company lookup, retry, refresh gates, quarter discovery, stable export, notice list, miss reasons, recall oracle, API contract, byte-identical rebuild, first-published carry-over, new and withdrawn changes, tamper detection, JSON Schemas, Atom feeds, label vote) | `make test`, runs in CI |
 | Open data API | 56,822 changes in Parquet, CSV and 6,375 per-company JSON files plus 6,376 Atom feeds; the contract passes with 0 problems and 25 of 25 re-derived companies identical; same-day rebuild byte-identical | `make publish` -> [meta.json](https://vasilendata.github.io/restatement-radar/api/v1/meta.json) |
+| Orchestration | Since 30 Dec 2026 the weekly run is an Airflow 3.4.1 DAG ([radar_weekly.py](orchestration/dags/radar_weekly.py)): 13 tasks wired to the dependencies the pipeline declares, retries with backoff on the 4 steps that call the SEC, no retries on deterministic steps, and a `publish_site` task that pushes only after the gates task passes. Airflow runs in its own environment because its constraints pin DuckDB 2.0.1 and the project pins 1.5.6. 6 DAG tests run real Airflow in CI with a stand-in interpreter (a flaky SEC call is retried, a failed gate publishes nothing, a step that keeps failing stops everything after it); 4 of 4 seeded DAG faults are caught. First Airflow run on GitHub Actions: all 7 gates passed in 232 s, then published ([run](https://github.com/VasilenData/restatement-radar/actions/runs/52688685613)) | `make dag`, CI job `airflow` -> [test_radar_weekly.py](orchestration/tests/test_radar_weekly.py) |
 | Weekly rebuild | A scheduled GitHub Actions run downloads every published quarter from the SEC, rebuilds all 25.8M rows and publishes only if 7 gates pass (quarantine, dbt, volume, incremental == full, SEC cross-check, recall of at least 80% against the Item 4.02 notices, and, since 29 Dec 2026, the open data API contract). First run: 167 s, all gates passed, same digest as above ([run](https://github.com/VasilenData/restatement-radar/actions/runs/49110204245)). A failed gate keeps the last good data and opens an issue | `make refresh` -> [run.json](docs/data/run.json), [refresh.yml](.github/workflows/refresh.yml) |
 | Snowflake run | The same dbt project built on a Snowflake free trial from all 25,826,602 raw rows: PASS=32 in 21 s, 16 of 16 checks match DuckDB including 5 row fingerprints. Incremental == full rebuild there too, 0 rows differ either way. €0 | [snowflake/README.md](snowflake/README.md) -> [evidence](snowflake/evidence/2026-12-18.json) |
 | BigQuery port | The dbt chain re-run in the BigQuery free sandbox: 15 of 15 checks match DuckDB, including 5 row fingerprints. 2.6 GB of queries, €0 | [bigquery/README.md](bigquery/README.md) -> [evidence](bigquery/evidence/2026-12-13.json) |
@@ -147,6 +149,7 @@ Every number below comes from a command in this repo.
 - The 0.5% threshold is a choice (`materiality_threshold` in `dbt_project.yml`). A change from a reported 0 always counts as material.
 - The SEC company-facts API does not hold every value in the quarterly data sets, so 8 of 100 sampled changes could not be confirmed there.
 - The Item 4.02 list comes from EDGAR full-text search with three phrasings, kept only where the filer's own Items field says 4.02. A notice that uses none of those phrases would be missing. Recall counts a company as flagged when any material change to an earlier period follows the notice, which is why the base rate is reported next to it.
+- Airflow runs inside the GitHub Actions job (`airflow dags test`) with a fresh metadata database each week. There is no always-on Airflow scheduler or UI; the same DAG file would deploy to one unchanged.
 - Runs on DuckDB and dbt, locally or on a GitHub-hosted runner every Monday. The same dbt project was built once on a Snowflake free trial (18 Dec 2026) and the models were ported to the BigQuery free sandbox (13 Dec 2026), both with the same result, but the weekly run stays on DuckDB. The two recall models were added later (28 Dec 2026) and run on DuckDB only. The explorer and the API are static files on GitHub Pages, so the API has no query endpoint: filter the Parquet file or fetch one company's JSON.
 - Built with AI assistance. All figures come from the pipeline and the checks above.
 
@@ -157,7 +160,9 @@ radar/ingest.py          download, contract, parse, quarantine, manifest
 radar/equivalence.py     incremental vs full rebuild proof
 radar/verify_edgar.py    SEC company-facts cross-check
 radar/restatements.py    Item 4.02 notice list, recall, a reason for every miss, verifier
-radar/refresh.py         the weekly run and its 7 publish gates
+radar/refresh.py         the weekly run and its 7 publish gates; each step also runs alone for Airflow
+orchestration/dags/      radar_weekly.py: the weekly run as an Airflow 3 DAG
+orchestration/tests/     DAG tests on real Airflow with a stand-in interpreter
 radar/export.py          JSON for the explorer
 radar/publish.py         open data API (Parquet, CSV, JSON), Atom feeds, JSON Schemas and the publish contract
 dbt/models/              staging -> intermediate -> marts
