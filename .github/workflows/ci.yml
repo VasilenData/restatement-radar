@@ -18,3 +18,18 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Parse, build, test and prove on the real-data fixture
         run: python -m pytest -q
+  airflow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: orchestration/requirements-airflow.txt
+      - name: Install Airflow 3 with the official constraints
+        run: |
+          pip install -r orchestration/requirements-airflow.txt pytest \
+            --constraint https://raw.githubusercontent.com/apache/airflow/constraints-3.4.1/constraints-3.12.txt
+      - name: The DAG matches the pipeline, retries SEC calls, publishes nothing after a failed gate (real Airflow, no network)
+        run: python -m pytest -q orchestration/tests
