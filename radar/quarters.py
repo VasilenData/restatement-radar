@@ -13,7 +13,7 @@ import urllib.request
 
 from radar.ingest import BASE_URL, USER_AGENT
 
-FIRST = "2025q1"
+FIRST = "2023q1"
 
 
 def quarter_range(first: str, today: dt.date) -> list[str]:
