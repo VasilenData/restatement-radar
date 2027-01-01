@@ -166,7 +166,12 @@ def fetch(
 def miss_reason(
     facts: dict, later_adsh: set[str], notice_date: str, window_start: str
 ) -> tuple[str, dict | None]:
-    """Use SEC company facts to explain a miss: did a later report change a value first filed before the window?"""
+    """Use SEC company facts to explain a miss.
+
+    A USD value the radar could not compare was first filed before the loaded window. A value in another
+    currency is never compared, so any earlier one a later report changed explains the miss, inside the
+    window or not.
+    """
     later = {a.replace("-", "") for a in later_adsh}
     usd, other = None, None
     for taxonomy, tags in facts.get("facts", {}).items():
@@ -179,7 +184,10 @@ def miss_reason(
                 for (start, end), vs in sorted(
                     by_period.items(), key=lambda kv: (str(kv[0][0]), kv[0][1])
                 ):
-                    old = [v for v in vs if v["filed"] < window_start]
+                    cutoff = (
+                        window_start if unit in ("USD", "USD/shares") else notice_date
+                    )
+                    old = [v for v in vs if v["filed"] < cutoff]
                     new = [v for v in vs if v["accn"].replace("-", "") in later]
                     for n in new:
                         for o in old:
@@ -262,11 +270,21 @@ select count(distinct d), count(*), avg(any_change::int), avg(amendment_change::
 PRECISION_SQL = """
 select count(distinct cik),
        count(distinct cik) filter (where cik in (select cik from stg_sec__item_402_notices))
-from fct_reported_changes where is_material and is_amendment
+from fct_reported_changes where is_material and is_amendment and filed_date between ? and ?
 """
 
 
-def measure(db: str, out: Path = RESULT, facts=None) -> dict:
+def lookback_days() -> int:
+    """The recall_lookback_days var the dbt project builds mart_restatement_recall with."""
+    import yaml
+
+    project = yaml.safe_load((ROOT / "dbt" / "dbt_project.yml").read_text())
+    return int(project["vars"]["recall_lookback_days"])
+
+
+def measure(
+    db: str, out: Path = RESULT, facts=None, lookback: int | None = None
+) -> dict:
     import duckdb
 
     con = duckdb.connect(db, read_only=True)
@@ -286,6 +304,13 @@ def measure(db: str, out: Path = RESULT, facts=None) -> dict:
         "select min(filed_date), max(filed_date) from stg_sec__submissions"
     ).fetchone()
     window_start = window[0].isoformat()
+    lookback = lookback_days() if lookback is None else lookback
+    cohort = (window[0] + dt.timedelta(days=lookback), window[1])
+    if rows and min(r["notice_date"] for r in rows) < cohort[0]:
+        raise ValueError(
+            f"mart_restatement_recall has notices before {cohort[0]}: it was built with a "
+            f"recall_lookback_days other than {lookback}"
+        )
     facts = facts or (
         lambda cik: _get(
             f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json"
@@ -318,12 +343,13 @@ def measure(db: str, out: Path = RESULT, facts=None) -> dict:
                 )
         companies.append(c)
     n_dates, pairs, any_rate, amend_rate = con.execute(BASE_RATE_SQL).fetchone()
-    flagged, with_notice = con.execute(PRECISION_SQL).fetchone()
+    flagged, with_notice = con.execute(PRECISION_SQL, list(cohort)).fetchone()
     result = {
         "generated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),  # noqa: UP017
         "question": "Of the companies that formally told investors not to rely on earlier statements (8-K Item 4.02), how many did the radar flag?",
         "filing_window": [window_start, window[1].isoformat()],
-        "cohort": "companies whose first Item 4.02 notice in the filing window was filed between its first and last day",
+        "cohort_window": [cohort[0].isoformat(), cohort[1].isoformat()],
+        "cohort": f"companies whose first Item 4.02 notice in the cohort window was filed between its first and last day; the window starts {lookback} days after the first filing in the data, so every company in it has that much earlier reporting to compare against",
         "flag_rule": "a material change (0.5% or more) in a 10-K or 10-Q filed on or after the notice, to a period that ended before the notice",
         "summary": summarize(companies),
         "base_rate": {
@@ -334,7 +360,7 @@ def measure(db: str, out: Path = RESULT, facts=None) -> dict:
             "amendment_change_pct": round(100 * amend_rate, 1),
         },
         "amendment_signal_precision": {
-            "definition": "companies with a material change made in a 10-K/A or 10-Q/A anywhere in the data, and how many of them filed an Item 4.02 notice",
+            "definition": "companies with a material change made in a 10-K/A or 10-Q/A filed in the cohort window, and how many of them filed an Item 4.02 notice",
             "companies_flagged": flagged,
             "with_item_402_notice": with_notice,
             "pct": _pct(with_notice, flagged),
@@ -356,7 +382,12 @@ def verify(path: Path = RESULT) -> list[str]:
     """Recompute the summary from the published per-company rows; return every disagreement."""
     r = json.loads(Path(path).read_text())
     problems = []
+    lo, hi = r.get("cohort_window") or (None, None)
     for c in r["companies"]:
+        if lo and not lo <= c["notice_date"] <= hi:
+            problems.append(
+                f"{c['cik']}: notice {c['notice_date']} is outside the cohort window"
+            )
         if c["status"] not in STATUSES:
             problems.append(f"{c['cik']}: unknown status {c['status']}")
         if c["status"] in MISSED and c.get("miss_reason") not in REASONS:
