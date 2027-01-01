@@ -177,6 +177,17 @@ def test_miss_explained_by_non_usd_values():
     )
 
 
+def test_non_usd_change_inside_the_window_still_explains_a_miss():
+    # The radar keeps USD only, so a changed CAD value counts even when the original is in the window.
+    f = facts("CAD", 100.0, 90.0)
+    assert rs.miss_reason(f, LATER, "2025-05-01", "2024-01-02")[0] == "non_usd_values"
+    # A USD value first filed inside the window was the radar's to compare, so it is no reason.
+    f = facts("USD", 100.0, 90.0)
+    assert rs.miss_reason(f, LATER, "2025-05-01", "2024-01-02")[0] == (
+        "no_changed_value_found"
+    )
+
+
 @pytest.mark.parametrize(
     "kw",
     [
@@ -253,6 +264,26 @@ def test_verifier_catches_an_edited_headline(tmp_path):
 def test_verifier_catches_a_miss_without_a_reason(tmp_path):
     rows = [*COMPANIES[:3], company(4, "nothing_rereported")]
     assert "4: missed without a reason" in rs.verify(published(tmp_path, rows))
+
+
+def test_verifier_catches_a_notice_outside_the_cohort_window(tmp_path):
+    rows = [dict(c, notice_date="2025-03-01") for c in COMPANIES]
+    rows[3]["notice_date"] = "2024-12-31"
+    p = published(tmp_path, rows)
+    r = json.loads(p.read_text())
+    r["cohort_window"] = ["2025-01-02", "2026-09-30"]
+    p.write_text(json.dumps(r))
+    assert rs.verify(p) == ["4: notice 2024-12-31 is outside the cohort window"]
+
+
+def test_measure_refuses_a_mart_built_with_another_lookback(built, tmp_path):
+    # The fixture mart is built with no lookback (conftest); production uses dbt_project.yml's value.
+    assert rs.lookback_days() == 730
+    with pytest.raises(ValueError, match="recall_lookback_days other than 730"):
+        rs.measure(
+            str(built["db"]), tmp_path / "r.json", facts=lambda cik: {}, lookback=730
+        )
+    assert not (tmp_path / "r.json").exists()
 
 
 def test_published_result_passes_its_own_verifier():
