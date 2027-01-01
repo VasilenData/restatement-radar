@@ -1,4 +1,4 @@
-QUARTERS ?= 2025q1 2025q2 2025q3 2025q4 2026q1 2026q2 2026q3
+QUARTERS ?= 2023q1 2023q2 2023q3 2023q4 2024q1 2024q2 2024q3 2024q4 2025q1 2025q2 2025q3 2025q4 2026q1 2026q2 2026q3
 export RADAR_DATA ?= $(CURDIR)/data
 export RADAR_DB ?= $(CURDIR)/dbt/target/radar.duckdb
 
@@ -10,7 +10,7 @@ install:
 ingest:            ## download, validate and land the SEC quarters as Parquet
 	python -m radar.ingest $(QUARTERS)
 
-build:             ## dbt models + 34 data tests + 5 unit tests
+build:             ## dbt models + 34 data tests + 6 unit tests
 	cd dbt && dbt build --profiles-dir .
 
 test:              ## pytest on the real-data fixture (no download needed)
