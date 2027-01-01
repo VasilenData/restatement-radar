@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1563922</id>
   <title>Restatement Radar: GREENBACKER RENEWABLE ENERGY CO LLC</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1563922.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1563922.json" />
   <author>
@@ -38,29 +38,65 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1563922:0001563922-25-000017</id>
-    <title>GREENBACKER RENEWABLE ENERGY CO LLC: 1 reported figure changed in a 10-Q filed 2025-11-13</title>
+    <title>GREENBACKER RENEWABLE ENERGY CO LLC: 5 reported figures changed in a 10-Q filed 2025-11-13</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1563922/000156392225000017/0001563922-25-000017-index.htm" />
     <published>2025-11-13T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Other Asset Impairment Charges for 2024-09-30, $12.90M to $26.38M.</summary>
-    <content type="html">&lt;p&gt;GREENBACKER RENEWABLE ENERGY CO LLC filed a 10-Q on 2025-11-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Asset Impairment Charges&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$12.90M&lt;/td&gt;&lt;td&gt;$26.38M&lt;/td&gt;&lt;td&gt;+104.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1563922.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Other Asset Impairment Charges for 2024-09-30, $12.90M to $26.38M.</summary>
+    <content type="html">&lt;p&gt;GREENBACKER RENEWABLE ENERGY CO LLC filed a 10-Q on 2025-11-13 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Asset Impairment Charges&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$12.90M&lt;/td&gt;&lt;td&gt;$26.38M&lt;/td&gt;&lt;td&gt;+104.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Noncontrolling Interests&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$12.91M&lt;/td&gt;&lt;td&gt;$179,000&lt;/td&gt;&lt;td&gt;-98.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Asset Impairment Charges&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$19.08M&lt;/td&gt;&lt;td&gt;$32.71M&lt;/td&gt;&lt;td&gt;+71.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$13.35M&lt;/td&gt;&lt;td&gt;$18.04M&lt;/td&gt;&lt;td&gt;+35.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$55.56M&lt;/td&gt;&lt;td&gt;$59.32M&lt;/td&gt;&lt;td&gt;+6.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1563922.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1563922:0001563922-25-000012</id>
-    <title>GREENBACKER RENEWABLE ENERGY CO LLC: 1 reported figure changed in a 10-Q filed 2025-08-08</title>
+    <title>GREENBACKER RENEWABLE ENERGY CO LLC: 4 reported figures changed in a 10-Q filed 2025-08-08</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1563922/000156392225000012/0001563922-25-000012-index.htm" />
     <published>2025-08-08T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Stock Issued During Period, Value, Dividend Reinvestment Plan for 2024-03-31, $5.30M to $7.06M.</summary>
-    <content type="html">&lt;p&gt;GREENBACKER RENEWABLE ENERGY CO LLC filed a 10-Q on 2025-08-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Dividend Reinvestment Plan&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$5.30M&lt;/td&gt;&lt;td&gt;$7.06M&lt;/td&gt;&lt;td&gt;+33.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1563922.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Payments to Noncontrolling Interests for 2024-06-30, $6.68M to $0.</summary>
+    <content type="html">&lt;p&gt;GREENBACKER RENEWABLE ENERGY CO LLC filed a 10-Q on 2025-08-08 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Noncontrolling Interests&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$6.68M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Dividend Reinvestment Plan&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$5.30M&lt;/td&gt;&lt;td&gt;$7.06M&lt;/td&gt;&lt;td&gt;+33.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$42.21M&lt;/td&gt;&lt;td&gt;$41.28M&lt;/td&gt;&lt;td&gt;-2.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$22.86M&lt;/td&gt;&lt;td&gt;$22.43M&lt;/td&gt;&lt;td&gt;-1.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1563922.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1563922:0001563922-25-000009</id>
-    <title>GREENBACKER RENEWABLE ENERGY CO LLC: 1 reported figure changed in a 10-Q filed 2025-05-12</title>
+    <title>GREENBACKER RENEWABLE ENERGY CO LLC: 2 reported figures changed in a 10-Q filed 2025-05-12</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1563922/000156392225000009/0001563922-25-000009-index.htm" />
     <published>2025-05-12T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2024-12-31, $59.26M to $59.56M.</summary>
-    <content type="html">&lt;p&gt;GREENBACKER RENEWABLE ENERGY CO LLC filed a 10-Q on 2025-05-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$59.26M&lt;/td&gt;&lt;td&gt;$59.56M&lt;/td&gt;&lt;td&gt;+0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1563922.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: General and Administrative Expense for 2024-03-31, $19.35M to $18.86M.</summary>
+    <content type="html">&lt;p&gt;GREENBACKER RENEWABLE ENERGY CO LLC filed a 10-Q on 2025-05-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$19.35M&lt;/td&gt;&lt;td&gt;$18.86M&lt;/td&gt;&lt;td&gt;-2.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$59.26M&lt;/td&gt;&lt;td&gt;$59.56M&lt;/td&gt;&lt;td&gt;+0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1563922.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1563922:0001563922-25-000004</id>
+    <title>GREENBACKER RENEWABLE ENERGY CO LLC: 3 reported figures changed in a 10-K filed 2025-03-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1563922/000156392225000004/0001563922-25-000004-index.htm" />
+    <published>2025-03-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: General and Administrative Expense for 2022-12-31, $45.44M to $43.34M.</summary>
+    <content type="html">&lt;p&gt;GREENBACKER RENEWABLE ENERGY CO LLC filed a 10-K on 2025-03-31 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$45.44M&lt;/td&gt;&lt;td&gt;$43.34M&lt;/td&gt;&lt;td&gt;-4.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$60.01M&lt;/td&gt;&lt;td&gt;$60.62M&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss) Attributable to Nonredeemable Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$96.94M&lt;/td&gt;&lt;td&gt;-$96.12M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1563922.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1563922:0001563922-24-000007</id>
+    <title>GREENBACKER RENEWABLE ENERGY CO LLC: 3 reported figures changed in a 10-Q filed 2024-08-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1563922/000156392224000007/0001563922-24-000007-index.htm" />
+    <published>2024-08-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Assets, Current for 2023-12-31, $33.94M to $62.43M.</summary>
+    <content type="html">&lt;p&gt;GREENBACKER RENEWABLE ENERGY CO LLC filed a 10-Q on 2024-08-12 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$33.94M&lt;/td&gt;&lt;td&gt;$62.43M&lt;/td&gt;&lt;td&gt;+84.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$9,402&lt;/td&gt;&lt;td&gt;-$9,000&lt;/td&gt;&lt;td&gt;+4.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$30,535&lt;/td&gt;&lt;td&gt;$30,000&lt;/td&gt;&lt;td&gt;-1.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1563922.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1563922:0001563922-24-000004</id>
+    <title>GREENBACKER RENEWABLE ENERGY CO LLC: 2 reported figures changed in a 10-Q filed 2024-05-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1563922/000156392224000004/0001563922-24-000004-index.htm" />
+    <published>2024-05-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2023-12-31, $47.66M to $53.49M.</summary>
+    <content type="html">&lt;p&gt;GREENBACKER RENEWABLE ENERGY CO LLC filed a 10-Q on 2024-05-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$47.66M&lt;/td&gt;&lt;td&gt;$53.49M&lt;/td&gt;&lt;td&gt;+12.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$7.64M&lt;/td&gt;&lt;td&gt;$8.00M&lt;/td&gt;&lt;td&gt;+4.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1563922.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1563922:0001563922-24-000001</id>
+    <title>GREENBACKER RENEWABLE ENERGY CO LLC: 3 reported figures changed in a 10-K filed 2024-03-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1563922/000156392224000001/0001563922-24-000001-index.htm" />
+    <published>2024-03-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Realized Investment Gains (Losses) for 2022-05-31, -$1,688 to -$2,000.</summary>
+    <content type="html">&lt;p&gt;GREENBACKER RENEWABLE ENERGY CO LLC filed a 10-K on 2024-03-28 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Realized Investment Gains (Losses)&lt;/td&gt;&lt;td&gt;2022-05-31&lt;/td&gt;&lt;td&gt;-$1,688&lt;/td&gt;&lt;td&gt;-$2,000&lt;/td&gt;&lt;td&gt;-18.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2022-05-31&lt;/td&gt;&lt;td&gt;-$26,172&lt;/td&gt;&lt;td&gt;-$26,000&lt;/td&gt;&lt;td&gt;+0.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$31,827&lt;/td&gt;&lt;td&gt;$32,000&lt;/td&gt;&lt;td&gt;+0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1563922.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

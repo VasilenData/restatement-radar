@@ -2,11 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1286139</id>
   <title>Restatement Radar: LEGALZOOM.COM, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1286139.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1286139.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1286139:0001286139-25-000103</id>
+    <title>LEGALZOOM.COM, INC.: 1 reported figure changed in a 10-Q filed 2025-11-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1286139/000128613925000103/0001286139-25-000103-index.htm" />
+    <published>2025-11-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2024-09-30, $49,000 to $0.</summary>
+    <content type="html">&lt;p&gt;LEGALZOOM.COM, INC. filed a 10-Q on 2025-11-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$49,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1286139.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1286139:0001286139-24-000031</id>
+    <title>LEGALZOOM.COM, INC.: 2 reported figures changed in a 10-K filed 2024-02-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1286139/000128613924000031/0001286139-24-000031-index.htm" />
+    <published>2024-02-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Stock Issued During Period, Value, Restricted Stock Award, Net of Forfeitures for 2021-12-31, $534,000 to $1.25M.</summary>
+    <content type="html">&lt;p&gt;LEGALZOOM.COM, INC. filed a 10-K on 2024-02-29 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Restricted Stock Award, Net of Forfeitures&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$534,000&lt;/td&gt;&lt;td&gt;$1.25M&lt;/td&gt;&lt;td&gt;+133.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$1.25M&lt;/td&gt;&lt;td&gt;$534,000&lt;/td&gt;&lt;td&gt;-57.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1286139.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1286139:0001286139-23-000078</id>
+    <title>LEGALZOOM.COM, INC.: 1 reported figure changed in a 10-Q filed 2023-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1286139/000128613923000078/0001286139-23-000078-index.htm" />
+    <published>2023-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Operating Lease, Right-of-Use Asset for 2021-12-31, $0 to $5.70M.</summary>
+    <content type="html">&lt;p&gt;LEGALZOOM.COM, INC. filed a 10-Q on 2023-05-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Right-of-Use Asset&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$5.70M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1286139.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

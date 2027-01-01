@@ -2,11 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:822416</id>
   <title>Restatement Radar: PULTEGROUP INC/MI/</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/822416.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/822416.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:822416:0000822416-25-000007</id>
+    <title>PULTEGROUP INC/MI/: 2 reported figures changed in a 10-K filed 2025-02-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/822416/000082241625000007/0000822416-25-000007-index.htm" />
+    <published>2025-02-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-12-31, $758,000 to $1.42M.</summary>
+    <content type="html">&lt;p&gt;PULTEGROUP INC/MI/ filed a 10-K on 2025-02-06 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$758,000&lt;/td&gt;&lt;td&gt;$1.42M&lt;/td&gt;&lt;td&gt;+87.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$37.20M&lt;/td&gt;&lt;td&gt;$37.86M&lt;/td&gt;&lt;td&gt;+1.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/822416.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:822416:0000822416-24-000037</id>
+    <title>PULTEGROUP INC/MI/: 3 reported figures changed in a 10-Q filed 2024-10-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/822416/000082241624000037/0000822416-24-000037-index.htm" />
+    <published>2024-10-22T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-09-30, $501,000 to $863,000.</summary>
+    <content type="html">&lt;p&gt;PULTEGROUP INC/MI/ filed a 10-Q on 2024-10-22 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$501,000&lt;/td&gt;&lt;td&gt;$863,000&lt;/td&gt;&lt;td&gt;+72.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$16.73M&lt;/td&gt;&lt;td&gt;$17.09M&lt;/td&gt;&lt;td&gt;+2.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$32.13M&lt;/td&gt;&lt;td&gt;$32.50M&lt;/td&gt;&lt;td&gt;+1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/822416.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:822416:0000822416-24-000010</id>
+    <title>PULTEGROUP INC/MI/: 5 reported figures changed in a 10-K filed 2024-02-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/822416/000082241624000010/0000822416-24-000010-index.htm" />
+    <published>2024-02-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Nonoperating Income (Expense) for 2021-12-31, -$2.41M to -$19.61M.</summary>
+    <content type="html">&lt;p&gt;PULTEGROUP INC/MI/ filed a 10-K on 2024-02-05 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$2.41M&lt;/td&gt;&lt;td&gt;-$19.61M&lt;/td&gt;&lt;td&gt;-713.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$13.72M&lt;/td&gt;&lt;td&gt;-$64.40M&lt;/td&gt;&lt;td&gt;-369.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Intangible Assets, Net (Excluding Goodwill)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$135.81M&lt;/td&gt;&lt;td&gt;$66.88M&lt;/td&gt;&lt;td&gt;-50.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue from contracts with customers&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$16.23B&lt;/td&gt;&lt;td&gt;$16.00B&lt;/td&gt;&lt;td&gt;-1.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue from contracts with customers&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$13.93B&lt;/td&gt;&lt;td&gt;$13.74B&lt;/td&gt;&lt;td&gt;-1.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/822416.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

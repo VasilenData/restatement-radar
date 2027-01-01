@@ -2,11 +2,83 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1435508</id>
   <title>Restatement Radar: FIRST SAVINGS FINANCIAL GROUP, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1435508.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1435508.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1435508:0001104659-25-120690</id>
+    <title>FIRST SAVINGS FINANCIAL GROUP, INC.: 1 reported figure changed in a 10-K filed 2025-12-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1435508/000110465925120690/0001104659-25-120690-index.htm" />
+    <published>2025-12-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Stock Issued During Period, Value, Stock Options Exercised for 2023-09-30, -$16,000 to $16,000.</summary>
+    <content type="html">&lt;p&gt;FIRST SAVINGS FINANCIAL GROUP, INC. filed a 10-K on 2025-12-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$16,000&lt;/td&gt;&lt;td&gt;$16,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1435508.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1435508:0001410578-25-001634</id>
+    <title>FIRST SAVINGS FINANCIAL GROUP, INC.: 2 reported figures changed in a 10-Q filed 2025-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1435508/000141057825001634/0001410578-25-001634-index.htm" />
+    <published>2025-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Debt Securities, Available-for-Sale, Allowance for Credit Loss for 2024-06-30, $107,000 to $84,000.</summary>
+    <content type="html">&lt;p&gt;FIRST SAVINGS FINANCIAL GROUP, INC. filed a 10-Q on 2025-08-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Debt Securities, Available-for-Sale, Allowance for Credit Loss&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$107,000&lt;/td&gt;&lt;td&gt;$84,000&lt;/td&gt;&lt;td&gt;-21.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.68M&lt;/td&gt;&lt;td&gt;$1.63M&lt;/td&gt;&lt;td&gt;-3.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1435508.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1435508:0001410578-25-001094</id>
+    <title>FIRST SAVINGS FINANCIAL GROUP, INC.: 3 reported figures changed in a 10-Q filed 2025-05-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1435508/000141057825001094/0001410578-25-001094-index.htm" />
+    <published>2025-05-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Servicing Asset at Fair Value, Amount for 2023-09-30, $2.95M to $59.77M.</summary>
+    <content type="html">&lt;p&gt;FIRST SAVINGS FINANCIAL GROUP, INC. filed a 10-Q on 2025-05-08 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Servicing Asset at Fair Value, Amount&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$2.95M&lt;/td&gt;&lt;td&gt;$59.77M&lt;/td&gt;&lt;td&gt;+1926.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Servicing Asset at Fair Value, Amount&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$2.91M&lt;/td&gt;&lt;td&gt;$709,000&lt;/td&gt;&lt;td&gt;-75.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.18M&lt;/td&gt;&lt;td&gt;$889,000&lt;/td&gt;&lt;td&gt;-24.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1435508.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1435508:0001410578-24-002091</id>
+    <title>FIRST SAVINGS FINANCIAL GROUP, INC.: 6 reported figures changed in a 10-K filed 2024-12-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1435508/000141057824002091/0001410578-24-002091-index.htm" />
+    <published>2024-12-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report, sign_flip). Largest: Deconsolidation, Gain (Loss), Amount for 2023-09-30, -$544,000 to $544,000.</summary>
+    <content type="html">&lt;p&gt;FIRST SAVINGS FINANCIAL GROUP, INC. filed a 10-K on 2024-12-13 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deconsolidation, Gain (Loss), Amount&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$544,000&lt;/td&gt;&lt;td&gt;$544,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$40,000&lt;/td&gt;&lt;td&gt;$40,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$16,000&lt;/td&gt;&lt;td&gt;-$16,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$501,000&lt;/td&gt;&lt;td&gt;$743,000&lt;/td&gt;&lt;td&gt;+48.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$713,000&lt;/td&gt;&lt;td&gt;$477,000&lt;/td&gt;&lt;td&gt;-33.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+2.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1435508.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1435508:0001410578-24-001273</id>
+    <title>FIRST SAVINGS FINANCIAL GROUP, INC.: 1 reported figure changed in a 10-Q filed 2024-08-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1435508/000141057824001273/0001410578-24-001273-index.htm" />
+    <published>2024-08-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Payments to Acquire Property, Plant, and Equipment for 2023-06-30, $2.52M to $2.60M.</summary>
+    <content type="html">&lt;p&gt;FIRST SAVINGS FINANCIAL GROUP, INC. filed a 10-Q on 2024-08-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$2.52M&lt;/td&gt;&lt;td&gt;$2.60M&lt;/td&gt;&lt;td&gt;+3.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1435508.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1435508:0001410578-24-000682</id>
+    <title>FIRST SAVINGS FINANCIAL GROUP, INC.: 3 reported figures changed in a 10-Q filed 2024-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1435508/000141057824000682/0001410578-24-000682-index.htm" />
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Proceeds from Maturities, Prepayments and Calls of Debt Securities, Available-for-Sale for 2023-03-31, $6.34M to $8.84M.</summary>
+    <content type="html">&lt;p&gt;FIRST SAVINGS FINANCIAL GROUP, INC. filed a 10-Q on 2024-05-09 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Maturities, Prepayments and Calls of Debt Securities, Available-for-Sale&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$6.34M&lt;/td&gt;&lt;td&gt;$8.84M&lt;/td&gt;&lt;td&gt;+39.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Debt Securities, Available-for-Sale&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$334.89M&lt;/td&gt;&lt;td&gt;$227.74M&lt;/td&gt;&lt;td&gt;-32.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payment for Origination, Loan, Mortgage, Held-for-Sale&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$209.40M&lt;/td&gt;&lt;td&gt;$192.62M&lt;/td&gt;&lt;td&gt;-8.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1435508.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1435508:0001410578-24-000032</id>
+    <title>FIRST SAVINGS FINANCIAL GROUP, INC.: 3 reported figures changed in a 10-Q filed 2024-02-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1435508/000141057824000032/0001410578-24-000032-index.htm" />
+    <published>2024-02-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Proceeds from Maturities, Prepayments and Calls of Debt Securities, Available-for-Sale for 2022-12-31, $1.92M to $3.45M.</summary>
+    <content type="html">&lt;p&gt;FIRST SAVINGS FINANCIAL GROUP, INC. filed a 10-Q on 2024-02-09 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Maturities, Prepayments and Calls of Debt Securities, Available-for-Sale&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.92M&lt;/td&gt;&lt;td&gt;$3.45M&lt;/td&gt;&lt;td&gt;+79.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payment for Origination, Loan, Mortgage, Held-for-Sale&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$90.39M&lt;/td&gt;&lt;td&gt;$77.61M&lt;/td&gt;&lt;td&gt;-14.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-2.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1435508.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1435508:0001410578-23-002643</id>
+    <title>FIRST SAVINGS FINANCIAL GROUP, INC.: 10 reported figures changed in a 10-K filed 2023-12-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1435508/000141057823002643/0001410578-23-002643-index.htm" />
+    <published>2023-12-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>10 changes (recast_in_later_report, sign_flip). Largest: Stock Issued During Period, Value, Stock Options Exercised for 2022-09-30, $40,000 to -$40,000.</summary>
+    <content type="html">&lt;p&gt;FIRST SAVINGS FINANCIAL GROUP, INC. filed a 10-K on 2023-12-20 that changed 10 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$40,000&lt;/td&gt;&lt;td&gt;-$40,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other comprehensive loss held to maturity security otti after adjustments tax&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$375,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other comprehensive loss held to maturity security reclassification adjustment from aoci for noncredit portion of otti tax&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$101,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Maturities, Prepayments and Calls of Debt Securities, Available-for-Sale&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$13.60M&lt;/td&gt;&lt;td&gt;$21.86M&lt;/td&gt;&lt;td&gt;+60.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Maturities, Prepayments and Calls of Debt Securities, Available-for-Sale&lt;/td&gt;&lt;td&gt;2021-09-30&lt;/td&gt;&lt;td&gt;$16.74M&lt;/td&gt;&lt;td&gt;$21.11M&lt;/td&gt;&lt;td&gt;+26.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Sale, Loan, Held-for-Sale&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$1.81B&lt;/td&gt;&lt;td&gt;$1.72B&lt;/td&gt;&lt;td&gt;-4.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payment for Origination, Loan, Mortgage, Held-for-Sale&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$1.68B&lt;/td&gt;&lt;td&gt;$1.61B&lt;/td&gt;&lt;td&gt;-4.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+2.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payment for Origination, Loan, Mortgage, Held-for-Sale&lt;/td&gt;&lt;td&gt;2021-09-30&lt;/td&gt;&lt;td&gt;$4.18B&lt;/td&gt;&lt;td&gt;$4.09B&lt;/td&gt;&lt;td&gt;-2.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Sale, Loan, Held-for-Sale&lt;/td&gt;&lt;td&gt;2021-09-30&lt;/td&gt;&lt;td&gt;$4.35B&lt;/td&gt;&lt;td&gt;$4.26B&lt;/td&gt;&lt;td&gt;-1.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1435508.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

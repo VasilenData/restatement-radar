@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1308027</id>
   <title>Restatement Radar: VYSTAR CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1308027.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json" />
   <author>
@@ -28,12 +28,84 @@
     <content type="html">&lt;p&gt;VYSTAR CORP filed a 10-K on 2026-04-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$13,378&lt;/td&gt;&lt;td&gt;$7,712&lt;/td&gt;&lt;td&gt;-42.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1308027:0001493152-25-021826</id>
+    <title>VYSTAR CORP: 2 reported figures changed in a 10-Q filed 2025-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1308027/000149315225021826/0001493152-25-021826-index.htm" />
+    <published>2025-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other General Expense for 2024-09-30, $54,563 to $9,563.</summary>
+    <content type="html">&lt;p&gt;VYSTAR CORP filed a 10-Q on 2025-11-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other General Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$54,563&lt;/td&gt;&lt;td&gt;$9,563&lt;/td&gt;&lt;td&gt;-82.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other General Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$163,966&lt;/td&gt;&lt;td&gt;$28,966&lt;/td&gt;&lt;td&gt;-82.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1308027:0001493152-25-011531</id>
-    <title>VYSTAR CORP: 2 reported figures changed in a 10-Q filed 2025-08-01</title>
+    <title>VYSTAR CORP: 4 reported figures changed in a 10-Q filed 2025-08-01</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1308027/000149315225011531/0001493152-25-011531-index.htm" />
     <published>2025-08-01T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>2 changes (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation for 2023-12-31, $14,912 to $50,354.</summary>
-    <content type="html">&lt;p&gt;VYSTAR CORP filed a 10-Q on 2025-08-01 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$14,912&lt;/td&gt;&lt;td&gt;$50,354&lt;/td&gt;&lt;td&gt;+237.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$5,666&lt;/td&gt;&lt;td&gt;$13,378&lt;/td&gt;&lt;td&gt;+136.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation for 2023-12-31, $14,912 to $50,354.</summary>
+    <content type="html">&lt;p&gt;VYSTAR CORP filed a 10-Q on 2025-08-01 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$14,912&lt;/td&gt;&lt;td&gt;$50,354&lt;/td&gt;&lt;td&gt;+237.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$5,666&lt;/td&gt;&lt;td&gt;$13,378&lt;/td&gt;&lt;td&gt;+136.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other General Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$52,840&lt;/td&gt;&lt;td&gt;$7,840&lt;/td&gt;&lt;td&gt;-85.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other General Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$109,403&lt;/td&gt;&lt;td&gt;$19,403&lt;/td&gt;&lt;td&gt;-82.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1308027:0001641172-25-010454</id>
+    <title>VYSTAR CORP: 1 reported figure changed in a 10-Q filed 2025-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1308027/000164117225010454/0001641172-25-010454-index.htm" />
+    <published>2025-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other General Expense for 2024-03-31, $56,563 to $11,323.</summary>
+    <content type="html">&lt;p&gt;VYSTAR CORP filed a 10-Q on 2025-05-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other General Expense&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$56,563&lt;/td&gt;&lt;td&gt;$11,323&lt;/td&gt;&lt;td&gt;-80.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1308027:0001641172-25-003946</id>
+    <title>VYSTAR CORP: 2 reported figures changed in a 10-K filed 2025-04-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1308027/000164117225003946/0001641172-25-003946-index.htm" />
+    <published>2025-04-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Discontinued Operation, Income (Loss) from Discontinued Operation, Net of Tax, Per Basic Share for 2023-12-31, -$1 to -$1.</summary>
+    <content type="html">&lt;p&gt;VYSTAR CORP filed a 10-K on 2025-04-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Discontinued Operation, Income (Loss) from Discontinued Operation, Net of Tax, Per Basic Share&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-3.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Discontinued Operation, Income (Loss) from Discontinued Operation, Net of Tax, Per Diluted Share&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-3.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1308027:0001493152-24-045015</id>
+    <title>VYSTAR CORP: 3 reported figures changed in a 10-Q filed 2024-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1308027/000149315224045015/0001493152-24-045015-index.htm" />
+    <published>2024-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Interest Paid, Excluding Capitalized Interest, Operating Activity for 2023-09-30, $249,226 to $15,633.</summary>
+    <content type="html">&lt;p&gt;VYSTAR CORP filed a 10-Q on 2024-11-13 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Paid, Excluding Capitalized Interest, Operating Activity&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$249,226&lt;/td&gt;&lt;td&gt;$15,633&lt;/td&gt;&lt;td&gt;-93.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other General Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$106,020&lt;/td&gt;&lt;td&gt;$116,731&lt;/td&gt;&lt;td&gt;+10.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other General Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$279,822&lt;/td&gt;&lt;td&gt;$294,905&lt;/td&gt;&lt;td&gt;+5.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1308027:0001493152-24-043013</id>
+    <title>VYSTAR CORP: 2 reported figures changed in a 10-Q filed 2024-10-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1308027/000149315224043013/0001493152-24-043013-index.htm" />
+    <published>2024-10-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other General Expense for 2023-06-30, $85,446 to $89,014.</summary>
+    <content type="html">&lt;p&gt;VYSTAR CORP filed a 10-Q on 2024-10-30 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other General Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$85,446&lt;/td&gt;&lt;td&gt;$89,014&lt;/td&gt;&lt;td&gt;+4.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other General Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$173,802&lt;/td&gt;&lt;td&gt;$178,174&lt;/td&gt;&lt;td&gt;+2.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1308027:0001493152-24-041736</id>
+    <title>VYSTAR CORP: 2 reported figures changed in a 10-Q filed 2024-10-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1308027/000149315224041736/0001493152-24-041736-index.htm" />
+    <published>2024-10-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation for 2023-03-31, $283,078 to $267,573.</summary>
+    <content type="html">&lt;p&gt;VYSTAR CORP filed a 10-Q on 2024-10-21 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$283,078&lt;/td&gt;&lt;td&gt;$267,573&lt;/td&gt;&lt;td&gt;-5.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other General Expense&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$88,356&lt;/td&gt;&lt;td&gt;$89,160&lt;/td&gt;&lt;td&gt;+0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1308027:0001493152-24-035353</id>
+    <title>VYSTAR CORP: 1 reported figure changed in a 10-K filed 2024-09-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1308027/000149315224035353/0001493152-24-035353-index.htm" />
+    <published>2024-09-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation for 2022-12-31, $135,599 to $123,325.</summary>
+    <content type="html">&lt;p&gt;VYSTAR CORP filed a 10-K on 2024-09-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$135,599&lt;/td&gt;&lt;td&gt;$123,325&lt;/td&gt;&lt;td&gt;-9.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1308027:0001493152-23-038362</id>
+    <title>VYSTAR CORP: 2 reported figures changed in a 10-Q filed 2023-10-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1308027/000149315223038362/0001493152-23-038362-index.htm" />
+    <published>2023-10-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation for 2021-12-31, $21,655 to $151,175.</summary>
+    <content type="html">&lt;p&gt;VYSTAR CORP filed a 10-Q on 2023-10-26 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$21,655&lt;/td&gt;&lt;td&gt;$151,175&lt;/td&gt;&lt;td&gt;+598.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$123,325&lt;/td&gt;&lt;td&gt;$135,599&lt;/td&gt;&lt;td&gt;+10.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1308027.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

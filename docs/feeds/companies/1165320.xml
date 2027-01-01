@@ -2,11 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1165320</id>
   <title>Restatement Radar: GB SCIENCES INC</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1165320.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1165320.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1165320:0001437749-24-028160</id>
+    <title>GB SCIENCES INC: 1 reported figure changed in a 10-K filed 2024-08-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1165320/000143774924028160/0001437749-24-028160-index.htm" />
+    <published>2024-08-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Convertible Notes Payable, Current for 2023-03-31, $461,077 to $1.40M.</summary>
+    <content type="html">&lt;p&gt;GB SCIENCES INC filed a 10-K on 2024-08-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$461,077&lt;/td&gt;&lt;td&gt;$1.40M&lt;/td&gt;&lt;td&gt;+202.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1165320.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1165320:0001437749-24-003766</id>
+    <title>GB SCIENCES INC: 2 reported figures changed in a 10-Q filed 2024-02-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1165320/000143774924003766/0001437749-24-003766-index.htm" />
+    <published>2024-02-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Interest Paid, Excluding Capitalized Interest, Operating Activity for 2022-09-30, $0 to $134,550.</summary>
+    <content type="html">&lt;p&gt;GB SCIENCES INC filed a 10-Q on 2024-02-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Paid, Excluding Capitalized Interest, Operating Activity&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$134,550&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$1.40M&lt;/td&gt;&lt;td&gt;$461,077&lt;/td&gt;&lt;td&gt;-67.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1165320.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1165320:0001437749-23-032645</id>
+    <title>GB SCIENCES INC: 17 reported figures changed in a 10-Q filed 2023-11-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1165320/000143774923032645/0001437749-23-032645-index.htm" />
+    <published>2023-11-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>17 changes (recast_in_later_report). Largest: Finite-Lived Intangible Assets, Accumulated Amortization for 2022-12-31, $165,861 to $2.39M.</summary>
+    <content type="html">&lt;p&gt;GB SCIENCES INC filed a 10-Q on 2023-11-20 that changed 17 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finite-Lived Intangible Assets, Accumulated Amortization&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$165,861&lt;/td&gt;&lt;td&gt;$2.39M&lt;/td&gt;&lt;td&gt;+1341.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1.61M&lt;/td&gt;&lt;td&gt;-$4.41M&lt;/td&gt;&lt;td&gt;-173.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$7,546&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$37,950&lt;/td&gt;&lt;td&gt;$75,628&lt;/td&gt;&lt;td&gt;+99.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finite-Lived Intangible Assets, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.36M&lt;/td&gt;&lt;td&gt;$42,819&lt;/td&gt;&lt;td&gt;-98.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.79M&lt;/td&gt;&lt;td&gt;$352,323&lt;/td&gt;&lt;td&gt;-87.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.79M&lt;/td&gt;&lt;td&gt;$352,323&lt;/td&gt;&lt;td&gt;-87.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.39M&lt;/td&gt;&lt;td&gt;$461,077&lt;/td&gt;&lt;td&gt;-66.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$274,038&lt;/td&gt;&lt;td&gt;$109,912&lt;/td&gt;&lt;td&gt;-59.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$433,223&lt;/td&gt;&lt;td&gt;$309,504&lt;/td&gt;&lt;td&gt;-28.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$159,185&lt;/td&gt;&lt;td&gt;$199,592&lt;/td&gt;&lt;td&gt;+25.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$4.40M&lt;/td&gt;&lt;td&gt;$4.76M&lt;/td&gt;&lt;td&gt;+8.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;5 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1165320.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

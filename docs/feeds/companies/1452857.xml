@@ -2,11 +2,56 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1452857</id>
   <title>Restatement Radar: STEEL PARTNERS HOLDINGS L.P.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1452857.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1452857.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1452857:0001452857-24-000030</id>
+    <title>STEEL PARTNERS HOLDINGS L.P.: 1 reported figure changed in a 10-Q filed 2024-11-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1452857/000145285724000030/0001452857-24-000030-index.htm" />
+    <published>2024-11-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Deferred Income Tax Assets, Net for 2023-12-31, $0 to $581,000.</summary>
+    <content type="html">&lt;p&gt;STEEL PARTNERS HOLDINGS L.P. filed a 10-Q on 2024-11-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Assets, Net&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$581,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1452857.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1452857:0001452857-24-000024</id>
+    <title>STEEL PARTNERS HOLDINGS L.P.: 1 reported figure changed in a 10-Q filed 2024-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1452857/000145285724000024/0001452857-24-000024-index.htm" />
+    <published>2024-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-06-30, -$7.50M to -$1.53M.</summary>
+    <content type="html">&lt;p&gt;STEEL PARTNERS HOLDINGS L.P. filed a 10-Q on 2024-08-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$7.50M&lt;/td&gt;&lt;td&gt;-$1.53M&lt;/td&gt;&lt;td&gt;+79.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1452857.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1452857:0001452857-24-000015</id>
+    <title>STEEL PARTNERS HOLDINGS L.P.: 1 reported figure changed in a 10-Q filed 2024-05-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1452857/000145285724000015/0001452857-24-000015-index.htm" />
+    <published>2024-05-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-03-31, -$4.15M to -$1.17M.</summary>
+    <content type="html">&lt;p&gt;STEEL PARTNERS HOLDINGS L.P. filed a 10-Q on 2024-05-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$4.15M&lt;/td&gt;&lt;td&gt;-$1.17M&lt;/td&gt;&lt;td&gt;+71.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1452857.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1452857:0001452857-24-000008</id>
+    <title>STEEL PARTNERS HOLDINGS L.P.: 3 reported figures changed in a 10-K filed 2024-03-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1452857/000145285724000008/0001452857-24-000008-index.htm" />
+    <published>2024-03-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2022-12-31, $4.20M to -$2.84M.</summary>
+    <content type="html">&lt;p&gt;STEEL PARTNERS HOLDINGS L.P. filed a 10-K on 2024-03-08 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$4.20M&lt;/td&gt;&lt;td&gt;-$2.84M&lt;/td&gt;&lt;td&gt;-167.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Sale of Short-Term Investments&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$156.05M&lt;/td&gt;&lt;td&gt;$19.83M&lt;/td&gt;&lt;td&gt;-87.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$41.09M&lt;/td&gt;&lt;td&gt;$40.13M&lt;/td&gt;&lt;td&gt;-2.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1452857.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1452857:0001452857-23-000021</id>
+    <title>STEEL PARTNERS HOLDINGS L.P.: 2 reported figures changed in a 10-Q filed 2023-05-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1452857/000145285723000021/0001452857-23-000021-index.htm" />
+    <published>2023-05-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Current for 2022-12-31, $62.72M to $65.60M.</summary>
+    <content type="html">&lt;p&gt;STEEL PARTNERS HOLDINGS L.P. filed a 10-Q on 2023-05-05 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$62.72M&lt;/td&gt;&lt;td&gt;$65.60M&lt;/td&gt;&lt;td&gt;+4.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$40.13M&lt;/td&gt;&lt;td&gt;$41.09M&lt;/td&gt;&lt;td&gt;+2.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1452857.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1472091</id>
   <title>Restatement Radar: PDS BIOTECHNOLOGY CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1472091.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1472091.json" />
   <author>
@@ -20,11 +20,47 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1472091:0001140361-25-041976</id>
-    <title>PDS BIOTECHNOLOGY CORP: 1 reported figure changed in a 10-Q filed 2025-11-13</title>
+    <title>PDS BIOTECHNOLOGY CORP: 2 reported figures changed in a 10-Q filed 2025-11-13</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1472091/000114036125041976/0001140361-25-041976-index.htm" />
     <published>2025-11-13T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Stock Issued During Period, Value, Issued for Services for 2025-03-31, $203,501 to $127,000.</summary>
-    <content type="html">&lt;p&gt;PDS BIOTECHNOLOGY CORP filed a 10-Q on 2025-11-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Issued for Services&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$203,501&lt;/td&gt;&lt;td&gt;$127,000&lt;/td&gt;&lt;td&gt;-37.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1472091.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from Issuance of Common Stock for 2024-09-30, $19.43M to $0.</summary>
+    <content type="html">&lt;p&gt;PDS BIOTECHNOLOGY CORP filed a 10-Q on 2025-11-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$19.43M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Issued for Services&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$203,501&lt;/td&gt;&lt;td&gt;$127,000&lt;/td&gt;&lt;td&gt;-37.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1472091.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1472091:0001140361-25-030825</id>
+    <title>PDS BIOTECHNOLOGY CORP: 1 reported figure changed in a 10-Q filed 2025-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1472091/000114036125030825/0001140361-25-030825-index.htm" />
+    <published>2025-08-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Issuance of Common Stock for 2024-06-30, $19.49M to $0.</summary>
+    <content type="html">&lt;p&gt;PDS BIOTECHNOLOGY CORP filed a 10-Q on 2025-08-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$19.49M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1472091.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1472091:0001140361-25-018967</id>
+    <title>PDS BIOTECHNOLOGY CORP: 1 reported figure changed in a 10-Q filed 2025-05-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1472091/000114036125018967/0001140361-25-018967-index.htm" />
+    <published>2025-05-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Issuance of Common Stock for 2024-03-31, $19.49M to $0.</summary>
+    <content type="html">&lt;p&gt;PDS BIOTECHNOLOGY CORP filed a 10-Q on 2025-05-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$19.49M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1472091.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1472091:0001140361-24-046891</id>
+    <title>PDS BIOTECHNOLOGY CORP: 1 reported figure changed in a 10-Q filed 2024-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1472091/000114036124046891/0001140361-24-046891-index.htm" />
+    <published>2024-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Interest Paid, Excluding Capitalized Interest, Operating Activity for 2023-09-30, $3.03M to $2.62M.</summary>
+    <content type="html">&lt;p&gt;PDS BIOTECHNOLOGY CORP filed a 10-Q on 2024-11-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Paid, Excluding Capitalized Interest, Operating Activity&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$3.03M&lt;/td&gt;&lt;td&gt;$2.62M&lt;/td&gt;&lt;td&gt;-13.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1472091.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1472091:0001140361-24-037067</id>
+    <title>PDS BIOTECHNOLOGY CORP: 2 reported figures changed in a 10-Q filed 2024-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1472091/000114036124037067/0001140361-24-037067-index.htm" />
+    <published>2024-08-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Issuance of Stock and Warrants for Services or Claims for 2023-06-30, $267,000 to $610,000.</summary>
+    <content type="html">&lt;p&gt;PDS BIOTECHNOLOGY CORP filed a 10-Q on 2024-08-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Issuance of Stock and Warrants for Services or Claims&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$267,000&lt;/td&gt;&lt;td&gt;$610,000&lt;/td&gt;&lt;td&gt;+128.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$277,272&lt;/td&gt;&lt;td&gt;$65,728&lt;/td&gt;&lt;td&gt;+123.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1472091.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

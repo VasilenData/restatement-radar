@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1453593</id>
   <title>Restatement Radar: XTANT MEDICAL HOLDINGS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1453593.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1453593.json" />
   <author>
@@ -17,5 +17,32 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Accounts Receivable, after Allowance for Credit Loss, Current for 2023-12-31, $20.73M to $21.70M.</summary>
     <content type="html">&lt;p&gt;XTANT MEDICAL HOLDINGS, INC. filed a 10-K on 2026-03-31 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$20.73M&lt;/td&gt;&lt;td&gt;$21.70M&lt;/td&gt;&lt;td&gt;+4.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts and Financing Receivable, Allowance for Credit Loss&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$920,000&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;-2.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1453593.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1453593:0001493152-25-009391</id>
+    <title>XTANT MEDICAL HOLDINGS, INC.: 1 reported figure changed in a 10-K filed 2025-03-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1453593/000149315225009391/0001493152-25-009391-index.htm" />
+    <published>2025-03-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Issuance of Long-Term Debt for 2023-12-31, $4.76M to $5.00M.</summary>
+    <content type="html">&lt;p&gt;XTANT MEDICAL HOLDINGS, INC. filed a 10-K on 2025-03-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Long-Term Debt&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$4.76M&lt;/td&gt;&lt;td&gt;$5.00M&lt;/td&gt;&lt;td&gt;+5.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1453593.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1453593:0001493152-24-030663</id>
+    <title>XTANT MEDICAL HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1453593/000149315224030663/0001493152-24-030663-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Issuance of Long-Term Debt for 2023-06-30, $4.90M to $5.00M.</summary>
+    <content type="html">&lt;p&gt;XTANT MEDICAL HOLDINGS, INC. filed a 10-Q on 2024-08-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Long-Term Debt&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$4.90M&lt;/td&gt;&lt;td&gt;$5.00M&lt;/td&gt;&lt;td&gt;+2.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1453593.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1453593:0001493152-24-019887</id>
+    <title>XTANT MEDICAL HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2024-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1453593/000149315224019887/0001493152-24-019887-index.htm" />
+    <published>2024-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Issuance of Long-Term Debt for 2023-03-31, $4.96M to $5.00M.</summary>
+    <content type="html">&lt;p&gt;XTANT MEDICAL HOLDINGS, INC. filed a 10-Q on 2024-05-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Long-Term Debt&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$4.96M&lt;/td&gt;&lt;td&gt;$5.00M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1453593.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

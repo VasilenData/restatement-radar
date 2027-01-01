@@ -2,13 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1738177</id>
   <title>Restatement Radar: CAMBIUM NETWORKS CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1738177.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1738177.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1738177:0001193125-26-197911</id>
+    <title>CAMBIUM NETWORKS CORP: 1 reported figure changed in a 10-Q filed 2026-04-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1738177/000119312526197911/0001193125-26-197911-index.htm" />
+    <published>2026-04-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Depreciation for 2024-09-30, $1.20M to $1.10M.</summary>
+    <content type="html">&lt;p&gt;CAMBIUM NETWORKS CORP filed a 10-Q on 2026-04-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$1.20M&lt;/td&gt;&lt;td&gt;$1.10M&lt;/td&gt;&lt;td&gt;-8.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1738177.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1738177:0001193125-26-197894</id>
+    <title>CAMBIUM NETWORKS CORP: 1 reported figure changed in a 10-Q filed 2026-04-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1738177/000119312526197894/0001193125-26-197894-index.htm" />
+    <published>2026-04-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Depreciation for 2024-06-30, $1.20M to $1.10M.</summary>
+    <content type="html">&lt;p&gt;CAMBIUM NETWORKS CORP filed a 10-Q on 2026-04-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.20M&lt;/td&gt;&lt;td&gt;$1.10M&lt;/td&gt;&lt;td&gt;-8.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1738177.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1738177:0001193125-26-197885</id>
     <title>CAMBIUM NETWORKS CORP: 2 reported figures changed in a 10-Q filed 2026-04-30</title>
@@ -17,5 +35,32 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Income Taxes Paid, Net for 2024-03-31, $4.92M to $116,000.</summary>
     <content type="html">&lt;p&gt;CAMBIUM NETWORKS CORP filed a 10-Q on 2026-04-30 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Taxes Paid, Net&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$4.92M&lt;/td&gt;&lt;td&gt;$116,000&lt;/td&gt;&lt;td&gt;-97.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Paid, Excluding Capitalized Interest, Operating Activity&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.84M&lt;/td&gt;&lt;td&gt;$1.03M&lt;/td&gt;&lt;td&gt;-44.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1738177.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1738177:0001193125-26-144057</id>
+    <title>CAMBIUM NETWORKS CORP: 354 reported figures changed in a 10-K filed 2026-04-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1738177/000119312526144057/0001193125-26-144057-index.htm" />
+    <published>2026-04-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>354 changes (recast_in_later_report). Largest: Increase (Decrease) in Accounts Receivable for 2023-06-30, -$192,000 to -$10.95M.</summary>
+    <content type="html">&lt;p&gt;CAMBIUM NETWORKS CORP filed a 10-K on 2026-04-07 that changed 354 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$192,000&lt;/td&gt;&lt;td&gt;-$10.95M&lt;/td&gt;&lt;td&gt;-5601.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$288,000&lt;/td&gt;&lt;td&gt;$12.78M&lt;/td&gt;&lt;td&gt;+4338.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Taxes Paid, Net&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$116,000&lt;/td&gt;&lt;td&gt;$4.92M&lt;/td&gt;&lt;td&gt;+4144.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$119,000&lt;/td&gt;&lt;td&gt;$4.88M&lt;/td&gt;&lt;td&gt;+4003.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$7,000&lt;/td&gt;&lt;td&gt;$164,000&lt;/td&gt;&lt;td&gt;+2242.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$166,000&lt;/td&gt;&lt;td&gt;$1.54M&lt;/td&gt;&lt;td&gt;+1025.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$983,000&lt;/td&gt;&lt;td&gt;$10.38M&lt;/td&gt;&lt;td&gt;+955.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$1.82M&lt;/td&gt;&lt;td&gt;$18.43M&lt;/td&gt;&lt;td&gt;+909.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.77M&lt;/td&gt;&lt;td&gt;$17.59M&lt;/td&gt;&lt;td&gt;+896.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-883.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-883.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.63M&lt;/td&gt;&lt;td&gt;-$12.77M&lt;/td&gt;&lt;td&gt;-881.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;342 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1738177.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1738177:0000950170-24-125400</id>
+    <title>CAMBIUM NETWORKS CORP: 1 reported figure changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1738177/000095017024125400/0000950170-24-125400-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets and Liabilities, Net for 2023-09-30, -$4.75M to -$5.61M.</summary>
+    <content type="html">&lt;p&gt;CAMBIUM NETWORKS CORP filed a 10-Q on 2024-11-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$4.75M&lt;/td&gt;&lt;td&gt;-$5.61M&lt;/td&gt;&lt;td&gt;-18.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1738177.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1738177:0000950170-24-094742</id>
+    <title>CAMBIUM NETWORKS CORP: 1 reported figure changed in a 10-Q filed 2024-08-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1738177/000095017024094742/0000950170-24-094742-index.htm" />
+    <published>2024-08-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets and Liabilities, Net for 2023-06-30, -$4.49M to -$4.46M.</summary>
+    <content type="html">&lt;p&gt;CAMBIUM NETWORKS CORP filed a 10-Q on 2024-08-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$4.49M&lt;/td&gt;&lt;td&gt;-$4.46M&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1738177.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

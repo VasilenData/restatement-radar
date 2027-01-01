@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1505952</id>
   <title>Restatement Radar: DOMO, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1505952.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1505952.json" />
   <author>
@@ -28,12 +28,21 @@
     <content type="html">&lt;p&gt;DOMO, INC. filed a 10-K on 2026-04-16 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2025-01-31&lt;/td&gt;&lt;td&gt;-$19.59M&lt;/td&gt;&lt;td&gt;-$19.44M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1505952.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1505952:0001628280-25-055921</id>
+    <title>DOMO, INC.: 1 reported figure changed in a 10-Q filed 2025-12-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1505952/000162828025055921/0001628280-25-055921-index.htm" />
+    <published>2025-12-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-10-31, -$5.62M to -$5.17M.</summary>
+    <content type="html">&lt;p&gt;DOMO, INC. filed a 10-Q on 2025-12-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;-$5.62M&lt;/td&gt;&lt;td&gt;-$5.17M&lt;/td&gt;&lt;td&gt;+8.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1505952.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1505952:0001505952-25-000075</id>
-    <title>DOMO, INC.: 1 reported figure changed in a 10-Q filed 2025-09-05</title>
+    <title>DOMO, INC.: 3 reported figures changed in a 10-Q filed 2025-09-05</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1505952/000150595225000075/0001505952-25-000075-index.htm" />
     <published>2025-09-05T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Accrued Liabilities, Current for 2025-01-31, $60.91M to $49.70M.</summary>
-    <content type="html">&lt;p&gt;DOMO, INC. filed a 10-Q on 2025-09-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2025-01-31&lt;/td&gt;&lt;td&gt;$60.91M&lt;/td&gt;&lt;td&gt;$49.70M&lt;/td&gt;&lt;td&gt;-18.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1505952.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Accrued Liabilities, Current for 2025-01-31, $60.91M to $49.70M.</summary>
+    <content type="html">&lt;p&gt;DOMO, INC. filed a 10-Q on 2025-09-05 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2025-01-31&lt;/td&gt;&lt;td&gt;$60.91M&lt;/td&gt;&lt;td&gt;$49.70M&lt;/td&gt;&lt;td&gt;-18.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$9.18M&lt;/td&gt;&lt;td&gt;-$9.61M&lt;/td&gt;&lt;td&gt;-4.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$4.75M&lt;/td&gt;&lt;td&gt;-$4.61M&lt;/td&gt;&lt;td&gt;+3.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1505952.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

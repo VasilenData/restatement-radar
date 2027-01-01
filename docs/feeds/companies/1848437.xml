@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1848437</id>
   <title>Restatement Radar: CARTICA ACQUISITION CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1848437.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1848437.json" />
   <author>
@@ -17,5 +17,32 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation for 2024-03-31, $35,147 to $8,027.</summary>
     <content type="html">&lt;p&gt;CARTICA ACQUISITION CORP filed a 10-Q on 2025-08-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$35,147&lt;/td&gt;&lt;td&gt;$8,027&lt;/td&gt;&lt;td&gt;-77.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$2,441&lt;/td&gt;&lt;td&gt;$1,927&lt;/td&gt;&lt;td&gt;-21.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1848437.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1848437:0001410578-24-001541</id>
+    <title>CARTICA ACQUISITION CORP: 1 reported figure changed in a 10-Q filed 2024-08-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1848437/000141057824001541/0001410578-24-001541-index.htm" />
+    <published>2024-08-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Temporary Equity, Accretion to Redemption Value, Adjustment for 2022-12-31, $22.00M to $28.90M.</summary>
+    <content type="html">&lt;p&gt;CARTICA ACQUISITION CORP filed a 10-Q on 2024-08-21 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Accretion to Redemption Value, Adjustment&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$22.00M&lt;/td&gt;&lt;td&gt;$28.90M&lt;/td&gt;&lt;td&gt;+31.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1848437.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1848437:0001410578-24-000374</id>
+    <title>CARTICA ACQUISITION CORP: 1 reported figure changed in a 10-K filed 2024-04-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1848437/000141057824000374/0001410578-24-000374-index.htm" />
+    <published>2024-04-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Temporary Equity, Accretion to Redemption Value, Adjustment for 2022-12-31, $28.90M to $22.00M.</summary>
+    <content type="html">&lt;p&gt;CARTICA ACQUISITION CORP filed a 10-K on 2024-04-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Accretion to Redemption Value, Adjustment&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$28.90M&lt;/td&gt;&lt;td&gt;$22.00M&lt;/td&gt;&lt;td&gt;-23.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1848437.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1848437:0001410578-23-001991</id>
+    <title>CARTICA ACQUISITION CORP: 1 reported figure changed in a 10-Q filed 2023-08-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1848437/000141057823001991/0001410578-23-001991-index.htm" />
+    <published>2023-08-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accrued Liabilities, Current for 2022-12-31, $0 to $103,031.</summary>
+    <content type="html">&lt;p&gt;CARTICA ACQUISITION CORP filed a 10-Q on 2023-08-18 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$103,031&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1848437.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

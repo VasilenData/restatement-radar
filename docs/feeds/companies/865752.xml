@@ -2,11 +2,47 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:865752</id>
   <title>Restatement Radar: MONSTER BEVERAGE CORP</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/865752.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/865752.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:865752:0001410578-24-001818</id>
+    <title>MONSTER BEVERAGE CORP: 2 reported figures changed in a 10-Q filed 2024-11-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/865752/000141057824001818/0001410578-24-001818-index.htm" />
+    <published>2024-11-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Treasury Stock, Value, Acquired, Cost Method for 2023-09-30, -$1.27M to $402.20M.</summary>
+    <content type="html">&lt;p&gt;MONSTER BEVERAGE CORP filed a 10-Q on 2024-11-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Treasury Stock, Value, Acquired, Cost Method&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$1.27M&lt;/td&gt;&lt;td&gt;$402.20M&lt;/td&gt;&lt;td&gt;+31719.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$17.61M&lt;/td&gt;&lt;td&gt;$5.89M&lt;/td&gt;&lt;td&gt;-66.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/865752.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:865752:0001104659-24-029425</id>
+    <title>MONSTER BEVERAGE CORP: 4 reported figures changed in a 10-K filed 2024-02-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/865752/000110465924029425/0001104659-24-029425-index.htm" />
+    <published>2024-02-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Income (Loss) from Continuing Operations, Per Basic Share for 2021-12-31, $3 to $1.</summary>
+    <content type="html">&lt;p&gt;MONSTER BEVERAGE CORP filed a 10-K on 2024-02-29 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations, Per Basic Share&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$3&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-50.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations, Per Basic Share&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-50.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations, Per Diluted Share&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$3&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-49.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations, Per Diluted Share&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-49.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/865752.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:865752:0001104659-23-087927</id>
+    <title>MONSTER BEVERAGE CORP: 1 reported figure changed in a 10-Q filed 2023-08-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/865752/000110465923087927/0001104659-23-087927-index.htm" />
+    <published>2023-08-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Accumulated Other Comprehensive Income (Loss), Net of Tax for 2021-12-31, $69.17M to -$69.17M.</summary>
+    <content type="html">&lt;p&gt;MONSTER BEVERAGE CORP filed a 10-Q on 2023-08-04 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$69.17M&lt;/td&gt;&lt;td&gt;-$69.17M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/865752.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:865752:0001104659-23-056507</id>
+    <title>MONSTER BEVERAGE CORP: 2 reported figures changed in a 10-Q filed 2023-05-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/865752/000110465923056507/0001104659-23-056507-index.htm" />
+    <published>2023-05-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report, sign_flip). Largest: Accumulated Other Comprehensive Income (Loss), Net of Tax for 2021-12-31, -$69.17M to $69.17M.</summary>
+    <content type="html">&lt;p&gt;MONSTER BEVERAGE CORP filed a 10-Q on 2023-05-05 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$69.17M&lt;/td&gt;&lt;td&gt;$69.17M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Outstanding&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3.21M&lt;/td&gt;&lt;td&gt;$6.42M&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/865752.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1097864</id>
   <title>Restatement Radar: ON SEMICONDUCTOR CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1097864.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1097864.json" />
   <author>
@@ -19,12 +19,39 @@
     <content type="html">&lt;p&gt;ON SEMICONDUCTOR CORP filed a 10-Q on 2026-05-04 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$200,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$1.80M&lt;/td&gt;&lt;td&gt;-$1.60M&lt;/td&gt;&lt;td&gt;+11.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1097864.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1097864:0001097864-25-000019</id>
+    <title>ON SEMICONDUCTOR CORP: 1 reported figure changed in a 10-Q filed 2025-11-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1097864/000109786425000019/0001097864-25-000019-index.htm" />
+    <published>2025-11-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Payments to Acquire Property, Plant, and Equipment for 2024-09-30, $549.10M to $536.70M.</summary>
+    <content type="html">&lt;p&gt;ON SEMICONDUCTOR CORP filed a 10-Q on 2025-11-03 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$549.10M&lt;/td&gt;&lt;td&gt;$536.70M&lt;/td&gt;&lt;td&gt;-2.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1097864.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1097864:0001097864-25-000013</id>
+    <title>ON SEMICONDUCTOR CORP: 1 reported figure changed in a 10-Q filed 2025-08-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1097864/000109786425000013/0001097864-25-000013-index.htm" />
+    <published>2025-08-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Payments to Acquire Property, Plant, and Equipment for 2024-06-30, $376.90M to $375.00M.</summary>
+    <content type="html">&lt;p&gt;ON SEMICONDUCTOR CORP filed a 10-Q on 2025-08-04 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$376.90M&lt;/td&gt;&lt;td&gt;$375.00M&lt;/td&gt;&lt;td&gt;-0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1097864.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1097864:0001628280-25-022042</id>
-    <title>ON SEMICONDUCTOR CORP: 1 reported figure changed in a 10-Q filed 2025-05-05</title>
+    <title>ON SEMICONDUCTOR CORP: 4 reported figures changed in a 10-Q filed 2025-05-05</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1097864/000162828025022042/0001628280-25-022042-index.htm" />
     <published>2025-05-05T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Other Assets, Current for 2024-12-31, $358.60M to $353.30M.</summary>
-    <content type="html">&lt;p&gt;ON SEMICONDUCTOR CORP filed a 10-Q on 2025-05-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$358.60M&lt;/td&gt;&lt;td&gt;$353.30M&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1097864.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2024-03-31, $1.50M to $1.40M.</summary>
+    <content type="html">&lt;p&gt;ON SEMICONDUCTOR CORP filed a 10-Q on 2025-05-05 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.50M&lt;/td&gt;&lt;td&gt;$1.40M&lt;/td&gt;&lt;td&gt;-6.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$1.80M&lt;/td&gt;&lt;td&gt;-$1.90M&lt;/td&gt;&lt;td&gt;-5.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$222.40M&lt;/td&gt;&lt;td&gt;$233.90M&lt;/td&gt;&lt;td&gt;+5.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$358.60M&lt;/td&gt;&lt;td&gt;$353.30M&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1097864.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1097864:0001628280-25-004557</id>
+    <title>ON SEMICONDUCTOR CORP: 2 reported figures changed in a 10-K filed 2025-02-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1097864/000162828025004557/0001628280-25-004557-index.htm" />
+    <published>2025-02-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Payments to Acquire Property, Plant, and Equipment for 2022-12-31, $1.00B to $1.04B.</summary>
+    <content type="html">&lt;p&gt;ON SEMICONDUCTOR CORP filed a 10-K on 2025-02-10 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.00B&lt;/td&gt;&lt;td&gt;$1.04B&lt;/td&gt;&lt;td&gt;+3.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1.58B&lt;/td&gt;&lt;td&gt;$1.54B&lt;/td&gt;&lt;td&gt;-2.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1097864.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

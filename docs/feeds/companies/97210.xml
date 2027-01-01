@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:97210</id>
   <title>Restatement Radar: TERADYNE, INC</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/97210.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/97210.json" />
   <author>
@@ -26,5 +26,14 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (sign_flip). Largest: Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax for 2023-12-31, $686,000 to -$686,000.</summary>
     <content type="html">&lt;p&gt;TERADYNE, INC filed a 10-K on 2026-02-19 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$686,000&lt;/td&gt;&lt;td&gt;-$686,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$527,000&lt;/td&gt;&lt;td&gt;-$527,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/97210.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:97210:0000950170-24-119923</id>
+    <title>TERADYNE, INC: 2 reported figures changed in a 10-Q filed 2024-11-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/97210/000095017024119923/0000950170-24-119923-index.htm" />
+    <published>2024-11-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (sign_flip). Largest: Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax for 2023-09-30, $441,000 to -$441,000.</summary>
+    <content type="html">&lt;p&gt;TERADYNE, INC filed a 10-Q on 2024-11-01 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$441,000&lt;/td&gt;&lt;td&gt;-$441,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$869,000&lt;/td&gt;&lt;td&gt;-$869,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/97210.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

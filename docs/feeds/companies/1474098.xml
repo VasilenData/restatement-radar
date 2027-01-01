@@ -2,11 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1474098</id>
   <title>Restatement Radar: PEBBLEBROOK HOTEL TRUST</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1474098.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1474098.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1474098:0001474098-25-000039</id>
+    <title>PEBBLEBROOK HOTEL TRUST: 1 reported figure changed in a 10-K filed 2025-02-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1474098/000147409825000039/0001474098-25-000039-index.htm" />
+    <published>2025-02-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2022-12-31, -$2.46M to -$2.58M.</summary>
+    <content type="html">&lt;p&gt;PEBBLEBROOK HOTEL TRUST filed a 10-K on 2025-02-26 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$2.46M&lt;/td&gt;&lt;td&gt;-$2.58M&lt;/td&gt;&lt;td&gt;-5.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1474098.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1474098:0001474098-24-000040</id>
+    <title>PEBBLEBROOK HOTEL TRUST: 3 reported figures changed in a 10-K filed 2024-02-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1474098/000147409824000040/0001474098-24-000040-index.htm" />
+    <published>2024-02-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Operating Income (Expense), Net for 2022-12-31, -$4.67M to -$5.35M.</summary>
+    <content type="html">&lt;p&gt;PEBBLEBROOK HOTEL TRUST filed a 10-K on 2024-02-21 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$4.67M&lt;/td&gt;&lt;td&gt;-$5.35M&lt;/td&gt;&lt;td&gt;-14.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$1.94M&lt;/td&gt;&lt;td&gt;-$2.04M&lt;/td&gt;&lt;td&gt;-5.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$4.96M&lt;/td&gt;&lt;td&gt;$4.71M&lt;/td&gt;&lt;td&gt;-5.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1474098.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

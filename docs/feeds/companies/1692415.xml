@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1692415</id>
   <title>Restatement Radar: CO-DIAGNOSTICS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1692415.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1692415.json" />
   <author>
@@ -35,5 +35,41 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>8 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2024-12-31, -$1 to -$37.</summary>
     <content type="html">&lt;p&gt;CO-DIAGNOSTICS, INC. filed a 10-K on 2026-03-31 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$37&lt;/td&gt;&lt;td&gt;-2901.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$37&lt;/td&gt;&lt;td&gt;-2901.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investments in and Advance to Affiliates, Subsidiaries, Associates, and Joint Ventures&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$731,065&lt;/td&gt;&lt;td&gt;$294,304&lt;/td&gt;&lt;td&gt;-59.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$33.04M&lt;/td&gt;&lt;td&gt;-$33.48M&lt;/td&gt;&lt;td&gt;-1.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$54.31M&lt;/td&gt;&lt;td&gt;$53.88M&lt;/td&gt;&lt;td&gt;-0.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$64.00M&lt;/td&gt;&lt;td&gt;$63.56M&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$64.00M&lt;/td&gt;&lt;td&gt;$63.56M&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$86.01M&lt;/td&gt;&lt;td&gt;$85.58M&lt;/td&gt;&lt;td&gt;-0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1692415.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1692415:0001493152-24-044008</id>
+    <title>CO-DIAGNOSTICS, INC.: 3 reported figures changed in a 10-Q filed 2024-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1692415/000149315224044008/0001493152-24-044008-index.htm" />
+    <published>2024-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Inventories for 2023-09-30, -$790,716 to -$296,893.</summary>
+    <content type="html">&lt;p&gt;CO-DIAGNOSTICS, INC. filed a 10-Q on 2024-11-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$790,716&lt;/td&gt;&lt;td&gt;-$296,893&lt;/td&gt;&lt;td&gt;+62.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$326,647&lt;/td&gt;&lt;td&gt;$503,182&lt;/td&gt;&lt;td&gt;+54.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$2.32M&lt;/td&gt;&lt;td&gt;-$2.14M&lt;/td&gt;&lt;td&gt;+7.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1692415.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1692415:0001493152-24-030758</id>
+    <title>CO-DIAGNOSTICS, INC.: 6 reported figures changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1692415/000149315224030758/0001493152-24-030758-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Increase (Decrease) in Inventories for 2023-06-30, -$620,078 to -$179,374.</summary>
+    <content type="html">&lt;p&gt;CO-DIAGNOSTICS, INC. filed a 10-Q on 2024-08-08 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$620,078&lt;/td&gt;&lt;td&gt;-$179,374&lt;/td&gt;&lt;td&gt;+71.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$314,626&lt;/td&gt;&lt;td&gt;$491,161&lt;/td&gt;&lt;td&gt;+56.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$2.60M&lt;/td&gt;&lt;td&gt;$3.43M&lt;/td&gt;&lt;td&gt;+31.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$2.04M&lt;/td&gt;&lt;td&gt;-$1.87M&lt;/td&gt;&lt;td&gt;+8.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$10.71M&lt;/td&gt;&lt;td&gt;-$11.54M&lt;/td&gt;&lt;td&gt;-7.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Marketable Securities&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$66.13M&lt;/td&gt;&lt;td&gt;$65.30M&lt;/td&gt;&lt;td&gt;-1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1692415.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1692415:0001493152-24-018424</id>
+    <title>CO-DIAGNOSTICS, INC.: 4 reported figures changed in a 10-Q filed 2024-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1692415/000149315224018424/0001493152-24-018424-index.htm" />
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Increase (Decrease) in Inventories for 2023-03-31, -$15,821 to $184,292.</summary>
+    <content type="html">&lt;p&gt;CO-DIAGNOSTICS, INC. filed a 10-Q on 2024-05-09 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$15,821&lt;/td&gt;&lt;td&gt;$184,292&lt;/td&gt;&lt;td&gt;+1264.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$5.50M&lt;/td&gt;&lt;td&gt;-$5.92M&lt;/td&gt;&lt;td&gt;-7.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$10.63M&lt;/td&gt;&lt;td&gt;-$10.21M&lt;/td&gt;&lt;td&gt;+3.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Marketable Securities&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$40.99M&lt;/td&gt;&lt;td&gt;$40.57M&lt;/td&gt;&lt;td&gt;-1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1692415.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1692415:0001493152-24-009955</id>
+    <title>CO-DIAGNOSTICS, INC.: 2 reported figures changed in a 10-K filed 2024-03-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1692415/000149315224009955/0001493152-24-009955-index.htm" />
+    <published>2024-03-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Inventories for 2022-12-31, $3.53M to $3.67M.</summary>
+    <content type="html">&lt;p&gt;CO-DIAGNOSTICS, INC. filed a 10-K on 2024-03-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3.53M&lt;/td&gt;&lt;td&gt;$3.67M&lt;/td&gt;&lt;td&gt;+4.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.43M&lt;/td&gt;&lt;td&gt;$2.46M&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1692415.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

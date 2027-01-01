@@ -2,11 +2,92 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1575295</id>
   <title>Restatement Radar: ALLIED CORP.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1575295.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1575295.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1575295:0001477932-25-000245</id>
+    <title>ALLIED CORP.: 8 reported figures changed in a 10-Q filed 2025-01-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1575295/000147793225000245/0001477932-25-000245-index.htm" />
+    <published>2025-01-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report, sign_flip). Largest: Increase (Decrease) in Inventories for 2023-11-30, -$82,277 to $82,277.</summary>
+    <content type="html">&lt;p&gt;ALLIED CORP. filed a 10-Q on 2025-01-14 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;-$82,277&lt;/td&gt;&lt;td&gt;$82,277&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Receivables&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;-$20,277&lt;/td&gt;&lt;td&gt;$20,277&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;-$676&lt;/td&gt;&lt;td&gt;$676&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;-$6.88M&lt;/td&gt;&lt;td&gt;$6.88M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;-$7.25M&lt;/td&gt;&lt;td&gt;$7.25M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;-$743,806&lt;/td&gt;&lt;td&gt;-$792,127&lt;/td&gt;&lt;td&gt;-6.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$760,842&lt;/td&gt;&lt;td&gt;$809,163&lt;/td&gt;&lt;td&gt;+6.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$150,975&lt;/td&gt;&lt;td&gt;$152,822&lt;/td&gt;&lt;td&gt;+1.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1575295.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1575295:0001477932-24-008176</id>
+    <title>ALLIED CORP.: 5 reported figures changed in a 10-K/A filed 2024-12-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1575295/000147793224008176/0001477932-24-008176-index.htm" />
+    <published>2024-12-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (amendment, sign_flip). Largest: Increase (Decrease) in Inventories for 2023-08-31, -$447,175 to $447,175.</summary>
+    <content type="html">&lt;p&gt;ALLIED CORP. filed a 10-K/A on 2024-12-18 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;-$447,175&lt;/td&gt;&lt;td&gt;$447,175&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;$6,335&lt;/td&gt;&lt;td&gt;-$6,335&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;$8.80M&lt;/td&gt;&lt;td&gt;$6.38M&lt;/td&gt;&lt;td&gt;-27.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;-$10.26M&lt;/td&gt;&lt;td&gt;-$7.84M&lt;/td&gt;&lt;td&gt;+23.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;$590,374&lt;/td&gt;&lt;td&gt;$564,328&lt;/td&gt;&lt;td&gt;-4.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1575295.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1575295:0001477932-24-004279</id>
+    <title>ALLIED CORP.: 1 reported figure changed in a 10-Q filed 2024-07-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1575295/000147793224004279/0001477932-24-004279-index.htm" />
+    <published>2024-07-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Share-Based Payment Arrangement, Noncash Expense for 2023-05-31, $1.41M to $2.85M.</summary>
+    <content type="html">&lt;p&gt;ALLIED CORP. filed a 10-Q on 2024-07-18 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;$1.41M&lt;/td&gt;&lt;td&gt;$2.85M&lt;/td&gt;&lt;td&gt;+101.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1575295.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1575295:0001477932-24-002257</id>
+    <title>ALLIED CORP.: 5 reported figures changed in a 10-Q filed 2024-04-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1575295/000147793224002257/0001477932-24-002257-index.htm" />
+    <published>2024-04-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report, sign_flip). Largest: Increase (Decrease) in Inventories for 2023-02-28, $459,605 to -$459,605.</summary>
+    <content type="html">&lt;p&gt;ALLIED CORP. filed a 10-Q on 2024-04-19 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$459,605&lt;/td&gt;&lt;td&gt;-$459,605&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Receivables&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;-$85,993&lt;/td&gt;&lt;td&gt;$85,993&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;-$7,038&lt;/td&gt;&lt;td&gt;$7,038&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$240,046&lt;/td&gt;&lt;td&gt;$171,020&lt;/td&gt;&lt;td&gt;-28.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$121,304&lt;/td&gt;&lt;td&gt;$87,821&lt;/td&gt;&lt;td&gt;-27.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1575295.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1575295:0001477932-24-000188</id>
+    <title>ALLIED CORP.: 3 reported figures changed in a 10-Q filed 2024-01-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1575295/000147793224000188/0001477932-24-000188-index.htm" />
+    <published>2024-01-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report, sign_flip). Largest: Increase (Decrease) in Inventories for 2022-11-30, $261,783 to -$261,783.</summary>
+    <content type="html">&lt;p&gt;ALLIED CORP. filed a 10-Q on 2024-01-16 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$261,783&lt;/td&gt;&lt;td&gt;-$261,783&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;-$532&lt;/td&gt;&lt;td&gt;$532&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$118,742&lt;/td&gt;&lt;td&gt;$83,199&lt;/td&gt;&lt;td&gt;-29.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1575295.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1575295:0001477932-23-009148</id>
+    <title>ALLIED CORP.: 2 reported figures changed in a 10-K filed 2023-12-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1575295/000147793223009148/0001477932-23-009148-index.htm" />
+    <published>2023-12-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Repayments of Convertible Debt for 2022-08-31, $387,750 to $100,000.</summary>
+    <content type="html">&lt;p&gt;ALLIED CORP. filed a 10-K on 2023-12-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Convertible Debt&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$387,750&lt;/td&gt;&lt;td&gt;$100,000&lt;/td&gt;&lt;td&gt;-74.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$467,451&lt;/td&gt;&lt;td&gt;$219,307&lt;/td&gt;&lt;td&gt;-53.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1575295.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1575295:0001477932-23-001323</id>
+    <title>ALLIED CORP.: 2 reported figures changed in a 10-K/A filed 2023-03-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1575295/000147793223001323/0001477932-23-001323-index.htm" />
+    <published>2023-03-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (amendment). Largest: Gain (Loss) on Extinguishment of Debt for 2022-08-31, -$118,448 to $0.</summary>
+    <content type="html">&lt;p&gt;ALLIED CORP. filed a 10-K/A on 2023-03-06 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;-$118,448&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Due to related parties current&lt;/td&gt;&lt;td&gt;2021-08-31&lt;/td&gt;&lt;td&gt;$384,272&lt;/td&gt;&lt;td&gt;$176,483&lt;/td&gt;&lt;td&gt;-54.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1575295.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1575295:0001477932-23-001322</id>
+    <title>ALLIED CORP.: 2 reported figures changed in a 10-Q/A filed 2023-03-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1575295/000147793223001322/0001477932-23-001322-index.htm" />
+    <published>2023-03-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (amendment). Largest: Gain (Loss) on Extinguishment of Debt for 2022-08-31, $0 to -$118,448.</summary>
+    <content type="html">&lt;p&gt;ALLIED CORP. filed a 10-Q/A on 2023-03-06 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$118,448&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Due to related parties current&lt;/td&gt;&lt;td&gt;2021-08-31&lt;/td&gt;&lt;td&gt;$176,483&lt;/td&gt;&lt;td&gt;$384,272&lt;/td&gt;&lt;td&gt;+117.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1575295.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1575295:0001477932-23-000829</id>
+    <title>ALLIED CORP.: 2 reported figures changed in a 10-K/A filed 2023-02-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1575295/000147793223000829/0001477932-23-000829-index.htm" />
+    <published>2023-02-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (amendment). Largest: Gain (Loss) on Extinguishment of Debt for 2022-08-31, -$118,448 to $0.</summary>
+    <content type="html">&lt;p&gt;ALLIED CORP. filed a 10-K/A on 2023-02-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;-$118,448&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Due to related parties current&lt;/td&gt;&lt;td&gt;2021-08-31&lt;/td&gt;&lt;td&gt;$384,272&lt;/td&gt;&lt;td&gt;$176,483&lt;/td&gt;&lt;td&gt;-54.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1575295.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

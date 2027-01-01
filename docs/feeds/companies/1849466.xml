@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1849466</id>
   <title>Restatement Radar: TEXAS COMMUNITY BANCSHARES, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1849466.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1849466.json" />
   <author>
@@ -26,5 +26,68 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>4 changes (recast_in_later_report). Largest: Common Stock, Dividends, Per Share, Declared for 2024-12-31, $0 to $0.</summary>
     <content type="html">&lt;p&gt;TEXAS COMMUNITY BANCSHARES, INC. filed a 10-K on 2026-03-25 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Dividends, Per Share, Declared&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+300.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gains (Losses) on Sales of Other Real Estate&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$41,000&lt;/td&gt;&lt;td&gt;$37,000&lt;/td&gt;&lt;td&gt;+190.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.67M&lt;/td&gt;&lt;td&gt;$2.21M&lt;/td&gt;&lt;td&gt;+32.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restricted Investments&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$4.25M&lt;/td&gt;&lt;td&gt;$3.71M&lt;/td&gt;&lt;td&gt;-12.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1849466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1849466:0001104659-25-108476</id>
+    <title>TEXAS COMMUNITY BANCSHARES, INC.: 4 reported figures changed in a 10-Q filed 2025-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1849466/000110465925108476/0001104659-25-108476-index.htm" />
+    <published>2025-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Gains (Losses) on Sales of Other Real Estate for 2024-09-30, -$41,000 to $37,000.</summary>
+    <content type="html">&lt;p&gt;TEXAS COMMUNITY BANCSHARES, INC. filed a 10-Q on 2025-11-07 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gains (Losses) on Sales of Other Real Estate&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$41,000&lt;/td&gt;&lt;td&gt;$37,000&lt;/td&gt;&lt;td&gt;+190.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Restricted Investments&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$256,000&lt;/td&gt;&lt;td&gt;$98,000&lt;/td&gt;&lt;td&gt;-61.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$2.02M&lt;/td&gt;&lt;td&gt;$1.86M&lt;/td&gt;&lt;td&gt;-7.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$8.69M&lt;/td&gt;&lt;td&gt;$8.85M&lt;/td&gt;&lt;td&gt;+1.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1849466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1849466:0001558370-25-010760</id>
+    <title>TEXAS COMMUNITY BANCSHARES, INC.: 3 reported figures changed in a 10-Q filed 2025-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1849466/000155837025010760/0001558370-25-010760-index.htm" />
+    <published>2025-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Payments to Acquire Restricted Investments for 2024-06-30, $197,000 to $92,000.</summary>
+    <content type="html">&lt;p&gt;TEXAS COMMUNITY BANCSHARES, INC. filed a 10-Q on 2025-08-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Restricted Investments&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$197,000&lt;/td&gt;&lt;td&gt;$92,000&lt;/td&gt;&lt;td&gt;-53.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.15M&lt;/td&gt;&lt;td&gt;$1.04M&lt;/td&gt;&lt;td&gt;-9.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$17.25M&lt;/td&gt;&lt;td&gt;$17.36M&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1849466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1849466:0001558370-25-007569</id>
+    <title>TEXAS COMMUNITY BANCSHARES, INC.: 3 reported figures changed in a 10-Q filed 2025-05-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1849466/000155837025007569/0001558370-25-007569-index.htm" />
+    <published>2025-05-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Payments to Acquire Restricted Investments for 2024-03-31, $145,000 to $92,000.</summary>
+    <content type="html">&lt;p&gt;TEXAS COMMUNITY BANCSHARES, INC. filed a 10-Q on 2025-05-13 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Restricted Investments&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$145,000&lt;/td&gt;&lt;td&gt;$92,000&lt;/td&gt;&lt;td&gt;-36.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$694,000&lt;/td&gt;&lt;td&gt;$641,000&lt;/td&gt;&lt;td&gt;-7.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$6.69M&lt;/td&gt;&lt;td&gt;-$6.63M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1849466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1849466:0001558370-25-003827</id>
+    <title>TEXAS COMMUNITY BANCSHARES, INC.: 1 reported figure changed in a 10-K filed 2025-03-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1849466/000155837025003827/0001558370-25-003827-index.htm" />
+    <published>2025-03-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Employee Stock Ownership Plan (ESOP), Compensation Expense for 2023-12-31, $49,000 to $193,000.</summary>
+    <content type="html">&lt;p&gt;TEXAS COMMUNITY BANCSHARES, INC. filed a 10-K on 2025-03-27 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Employee Stock Ownership Plan (ESOP), Compensation Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$49,000&lt;/td&gt;&lt;td&gt;$193,000&lt;/td&gt;&lt;td&gt;+293.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1849466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1849466:0001558370-24-008131</id>
+    <title>TEXAS COMMUNITY BANCSHARES, INC.: 1 reported figure changed in a 10-Q filed 2024-05-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1849466/000155837024008131/0001558370-24-008131-index.htm" />
+    <published>2024-05-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Employee Stock Ownership Plan (ESOP), Compensation Expense for 2023-12-31, $193,000 to $49,000.</summary>
+    <content type="html">&lt;p&gt;TEXAS COMMUNITY BANCSHARES, INC. filed a 10-Q on 2024-05-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Employee Stock Ownership Plan (ESOP), Compensation Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$193,000&lt;/td&gt;&lt;td&gt;$49,000&lt;/td&gt;&lt;td&gt;-74.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1849466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1849466:0001558370-24-004105</id>
+    <title>TEXAS COMMUNITY BANCSHARES, INC.: 2 reported figures changed in a 10-K filed 2024-03-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1849466/000155837024004105/0001558370-24-004105-index.htm" />
+    <published>2024-03-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Information Technology and Data Processing for 2022-12-31, $1.24M to $838,000.</summary>
+    <content type="html">&lt;p&gt;TEXAS COMMUNITY BANCSHARES, INC. filed a 10-K on 2024-03-27 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Information Technology and Data Processing&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.24M&lt;/td&gt;&lt;td&gt;$838,000&lt;/td&gt;&lt;td&gt;-32.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$175,000&lt;/td&gt;&lt;td&gt;$174,000&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1849466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1849466:0001558370-23-014534</id>
+    <title>TEXAS COMMUNITY BANCSHARES, INC.: 1 reported figure changed in a 10-Q filed 2023-08-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1849466/000155837023014534/0001558370-23-014534-index.htm" />
+    <published>2023-08-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other assets for 2022-12-31, $782,000 to $789,000.</summary>
+    <content type="html">&lt;p&gt;TEXAS COMMUNITY BANCSHARES, INC. filed a 10-Q on 2023-08-10 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$782,000&lt;/td&gt;&lt;td&gt;$789,000&lt;/td&gt;&lt;td&gt;+0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1849466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

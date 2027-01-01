@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1168455</id>
   <title>Restatement Radar: PLUMAS BANCORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1168455.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1168455.json" />
   <author>
@@ -38,11 +38,65 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1168455:0001437749-25-033185</id>
-    <title>PLUMAS BANCORP: 1 reported figure changed in a 10-Q filed 2025-11-05</title>
+    <title>PLUMAS BANCORP: 2 reported figures changed in a 10-Q filed 2025-11-05</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1168455/000143774925033185/0001437749-25-033185-index.htm" />
     <published>2025-11-05T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Total assets for 2025-06-30, $1.63B to $2.30B.</summary>
-    <content type="html">&lt;p&gt;PLUMAS BANCORP filed a 10-Q on 2025-11-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$1.63B&lt;/td&gt;&lt;td&gt;$2.30B&lt;/td&gt;&lt;td&gt;+41.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1168455.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Common Stock, Dividends, Per Share, Declared for 2024-09-30, $0 to $1.</summary>
+    <content type="html">&lt;p&gt;PLUMAS BANCORP filed a 10-Q on 2025-11-05 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Dividends, Per Share, Declared&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$1.63B&lt;/td&gt;&lt;td&gt;$2.30B&lt;/td&gt;&lt;td&gt;+41.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1168455.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1168455:0001437749-25-024964</id>
+    <title>PLUMAS BANCORP: 1 reported figure changed in a 10-Q filed 2025-08-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1168455/000143774925024964/0001437749-25-024964-index.htm" />
+    <published>2025-08-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Common Stock, Dividends, Per Share, Declared for 2024-06-30, $0 to $1.</summary>
+    <content type="html">&lt;p&gt;PLUMAS BANCORP filed a 10-Q on 2025-08-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Dividends, Per Share, Declared&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1168455.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1168455:0001437749-25-008351</id>
+    <title>PLUMAS BANCORP: 3 reported figures changed in a 10-K filed 2025-03-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1168455/000143774925008351/0001437749-25-008351-index.htm" />
+    <published>2025-03-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Noninterest Income, Other for 2023-12-31, $1.26M to $866,000.</summary>
+    <content type="html">&lt;p&gt;PLUMAS BANCORP filed a 10-K on 2025-03-19 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1.26M&lt;/td&gt;&lt;td&gt;$866,000&lt;/td&gt;&lt;td&gt;-31.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.21M&lt;/td&gt;&lt;td&gt;$912,000&lt;/td&gt;&lt;td&gt;-24.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest and Fee Income, Loan and Lease, Held-in-Portfolio&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$45.19M&lt;/td&gt;&lt;td&gt;$45.70M&lt;/td&gt;&lt;td&gt;+1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1168455.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1168455:0001437749-24-033515</id>
+    <title>PLUMAS BANCORP: 10 reported figures changed in a 10-Q filed 2024-11-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1168455/000143774924033515/0001437749-24-033515-index.htm" />
+    <published>2024-11-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>10 changes (recast_in_later_report). Largest: Other Comprehensive Income (Loss), Net of Tax for 2023-09-30, $4.29M to -$16.91M.</summary>
+    <content type="html">&lt;p&gt;PLUMAS BANCORP filed a 10-Q on 2024-11-06 that changed 10 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$4.29M&lt;/td&gt;&lt;td&gt;-$16.91M&lt;/td&gt;&lt;td&gt;-494.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Other&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$273,000&lt;/td&gt;&lt;td&gt;$18,000&lt;/td&gt;&lt;td&gt;-93.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Other&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$123,000&lt;/td&gt;&lt;td&gt;$9,000&lt;/td&gt;&lt;td&gt;-92.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$29.78M&lt;/td&gt;&lt;td&gt;$22.25M&lt;/td&gt;&lt;td&gt;-25.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Dividends, Common Stock, Cash&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$5.86M&lt;/td&gt;&lt;td&gt;$4.39M&lt;/td&gt;&lt;td&gt;-25.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$339,000&lt;/td&gt;&lt;td&gt;$261,000&lt;/td&gt;&lt;td&gt;-23.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$147.32M&lt;/td&gt;&lt;td&gt;$119.92M&lt;/td&gt;&lt;td&gt;-18.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$322,000&lt;/td&gt;&lt;td&gt;$263,000&lt;/td&gt;&lt;td&gt;-18.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.93M&lt;/td&gt;&lt;td&gt;$2.16M&lt;/td&gt;&lt;td&gt;+12.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$643,000&lt;/td&gt;&lt;td&gt;$657,000&lt;/td&gt;&lt;td&gt;+2.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1168455.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1168455:0001437749-24-025028</id>
+    <title>PLUMAS BANCORP: 4 reported figures changed in a 10-Q filed 2024-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1168455/000143774924025028/0001437749-24-025028-index.htm" />
+    <published>2024-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Interest Expense, Other for 2023-06-30, $120,000 to $7,000.</summary>
+    <content type="html">&lt;p&gt;PLUMAS BANCORP filed a 10-Q on 2024-08-07 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Other&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$120,000&lt;/td&gt;&lt;td&gt;$7,000&lt;/td&gt;&lt;td&gt;-94.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Other&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$150,000&lt;/td&gt;&lt;td&gt;$9,000&lt;/td&gt;&lt;td&gt;-94.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.29M&lt;/td&gt;&lt;td&gt;$1.51M&lt;/td&gt;&lt;td&gt;+17.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$636,000&lt;/td&gt;&lt;td&gt;$625,000&lt;/td&gt;&lt;td&gt;-1.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1168455.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1168455:0001437749-24-014989</id>
+    <title>PLUMAS BANCORP: 3 reported figures changed in a 10-Q filed 2024-05-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1168455/000143774924014989/0001437749-24-014989-index.htm" />
+    <published>2024-05-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Interest Expense, Other for 2023-03-31, $31,000 to $18,000.</summary>
+    <content type="html">&lt;p&gt;PLUMAS BANCORP filed a 10-Q on 2024-05-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Other&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$31,000&lt;/td&gt;&lt;td&gt;$18,000&lt;/td&gt;&lt;td&gt;-41.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities and Other Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$16.39M&lt;/td&gt;&lt;td&gt;$13.39M&lt;/td&gt;&lt;td&gt;-18.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Receivable and Other Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$46.06M&lt;/td&gt;&lt;td&gt;$43.13M&lt;/td&gt;&lt;td&gt;-6.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1168455.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1168455:0001437749-24-008616</id>
+    <title>PLUMAS BANCORP: 6 reported figures changed in a 10-K filed 2024-03-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1168455/000143774924008616/0001437749-24-008616-index.htm" />
+    <published>2024-03-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Other Comprehensive Income (Loss), Net of Tax for 2023-09-30, -$16.91M to $4.29M.</summary>
+    <content type="html">&lt;p&gt;PLUMAS BANCORP filed a 10-K on 2024-03-20 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$16.91M&lt;/td&gt;&lt;td&gt;$4.29M&lt;/td&gt;&lt;td&gt;+125.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$22.25M&lt;/td&gt;&lt;td&gt;$29.78M&lt;/td&gt;&lt;td&gt;+33.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Dividends, Common Stock, Cash&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$4.39M&lt;/td&gt;&lt;td&gt;$5.86M&lt;/td&gt;&lt;td&gt;+33.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$261,000&lt;/td&gt;&lt;td&gt;$339,000&lt;/td&gt;&lt;td&gt;+29.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$119.92M&lt;/td&gt;&lt;td&gt;$147.32M&lt;/td&gt;&lt;td&gt;+22.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$263,000&lt;/td&gt;&lt;td&gt;$322,000&lt;/td&gt;&lt;td&gt;+22.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1168455.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

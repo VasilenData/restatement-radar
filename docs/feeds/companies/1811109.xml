@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1811109</id>
+  <title>Restatement Radar: APPLIED UV, INC.</title>
+  <updated>2027-01-01T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1811109.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1811109.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1811109:0001213900-24-033517</id>
+    <title>APPLIED UV, INC.: 2 reported figures changed in a 10-K filed 2024-04-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1811109/000121390024033517/0001213900-24-033517-index.htm" />
+    <published>2024-04-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Net Income (Loss) Available to Common Stockholders, Basic for 2022-12-31, $1.45M to -$18.02M.</summary>
+    <content type="html">&lt;p&gt;APPLIED UV, INC. filed a 10-K on 2024-04-16 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss) Available to Common Stockholders, Basic&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.45M&lt;/td&gt;&lt;td&gt;-$18.02M&lt;/td&gt;&lt;td&gt;-1343.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$274&lt;/td&gt;&lt;td&gt;$11&lt;/td&gt;&lt;td&gt;-96.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1811109.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1811109:0001607062-23-000414</id>
+    <title>APPLIED UV, INC.: 1 reported figure changed in a 10-Q filed 2023-08-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1811109/000160706223000414/0001607062-23-000414-index.htm" />
+    <published>2023-08-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Common Stock, Value, Issued for 2022-12-31, $1,368 to $274.</summary>
+    <content type="html">&lt;p&gt;APPLIED UV, INC. filed a 10-Q on 2023-08-18 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1,368&lt;/td&gt;&lt;td&gt;$274&lt;/td&gt;&lt;td&gt;-80.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1811109.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

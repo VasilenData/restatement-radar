@@ -2,11 +2,92 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:784199</id>
   <title>Restatement Radar: ARTIVION, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/784199.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784199.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784199:0001628280-25-050502</id>
+    <title>ARTIVION, INC.: 3 reported figures changed in a 10-Q filed 2025-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784199/000162828025050502/0001628280-25-050502-index.htm" />
+    <published>2025-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Proceeds from Issuance of Long-Term Debt for 2024-09-30, $30.00M to $190.00M.</summary>
+    <content type="html">&lt;p&gt;ARTIVION, INC. filed a 10-Q on 2025-11-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Long-Term Debt&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$30.00M&lt;/td&gt;&lt;td&gt;$190.00M&lt;/td&gt;&lt;td&gt;+533.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Adjustment, Net of Tax, Portion Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$8.39M&lt;/td&gt;&lt;td&gt;$6.33M&lt;/td&gt;&lt;td&gt;-24.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Adjustment, Net of Tax, Portion Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$2.53M&lt;/td&gt;&lt;td&gt;$2.48M&lt;/td&gt;&lt;td&gt;-1.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784199.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784199:0001628280-25-039166</id>
+    <title>ARTIVION, INC.: 3 reported figures changed in a 10-Q filed 2025-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784199/000162828025039166/0001628280-25-039166-index.htm" />
+    <published>2025-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Proceeds from Issuance of Long-Term Debt for 2024-06-30, $30.00M to $190.00M.</summary>
+    <content type="html">&lt;p&gt;ARTIVION, INC. filed a 10-Q on 2025-08-08 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Long-Term Debt&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$30.00M&lt;/td&gt;&lt;td&gt;$190.00M&lt;/td&gt;&lt;td&gt;+533.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Adjustment, Net of Tax, Portion Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$5.86M&lt;/td&gt;&lt;td&gt;-$3.85M&lt;/td&gt;&lt;td&gt;+34.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Adjustment, Net of Tax, Portion Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$2.73M&lt;/td&gt;&lt;td&gt;-$2.32M&lt;/td&gt;&lt;td&gt;+14.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784199.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784199:0000784199-25-000074</id>
+    <title>ARTIVION, INC.: 2 reported figures changed in a 10-Q filed 2025-05-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784199/000078419925000074/0000784199-25-000074-index.htm" />
+    <published>2025-05-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from Issuance of Long-Term Debt for 2024-03-31, $30.00M to $190.00M.</summary>
+    <content type="html">&lt;p&gt;ARTIVION, INC. filed a 10-Q on 2025-05-06 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Long-Term Debt&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$30.00M&lt;/td&gt;&lt;td&gt;$190.00M&lt;/td&gt;&lt;td&gt;+533.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Adjustment, Net of Tax, Portion Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$3.14M&lt;/td&gt;&lt;td&gt;-$1.53M&lt;/td&gt;&lt;td&gt;+51.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784199.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784199:0000784199-25-000029</id>
+    <title>ARTIVION, INC.: 6 reported figures changed in a 10-K filed 2025-02-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784199/000078419925000029/0000784199-25-000029-index.htm" />
+    <published>2025-02-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Increase (Decrease) in Accounts Payable and Accrued Liabilities for 2023-12-31, $1.68M to $4.50M.</summary>
+    <content type="html">&lt;p&gt;ARTIVION, INC. filed a 10-K on 2025-02-28 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1.68M&lt;/td&gt;&lt;td&gt;$4.50M&lt;/td&gt;&lt;td&gt;+167.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1.96M&lt;/td&gt;&lt;td&gt;$808,000&lt;/td&gt;&lt;td&gt;+141.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$7.43M&lt;/td&gt;&lt;td&gt;$9.75M&lt;/td&gt;&lt;td&gt;+31.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$2.97M&lt;/td&gt;&lt;td&gt;$2.39M&lt;/td&gt;&lt;td&gt;-19.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$9.02M&lt;/td&gt;&lt;td&gt;$10.71M&lt;/td&gt;&lt;td&gt;+18.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$12.73M&lt;/td&gt;&lt;td&gt;$10.45M&lt;/td&gt;&lt;td&gt;-17.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784199.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784199:0000784199-24-000243</id>
+    <title>ARTIVION, INC.: 2 reported figures changed in a 10-Q filed 2024-11-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784199/000078419924000243/0000784199-24-000243-index.htm" />
+    <published>2024-11-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-09-30, -$382,000 to -$945,000.</summary>
+    <content type="html">&lt;p&gt;ARTIVION, INC. filed a 10-Q on 2024-11-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$382,000&lt;/td&gt;&lt;td&gt;-$945,000&lt;/td&gt;&lt;td&gt;-147.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$5.50M&lt;/td&gt;&lt;td&gt;$7.08M&lt;/td&gt;&lt;td&gt;+28.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784199.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784199:0000784199-24-000215</id>
+    <title>ARTIVION, INC.: 2 reported figures changed in a 10-Q filed 2024-08-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784199/000078419924000215/0000784199-24-000215-index.htm" />
+    <published>2024-08-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-06-30, -$262,000 to -$825,000.</summary>
+    <content type="html">&lt;p&gt;ARTIVION, INC. filed a 10-Q on 2024-08-09 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$262,000&lt;/td&gt;&lt;td&gt;-$825,000&lt;/td&gt;&lt;td&gt;-214.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$4.03M&lt;/td&gt;&lt;td&gt;$5.01M&lt;/td&gt;&lt;td&gt;+24.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784199.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784199:0000784199-24-000172</id>
+    <title>ARTIVION, INC.: 3 reported figures changed in a 10-Q filed 2024-05-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784199/000078419924000172/0000784199-24-000172-index.htm" />
+    <published>2024-05-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-03-31, -$130,000 to -$720,000.</summary>
+    <content type="html">&lt;p&gt;ARTIVION, INC. filed a 10-Q on 2024-05-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$130,000&lt;/td&gt;&lt;td&gt;-$720,000&lt;/td&gt;&lt;td&gt;-453.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$2.24M&lt;/td&gt;&lt;td&gt;$2.84M&lt;/td&gt;&lt;td&gt;+27.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$2.39M&lt;/td&gt;&lt;td&gt;$2.97M&lt;/td&gt;&lt;td&gt;+24.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784199.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784199:0000784199-24-000033</id>
+    <title>ARTIVION, INC.: 3 reported figures changed in a 10-K filed 2024-02-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784199/000078419924000033/0000784199-24-000033-index.htm" />
+    <published>2024-02-23T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2022-12-31, $0 to $1.70M.</summary>
+    <content type="html">&lt;p&gt;ARTIVION, INC. filed a 10-K on 2024-02-23 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$1.70M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$723,000&lt;/td&gt;&lt;td&gt;$249,000&lt;/td&gt;&lt;td&gt;+134.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.82M&lt;/td&gt;&lt;td&gt;$1.31M&lt;/td&gt;&lt;td&gt;-28.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784199.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784199:0000784199-23-000088</id>
+    <title>ARTIVION, INC.: 1 reported figure changed in a 10-Q filed 2023-05-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784199/000078419923000088/0000784199-23-000088-index.htm" />
+    <published>2023-05-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2022-12-31, $1.31M to $1.82M.</summary>
+    <content type="html">&lt;p&gt;ARTIVION, INC. filed a 10-Q on 2023-05-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.31M&lt;/td&gt;&lt;td&gt;$1.82M&lt;/td&gt;&lt;td&gt;+39.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784199.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

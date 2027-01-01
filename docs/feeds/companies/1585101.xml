@@ -2,11 +2,47 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1585101</id>
   <title>Restatement Radar: HINES GLOBAL INCOME TRUST, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1585101.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1585101.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1585101:0001585101-25-000028</id>
+    <title>HINES GLOBAL INCOME TRUST, INC.: 1 reported figure changed in a 10-Q filed 2025-05-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1585101/000158510125000028/0001585101-25-000028-index.htm" />
+    <published>2025-05-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Direct Operating Costs for 2024-03-31, $20.52M to $33.72M.</summary>
+    <content type="html">&lt;p&gt;HINES GLOBAL INCOME TRUST, INC. filed a 10-Q on 2025-05-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Direct Operating Costs&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$20.52M&lt;/td&gt;&lt;td&gt;$33.72M&lt;/td&gt;&lt;td&gt;+64.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1585101.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1585101:0001585101-25-000017</id>
+    <title>HINES GLOBAL INCOME TRUST, INC.: 2 reported figures changed in a 10-K filed 2025-03-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1585101/000158510125000017/0001585101-25-000017-index.htm" />
+    <published>2025-03-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Direct Operating Costs for 2022-12-31, $59.94M to $99.27M.</summary>
+    <content type="html">&lt;p&gt;HINES GLOBAL INCOME TRUST, INC. filed a 10-K on 2025-03-26 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Direct Operating Costs&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$59.94M&lt;/td&gt;&lt;td&gt;$99.27M&lt;/td&gt;&lt;td&gt;+65.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Direct Operating Costs&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$76.20M&lt;/td&gt;&lt;td&gt;$123.01M&lt;/td&gt;&lt;td&gt;+61.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1585101.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1585101:0001585101-24-000072</id>
+    <title>HINES GLOBAL INCOME TRUST, INC.: 2 reported figures changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1585101/000158510124000072/0001585101-24-000072-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Direct Operating Costs for 2023-09-30, $53.83M to $89.44M.</summary>
+    <content type="html">&lt;p&gt;HINES GLOBAL INCOME TRUST, INC. filed a 10-Q on 2024-11-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Direct Operating Costs&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$53.83M&lt;/td&gt;&lt;td&gt;$89.44M&lt;/td&gt;&lt;td&gt;+66.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Direct Operating Costs&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$19.58M&lt;/td&gt;&lt;td&gt;$31.83M&lt;/td&gt;&lt;td&gt;+62.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1585101.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1585101:0001585101-24-000050</id>
+    <title>HINES GLOBAL INCOME TRUST, INC.: 2 reported figures changed in a 10-Q filed 2024-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1585101/000158510124000050/0001585101-24-000050-index.htm" />
+    <published>2024-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Direct Operating Costs for 2023-06-30, $16.81M to $28.52M.</summary>
+    <content type="html">&lt;p&gt;HINES GLOBAL INCOME TRUST, INC. filed a 10-Q on 2024-08-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Direct Operating Costs&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$16.81M&lt;/td&gt;&lt;td&gt;$28.52M&lt;/td&gt;&lt;td&gt;+69.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Direct Operating Costs&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$34.25M&lt;/td&gt;&lt;td&gt;$57.60M&lt;/td&gt;&lt;td&gt;+68.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1585101.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

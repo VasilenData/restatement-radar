@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1516551</id>
   <title>Restatement Radar: SKYE BIOSCIENCE, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1516551.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1516551.json" />
   <author>
@@ -17,5 +17,77 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (sign_flip). Largest: Loss contingency accrual provision for 2024-12-31, -$4.23M to $4.23M.</summary>
     <content type="html">&lt;p&gt;SKYE BIOSCIENCE, INC. filed a 10-K on 2026-03-10 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Loss contingency accrual provision&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$4.23M&lt;/td&gt;&lt;td&gt;$4.23M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1516551.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1516551:0001516551-25-000042</id>
+    <title>SKYE BIOSCIENCE, INC.: 1 reported figure changed in a 10-Q filed 2025-05-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1516551/000151655125000042/0001516551-25-000042-index.htm" />
+    <published>2025-05-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Other Current Liabilities for 2024-03-31, $85,042 to $83,673.</summary>
+    <content type="html">&lt;p&gt;SKYE BIOSCIENCE, INC. filed a 10-Q on 2025-05-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Current Liabilities&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$85,042&lt;/td&gt;&lt;td&gt;$83,673&lt;/td&gt;&lt;td&gt;-1.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1516551.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1516551:0001516551-25-000027</id>
+    <title>SKYE BIOSCIENCE, INC.: 3 reported figures changed in a 10-K filed 2025-03-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1516551/000151655125000027/0001516551-25-000027-index.htm" />
+    <published>2025-03-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Current Assets for 2023-12-31, $257,790 to $488,790.</summary>
+    <content type="html">&lt;p&gt;SKYE BIOSCIENCE, INC. filed a 10-K on 2025-03-20 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Current Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$257,790&lt;/td&gt;&lt;td&gt;$488,790&lt;/td&gt;&lt;td&gt;+89.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$564,232&lt;/td&gt;&lt;td&gt;-$795,232&lt;/td&gt;&lt;td&gt;-40.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Loss Contingency, Accrual, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$6.05M&lt;/td&gt;&lt;td&gt;$6.26M&lt;/td&gt;&lt;td&gt;+3.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1516551.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1516551:0001516551-24-000070</id>
+    <title>SKYE BIOSCIENCE, INC.: 4 reported figures changed in a 10-Q filed 2024-08-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1516551/000151655124000070/0001516551-24-000070-index.htm" />
+    <published>2024-08-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2023-06-30, $0 to -$1.</summary>
+    <content type="html">&lt;p&gt;SKYE BIOSCIENCE, INC. filed a 10-Q on 2024-08-09 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$2&lt;/td&gt;&lt;td&gt;-21500.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$2&lt;/td&gt;&lt;td&gt;-21500.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1516551.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1516551:0001516551-24-000055</id>
+    <title>SKYE BIOSCIENCE, INC.: 4 reported figures changed in a 10-Q filed 2024-05-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1516551/000151655124000055/0001516551-24-000055-index.htm" />
+    <published>2024-05-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2023-03-31, -$0 to -$1.</summary>
+    <content type="html">&lt;p&gt;SKYE BIOSCIENCE, INC. filed a 10-Q on 2024-05-10 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-13600.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-13600.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$425,259&lt;/td&gt;&lt;td&gt;$194,259&lt;/td&gt;&lt;td&gt;-54.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$888,929&lt;/td&gt;&lt;td&gt;$1.12M&lt;/td&gt;&lt;td&gt;+26.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1516551.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1516551:0001516551-24-000048</id>
+    <title>SKYE BIOSCIENCE, INC.: 4 reported figures changed in a 10-K filed 2024-03-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1516551/000151655124000048/0001516551-24-000048-index.htm" />
+    <published>2024-03-22T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Long-Term Debt, Current for 2022-12-31, $0 to $1.85M.</summary>
+    <content type="html">&lt;p&gt;SKYE BIOSCIENCE, INC. filed a 10-K on 2024-03-22 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Long-Term Debt, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$1.85M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$9&lt;/td&gt;&lt;td&gt;-21825.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$9&lt;/td&gt;&lt;td&gt;-21825.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Debt, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.85M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1516551.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1516551:0001516551-23-000100</id>
+    <title>SKYE BIOSCIENCE, INC.: 2 reported figures changed in a 10-Q filed 2023-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1516551/000151655123000100/0001516551-23-000100-index.htm" />
+    <published>2023-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Common Stock, Value, Issued for 2022-12-31, $913,528 to $3,654.</summary>
+    <content type="html">&lt;p&gt;SKYE BIOSCIENCE, INC. filed a 10-Q on 2023-11-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$913,528&lt;/td&gt;&lt;td&gt;$3,654&lt;/td&gt;&lt;td&gt;-99.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital, Common Stock&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$62.82M&lt;/td&gt;&lt;td&gt;$63.73M&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1516551.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1516551:0001516551-23-000044</id>
+    <title>SKYE BIOSCIENCE, INC.: 2 reported figures changed in a 10-Q filed 2023-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1516551/000151655123000044/0001516551-23-000044-index.htm" />
+    <published>2023-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Loans Payable, Current for 2022-12-31, $0 to $55,451.</summary>
+    <content type="html">&lt;p&gt;SKYE BIOSCIENCE, INC. filed a 10-Q on 2023-08-07 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Loans Payable, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$55,451&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.42M&lt;/td&gt;&lt;td&gt;$1.37M&lt;/td&gt;&lt;td&gt;-3.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1516551.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1516551:0001516551-23-000041</id>
+    <title>SKYE BIOSCIENCE, INC.: 2 reported figures changed in a 10-Q filed 2023-05-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1516551/000151655123000041/0001516551-23-000041-index.htm" />
+    <published>2023-05-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Assets, Current for 2022-12-31, $412,018 to $481,588.</summary>
+    <content type="html">&lt;p&gt;SKYE BIOSCIENCE, INC. filed a 10-Q on 2023-05-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$412,018&lt;/td&gt;&lt;td&gt;$481,588&lt;/td&gt;&lt;td&gt;+16.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$850,377&lt;/td&gt;&lt;td&gt;$780,807&lt;/td&gt;&lt;td&gt;-8.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1516551.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

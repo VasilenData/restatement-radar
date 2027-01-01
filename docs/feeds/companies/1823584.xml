@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1823584</id>
   <title>Restatement Radar: ALLIANCE ENTERTAINMENT HOLDING CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1823584.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1823584.json" />
   <author>
@@ -11,11 +11,56 @@
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1823584:0001493152-25-021893</id>
-    <title>ALLIANCE ENTERTAINMENT HOLDING CORP: 2 reported figures changed in a 10-Q filed 2025-11-12</title>
+    <title>ALLIANCE ENTERTAINMENT HOLDING CORP: 8 reported figures changed in a 10-Q filed 2025-11-12</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1823584/000149315225021893/0001493152-25-021893-index.htm" />
     <published>2025-11-12T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>2 changes (recast_in_later_report). Largest: Other Assets, Current for 2025-06-30, $16.68M to $19.02M.</summary>
-    <content type="html">&lt;p&gt;ALLIANCE ENTERTAINMENT HOLDING CORP filed a 10-Q on 2025-11-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$16.68M&lt;/td&gt;&lt;td&gt;$19.02M&lt;/td&gt;&lt;td&gt;+14.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$97.37M&lt;/td&gt;&lt;td&gt;$95.03M&lt;/td&gt;&lt;td&gt;-2.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1823584.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report). Largest: Cash Provided by (Used in) Investing Activity, Including Discontinued Operation for 2024-09-30, -$10,000 to $5,000.</summary>
+    <content type="html">&lt;p&gt;ALLIANCE ENTERTAINMENT HOLDING CORP filed a 10-Q on 2025-11-12 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$10,000&lt;/td&gt;&lt;td&gt;$5,000&lt;/td&gt;&lt;td&gt;+150.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$486,000&lt;/td&gt;&lt;td&gt;-$1.18M&lt;/td&gt;&lt;td&gt;-142.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$1.18M&lt;/td&gt;&lt;td&gt;$486,000&lt;/td&gt;&lt;td&gt;-58.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$16.68M&lt;/td&gt;&lt;td&gt;$19.02M&lt;/td&gt;&lt;td&gt;+14.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$97.37M&lt;/td&gt;&lt;td&gt;$95.03M&lt;/td&gt;&lt;td&gt;-2.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$2.08M&lt;/td&gt;&lt;td&gt;$2.12M&lt;/td&gt;&lt;td&gt;+2.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$2.84M&lt;/td&gt;&lt;td&gt;-$2.88M&lt;/td&gt;&lt;td&gt;-1.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$3.24M&lt;/td&gt;&lt;td&gt;-$3.28M&lt;/td&gt;&lt;td&gt;-1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1823584.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1823584:0001493152-25-012989</id>
+    <title>ALLIANCE ENTERTAINMENT HOLDING CORP: 2 reported figures changed in a 10-K filed 2025-09-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1823584/000149315225012989/0001493152-25-012989-index.htm" />
+    <published>2025-09-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Operating Lease Liability for 2024-06-30, $16.97M to -$4.93M.</summary>
+    <content type="html">&lt;p&gt;ALLIANCE ENTERTAINMENT HOLDING CORP filed a 10-K on 2025-09-10 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$16.97M&lt;/td&gt;&lt;td&gt;-$4.93M&lt;/td&gt;&lt;td&gt;-129.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$423,000&lt;/td&gt;&lt;td&gt;-$464,000&lt;/td&gt;&lt;td&gt;-9.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1823584.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1823584:0001641172-25-010841</id>
+    <title>ALLIANCE ENTERTAINMENT HOLDING CORP: 7 reported figures changed in a 10-Q filed 2025-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1823584/000164117225010841/0001641172-25-010841-index.htm" />
+    <published>2025-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Proceeds from Issuance of Common Stock for 2024-03-31, $2.13M to $3.52M.</summary>
+    <content type="html">&lt;p&gt;ALLIANCE ENTERTAINMENT HOLDING CORP filed a 10-Q on 2025-05-15 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$2.13M&lt;/td&gt;&lt;td&gt;$3.52M&lt;/td&gt;&lt;td&gt;+65.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$800,000&lt;/td&gt;&lt;td&gt;-$676,000&lt;/td&gt;&lt;td&gt;+15.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$3.05M&lt;/td&gt;&lt;td&gt;-$3.18M&lt;/td&gt;&lt;td&gt;-4.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$46.58M&lt;/td&gt;&lt;td&gt;-$45.20M&lt;/td&gt;&lt;td&gt;+3.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$47.50M&lt;/td&gt;&lt;td&gt;$46.12M&lt;/td&gt;&lt;td&gt;-2.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$2.54M&lt;/td&gt;&lt;td&gt;-$2.50M&lt;/td&gt;&lt;td&gt;+1.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$14.07M&lt;/td&gt;&lt;td&gt;$13.95M&lt;/td&gt;&lt;td&gt;-0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1823584.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1823584:0001493152-25-006421</id>
+    <title>ALLIANCE ENTERTAINMENT HOLDING CORP: 5 reported figures changed in a 10-Q filed 2025-02-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1823584/000149315225006421/0001493152-25-006421-index.htm" />
+    <published>2025-02-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities for 2023-12-31, -$2.02M to -$1.86M.</summary>
+    <content type="html">&lt;p&gt;ALLIANCE ENTERTAINMENT HOLDING CORP filed a 10-Q on 2025-02-13 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$2.02M&lt;/td&gt;&lt;td&gt;-$1.86M&lt;/td&gt;&lt;td&gt;+8.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$6.47M&lt;/td&gt;&lt;td&gt;-$6.30M&lt;/td&gt;&lt;td&gt;+2.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$3.33M&lt;/td&gt;&lt;td&gt;-$3.29M&lt;/td&gt;&lt;td&gt;+1.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$14.45M&lt;/td&gt;&lt;td&gt;$14.28M&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$29.55M&lt;/td&gt;&lt;td&gt;$29.72M&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1823584.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1823584:0001410578-24-000022</id>
+    <title>ALLIANCE ENTERTAINMENT HOLDING CORP: 1 reported figure changed in a 10-Q filed 2024-02-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1823584/000141057824000022/0001410578-24-000022-index.htm" />
+    <published>2024-02-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation for 2022-12-31, $17,956 to $1.37M.</summary>
+    <content type="html">&lt;p&gt;ALLIANCE ENTERTAINMENT HOLDING CORP filed a 10-Q on 2024-02-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$17,956&lt;/td&gt;&lt;td&gt;$1.37M&lt;/td&gt;&lt;td&gt;+7552.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1823584.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1823584:0001410578-23-001354</id>
+    <title>ALLIANCE ENTERTAINMENT HOLDING CORP: 2 reported figures changed in a 10-Q filed 2023-05-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1823584/000141057823001354/0001410578-23-001354-index.htm" />
+    <published>2023-05-22T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Shareholders' equity for 2022-12-31, -$2.41M to $92.50M.</summary>
+    <content type="html">&lt;p&gt;ALLIANCE ENTERTAINMENT HOLDING CORP filed a 10-Q on 2023-05-22 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$2.41M&lt;/td&gt;&lt;td&gt;$92.50M&lt;/td&gt;&lt;td&gt;+3931.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$4.37M&lt;/td&gt;&lt;td&gt;$109.83M&lt;/td&gt;&lt;td&gt;+2614.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1823584.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

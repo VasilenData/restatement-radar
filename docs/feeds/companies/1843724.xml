@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1843724</id>
   <title>Restatement Radar: LANZATECH GLOBAL, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1843724.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json" />
   <author>
@@ -35,5 +35,104 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>4 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2024-12-31, -$1 to -$70.</summary>
     <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-K on 2026-03-31 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$70&lt;/td&gt;&lt;td&gt;-9858.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$70&lt;/td&gt;&lt;td&gt;-9858.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Fair Value Adjustment of Warrants&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$17.89M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1843724:0001628280-25-053255</id>
+    <title>LANZATECH GLOBAL, INC.: 5 reported figures changed in a 10-Q filed 2025-11-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1843724/000162828025053255/0001628280-25-053255-index.htm" />
+    <published>2025-11-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2024-09-30, -$0 to -$29.</summary>
+    <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-Q on 2025-11-19 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$29&lt;/td&gt;&lt;td&gt;-9913.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$29&lt;/td&gt;&lt;td&gt;-9913.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$56&lt;/td&gt;&lt;td&gt;-9912.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$56&lt;/td&gt;&lt;td&gt;-9912.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Fair Value Adjustment of Warrants&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$20.61M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1843724:0001628280-25-040832</id>
+    <title>LANZATECH GLOBAL, INC.: 1 reported figure changed in a 10-Q filed 2025-08-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1843724/000162828025040832/0001628280-25-040832-index.htm" />
+    <published>2025-08-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Fair Value Adjustment of Warrants for 2024-06-30, -$20.32M to $0.</summary>
+    <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-Q on 2025-08-19 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Fair Value Adjustment of Warrants&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$20.32M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1843724:0001628280-25-026381</id>
+    <title>LANZATECH GLOBAL, INC.: 1 reported figure changed in a 10-Q filed 2025-05-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1843724/000162828025026381/0001628280-25-026381-index.htm" />
+    <published>2025-05-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Equity Method Investments for 2024-03-31, $6.35M to $4.36M.</summary>
+    <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-Q on 2025-05-19 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity Method Investments&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$6.35M&lt;/td&gt;&lt;td&gt;$4.36M&lt;/td&gt;&lt;td&gt;-31.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1843724:0001628280-24-046524</id>
+    <title>LANZATECH GLOBAL, INC.: 2 reported figures changed in a 10-Q filed 2024-11-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1843724/000162828024046524/0001628280-24-046524-index.htm" />
+    <published>2024-11-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Cash Provided by (Used in) Investing Activity, Including Discontinued Operation for 2023-09-30, -$116.59M to -$56.49M.</summary>
+    <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-Q on 2024-11-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$116.59M&lt;/td&gt;&lt;td&gt;-$56.49M&lt;/td&gt;&lt;td&gt;+51.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$207.37M&lt;/td&gt;&lt;td&gt;$147.27M&lt;/td&gt;&lt;td&gt;-29.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1843724:0001628280-24-035831</id>
+    <title>LANZATECH GLOBAL, INC.: 2 reported figures changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1843724/000162828024035831/0001628280-24-035831-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Cash Provided by (Used in) Investing Activity, Including Discontinued Operation for 2023-06-30, -$120.02M to -$59.92M.</summary>
+    <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-Q on 2024-08-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$120.02M&lt;/td&gt;&lt;td&gt;-$59.92M&lt;/td&gt;&lt;td&gt;+50.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$206.81M&lt;/td&gt;&lt;td&gt;$146.71M&lt;/td&gt;&lt;td&gt;-29.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1843724:0001628280-24-021946</id>
+    <title>LANZATECH GLOBAL, INC.: 2 reported figures changed in a 10-Q filed 2024-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1843724/000162828024021946/0001628280-24-021946-index.htm" />
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Cash Provided by (Used in) Investing Activity, Including Discontinued Operation for 2023-03-31, -$110.57M to -$50.47M.</summary>
+    <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-Q on 2024-05-09 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$110.57M&lt;/td&gt;&lt;td&gt;-$50.47M&lt;/td&gt;&lt;td&gt;+54.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$206.48M&lt;/td&gt;&lt;td&gt;$146.38M&lt;/td&gt;&lt;td&gt;-29.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1843724:0001628280-24-008069</id>
+    <title>LANZATECH GLOBAL, INC.: 6 reported figures changed in a 10-K filed 2024-02-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1843724/000162828024008069/0001628280-24-008069-index.htm" />
+    <published>2024-02-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Cash Provided by (Used in) Investing Activity, Including Discontinued Operation for 2022-12-31, $9,000 to -$10.69M.</summary>
+    <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-K on 2024-02-29 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$9,000&lt;/td&gt;&lt;td&gt;-$10.69M&lt;/td&gt;&lt;td&gt;-118833.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$345,728&lt;/td&gt;&lt;td&gt;-$84.70M&lt;/td&gt;&lt;td&gt;-24399.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1.36M&lt;/td&gt;&lt;td&gt;-$76.36M&lt;/td&gt;&lt;td&gt;-5520.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$6.49M&lt;/td&gt;&lt;td&gt;-$75.60M&lt;/td&gt;&lt;td&gt;-1064.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Fair Value Adjustment of Warrants&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$2.97M&lt;/td&gt;&lt;td&gt;$1.95M&lt;/td&gt;&lt;td&gt;+165.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$309,320&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1843724:0001628280-23-040513</id>
+    <title>LANZATECH GLOBAL, INC.: 4 reported figures changed in a 10-Q/A filed 2023-12-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1843724/000162828023040513/0001628280-23-040513-index.htm" />
+    <published>2023-12-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (amendment). Largest: Liabilities for 2023-06-30, $90.70M to $117.44M.</summary>
+    <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-Q/A on 2023-12-04 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$90.70M&lt;/td&gt;&lt;td&gt;$117.44M&lt;/td&gt;&lt;td&gt;+29.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$302.34M&lt;/td&gt;&lt;td&gt;$268.53M&lt;/td&gt;&lt;td&gt;-11.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$302.34M&lt;/td&gt;&lt;td&gt;$268.53M&lt;/td&gt;&lt;td&gt;-11.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$996.70M&lt;/td&gt;&lt;td&gt;$936.16M&lt;/td&gt;&lt;td&gt;-6.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1843724:0001628280-23-040512</id>
+    <title>LANZATECH GLOBAL, INC.: 5 reported figures changed in a 10-Q/A filed 2023-12-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1843724/000162828023040512/0001628280-23-040512-index.htm" />
+    <published>2023-12-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (amendment). Largest: Derivative Instruments and Hedges, Noncurrent for 2023-03-31, $15.95M to $0.</summary>
+    <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-Q/A on 2023-12-04 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Derivative Instruments and Hedges, Noncurrent&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$15.95M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$78.14M&lt;/td&gt;&lt;td&gt;$122.74M&lt;/td&gt;&lt;td&gt;+57.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$988.19M&lt;/td&gt;&lt;td&gt;$927.64M&lt;/td&gt;&lt;td&gt;-6.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$307.96M&lt;/td&gt;&lt;td&gt;$292.00M&lt;/td&gt;&lt;td&gt;-5.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$307.96M&lt;/td&gt;&lt;td&gt;$292.00M&lt;/td&gt;&lt;td&gt;-5.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1843724:0001628280-23-038368</id>
+    <title>LANZATECH GLOBAL, INC.: 2 reported figures changed in a 10-Q filed 2023-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1843724/000162828023038368/0001628280-23-038368-index.htm" />
+    <published>2023-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Shareholders' equity for 2023-06-30, $211.64M to $151.09M.</summary>
+    <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-Q on 2023-11-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$211.64M&lt;/td&gt;&lt;td&gt;$151.09M&lt;/td&gt;&lt;td&gt;-28.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$229.81M&lt;/td&gt;&lt;td&gt;$169.26M&lt;/td&gt;&lt;td&gt;-26.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1843724:0001628280-23-018273</id>
+    <title>LANZATECH GLOBAL, INC.: 13 reported figures changed in a 10-Q filed 2023-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1843724/000162828023018273/0001628280-23-018273-index.htm" />
+    <published>2023-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>13 changes (recast_in_later_report). Largest: Additional Paid in Capital for 2022-12-31, $0 to $24.78M.</summary>
+    <content type="html">&lt;p&gt;LANZATECH GLOBAL, INC. filed a 10-Q on 2023-05-15 that changed 13 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$24.78M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$6,671&lt;/td&gt;&lt;td&gt;$83.71M&lt;/td&gt;&lt;td&gt;+1254734.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$6,671&lt;/td&gt;&lt;td&gt;$83.05M&lt;/td&gt;&lt;td&gt;+1244765.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$197,316&lt;/td&gt;&lt;td&gt;$123.90M&lt;/td&gt;&lt;td&gt;+62691.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$343,399&lt;/td&gt;&lt;td&gt;$128.73M&lt;/td&gt;&lt;td&gt;+37387.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$8.33M&lt;/td&gt;&lt;td&gt;-$456.25M&lt;/td&gt;&lt;td&gt;-5374.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$8.33M&lt;/td&gt;&lt;td&gt;-$428.72M&lt;/td&gt;&lt;td&gt;-5044.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$10.74M&lt;/td&gt;&lt;td&gt;-$354.92M&lt;/td&gt;&lt;td&gt;-3204.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$9.71M&lt;/td&gt;&lt;td&gt;$124.95M&lt;/td&gt;&lt;td&gt;+1186.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$6.87M&lt;/td&gt;&lt;td&gt;$55.98M&lt;/td&gt;&lt;td&gt;+714.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.49M&lt;/td&gt;&lt;td&gt;$7.46M&lt;/td&gt;&lt;td&gt;+198.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$152.49M&lt;/td&gt;&lt;td&gt;$176.86M&lt;/td&gt;&lt;td&gt;+16.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;1 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1843724.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

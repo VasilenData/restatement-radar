@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1394056</id>
   <title>Restatement Radar: ONE STOP SYSTEMS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1394056.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1394056.json" />
   <author>
@@ -35,5 +35,41 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>33 changes (recast_in_later_report). Largest: Increase (Decrease) in Accounts Receivable for 2024-12-31, $190,339 to -$833,680.</summary>
     <content type="html">&lt;p&gt;ONE STOP SYSTEMS, INC. filed a 10-K on 2026-03-18 that changed 33 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$190,339&lt;/td&gt;&lt;td&gt;-$833,680&lt;/td&gt;&lt;td&gt;-538.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$726,502&lt;/td&gt;&lt;td&gt;$2,560&lt;/td&gt;&lt;td&gt;-99.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Nonoperating&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$74,116&lt;/td&gt;&lt;td&gt;$4,027&lt;/td&gt;&lt;td&gt;-94.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gross Profit&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$7.72M&lt;/td&gt;&lt;td&gt;$622,924&lt;/td&gt;&lt;td&gt;-91.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$926,231&lt;/td&gt;&lt;td&gt;$223,211&lt;/td&gt;&lt;td&gt;-75.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$658,303&lt;/td&gt;&lt;td&gt;-$211,794&lt;/td&gt;&lt;td&gt;+67.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Inventory, Net&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$13.18M&lt;/td&gt;&lt;td&gt;$5.69M&lt;/td&gt;&lt;td&gt;-56.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue from contracts with customers&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$54.69M&lt;/td&gt;&lt;td&gt;$24.56M&lt;/td&gt;&lt;td&gt;-55.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$2.07M&lt;/td&gt;&lt;td&gt;$955,099&lt;/td&gt;&lt;td&gt;-53.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$46.98M&lt;/td&gt;&lt;td&gt;$23.94M&lt;/td&gt;&lt;td&gt;-49.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$8.18M&lt;/td&gt;&lt;td&gt;$4.19M&lt;/td&gt;&lt;td&gt;-48.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$45,353&lt;/td&gt;&lt;td&gt;$24,040&lt;/td&gt;&lt;td&gt;-47.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;21 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1394056.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1394056:0000950170-25-041974</id>
+    <title>ONE STOP SYSTEMS, INC.: 1 reported figure changed in a 10-K filed 2025-03-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1394056/000095017025041974/0000950170-25-041974-index.htm" />
+    <published>2025-03-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities for 2023-12-31, $106,381 to $83,789.</summary>
+    <content type="html">&lt;p&gt;ONE STOP SYSTEMS, INC. filed a 10-K on 2025-03-19 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$106,381&lt;/td&gt;&lt;td&gt;$83,789&lt;/td&gt;&lt;td&gt;-21.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1394056.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1394056:0000950170-24-121839</id>
+    <title>ONE STOP SYSTEMS, INC.: 1 reported figure changed in a 10-Q filed 2024-11-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1394056/000095017024121839/0000950170-24-121839-index.htm" />
+    <published>2024-11-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities for 2023-09-30, $1.40M to $1.35M.</summary>
+    <content type="html">&lt;p&gt;ONE STOP SYSTEMS, INC. filed a 10-Q on 2024-11-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.40M&lt;/td&gt;&lt;td&gt;$1.35M&lt;/td&gt;&lt;td&gt;-3.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1394056.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1394056:0000950170-24-093868</id>
+    <title>ONE STOP SYSTEMS, INC.: 1 reported figure changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1394056/000095017024093868/0000950170-24-093868-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities for 2023-06-30, $2.09M to $2.13M.</summary>
+    <content type="html">&lt;p&gt;ONE STOP SYSTEMS, INC. filed a 10-Q on 2024-08-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$2.09M&lt;/td&gt;&lt;td&gt;$2.13M&lt;/td&gt;&lt;td&gt;+1.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1394056.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1394056:0000950170-24-056865</id>
+    <title>ONE STOP SYSTEMS, INC.: 1 reported figure changed in a 10-Q filed 2024-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1394056/000095017024056865/0000950170-24-056865-index.htm" />
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities for 2023-03-31, $638,959 to $658,543.</summary>
+    <content type="html">&lt;p&gt;ONE STOP SYSTEMS, INC. filed a 10-Q on 2024-05-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$638,959&lt;/td&gt;&lt;td&gt;$658,543&lt;/td&gt;&lt;td&gt;+3.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1394056.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,11 +2,83 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1903392</id>
   <title>Restatement Radar: CLIMATEROCK</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1903392.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903392.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1903392:0001213900-24-098432</id>
+    <title>CLIMATEROCK: 3 reported figures changed in a 10-Q filed 2024-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903392/000121390024098432/0001213900-24-098432-index.htm" />
+    <published>2024-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities for 2023-09-30, $129,504 to $39,504.</summary>
+    <content type="html">&lt;p&gt;CLIMATEROCK filed a 10-Q on 2024-11-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$129,504&lt;/td&gt;&lt;td&gt;$39,504&lt;/td&gt;&lt;td&gt;-69.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$331,201&lt;/td&gt;&lt;td&gt;$301,201&lt;/td&gt;&lt;td&gt;-9.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.18M&lt;/td&gt;&lt;td&gt;$1.09M&lt;/td&gt;&lt;td&gt;-7.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903392.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1903392:0001213900-24-067669</id>
+    <title>CLIMATEROCK: 3 reported figures changed in a 10-Q filed 2024-08-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903392/000121390024067669/0001213900-24-067669-index.htm" />
+    <published>2024-08-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities for 2023-06-30, $122,998 to $62,998.</summary>
+    <content type="html">&lt;p&gt;CLIMATEROCK filed a 10-Q on 2024-08-12 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$122,998&lt;/td&gt;&lt;td&gt;$62,998&lt;/td&gt;&lt;td&gt;-48.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$846,000&lt;/td&gt;&lt;td&gt;$786,000&lt;/td&gt;&lt;td&gt;-7.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$439,375&lt;/td&gt;&lt;td&gt;$409,375&lt;/td&gt;&lt;td&gt;-6.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903392.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1903392:0001213900-24-043817</id>
+    <title>CLIMATEROCK: 2 reported figures changed in a 10-Q filed 2024-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903392/000121390024043817/0001213900-24-043817-index.htm" />
+    <published>2024-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities for 2023-03-31, -$46,378 to -$71,079.</summary>
+    <content type="html">&lt;p&gt;CLIMATEROCK filed a 10-Q on 2024-05-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$46,378&lt;/td&gt;&lt;td&gt;-$71,079&lt;/td&gt;&lt;td&gt;-53.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$386,791&lt;/td&gt;&lt;td&gt;$356,791&lt;/td&gt;&lt;td&gt;-7.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903392.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1903392:0001213900-24-023601</id>
+    <title>CLIMATEROCK: 3 reported figures changed in a 10-K filed 2024-03-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903392/000121390024023601/0001213900-24-023601-index.htm" />
+    <published>2024-03-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities for 2022-12-31, $990,141 to $919,842.</summary>
+    <content type="html">&lt;p&gt;CLIMATEROCK filed a 10-K on 2024-03-18 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$990,141&lt;/td&gt;&lt;td&gt;$919,842&lt;/td&gt;&lt;td&gt;-7.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.01M&lt;/td&gt;&lt;td&gt;$935,421&lt;/td&gt;&lt;td&gt;-7.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Costs and Expenses&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.77M&lt;/td&gt;&lt;td&gt;$1.67M&lt;/td&gt;&lt;td&gt;-5.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903392.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1903392:0001213900-24-022794</id>
+    <title>CLIMATEROCK: 2 reported figures changed in a 10-Q/A filed 2024-03-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903392/000121390024022794/0001213900-24-022794-index.htm" />
+    <published>2024-03-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (amendment). Largest: Assets, Current for 2023-09-30, $28.02M to $111,619.</summary>
+    <content type="html">&lt;p&gt;CLIMATEROCK filed a 10-Q/A on 2024-03-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$28.02M&lt;/td&gt;&lt;td&gt;$111,619&lt;/td&gt;&lt;td&gt;-99.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$4.99M&lt;/td&gt;&lt;td&gt;$2.63M&lt;/td&gt;&lt;td&gt;-47.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903392.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1903392:0001213900-24-022791</id>
+    <title>CLIMATEROCK: 2 reported figures changed in a 10-Q/A filed 2024-03-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903392/000121390024022791/0001213900-24-022791-index.htm" />
+    <published>2024-03-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (amendment). Largest: Assets, Current for 2023-06-30, $27.56M to $235,974.</summary>
+    <content type="html">&lt;p&gt;CLIMATEROCK filed a 10-Q/A on 2024-03-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$27.56M&lt;/td&gt;&lt;td&gt;$235,974&lt;/td&gt;&lt;td&gt;-99.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$4.56M&lt;/td&gt;&lt;td&gt;$2.20M&lt;/td&gt;&lt;td&gt;-51.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903392.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1903392:0001213900-24-022789</id>
+    <title>CLIMATEROCK: 2 reported figures changed in a 10-Q/A filed 2024-03-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903392/000121390024022789/0001213900-24-022789-index.htm" />
+    <published>2024-03-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (amendment). Largest: Assets, Current for 2023-03-31, $82.03M to $135,084.</summary>
+    <content type="html">&lt;p&gt;CLIMATEROCK filed a 10-Q/A on 2024-03-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$82.03M&lt;/td&gt;&lt;td&gt;$135,084&lt;/td&gt;&lt;td&gt;-99.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$3.87M&lt;/td&gt;&lt;td&gt;$1.51M&lt;/td&gt;&lt;td&gt;-61.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903392.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1903392:0001213900-24-022780</id>
+    <title>CLIMATEROCK: 2 reported figures changed in a 10-K/A filed 2024-03-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903392/000121390024022780/0001213900-24-022780-index.htm" />
+    <published>2024-03-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (amendment). Largest: Assets, Current for 2022-12-31, $81.56M to $518,253.</summary>
+    <content type="html">&lt;p&gt;CLIMATEROCK filed a 10-K/A on 2024-03-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$81.56M&lt;/td&gt;&lt;td&gt;$518,253&lt;/td&gt;&lt;td&gt;-99.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3.85M&lt;/td&gt;&lt;td&gt;$1.49M&lt;/td&gt;&lt;td&gt;-61.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903392.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

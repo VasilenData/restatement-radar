@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1771515</id>
   <title>Restatement Radar: GROCERY OUTLET HOLDING CORP.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1771515.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1771515.json" />
   <author>
@@ -17,5 +17,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Selling, General and Administrative Expense for 2024-12-31, $1.24B to $1.23B.</summary>
     <content type="html">&lt;p&gt;GROCERY OUTLET HOLDING CORP. filed a 10-K on 2026-03-04 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.24B&lt;/td&gt;&lt;td&gt;$1.23B&lt;/td&gt;&lt;td&gt;-1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1771515.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1771515:0001771515-25-000169</id>
+    <title>GROCERY OUTLET HOLDING CORP.: 1 reported figure changed in a 10-Q filed 2025-11-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1771515/000177151525000169/0001771515-25-000169-index.htm" />
+    <published>2025-11-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accounts Payable, Trade for 2024-09-30, -$59.66M to -$15.86M.</summary>
+    <content type="html">&lt;p&gt;GROCERY OUTLET HOLDING CORP. filed a 10-Q on 2025-11-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable, Trade&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$59.66M&lt;/td&gt;&lt;td&gt;-$15.86M&lt;/td&gt;&lt;td&gt;+73.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1771515.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1771515:0001771515-25-000141</id>
+    <title>GROCERY OUTLET HOLDING CORP.: 1 reported figure changed in a 10-Q filed 2025-08-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1771515/000177151525000141/0001771515-25-000141-index.htm" />
+    <published>2025-08-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accounts Payable, Trade for 2024-06-30, -$45.21M to -$3.20M.</summary>
+    <content type="html">&lt;p&gt;GROCERY OUTLET HOLDING CORP. filed a 10-Q on 2025-08-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable, Trade&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$45.21M&lt;/td&gt;&lt;td&gt;-$3.20M&lt;/td&gt;&lt;td&gt;+92.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1771515.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1771515:0001771515-25-000090</id>
+    <title>GROCERY OUTLET HOLDING CORP.: 1 reported figure changed in a 10-Q filed 2025-05-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1771515/000177151525000090/0001771515-25-000090-index.htm" />
+    <published>2025-05-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accounts Payable, Trade for 2024-03-31, -$17.43M to $13.75M.</summary>
+    <content type="html">&lt;p&gt;GROCERY OUTLET HOLDING CORP. filed a 10-Q on 2025-05-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable, Trade&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$17.43M&lt;/td&gt;&lt;td&gt;$13.75M&lt;/td&gt;&lt;td&gt;+178.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1771515.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1771515:0001771515-25-000017</id>
+    <title>GROCERY OUTLET HOLDING CORP.: 2 reported figures changed in a 10-K filed 2025-02-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1771515/000177151525000017/0001771515-25-000017-index.htm" />
+    <published>2025-02-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Accounts Payable, Trade for 2022-12-31, $35.09M to $16.10M.</summary>
+    <content type="html">&lt;p&gt;GROCERY OUTLET HOLDING CORP. filed a 10-K on 2025-02-26 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable, Trade&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$35.09M&lt;/td&gt;&lt;td&gt;$16.10M&lt;/td&gt;&lt;td&gt;-54.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable, Trade&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$91.05M&lt;/td&gt;&lt;td&gt;$73.77M&lt;/td&gt;&lt;td&gt;-19.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1771515.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1771515:0001771515-24-000016</id>
+    <title>GROCERY OUTLET HOLDING CORP.: 2 reported figures changed in a 10-K filed 2024-02-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1771515/000177151524000016/0001771515-24-000016-index.htm" />
+    <published>2024-02-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Selling, General and Administrative Expense for 2022-12-31, $889.35M to $997.11M.</summary>
+    <content type="html">&lt;p&gt;GROCERY OUTLET HOLDING CORP. filed a 10-K on 2024-02-28 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$889.35M&lt;/td&gt;&lt;td&gt;$997.11M&lt;/td&gt;&lt;td&gt;+12.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$773.72M&lt;/td&gt;&lt;td&gt;$859.69M&lt;/td&gt;&lt;td&gt;+11.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1771515.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

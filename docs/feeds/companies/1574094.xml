@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1574094</id>
   <title>Restatement Radar: RENOVORX, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1574094.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1574094.json" />
   <author>
@@ -17,5 +17,32 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report, sign_flip). Largest: Shareholders' equity for 2023-12-31, -$3.00M to $3.00M.</summary>
     <content type="html">&lt;p&gt;RENOVORX, INC. filed a 10-K on 2026-03-30 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$3.00M&lt;/td&gt;&lt;td&gt;$3.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$15.02M&lt;/td&gt;&lt;td&gt;$17.25M&lt;/td&gt;&lt;td&gt;+14.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1574094.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1574094:0001641172-25-024020</id>
+    <title>RENOVORX, INC.: 1 reported figure changed in a 10-Q filed 2025-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1574094/000164117225024020/0001641172-25-024020-index.htm" />
+    <published>2025-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expense and Other Assets for 2024-06-30, $70,000 to $19,000.</summary>
+    <content type="html">&lt;p&gt;RENOVORX, INC. filed a 10-Q on 2025-08-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$70,000&lt;/td&gt;&lt;td&gt;$19,000&lt;/td&gt;&lt;td&gt;-72.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1574094.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1574094:0001641172-25-010935</id>
+    <title>RENOVORX, INC.: 1 reported figure changed in a 10-Q filed 2025-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1574094/000164117225010935/0001641172-25-010935-index.htm" />
+    <published>2025-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expense and Other Assets for 2024-03-31, $79,000 to $53,000.</summary>
+    <content type="html">&lt;p&gt;RENOVORX, INC. filed a 10-Q on 2025-05-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$79,000&lt;/td&gt;&lt;td&gt;$53,000&lt;/td&gt;&lt;td&gt;-32.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1574094.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1574094:0001493152-24-045137</id>
+    <title>RENOVORX, INC.: 1 reported figure changed in a 10-Q filed 2024-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1574094/000149315224045137/0001493152-24-045137-index.htm" />
+    <published>2024-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Fair Value Adjustment of Warrants for 2023-09-30, -$3.48M to -$3.09M.</summary>
+    <content type="html">&lt;p&gt;RENOVORX, INC. filed a 10-Q on 2024-11-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Fair Value Adjustment of Warrants&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$3.48M&lt;/td&gt;&lt;td&gt;-$3.09M&lt;/td&gt;&lt;td&gt;+11.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1574094.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

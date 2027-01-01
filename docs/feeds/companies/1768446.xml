@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1768446</id>
   <title>Restatement Radar: CLIMB BIO, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1768446.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1768446.json" />
   <author>
@@ -28,12 +28,48 @@
     <content type="html">&lt;p&gt;CLIMB BIO, INC. filed a 10-K on 2026-03-05 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$42,000&lt;/td&gt;&lt;td&gt;-$9,000&lt;/td&gt;&lt;td&gt;-121.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$14.18M&lt;/td&gt;&lt;td&gt;$14.34M&lt;/td&gt;&lt;td&gt;+1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1768446.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1768446:0001193125-25-268086</id>
+    <title>CLIMB BIO, INC.: 3 reported figures changed in a 10-Q filed 2025-11-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1768446/000119312525268086/0001193125-25-268086-index.htm" />
+    <published>2025-11-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Gain (Loss), Foreign Currency Transaction, before Tax for 2024-09-30, $99,000 to $17,000.</summary>
+    <content type="html">&lt;p&gt;CLIMB BIO, INC. filed a 10-Q on 2025-11-06 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$99,000&lt;/td&gt;&lt;td&gt;$17,000&lt;/td&gt;&lt;td&gt;-82.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$6.09M&lt;/td&gt;&lt;td&gt;$6.24M&lt;/td&gt;&lt;td&gt;+2.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$8.22M&lt;/td&gt;&lt;td&gt;$8.38M&lt;/td&gt;&lt;td&gt;+1.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1768446.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1768446:0000950170-25-106916</id>
-    <title>CLIMB BIO, INC.: 1 reported figure changed in a 10-Q filed 2025-08-12</title>
+    <title>CLIMB BIO, INC.: 2 reported figures changed in a 10-Q filed 2025-08-12</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1768446/000095017025106916/0000950170-25-106916-index.htm" />
     <published>2025-08-12T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Other Assets, Noncurrent for 2024-12-31, $215,000 to $16,000.</summary>
-    <content type="html">&lt;p&gt;CLIMB BIO, INC. filed a 10-Q on 2025-08-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$215,000&lt;/td&gt;&lt;td&gt;$16,000&lt;/td&gt;&lt;td&gt;-92.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1768446.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Gain (Loss), Foreign Currency Transaction, before Tax for 2024-06-30, -$9,000 to -$35,000.</summary>
+    <content type="html">&lt;p&gt;CLIMB BIO, INC. filed a 10-Q on 2025-08-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$9,000&lt;/td&gt;&lt;td&gt;-$35,000&lt;/td&gt;&lt;td&gt;-288.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$215,000&lt;/td&gt;&lt;td&gt;$16,000&lt;/td&gt;&lt;td&gt;-92.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1768446.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1768446:0000950170-25-044350</id>
+    <title>CLIMB BIO, INC.: 2 reported figures changed in a 10-K filed 2025-03-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1768446/000095017025044350/0000950170-25-044350-index.htm" />
+    <published>2025-03-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2023-12-31, $15,000 to $22,000.</summary>
+    <content type="html">&lt;p&gt;CLIMB BIO, INC. filed a 10-K on 2025-03-25 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$15,000&lt;/td&gt;&lt;td&gt;$22,000&lt;/td&gt;&lt;td&gt;+46.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Liability, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$22,000&lt;/td&gt;&lt;td&gt;$15,000&lt;/td&gt;&lt;td&gt;-31.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1768446.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1768446:0000950170-24-096626</id>
+    <title>CLIMB BIO, INC.: 4 reported figures changed in a 10-Q filed 2024-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1768446/000095017024096626/0000950170-24-096626-index.htm" />
+    <published>2024-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Operating Lease, Liability, Noncurrent for 2023-12-31, $15,000 to $22,000.</summary>
+    <content type="html">&lt;p&gt;CLIMB BIO, INC. filed a 10-Q on 2024-08-14 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Liability, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$15,000&lt;/td&gt;&lt;td&gt;$22,000&lt;/td&gt;&lt;td&gt;+46.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$22,000&lt;/td&gt;&lt;td&gt;$15,000&lt;/td&gt;&lt;td&gt;-31.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;+12.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;+12.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1768446.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1768446:0000950170-23-063675</id>
+    <title>CLIMB BIO, INC.: 6 reported figures changed in a 10-Q filed 2023-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1768446/000095017023063675/0000950170-23-063675-index.htm" />
+    <published>2023-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2022-06-30, -$1 to -$1.</summary>
+    <content type="html">&lt;p&gt;CLIMB BIO, INC. filed a 10-Q on 2023-11-14 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-34.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-34.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;+33.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;+33.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-13.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-13.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1768446.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

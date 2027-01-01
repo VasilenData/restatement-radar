@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1794669</id>
   <title>Restatement Radar: SHIFT4 PAYMENTS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1794669.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1794669.json" />
   <author>
@@ -37,12 +37,66 @@
     <content type="html">&lt;p&gt;SHIFT4 PAYMENTS, INC. filed a 10-K on 2026-02-27 that changed 64 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss), Foreign Currency Transaction, after Tax&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$400,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expenses, Other&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$6.80M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expenses, Other&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$9.90M&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;-79.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$1.60M&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;+37.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$1.50M&lt;/td&gt;&lt;td&gt;-$2.00M&lt;/td&gt;&lt;td&gt;-33.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss), Foreign Currency Transaction, after Tax&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$2.50M&lt;/td&gt;&lt;td&gt;-$3.00M&lt;/td&gt;&lt;td&gt;-20.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Deposits&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$1.20M&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;+16.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$3.40M&lt;/td&gt;&lt;td&gt;-$3.00M&lt;/td&gt;&lt;td&gt;+11.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;+11.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.80M&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;+11.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$6.50M&lt;/td&gt;&lt;td&gt;$7.00M&lt;/td&gt;&lt;td&gt;+7.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$5.40M&lt;/td&gt;&lt;td&gt;-$5.00M&lt;/td&gt;&lt;td&gt;+7.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;52 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1794669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1794669:0001794669-25-000035</id>
+    <title>SHIFT4 PAYMENTS, INC.: 3 reported figures changed in a 10-Q filed 2025-11-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1794669/000179466925000035/0001794669-25-000035-index.htm" />
+    <published>2025-11-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expenses, Other for 2024-09-30, $18.50M to $11.50M.</summary>
+    <content type="html">&lt;p&gt;SHIFT4 PAYMENTS, INC. filed a 10-Q on 2025-11-06 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expenses, Other&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$18.50M&lt;/td&gt;&lt;td&gt;$11.50M&lt;/td&gt;&lt;td&gt;-37.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$354.90M&lt;/td&gt;&lt;td&gt;$369.30M&lt;/td&gt;&lt;td&gt;+4.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$950.60M&lt;/td&gt;&lt;td&gt;$936.20M&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1794669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1794669:0001794669-25-000027</id>
+    <title>SHIFT4 PAYMENTS, INC.: 3 reported figures changed in a 10-Q filed 2025-08-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1794669/000179466925000027/0001794669-25-000027-index.htm" />
+    <published>2025-08-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Cash Provided by (Used in) Financing Activity, Including Discontinued Operation for 2024-06-30, -$100.80M to -$154.80M.</summary>
+    <content type="html">&lt;p&gt;SHIFT4 PAYMENTS, INC. filed a 10-Q on 2025-08-05 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$100.80M&lt;/td&gt;&lt;td&gt;-$154.80M&lt;/td&gt;&lt;td&gt;-53.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$172.80M&lt;/td&gt;&lt;td&gt;$226.80M&lt;/td&gt;&lt;td&gt;+31.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expenses, Other&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$14.30M&lt;/td&gt;&lt;td&gt;$11.40M&lt;/td&gt;&lt;td&gt;-20.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1794669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1794669:0001794669-25-000019</id>
-    <title>SHIFT4 PAYMENTS, INC.: 1 reported figure changed in a 10-Q filed 2025-04-29</title>
+    <title>SHIFT4 PAYMENTS, INC.: 4 reported figures changed in a 10-Q filed 2025-04-29</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1794669/000179466925000019/0001794669-25-000019-index.htm" />
     <published>2025-04-29T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Prepaid Expense and Other Assets, Current for 2024-12-31, $42.80M to $51.70M.</summary>
-    <content type="html">&lt;p&gt;SHIFT4 PAYMENTS, INC. filed a 10-Q on 2025-04-29 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$42.80M&lt;/td&gt;&lt;td&gt;$51.70M&lt;/td&gt;&lt;td&gt;+20.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1794669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Cash Provided by (Used in) Financing Activity, Including Discontinued Operation for 2024-03-31, -$29.80M to -$88.10M.</summary>
+    <content type="html">&lt;p&gt;SHIFT4 PAYMENTS, INC. filed a 10-Q on 2025-04-29 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$29.80M&lt;/td&gt;&lt;td&gt;-$88.10M&lt;/td&gt;&lt;td&gt;-195.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$56.70M&lt;/td&gt;&lt;td&gt;$115.00M&lt;/td&gt;&lt;td&gt;+102.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$42.80M&lt;/td&gt;&lt;td&gt;$51.70M&lt;/td&gt;&lt;td&gt;+20.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expenses, Other&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$8.50M&lt;/td&gt;&lt;td&gt;$7.80M&lt;/td&gt;&lt;td&gt;-8.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1794669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1794669:0001794669-25-000011</id>
+    <title>SHIFT4 PAYMENTS, INC.: 3 reported figures changed in a 10-K filed 2025-02-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1794669/000179466925000011/0001794669-25-000011-index.htm" />
+    <published>2025-02-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Assets, Noncurrent for 2023-12-31, $18.70M to $80.90M.</summary>
+    <content type="html">&lt;p&gt;SHIFT4 PAYMENTS, INC. filed a 10-K on 2025-02-19 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$18.70M&lt;/td&gt;&lt;td&gt;$80.90M&lt;/td&gt;&lt;td&gt;+332.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$152.20M&lt;/td&gt;&lt;td&gt;-$109.90M&lt;/td&gt;&lt;td&gt;+27.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$388.30M&lt;/td&gt;&lt;td&gt;$346.00M&lt;/td&gt;&lt;td&gt;-10.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1794669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1794669:0001794669-24-000033</id>
+    <title>SHIFT4 PAYMENTS, INC.: 1 reported figure changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1794669/000179466924000033/0001794669-24-000033-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2023-12-31, $17.30M to $14.00M.</summary>
+    <content type="html">&lt;p&gt;SHIFT4 PAYMENTS, INC. filed a 10-Q on 2024-11-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$17.30M&lt;/td&gt;&lt;td&gt;$14.00M&lt;/td&gt;&lt;td&gt;-19.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1794669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1794669:0001794669-24-000007</id>
+    <title>SHIFT4 PAYMENTS, INC.: 2 reported figures changed in a 10-K filed 2024-02-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1794669/000179466924000007/0001794669-24-000007-index.htm" />
+    <published>2024-02-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2021-12-31, $300,000 to $100,000.</summary>
+    <content type="html">&lt;p&gt;SHIFT4 PAYMENTS, INC. filed a 10-K on 2024-02-29 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$300,000&lt;/td&gt;&lt;td&gt;$100,000&lt;/td&gt;&lt;td&gt;-66.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$700,000&lt;/td&gt;&lt;td&gt;-$900,000&lt;/td&gt;&lt;td&gt;-28.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1794669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1794669:0001794669-23-000011</id>
+    <title>SHIFT4 PAYMENTS, INC.: 1 reported figure changed in a 10-Q filed 2023-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1794669/000179466923000011/0001794669-23-000011-index.htm" />
+    <published>2023-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Cash and equivalents for 2022-12-31, $776.50M to $702.50M.</summary>
+    <content type="html">&lt;p&gt;SHIFT4 PAYMENTS, INC. filed a 10-Q on 2023-05-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$776.50M&lt;/td&gt;&lt;td&gt;$702.50M&lt;/td&gt;&lt;td&gt;-9.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1794669.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1746129</id>
   <title>Restatement Radar: BANK7 CORP.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1746129.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1746129.json" />
   <author>
@@ -26,5 +26,23 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>4 changes (sign_flip). Largest: Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax for 2023-12-31, $4,000 to -$4,000.</summary>
     <content type="html">&lt;p&gt;BANK7 CORP. filed a 10-K on 2026-03-17 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$4,000&lt;/td&gt;&lt;td&gt;-$4,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1,000&lt;/td&gt;&lt;td&gt;-$1,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;OCI, Debt Securities, Available-for-Sale, Unrealized Holding Gain (Loss), before Adjustment, Tax&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;OCI, Debt Securities, Available-for-Sale, Unrealized Holding Gain (Loss), before Adjustment, Tax&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$335,000&lt;/td&gt;&lt;td&gt;$335,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1746129.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1746129:0001140361-24-045199</id>
+    <title>BANK7 CORP.: 1 reported figure changed in a 10-Q filed 2024-11-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1746129/000114036124045199/0001140361-24-045199-index.htm" />
+    <published>2024-11-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: OCI, Debt Securities, Available-for-Sale, Unrealized Holding Gain (Loss), before Adjustment, Tax for 2023-09-30, -$70,000 to $70,000.</summary>
+    <content type="html">&lt;p&gt;BANK7 CORP. filed a 10-Q on 2024-11-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;OCI, Debt Securities, Available-for-Sale, Unrealized Holding Gain (Loss), before Adjustment, Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$70,000&lt;/td&gt;&lt;td&gt;$70,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1746129.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1746129:0001140361-24-014984</id>
+    <title>BANK7 CORP.: 3 reported figures changed in a 10-K filed 2024-03-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1746129/000114036124014984/0001140361-24-014984-index.htm" />
+    <published>2024-03-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report, scale_error). Largest: Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax for 2022-12-31, $31.00M to $31,000.</summary>
+    <content type="html">&lt;p&gt;BANK7 CORP. filed a 10-K on 2024-03-25 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$31.00M&lt;/td&gt;&lt;td&gt;$31,000&lt;/td&gt;&lt;td&gt;-99.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$862,000&lt;/td&gt;&lt;td&gt;$1.04M&lt;/td&gt;&lt;td&gt;+20.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$29.95M&lt;/td&gt;&lt;td&gt;$30.13M&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1746129.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

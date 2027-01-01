@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:864749</id>
   <title>Restatement Radar: TRIMBLE INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/864749.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/864749.json" />
   <author>
@@ -37,12 +37,39 @@
     <content type="html">&lt;p&gt;TRIMBLE INC. filed a 10-Q on 2025-05-12 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$100,000&lt;/td&gt;&lt;td&gt;$3.40M&lt;/td&gt;&lt;td&gt;+3500.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$145.50M&lt;/td&gt;&lt;td&gt;$268.90M&lt;/td&gt;&lt;td&gt;+84.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$264.10M&lt;/td&gt;&lt;td&gt;$387.60M&lt;/td&gt;&lt;td&gt;+46.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/864749.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:864749:0000864749-25-000013</id>
+    <title>TRIMBLE INC.: 2 reported figures changed in a 10-Q filed 2025-01-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/864749/000086474925000013/0000864749-25-000013-index.htm" />
+    <published>2025-01-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-06-30, -$17.80M to $9.40M.</summary>
+    <content type="html">&lt;p&gt;TRIMBLE INC. filed a 10-Q on 2025-01-16 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$17.80M&lt;/td&gt;&lt;td&gt;$9.40M&lt;/td&gt;&lt;td&gt;+152.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$48.80M&lt;/td&gt;&lt;td&gt;$38.50M&lt;/td&gt;&lt;td&gt;-21.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/864749.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:864749:0000864749-25-000012</id>
-    <title>TRIMBLE INC.: 1 reported figure changed in a 10-Q filed 2025-01-16</title>
+    <title>TRIMBLE INC.: 4 reported figures changed in a 10-Q filed 2025-01-16</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/864749/000086474925000012/0000864749-25-000012-index.htm" />
     <published>2025-01-16T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Other Assets, Noncurrent for 2023-12-31, $375.50M to $247.80M.</summary>
-    <content type="html">&lt;p&gt;TRIMBLE INC. filed a 10-Q on 2025-01-16 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$375.50M&lt;/td&gt;&lt;td&gt;$247.80M&lt;/td&gt;&lt;td&gt;-34.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/864749.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-03-31, $900,000 to $27.80M.</summary>
+    <content type="html">&lt;p&gt;TRIMBLE INC. filed a 10-Q on 2025-01-16 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;$27.80M&lt;/td&gt;&lt;td&gt;+2988.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$34.80M&lt;/td&gt;&lt;td&gt;$3.20M&lt;/td&gt;&lt;td&gt;-90.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$375.50M&lt;/td&gt;&lt;td&gt;$247.80M&lt;/td&gt;&lt;td&gt;-34.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$31.90M&lt;/td&gt;&lt;td&gt;$27.90M&lt;/td&gt;&lt;td&gt;-12.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/864749.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:864749:0000864749-24-000047</id>
+    <title>TRIMBLE INC.: 2 reported figures changed in a 10-K filed 2024-02-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/864749/000086474924000047/0000864749-24-000047-index.htm" />
+    <published>2024-02-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Assets, Current for 2022-12-31, $201.40M to $127.70M.</summary>
+    <content type="html">&lt;p&gt;TRIMBLE INC. filed a 10-K on 2024-02-26 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$201.40M&lt;/td&gt;&lt;td&gt;$127.70M&lt;/td&gt;&lt;td&gt;-36.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Business&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$43.90M&lt;/td&gt;&lt;td&gt;$41.40M&lt;/td&gt;&lt;td&gt;-5.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/864749.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:864749:0000864749-23-000191</id>
+    <title>TRIMBLE INC.: 2 reported figures changed in a 10-Q filed 2023-11-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/864749/000086474923000191/0000864749-23-000191-index.htm" />
+    <published>2023-11-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2022-12-31, $134.40M to $175.30M.</summary>
+    <content type="html">&lt;p&gt;TRIMBLE INC. filed a 10-Q on 2023-11-03 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$134.40M&lt;/td&gt;&lt;td&gt;$175.30M&lt;/td&gt;&lt;td&gt;+30.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$188.10M&lt;/td&gt;&lt;td&gt;$164.40M&lt;/td&gt;&lt;td&gt;-12.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/864749.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

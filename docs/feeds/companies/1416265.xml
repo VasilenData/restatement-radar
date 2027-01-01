@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1416265</id>
   <title>Restatement Radar: PROSPER MARKETPLACE, INC</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1416265.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1416265.json" />
   <author>
@@ -17,5 +17,41 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Proceeds from Issuance of Secured Debt for 2024-12-31, -$2.50M to $0.</summary>
     <content type="html">&lt;p&gt;PROSPER MARKETPLACE, INC filed a 10-K on 2026-03-26 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Secured Debt&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$2.50M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1416265.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1416265:0001416265-25-000006</id>
+    <title>PROSPER MARKETPLACE, INC: 6 reported figures changed in a 10-K filed 2025-03-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1416265/000141626525000006/0001416265-25-000006-index.htm" />
+    <published>2025-03-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2022-12-31, -$12,000 to $1.66M.</summary>
+    <content type="html">&lt;p&gt;PROSPER MARKETPLACE, INC filed a 10-K on 2025-03-26 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$12,000&lt;/td&gt;&lt;td&gt;$1.66M&lt;/td&gt;&lt;td&gt;+13966.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$1.50M&lt;/td&gt;&lt;td&gt;-$370,000&lt;/td&gt;&lt;td&gt;+75.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.19M&lt;/td&gt;&lt;td&gt;$3.05M&lt;/td&gt;&lt;td&gt;+39.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$12.35M&lt;/td&gt;&lt;td&gt;$15.27M&lt;/td&gt;&lt;td&gt;+23.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$4.16M&lt;/td&gt;&lt;td&gt;$3.38M&lt;/td&gt;&lt;td&gt;-18.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$11.53M&lt;/td&gt;&lt;td&gt;$11.28M&lt;/td&gt;&lt;td&gt;-2.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1416265.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1416265:0001416265-24-000053</id>
+    <title>PROSPER MARKETPLACE, INC: 3 reported figures changed in a 10-Q filed 2024-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1416265/000141626524000053/0001416265-24-000053-index.htm" />
+    <published>2024-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-09-30, $319,000 to -$45,000.</summary>
+    <content type="html">&lt;p&gt;PROSPER MARKETPLACE, INC filed a 10-Q on 2024-11-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$319,000&lt;/td&gt;&lt;td&gt;-$45,000&lt;/td&gt;&lt;td&gt;-114.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$10.12M&lt;/td&gt;&lt;td&gt;$12.88M&lt;/td&gt;&lt;td&gt;+27.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.10M&lt;/td&gt;&lt;td&gt;$816,000&lt;/td&gt;&lt;td&gt;-25.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1416265.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1416265:0001416265-24-000034</id>
+    <title>PROSPER MARKETPLACE, INC: 3 reported figures changed in a 10-Q filed 2024-08-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1416265/000141626524000034/0001416265-24-000034-index.htm" />
+    <published>2024-08-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-06-30, -$276,000 to $427,000.</summary>
+    <content type="html">&lt;p&gt;PROSPER MARKETPLACE, INC filed a 10-Q on 2024-08-15 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$276,000&lt;/td&gt;&lt;td&gt;$427,000&lt;/td&gt;&lt;td&gt;+254.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.50M&lt;/td&gt;&lt;td&gt;$2.04M&lt;/td&gt;&lt;td&gt;+36.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$3.82M&lt;/td&gt;&lt;td&gt;$3.90M&lt;/td&gt;&lt;td&gt;+2.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1416265.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1416265:0001416265-24-000018</id>
+    <title>PROSPER MARKETPLACE, INC: 2 reported figures changed in a 10-Q filed 2024-05-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1416265/000141626524000018/0001416265-24-000018-index.htm" />
+    <published>2024-05-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-03-31, $391,000 to $774,000.</summary>
+    <content type="html">&lt;p&gt;PROSPER MARKETPLACE, INC filed a 10-Q on 2024-05-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$391,000&lt;/td&gt;&lt;td&gt;$774,000&lt;/td&gt;&lt;td&gt;+98.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$1.47M&lt;/td&gt;&lt;td&gt;-$1.24M&lt;/td&gt;&lt;td&gt;+15.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1416265.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

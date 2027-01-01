@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:91419</id>
   <title>Restatement Radar: J M SMUCKER CO</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/91419.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json" />
   <author>
@@ -37,13 +37,22 @@
     <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-Q on 2026-02-26 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2025-01-31&lt;/td&gt;&lt;td&gt;$10.20M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:91419:0000091419-25-000106</id>
+    <title>J M SMUCKER CO: 1 reported figure changed in a 10-Q filed 2025-11-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/91419/000009141925000106/0000091419-25-000106-index.htm" />
+    <published>2025-11-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2024-10-31, $15.00M to $100,000.</summary>
+    <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-Q on 2025-11-25 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$15.00M&lt;/td&gt;&lt;td&gt;$100,000&lt;/td&gt;&lt;td&gt;-99.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:91419:0000091419-25-000071</id>
-    <title>J M SMUCKER CO: 2 reported figures changed in a 10-Q filed 2025-08-27</title>
+    <title>J M SMUCKER CO: 3 reported figures changed in a 10-Q filed 2025-08-27</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/91419/000009141925000071/0000091419-25-000071-index.htm" />
     <published>2025-08-27T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2025-04-30, $60.40M to $159.20M.</summary>
-    <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-Q on 2025-08-27 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;$60.40M&lt;/td&gt;&lt;td&gt;$159.20M&lt;/td&gt;&lt;td&gt;+163.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;$301.10M&lt;/td&gt;&lt;td&gt;$533.70M&lt;/td&gt;&lt;td&gt;+77.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2025-04-30, $60.40M to $159.20M.</summary>
+    <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-Q on 2025-08-27 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;$60.40M&lt;/td&gt;&lt;td&gt;$159.20M&lt;/td&gt;&lt;td&gt;+163.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$48.70M&lt;/td&gt;&lt;td&gt;$100,000&lt;/td&gt;&lt;td&gt;-99.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;$301.10M&lt;/td&gt;&lt;td&gt;$533.70M&lt;/td&gt;&lt;td&gt;+77.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:91419:0000091419-25-000056</id>
@@ -53,5 +62,68 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2024-04-30, $164.10M to $65.70M.</summary>
     <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-K on 2025-06-18 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$164.10M&lt;/td&gt;&lt;td&gt;$65.70M&lt;/td&gt;&lt;td&gt;-60.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$620.30M&lt;/td&gt;&lt;td&gt;$356.00M&lt;/td&gt;&lt;td&gt;-42.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:91419:0000091419-25-000011</id>
+    <title>J M SMUCKER CO: 3 reported figures changed in a 10-Q filed 2025-02-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/91419/000009141925000011/0000091419-25-000011-index.htm" />
+    <published>2025-02-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Operating Income (Expense), Net for 2024-01-31, -$40.20M to -$27.30M.</summary>
+    <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-Q on 2025-02-27 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;-$40.20M&lt;/td&gt;&lt;td&gt;-$27.30M&lt;/td&gt;&lt;td&gt;+32.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;$24.90M&lt;/td&gt;&lt;td&gt;$27.70M&lt;/td&gt;&lt;td&gt;+11.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;$3.10M&lt;/td&gt;&lt;td&gt;$3.40M&lt;/td&gt;&lt;td&gt;+9.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:91419:0000091419-24-000103</id>
+    <title>J M SMUCKER CO: 4 reported figures changed in a 10-Q filed 2024-11-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/91419/000009141924000103/0000091419-24-000103-index.htm" />
+    <published>2024-11-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Operating Income (Expense), Net for 2023-10-31, -$45.40M to -$31.60M.</summary>
+    <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-Q on 2024-11-26 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;-$45.40M&lt;/td&gt;&lt;td&gt;-$31.60M&lt;/td&gt;&lt;td&gt;+30.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;-$4.00M&lt;/td&gt;&lt;td&gt;-$2.80M&lt;/td&gt;&lt;td&gt;+30.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;-$43.30M&lt;/td&gt;&lt;td&gt;-$30.70M&lt;/td&gt;&lt;td&gt;+29.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;$21.40M&lt;/td&gt;&lt;td&gt;$23.20M&lt;/td&gt;&lt;td&gt;+8.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:91419:0000091419-24-000077</id>
+    <title>J M SMUCKER CO: 3 reported figures changed in a 10-Q filed 2024-08-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/91419/000009141924000077/0000091419-24-000077-index.htm" />
+    <published>2024-08-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2024-04-30, $65.70M to $164.10M.</summary>
+    <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-Q on 2024-08-28 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$65.70M&lt;/td&gt;&lt;td&gt;$164.10M&lt;/td&gt;&lt;td&gt;+149.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$315.50M&lt;/td&gt;&lt;td&gt;$620.30M&lt;/td&gt;&lt;td&gt;+96.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;$12.30M&lt;/td&gt;&lt;td&gt;$13.00M&lt;/td&gt;&lt;td&gt;+5.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:91419:0000091419-24-000054</id>
+    <title>J M SMUCKER CO: 2 reported figures changed in a 10-K filed 2024-06-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/91419/000009141924000054/0000091419-24-000054-index.htm" />
+    <published>2024-06-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2023-04-30, $183.60M to $72.40M.</summary>
+    <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-K on 2024-06-18 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$183.60M&lt;/td&gt;&lt;td&gt;$72.40M&lt;/td&gt;&lt;td&gt;-60.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$373.20M&lt;/td&gt;&lt;td&gt;$154.00M&lt;/td&gt;&lt;td&gt;-58.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:91419:0000091419-24-000010</id>
+    <title>J M SMUCKER CO: 3 reported figures changed in a 10-Q filed 2024-02-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/91419/000009141924000010/0000091419-24-000010-index.htm" />
+    <published>2024-02-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-01-31, -$2.20M to $5.60M.</summary>
+    <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-Q on 2024-02-27 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$2.20M&lt;/td&gt;&lt;td&gt;$5.60M&lt;/td&gt;&lt;td&gt;+354.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$2.60M&lt;/td&gt;&lt;td&gt;$500,000&lt;/td&gt;&lt;td&gt;+119.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$26.20M&lt;/td&gt;&lt;td&gt;-$29.30M&lt;/td&gt;&lt;td&gt;-11.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:91419:0000091419-23-000113</id>
+    <title>J M SMUCKER CO: 2 reported figures changed in a 10-Q filed 2023-08-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/91419/000009141923000113/0000091419-23-000113-index.htm" />
+    <published>2023-08-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2023-04-30, $72.40M to $183.60M.</summary>
+    <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-Q on 2023-08-29 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$72.40M&lt;/td&gt;&lt;td&gt;$183.60M&lt;/td&gt;&lt;td&gt;+153.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$154.00M&lt;/td&gt;&lt;td&gt;$373.20M&lt;/td&gt;&lt;td&gt;+142.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:91419:0000091419-23-000072</id>
+    <title>J M SMUCKER CO: 2 reported figures changed in a 10-K filed 2023-06-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/91419/000009141923000072/0000091419-23-000072-index.htm" />
+    <published>2023-06-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2022-04-30, $249.50M to $80.40M.</summary>
+    <content type="html">&lt;p&gt;J M SMUCKER CO filed a 10-K on 2023-06-20 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2022-04-30&lt;/td&gt;&lt;td&gt;$249.50M&lt;/td&gt;&lt;td&gt;$80.40M&lt;/td&gt;&lt;td&gt;-67.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-04-30&lt;/td&gt;&lt;td&gt;$345.60M&lt;/td&gt;&lt;td&gt;$148.50M&lt;/td&gt;&lt;td&gt;-57.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/91419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

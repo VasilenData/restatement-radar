@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1469367</id>
   <title>Restatement Radar: SUNRUN INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1469367.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1469367.json" />
   <author>
@@ -17,5 +17,59 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Contract with Customer, Liability for 2024-12-31, $1.34B to $1.30B.</summary>
     <content type="html">&lt;p&gt;SUNRUN INC. filed a 10-Q on 2026-05-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Contract with Customer, Liability&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.34B&lt;/td&gt;&lt;td&gt;$1.30B&lt;/td&gt;&lt;td&gt;-2.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1469367.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1469367:0001628280-26-012289</id>
+    <title>SUNRUN INC.: 1 reported figure changed in a 10-K filed 2026-02-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1469367/000162828026012289/0001628280-26-012289-index.htm" />
+    <published>2026-02-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Goodwill, Impairment Loss for 2023-09-30, $1.16B to $1.20B.</summary>
+    <content type="html">&lt;p&gt;SUNRUN INC. filed a 10-K on 2026-02-26 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill, Impairment Loss&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.16B&lt;/td&gt;&lt;td&gt;$1.20B&lt;/td&gt;&lt;td&gt;+3.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1469367.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1469367:0001469367-25-000039</id>
+    <title>SUNRUN INC.: 2 reported figures changed in a 10-K filed 2025-02-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1469367/000146936725000039/0001469367-25-000039-index.htm" />
+    <published>2025-02-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Repayments of Lines of Credit for 2023-12-31, $1.13B to $1.09B.</summary>
+    <content type="html">&lt;p&gt;SUNRUN INC. filed a 10-K on 2025-02-27 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Lines of Credit&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1.13B&lt;/td&gt;&lt;td&gt;$1.09B&lt;/td&gt;&lt;td&gt;-3.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Lines of Credit&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1.17B&lt;/td&gt;&lt;td&gt;$1.12B&lt;/td&gt;&lt;td&gt;-3.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1469367.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1469367:0001469367-24-000199</id>
+    <title>SUNRUN INC.: 2 reported figures changed in a 10-Q filed 2024-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1469367/000146936724000199/0001469367-24-000199-index.htm" />
+    <published>2024-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: General and Administrative Expense for 2023-09-30, $48.45M to $53.25M.</summary>
+    <content type="html">&lt;p&gt;SUNRUN INC. filed a 10-Q on 2024-11-07 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$48.45M&lt;/td&gt;&lt;td&gt;$53.25M&lt;/td&gt;&lt;td&gt;+9.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$156.70M&lt;/td&gt;&lt;td&gt;$163.96M&lt;/td&gt;&lt;td&gt;+4.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1469367.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1469367:0001469367-24-000146</id>
+    <title>SUNRUN INC.: 2 reported figures changed in a 10-Q filed 2024-08-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1469367/000146936724000146/0001469367-24-000146-index.htm" />
+    <published>2024-08-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: General and Administrative Expense for 2023-06-30, $108.25M to $110.70M.</summary>
+    <content type="html">&lt;p&gt;SUNRUN INC. filed a 10-Q on 2024-08-06 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$108.25M&lt;/td&gt;&lt;td&gt;$110.70M&lt;/td&gt;&lt;td&gt;+2.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$56.37M&lt;/td&gt;&lt;td&gt;$57.48M&lt;/td&gt;&lt;td&gt;+2.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1469367.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1469367:0001469367-24-000092</id>
+    <title>SUNRUN INC.: 1 reported figure changed in a 10-Q filed 2024-05-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1469367/000146936724000092/0001469367-24-000092-index.htm" />
+    <published>2024-05-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: General and Administrative Expense for 2023-03-31, $51.89M to $53.23M.</summary>
+    <content type="html">&lt;p&gt;SUNRUN INC. filed a 10-Q on 2024-05-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$51.89M&lt;/td&gt;&lt;td&gt;$53.23M&lt;/td&gt;&lt;td&gt;+2.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1469367.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1469367:0001469367-24-000024</id>
+    <title>SUNRUN INC.: 3 reported figures changed in a 10-K filed 2024-02-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1469367/000146936724000024/0001469367-24-000024-index.htm" />
+    <published>2024-02-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Contract with Customer, Liability for 2020-12-31, $799.30M to $873.60M.</summary>
+    <content type="html">&lt;p&gt;SUNRUN INC. filed a 10-K on 2024-02-21 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Contract with Customer, Liability&lt;/td&gt;&lt;td&gt;2020-12-31&lt;/td&gt;&lt;td&gt;$799.30M&lt;/td&gt;&lt;td&gt;$873.60M&lt;/td&gt;&lt;td&gt;+9.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$189.25M&lt;/td&gt;&lt;td&gt;$194.61M&lt;/td&gt;&lt;td&gt;+2.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$259.17M&lt;/td&gt;&lt;td&gt;$264.54M&lt;/td&gt;&lt;td&gt;+2.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1469367.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,11 +2,47 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:783324</id>
   <title>Restatement Radar: VISTA GOLD CORP</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/783324.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/783324.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:783324:0000783324-25-000055</id>
+    <title>VISTA GOLD CORP: 4 reported figures changed in a 10-Q filed 2025-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/783324/000078332425000055/0000783324-25-000055-index.htm" />
+    <published>2025-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: General and Administrative Expense for 2024-09-30, $720,000 to $738,000.</summary>
+    <content type="html">&lt;p&gt;VISTA GOLD CORP filed a 10-Q on 2025-11-12 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$720,000&lt;/td&gt;&lt;td&gt;$738,000&lt;/td&gt;&lt;td&gt;+2.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Carrying Costs, Property and Exploration Rights&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$2.51M&lt;/td&gt;&lt;td&gt;$2.46M&lt;/td&gt;&lt;td&gt;-1.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$2.73M&lt;/td&gt;&lt;td&gt;$2.77M&lt;/td&gt;&lt;td&gt;+1.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Carrying Costs, Property and Exploration Rights&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$1.10M&lt;/td&gt;&lt;td&gt;$1.08M&lt;/td&gt;&lt;td&gt;-1.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/783324.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:783324:0000783324-25-000044</id>
+    <title>VISTA GOLD CORP: 8 reported figures changed in a 10-Q filed 2025-08-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/783324/000078332425000044/0000783324-25-000044-index.htm" />
+    <published>2025-08-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report). Largest: Gain (Loss) on Disposition of Property Plant Equipment, Excluding Oil and Gas Property and Timber Property for 2024-06-30, $900,000 to $802,000.</summary>
+    <content type="html">&lt;p&gt;VISTA GOLD CORP filed a 10-Q on 2025-08-12 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Property Plant Equipment, Excluding Oil and Gas Property and Timber Property&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;$802,000&lt;/td&gt;&lt;td&gt;-10.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Sale of Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;$802,000&lt;/td&gt;&lt;td&gt;-10.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$2.79M&lt;/td&gt;&lt;td&gt;-$2.69M&lt;/td&gt;&lt;td&gt;+3.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Carrying Costs, Property and Exploration Rights&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$645,000&lt;/td&gt;&lt;td&gt;$629,000&lt;/td&gt;&lt;td&gt;-2.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$763,000&lt;/td&gt;&lt;td&gt;$779,000&lt;/td&gt;&lt;td&gt;+2.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Carrying Costs, Property and Exploration Rights&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.41M&lt;/td&gt;&lt;td&gt;$1.38M&lt;/td&gt;&lt;td&gt;-2.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$2.01M&lt;/td&gt;&lt;td&gt;$2.04M&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$16.79M&lt;/td&gt;&lt;td&gt;$16.69M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/783324.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:783324:0000783324-25-000028</id>
+    <title>VISTA GOLD CORP: 6 reported figures changed in a 10-Q filed 2025-05-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/783324/000078332425000028/0000783324-25-000028-index.htm" />
+    <published>2025-05-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Gain (Loss) on Disposition of Property Plant Equipment, Excluding Oil and Gas Property and Timber Property for 2024-03-31, $900,000 to $802,000.</summary>
+    <content type="html">&lt;p&gt;VISTA GOLD CORP filed a 10-Q on 2025-05-01 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Property Plant Equipment, Excluding Oil and Gas Property and Timber Property&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;$802,000&lt;/td&gt;&lt;td&gt;-10.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Sale of Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;$802,000&lt;/td&gt;&lt;td&gt;-10.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$1.42M&lt;/td&gt;&lt;td&gt;-$1.32M&lt;/td&gt;&lt;td&gt;+6.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Carrying Costs, Property and Exploration Rights&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$765,000&lt;/td&gt;&lt;td&gt;$752,000&lt;/td&gt;&lt;td&gt;-1.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$7.34M&lt;/td&gt;&lt;td&gt;$7.25M&lt;/td&gt;&lt;td&gt;-1.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.24M&lt;/td&gt;&lt;td&gt;$1.26M&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/783324.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:783324:0000783324-25-000008</id>
+    <title>VISTA GOLD CORP: 2 reported figures changed in a 10-K filed 2025-02-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/783324/000078332425000008/0000783324-25-000008-index.htm" />
+    <published>2025-02-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Carrying Costs, Property and Exploration Rights for 2023-12-31, $3.26M to $3.22M.</summary>
+    <content type="html">&lt;p&gt;VISTA GOLD CORP filed a 10-K on 2025-02-28 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Carrying Costs, Property and Exploration Rights&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$3.26M&lt;/td&gt;&lt;td&gt;$3.22M&lt;/td&gt;&lt;td&gt;-1.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$3.46M&lt;/td&gt;&lt;td&gt;$3.50M&lt;/td&gt;&lt;td&gt;+1.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/783324.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

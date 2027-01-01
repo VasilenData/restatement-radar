@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1070296</id>
   <title>Restatement Radar: FIRST CAPITAL INC</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1070296.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1070296.json" />
   <author>
@@ -19,12 +19,75 @@
     <content type="html">&lt;p&gt;FIRST CAPITAL INC filed a 10-K on 2026-03-31 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Short-Term Debt&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$333.00M&lt;/td&gt;&lt;td&gt;$354.50M&lt;/td&gt;&lt;td&gt;+206.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Short-Term Debt&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$189.25M&lt;/td&gt;&lt;td&gt;$167.75M&lt;/td&gt;&lt;td&gt;+188.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$290,000&lt;/td&gt;&lt;td&gt;$351,000&lt;/td&gt;&lt;td&gt;+21.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$283,000&lt;/td&gt;&lt;td&gt;$340,000&lt;/td&gt;&lt;td&gt;+20.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$85.27M&lt;/td&gt;&lt;td&gt;$84.74M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1070296.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1070296:0001104659-25-112606</id>
+    <title>FIRST CAPITAL INC: 4 reported figures changed in a 10-Q filed 2025-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1070296/000110465925112606/0001104659-25-112606-index.htm" />
+    <published>2025-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Noninterest Income, Other Operating Income for 2024-09-30, $48,000 to $71,000.</summary>
+    <content type="html">&lt;p&gt;FIRST CAPITAL INC filed a 10-Q on 2025-11-14 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$48,000&lt;/td&gt;&lt;td&gt;$71,000&lt;/td&gt;&lt;td&gt;+47.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Treasury Stock, Value, Acquired, Cost Method&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$54,000&lt;/td&gt;&lt;td&gt;$41,000&lt;/td&gt;&lt;td&gt;-24.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$236,000&lt;/td&gt;&lt;td&gt;$284,000&lt;/td&gt;&lt;td&gt;+20.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Treasury Stock, Value, Acquired, Cost Method&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$41,000&lt;/td&gt;&lt;td&gt;$34,000&lt;/td&gt;&lt;td&gt;-17.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1070296.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1070296:0001558370-25-011580</id>
+    <title>FIRST CAPITAL INC: 2 reported figures changed in a 10-Q filed 2025-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1070296/000155837025011580/0001558370-25-011580-index.htm" />
+    <published>2025-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Noninterest Income, Other Operating Income for 2024-06-30, $68,000 to $80,000.</summary>
+    <content type="html">&lt;p&gt;FIRST CAPITAL INC filed a 10-Q on 2025-08-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$68,000&lt;/td&gt;&lt;td&gt;$80,000&lt;/td&gt;&lt;td&gt;+17.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$188,000&lt;/td&gt;&lt;td&gt;$213,000&lt;/td&gt;&lt;td&gt;+13.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1070296.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1070296:0001171843-25-003186</id>
-    <title>FIRST CAPITAL INC: 1 reported figure changed in a 10-Q filed 2025-05-14</title>
+    <title>FIRST CAPITAL INC: 2 reported figures changed in a 10-Q filed 2025-05-14</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1070296/000117184325003186/0001171843-25-003186-index.htm" />
     <published>2025-05-14T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Interest-Bearing Deposits in Banks and Other Financial Institutions for 2024-12-31, $5.48M to $87.50M.</summary>
-    <content type="html">&lt;p&gt;FIRST CAPITAL INC filed a 10-Q on 2025-05-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest-Bearing Deposits in Banks and Other Financial Institutions&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$5.48M&lt;/td&gt;&lt;td&gt;$87.50M&lt;/td&gt;&lt;td&gt;+1497.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1070296.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Interest-Bearing Deposits in Banks and Other Financial Institutions for 2024-12-31, $5.48M to $87.50M.</summary>
+    <content type="html">&lt;p&gt;FIRST CAPITAL INC filed a 10-Q on 2025-05-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest-Bearing Deposits in Banks and Other Financial Institutions&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$5.48M&lt;/td&gt;&lt;td&gt;$87.50M&lt;/td&gt;&lt;td&gt;+1497.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$120,000&lt;/td&gt;&lt;td&gt;$133,000&lt;/td&gt;&lt;td&gt;+10.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1070296.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1070296:0001171843-25-001868</id>
+    <title>FIRST CAPITAL INC: 1 reported figure changed in a 10-K filed 2025-03-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1070296/000117184325001868/0001171843-25-001868-index.htm" />
+    <published>2025-03-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Treasury Stock, Value, Acquired, Cost Method for 2023-12-31, $525,000 to $502,000.</summary>
+    <content type="html">&lt;p&gt;FIRST CAPITAL INC filed a 10-K on 2025-03-31 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Treasury Stock, Value, Acquired, Cost Method&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$525,000&lt;/td&gt;&lt;td&gt;$502,000&lt;/td&gt;&lt;td&gt;-4.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1070296.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1070296:0001171843-24-006378</id>
+    <title>FIRST CAPITAL INC: 2 reported figures changed in a 10-Q filed 2024-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1070296/000117184324006378/0001171843-24-006378-index.htm" />
+    <published>2024-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Gains (Losses) on Sales of Investment Real Estate for 2023-09-30, $0 to $32,000.</summary>
+    <content type="html">&lt;p&gt;FIRST CAPITAL INC filed a 10-Q on 2024-11-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gains (Losses) on Sales of Investment Real Estate&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$32,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from FHLBank Borrowings, Financing Activities&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$15.00M&lt;/td&gt;&lt;td&gt;$130.00M&lt;/td&gt;&lt;td&gt;+766.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1070296.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1070296:0001171843-24-004793</id>
+    <title>FIRST CAPITAL INC: 3 reported figures changed in a 10-Q filed 2024-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1070296/000117184324004793/0001171843-24-004793-index.htm" />
+    <published>2024-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Gains (Losses) on Sales of Investment Real Estate for 2023-06-30, $0 to $51,000.</summary>
+    <content type="html">&lt;p&gt;FIRST CAPITAL INC filed a 10-Q on 2024-08-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gains (Losses) on Sales of Investment Real Estate&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$51,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Other Short-Term Borrowings&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$135,000&lt;/td&gt;&lt;td&gt;$77,000&lt;/td&gt;&lt;td&gt;-43.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Other Short-Term Borrowings&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$135,000&lt;/td&gt;&lt;td&gt;$77,000&lt;/td&gt;&lt;td&gt;-43.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1070296.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1070296:0001171843-24-002868</id>
+    <title>FIRST CAPITAL INC: 1 reported figure changed in a 10-Q filed 2024-05-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1070296/000117184324002868/0001171843-24-002868-index.htm" />
+    <published>2024-05-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Gains (Losses) on Sales of Investment Real Estate for 2023-03-31, $0 to -$129,000.</summary>
+    <content type="html">&lt;p&gt;FIRST CAPITAL INC filed a 10-Q on 2024-05-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gains (Losses) on Sales of Investment Real Estate&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$129,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1070296.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1070296:0001171843-24-001722</id>
+    <title>FIRST CAPITAL INC: 1 reported figure changed in a 10-K filed 2024-03-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1070296/000117184324001722/0001171843-24-001722-index.htm" />
+    <published>2024-03-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Financing Receivable, Allowance for Credit Loss, Excluding Accrued Interest for 2023-12-31, $6.77M to $8.01M.</summary>
+    <content type="html">&lt;p&gt;FIRST CAPITAL INC filed a 10-K on 2024-03-29 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Financing Receivable, Allowance for Credit Loss, Excluding Accrued Interest&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$6.77M&lt;/td&gt;&lt;td&gt;$8.01M&lt;/td&gt;&lt;td&gt;+18.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1070296.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:311094</id>
   <title>Restatement Radar: WESTAMERICA BANCORPORATION</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/311094.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/311094.json" />
   <author>
@@ -35,5 +35,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Interest Income, Debt Securities, Available-for-Sale, Operating for 2024-12-31, $167.84M to $166.97M.</summary>
     <content type="html">&lt;p&gt;WESTAMERICA BANCORPORATION filed a 10-K on 2026-02-27 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income, Debt Securities, Available-for-Sale, Operating&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$167.84M&lt;/td&gt;&lt;td&gt;$166.97M&lt;/td&gt;&lt;td&gt;-0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/311094.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:311094:0001171843-25-007134</id>
+    <title>WESTAMERICA BANCORPORATION: 1 reported figure changed in a 10-Q filed 2025-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/311094/000117184325007134/0001171843-25-007134-index.htm" />
+    <published>2025-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Interest Income, Debt Securities, Available-for-Sale, Operating for 2024-09-30, $40.83M to $40.62M.</summary>
+    <content type="html">&lt;p&gt;WESTAMERICA BANCORPORATION filed a 10-Q on 2025-11-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income, Debt Securities, Available-for-Sale, Operating&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$40.83M&lt;/td&gt;&lt;td&gt;$40.62M&lt;/td&gt;&lt;td&gt;-0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/311094.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:311094:0001171843-25-001156</id>
+    <title>WESTAMERICA BANCORPORATION: 2 reported figures changed in a 10-K filed 2025-02-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/311094/000117184325001156/0001171843-25-001156-index.htm" />
+    <published>2025-02-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Noninterest Income, Other Operating Income for 2022-12-31, $2.60M to $3.02M.</summary>
+    <content type="html">&lt;p&gt;WESTAMERICA BANCORPORATION filed a 10-K on 2025-02-28 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.60M&lt;/td&gt;&lt;td&gt;$3.02M&lt;/td&gt;&lt;td&gt;+16.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$2.89M&lt;/td&gt;&lt;td&gt;$3.23M&lt;/td&gt;&lt;td&gt;+11.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/311094.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:311094:0001171843-24-006167</id>
+    <title>WESTAMERICA BANCORPORATION: 2 reported figures changed in a 10-Q filed 2024-11-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/311094/000117184324006167/0001171843-24-006167-index.htm" />
+    <published>2024-11-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Noninterest Income, Other Operating Income for 2023-09-30, $2.27M to $2.54M.</summary>
+    <content type="html">&lt;p&gt;WESTAMERICA BANCORPORATION filed a 10-Q on 2024-11-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$2.27M&lt;/td&gt;&lt;td&gt;$2.54M&lt;/td&gt;&lt;td&gt;+11.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$706,000&lt;/td&gt;&lt;td&gt;$784,000&lt;/td&gt;&lt;td&gt;+11.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/311094.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:311094:0001171843-24-004595</id>
+    <title>WESTAMERICA BANCORPORATION: 3 reported figures changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/311094/000117184324004595/0001171843-24-004595-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets for 2023-06-30, $1.38M to -$173,000.</summary>
+    <content type="html">&lt;p&gt;WESTAMERICA BANCORPORATION filed a 10-Q on 2024-08-08 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.38M&lt;/td&gt;&lt;td&gt;-$173,000&lt;/td&gt;&lt;td&gt;-112.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$665,000&lt;/td&gt;&lt;td&gt;$768,000&lt;/td&gt;&lt;td&gt;+15.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.56M&lt;/td&gt;&lt;td&gt;$1.75M&lt;/td&gt;&lt;td&gt;+12.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/311094.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:311094:0001171843-24-002705</id>
+    <title>WESTAMERICA BANCORPORATION: 3 reported figures changed in a 10-Q filed 2024-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/311094/000117184324002705/0001171843-24-002705-index.htm" />
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Payments to Acquire Debt Securities, Available-for-Sale for 2023-03-31, $0 to $2.19M.</summary>
+    <content type="html">&lt;p&gt;WESTAMERICA BANCORPORATION filed a 10-Q on 2024-05-09 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Debt Securities, Available-for-Sale&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$2.19M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$380,000&lt;/td&gt;&lt;td&gt;-$1.93M&lt;/td&gt;&lt;td&gt;-407.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$898,000&lt;/td&gt;&lt;td&gt;$987,000&lt;/td&gt;&lt;td&gt;+9.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/311094.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,11 +2,101 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:766421</id>
   <title>Restatement Radar: ALASKA AIR GROUP, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/766421.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/766421.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:766421:0000766421-25-000060</id>
+    <title>ALASKA AIR GROUP, INC.: 2 reported figures changed in a 10-Q filed 2025-11-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/766421/000076642125000060/0000766421-25-000060-index.htm" />
+    <published>2025-11-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-09-30, -$3.00M to -$4.00M.</summary>
+    <content type="html">&lt;p&gt;ALASKA AIR GROUP, INC. filed a 10-Q on 2025-11-06 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$3.00M&lt;/td&gt;&lt;td&gt;-$4.00M&lt;/td&gt;&lt;td&gt;-33.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$3.00M&lt;/td&gt;&lt;td&gt;-$4.00M&lt;/td&gt;&lt;td&gt;-33.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/766421.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:766421:0000766421-25-000036</id>
+    <title>ALASKA AIR GROUP, INC.: 1 reported figure changed in a 10-Q filed 2025-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/766421/000076642125000036/0000766421-25-000036-index.htm" />
+    <published>2025-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2024-06-30, -$32.00M to -$165.00M.</summary>
+    <content type="html">&lt;p&gt;ALASKA AIR GROUP, INC. filed a 10-Q on 2025-08-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$32.00M&lt;/td&gt;&lt;td&gt;-$165.00M&lt;/td&gt;&lt;td&gt;-415.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/766421.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:766421:0000766421-25-000009</id>
+    <title>ALASKA AIR GROUP, INC.: 3 reported figures changed in a 10-K filed 2025-02-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/766421/000076642125000009/0000766421-25-000009-index.htm" />
+    <published>2025-02-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2022-12-31, $6.00M to $2.00M.</summary>
+    <content type="html">&lt;p&gt;ALASKA AIR GROUP, INC. filed a 10-K on 2025-02-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$6.00M&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;-66.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$3.86B&lt;/td&gt;&lt;td&gt;$6.04B&lt;/td&gt;&lt;td&gt;+56.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$118.00M&lt;/td&gt;&lt;td&gt;$86.00M&lt;/td&gt;&lt;td&gt;-27.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/766421.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:766421:0000766421-24-000082</id>
+    <title>ALASKA AIR GROUP, INC.: 2 reported figures changed in a 10-Q filed 2024-11-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/766421/000076642124000082/0000766421-24-000082-index.htm" />
+    <published>2024-11-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report, sign_flip). Largest: Increase (Decrease) in Deferred Income Taxes for 2023-09-30, -$90.00M to $90.00M.</summary>
+    <content type="html">&lt;p&gt;ALASKA AIR GROUP, INC. filed a 10-Q on 2024-11-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Deferred Income Taxes&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$90.00M&lt;/td&gt;&lt;td&gt;$90.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$2.03B&lt;/td&gt;&lt;td&gt;$1.94B&lt;/td&gt;&lt;td&gt;-4.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/766421.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:766421:0000766421-24-000045</id>
+    <title>ALASKA AIR GROUP, INC.: 2 reported figures changed in a 10-Q filed 2024-08-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/766421/000076642124000045/0000766421-24-000045-index.htm" />
+    <published>2024-08-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report, sign_flip). Largest: Increase (Decrease) in Deferred Income Taxes for 2023-06-30, -$27.00M to $27.00M.</summary>
+    <content type="html">&lt;p&gt;ALASKA AIR GROUP, INC. filed a 10-Q on 2024-08-02 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Deferred Income Taxes&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$27.00M&lt;/td&gt;&lt;td&gt;$27.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$30.00M&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;-96.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/766421.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:766421:0000766421-24-000031</id>
+    <title>ALASKA AIR GROUP, INC.: 1 reported figure changed in a 10-Q filed 2024-05-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/766421/000076642124000031/0000766421-24-000031-index.htm" />
+    <published>2024-05-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Increase (Decrease) in Deferred Income Taxes for 2023-03-31, $56.00M to -$56.00M.</summary>
+    <content type="html">&lt;p&gt;ALASKA AIR GROUP, INC. filed a 10-Q on 2024-05-03 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Deferred Income Taxes&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$56.00M&lt;/td&gt;&lt;td&gt;-$56.00M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/766421.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:766421:0000766421-24-000012</id>
+    <title>ALASKA AIR GROUP, INC.: 1 reported figure changed in a 10-K filed 2024-02-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/766421/000076642124000012/0000766421-24-000012-index.htm" />
+    <published>2024-02-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Current for 2022-12-31, $57.00M to $60.00M.</summary>
+    <content type="html">&lt;p&gt;ALASKA AIR GROUP, INC. filed a 10-K on 2024-02-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$57.00M&lt;/td&gt;&lt;td&gt;$60.00M&lt;/td&gt;&lt;td&gt;+5.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/766421.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:766421:0000766421-23-000046</id>
+    <title>ALASKA AIR GROUP, INC.: 1 reported figure changed in a 10-Q filed 2023-11-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/766421/000076642123000046/0000766421-23-000046-index.htm" />
+    <published>2023-11-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Current for 2022-12-31, $60.00M to $57.00M.</summary>
+    <content type="html">&lt;p&gt;ALASKA AIR GROUP, INC. filed a 10-Q on 2023-11-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$60.00M&lt;/td&gt;&lt;td&gt;$57.00M&lt;/td&gt;&lt;td&gt;-5.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/766421.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:766421:0000766421-23-000034</id>
+    <title>ALASKA AIR GROUP, INC.: 1 reported figure changed in a 10-Q filed 2023-08-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/766421/000076642123000034/0000766421-23-000034-index.htm" />
+    <published>2023-08-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Current for 2022-12-31, $44.00M to $60.00M.</summary>
+    <content type="html">&lt;p&gt;ALASKA AIR GROUP, INC. filed a 10-Q on 2023-08-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$44.00M&lt;/td&gt;&lt;td&gt;$60.00M&lt;/td&gt;&lt;td&gt;+36.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/766421.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:766421:0000766421-23-000023</id>
+    <title>ALASKA AIR GROUP, INC.: 1 reported figure changed in a 10-Q filed 2023-05-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/766421/000076642123000023/0000766421-23-000023-index.htm" />
+    <published>2023-05-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Current for 2022-12-31, $60.00M to $44.00M.</summary>
+    <content type="html">&lt;p&gt;ALASKA AIR GROUP, INC. filed a 10-Q on 2023-05-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$60.00M&lt;/td&gt;&lt;td&gt;$44.00M&lt;/td&gt;&lt;td&gt;-26.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/766421.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

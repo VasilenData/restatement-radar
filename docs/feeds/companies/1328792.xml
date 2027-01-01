@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1328792</id>
   <title>Restatement Radar: TECHPRECISION CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1328792.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1328792.json" />
   <author>
@@ -20,20 +20,65 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1328792:0001410578-25-001869</id>
-    <title>TECHPRECISION CORP: 1 reported figure changed in a 10-Q filed 2025-08-21</title>
+    <title>TECHPRECISION CORP: 6 reported figures changed in a 10-Q filed 2025-08-21</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1328792/000141057825001869/0001410578-25-001869-index.htm" />
     <published>2025-08-21T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Accounts Receivable, Allowance for Credit Loss, Current for 2025-03-31, $53,000 to $22,000.</summary>
-    <content type="html">&lt;p&gt;TECHPRECISION CORP filed a 10-Q on 2025-08-21 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$53,000&lt;/td&gt;&lt;td&gt;$22,000&lt;/td&gt;&lt;td&gt;-58.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1328792.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Accounts Receivable, Allowance for Credit Loss, Current for 2025-03-31, $53,000 to $22,000.</summary>
+    <content type="html">&lt;p&gt;TECHPRECISION CORP filed a 10-Q on 2025-08-21 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$53,000&lt;/td&gt;&lt;td&gt;$22,000&lt;/td&gt;&lt;td&gt;-58.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finance Lease, Principal Payments&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$2,327&lt;/td&gt;&lt;td&gt;$2,000&lt;/td&gt;&lt;td&gt;-14.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$9,225&lt;/td&gt;&lt;td&gt;$9,000&lt;/td&gt;&lt;td&gt;-2.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$44,797&lt;/td&gt;&lt;td&gt;$44,000&lt;/td&gt;&lt;td&gt;-1.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments of Loan Costs&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$11,163&lt;/td&gt;&lt;td&gt;$11,000&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Amortization of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$17,139&lt;/td&gt;&lt;td&gt;$17,000&lt;/td&gt;&lt;td&gt;-0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1328792.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1328792:0001410578-25-001537</id>
-    <title>TECHPRECISION CORP: 1 reported figure changed in a 10-K filed 2025-07-30</title>
+    <title>TECHPRECISION CORP: 8 reported figures changed in a 10-K filed 2025-07-30</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1328792/000141057825001537/0001410578-25-001537-index.htm" />
     <published>2025-07-30T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Contract with Customer, Liability, Current for 2024-03-31, $3.79M to $2.10M.</summary>
-    <content type="html">&lt;p&gt;TECHPRECISION CORP filed a 10-K on 2025-07-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Contract with Customer, Liability, Current&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$3.79M&lt;/td&gt;&lt;td&gt;$2.10M&lt;/td&gt;&lt;td&gt;-44.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1328792.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report). Largest: Contract with Customer, Liability, Current for 2023-03-31, $2.33M to $1.20M.</summary>
+    <content type="html">&lt;p&gt;TECHPRECISION CORP filed a 10-K on 2025-07-30 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Contract with Customer, Liability, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$2.33M&lt;/td&gt;&lt;td&gt;$1.20M&lt;/td&gt;&lt;td&gt;-48.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Contract with Customer, Liability, Current&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$3.79M&lt;/td&gt;&lt;td&gt;$2.10M&lt;/td&gt;&lt;td&gt;-44.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.30M&lt;/td&gt;&lt;td&gt;$728,000&lt;/td&gt;&lt;td&gt;-44.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.97M&lt;/td&gt;&lt;td&gt;$1.39M&lt;/td&gt;&lt;td&gt;-29.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$3.17M&lt;/td&gt;&lt;td&gt;-$2.59M&lt;/td&gt;&lt;td&gt;+18.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments of Loan Costs&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$50,363&lt;/td&gt;&lt;td&gt;$51,000&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finance Lease, Principal Payments&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$17,185&lt;/td&gt;&lt;td&gt;$17,000&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$34,783&lt;/td&gt;&lt;td&gt;$35,000&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1328792.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1328792:0001410578-25-000659</id>
+    <title>TECHPRECISION CORP: 4 reported figures changed in a 10-Q filed 2025-04-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1328792/000141057825000659/0001410578-25-000659-index.htm" />
+    <published>2025-04-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Total assets for 2023-12-31, $38.44M to $34.75M.</summary>
+    <content type="html">&lt;p&gt;TECHPRECISION CORP filed a 10-Q on 2025-04-08 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$38.44M&lt;/td&gt;&lt;td&gt;$34.75M&lt;/td&gt;&lt;td&gt;-9.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$9,226&lt;/td&gt;&lt;td&gt;$9,000&lt;/td&gt;&lt;td&gt;-2.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Property Plant Equipment&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$40,399&lt;/td&gt;&lt;td&gt;$40,000&lt;/td&gt;&lt;td&gt;-1.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finance Lease, Principal Payments&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$14,877&lt;/td&gt;&lt;td&gt;$15,000&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1328792.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1328792:0001410578-25-000033</id>
+    <title>TECHPRECISION CORP: 7 reported figures changed in a 10-Q filed 2025-01-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1328792/000141057825000033/0001410578-25-000033-index.htm" />
+    <published>2025-01-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Common Stock, Value, Issued for 2024-03-31, $878 to $1,000.</summary>
+    <content type="html">&lt;p&gt;TECHPRECISION CORP filed a 10-Q on 2025-01-21 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$878&lt;/td&gt;&lt;td&gt;$1,000&lt;/td&gt;&lt;td&gt;+13.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finance Lease, Principal Payments&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$10,552&lt;/td&gt;&lt;td&gt;$11,000&lt;/td&gt;&lt;td&gt;+4.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$9,224&lt;/td&gt;&lt;td&gt;$9,000&lt;/td&gt;&lt;td&gt;-2.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$9,224&lt;/td&gt;&lt;td&gt;$9,000&lt;/td&gt;&lt;td&gt;-2.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Amortization of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$37,475&lt;/td&gt;&lt;td&gt;$37,000&lt;/td&gt;&lt;td&gt;-1.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Property Plant Equipment&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$40,399&lt;/td&gt;&lt;td&gt;$40,000&lt;/td&gt;&lt;td&gt;-1.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$121,256&lt;/td&gt;&lt;td&gt;$122,000&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1328792.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1328792:0001410578-24-001803</id>
+    <title>TECHPRECISION CORP: 1 reported figure changed in a 10-Q filed 2024-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1328792/000141057824001803/0001410578-24-001803-index.htm" />
+    <published>2024-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Interest Paid, Excluding Capitalized Interest, Operating Activity for 2023-06-30, $67,175 to $94,087.</summary>
+    <content type="html">&lt;p&gt;TECHPRECISION CORP filed a 10-Q on 2024-11-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Paid, Excluding Capitalized Interest, Operating Activity&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$67,175&lt;/td&gt;&lt;td&gt;$94,087&lt;/td&gt;&lt;td&gt;+40.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1328792.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1328792:0001410578-24-000110</id>
+    <title>TECHPRECISION CORP: 2 reported figures changed in a 10-Q filed 2024-03-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1328792/000141057824000110/0001410578-24-000110-index.htm" />
+    <published>2024-03-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2022-12-31, $0 to $0.</summary>
+    <content type="html">&lt;p&gt;TECHPRECISION CORP filed a 10-Q on 2024-03-01 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1328792.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1328792:0001410578-23-001442</id>
+    <title>TECHPRECISION CORP: 2 reported figures changed in a 10-K filed 2023-06-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1328792/000141057823001442/0001410578-23-001442-index.htm" />
+    <published>2023-06-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Net income for 2022-03-31, $300,000 to -$349,834.</summary>
+    <content type="html">&lt;p&gt;TECHPRECISION CORP filed a 10-K on 2023-06-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$300,000&lt;/td&gt;&lt;td&gt;-$349,834&lt;/td&gt;&lt;td&gt;-216.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$3,430&lt;/td&gt;&lt;td&gt;$858&lt;/td&gt;&lt;td&gt;-75.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1328792.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

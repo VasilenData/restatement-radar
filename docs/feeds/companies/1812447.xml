@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1812447</id>
   <title>Restatement Radar: SKY QUARRY INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1812447.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1812447.json" />
   <author>
@@ -38,12 +38,12 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1812447:0001096906-25-001869</id>
-    <title>SKY QUARRY INC.: 1 reported figure changed in a 10-Q filed 2025-11-14</title>
+    <title>SKY QUARRY INC.: 6 reported figures changed in a 10-Q filed 2025-11-14</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1812447/000109690625001869/0001096906-25-001869-index.htm" />
     <published>2025-11-14T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Total assets for 2024-06-30, $28.74M to $26.95M.</summary>
-    <content type="html">&lt;p&gt;SKY QUARRY INC. filed a 10-Q on 2025-11-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$28.74M&lt;/td&gt;&lt;td&gt;$26.95M&lt;/td&gt;&lt;td&gt;-6.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1812447.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Amortization of Debt Discount (Premium) for 2024-09-30, -$1.57M to $0.</summary>
+    <content type="html">&lt;p&gt;SKY QUARRY INC. filed a 10-Q on 2025-11-14 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Amortization of Debt Discount (Premium)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1.57M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$1.50M&lt;/td&gt;&lt;td&gt;$1.28M&lt;/td&gt;&lt;td&gt;-14.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$4.45M&lt;/td&gt;&lt;td&gt;$3.86M&lt;/td&gt;&lt;td&gt;-13.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$28.74M&lt;/td&gt;&lt;td&gt;$26.95M&lt;/td&gt;&lt;td&gt;-6.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Oil and Gas, Full Cost Method, Property and Equipment, after Accumulated Depletion&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$8.44M&lt;/td&gt;&lt;td&gt;$8.53M&lt;/td&gt;&lt;td&gt;+1.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$8.62M&lt;/td&gt;&lt;td&gt;$8.68M&lt;/td&gt;&lt;td&gt;+0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1812447.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1812447:0001096906-25-001422</id>
@@ -56,11 +56,29 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1812447:0001096906-25-001340</id>
-    <title>SKY QUARRY INC.: 1 reported figure changed in a 10-Q filed 2025-08-14</title>
+    <title>SKY QUARRY INC.: 4 reported figures changed in a 10-Q filed 2025-08-14</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1812447/000109690625001340/0001096906-25-001340-index.htm" />
     <published>2025-08-14T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Gross Profit for 2024-06-30, $86,860 to $83,860.</summary>
-    <content type="html">&lt;p&gt;SKY QUARRY INC. filed a 10-Q on 2025-08-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gross Profit&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$86,860&lt;/td&gt;&lt;td&gt;$83,860&lt;/td&gt;&lt;td&gt;-3.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1812447.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Stock and Warrants Issued During Period, Value, Preferred Stock and Warrants for 2024-06-30, $1.62M to $1.26M.</summary>
+    <content type="html">&lt;p&gt;SKY QUARRY INC. filed a 10-Q on 2025-08-14 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock and Warrants Issued During Period, Value, Preferred Stock and Warrants&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.62M&lt;/td&gt;&lt;td&gt;$1.26M&lt;/td&gt;&lt;td&gt;-22.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gross Profit&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$86,860&lt;/td&gt;&lt;td&gt;$83,860&lt;/td&gt;&lt;td&gt;-3.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$3.66M&lt;/td&gt;&lt;td&gt;-$3.56M&lt;/td&gt;&lt;td&gt;+2.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$9.82M&lt;/td&gt;&lt;td&gt;$9.89M&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1812447.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1812447:0001096906-25-000823</id>
+    <title>SKY QUARRY INC.: 1 reported figure changed in a 10-Q filed 2025-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1812447/000109690625000823/0001096906-25-000823-index.htm" />
+    <published>2025-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Net Income (Loss), Including Portion Attributable to Noncontrolling Interest for 2024-03-31, -$2.42M to -$2.46M.</summary>
+    <content type="html">&lt;p&gt;SKY QUARRY INC. filed a 10-Q on 2025-05-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$2.42M&lt;/td&gt;&lt;td&gt;-$2.46M&lt;/td&gt;&lt;td&gt;-1.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1812447.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1812447:0001096906-25-000352</id>
+    <title>SKY QUARRY INC.: 8 reported figures changed in a 10-K filed 2025-03-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1812447/000109690625000352/0001096906-25-000352-index.htm" />
+    <published>2025-03-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report). Largest: Depreciation, Depletion and Amortization, Nonproduction for 2024-09-30, $219,746 to $1,472.</summary>
+    <content type="html">&lt;p&gt;SKY QUARRY INC. filed a 10-K on 2025-03-31 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Depletion and Amortization, Nonproduction&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$219,746&lt;/td&gt;&lt;td&gt;$1,472&lt;/td&gt;&lt;td&gt;-99.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Depletion and Amortization, Nonproduction&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$589,267&lt;/td&gt;&lt;td&gt;$4,417&lt;/td&gt;&lt;td&gt;-99.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gross Profit&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$764,666&lt;/td&gt;&lt;td&gt;$179,816&lt;/td&gt;&lt;td&gt;-76.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gross Profit&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$314,230&lt;/td&gt;&lt;td&gt;$95,956&lt;/td&gt;&lt;td&gt;-69.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$3.32M&lt;/td&gt;&lt;td&gt;$3.86M&lt;/td&gt;&lt;td&gt;+16.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$1.21M&lt;/td&gt;&lt;td&gt;$1.28M&lt;/td&gt;&lt;td&gt;+6.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Goods and Services Sold&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$4.53M&lt;/td&gt;&lt;td&gt;$4.75M&lt;/td&gt;&lt;td&gt;+4.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Goods and Services Sold&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$18.41M&lt;/td&gt;&lt;td&gt;$18.99M&lt;/td&gt;&lt;td&gt;+3.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1812447.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

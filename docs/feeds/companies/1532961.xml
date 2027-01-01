@@ -2,11 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1532961</id>
   <title>Restatement Radar: NV5 GLOBAL, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1532961.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1532961.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1532961:0001628280-25-007077</id>
+    <title>NV5 GLOBAL, INC.: 2 reported figures changed in a 10-K filed 2025-02-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1532961/000162828025007077/0001628280-25-007077-index.htm" />
+    <published>2025-02-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2022-12-31, $3 to $1.</summary>
+    <content type="html">&lt;p&gt;NV5 GLOBAL, INC. filed a 10-K on 2025-02-21 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-74.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-74.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1532961.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1532961:0001628280-24-046858</id>
+    <title>NV5 GLOBAL, INC.: 184 reported figures changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1532961/000162828024046858/0001628280-24-046858-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>184 changes (recast_in_later_report). Largest: Deferred Income Tax Assets, Net for 2023-12-31, $0 to $6.39M.</summary>
+    <content type="html">&lt;p&gt;NV5 GLOBAL, INC. filed a 10-Q on 2024-11-12 that changed 184 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Assets, Net&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$6.39M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Assets, Net&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$2.34M&lt;/td&gt;&lt;td&gt;$11.33M&lt;/td&gt;&lt;td&gt;+384.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$93,000&lt;/td&gt;&lt;td&gt;-$424,000&lt;/td&gt;&lt;td&gt;-355.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Contract with Customer, Liability&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$2.11M&lt;/td&gt;&lt;td&gt;$4.29M&lt;/td&gt;&lt;td&gt;+302.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$157,000&lt;/td&gt;&lt;td&gt;$628,000&lt;/td&gt;&lt;td&gt;+300.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$159,000&lt;/td&gt;&lt;td&gt;$636,000&lt;/td&gt;&lt;td&gt;+300.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$159,000&lt;/td&gt;&lt;td&gt;$636,000&lt;/td&gt;&lt;td&gt;+300.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$159,000&lt;/td&gt;&lt;td&gt;$636,000&lt;/td&gt;&lt;td&gt;+300.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$163,000&lt;/td&gt;&lt;td&gt;$652,000&lt;/td&gt;&lt;td&gt;+300.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$160,000&lt;/td&gt;&lt;td&gt;$638,000&lt;/td&gt;&lt;td&gt;+298.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Assets, Net&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$4.74M&lt;/td&gt;&lt;td&gt;$13.46M&lt;/td&gt;&lt;td&gt;+183.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Contract with Customer, Liability&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$3.24M&lt;/td&gt;&lt;td&gt;$1.23M&lt;/td&gt;&lt;td&gt;+138.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;172 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1532961.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

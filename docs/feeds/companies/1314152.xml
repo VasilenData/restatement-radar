@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1314152</id>
   <title>Restatement Radar: JLL INCOME PROPERTY TRUST, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1314152.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1314152.json" />
   <author>
@@ -44,5 +44,59 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Equity, Including Portion Attributable to Noncontrolling Interest for 2025-03-31, $2.00B to $1.90B.</summary>
     <content type="html">&lt;p&gt;JLL INCOME PROPERTY TRUST, INC. filed a 10-Q on 2025-08-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$2.00B&lt;/td&gt;&lt;td&gt;$1.90B&lt;/td&gt;&lt;td&gt;-5.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1314152.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1314152:0001314152-25-000062</id>
+    <title>JLL INCOME PROPERTY TRUST, INC.: 1 reported figure changed in a 10-Q filed 2025-05-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1314152/000131415225000062/0001314152-25-000062-index.htm" />
+    <published>2025-05-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Interest expense for 2024-03-31, $15.23M to $14.00M.</summary>
+    <content type="html">&lt;p&gt;JLL INCOME PROPERTY TRUST, INC. filed a 10-Q on 2025-05-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$15.23M&lt;/td&gt;&lt;td&gt;$14.00M&lt;/td&gt;&lt;td&gt;-8.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1314152.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1314152:0001314152-25-000031</id>
+    <title>JLL INCOME PROPERTY TRUST, INC.: 2 reported figures changed in a 10-K filed 2025-03-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1314152/000131415225000031/0001314152-25-000031-index.htm" />
+    <published>2025-03-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Payments of Stock Issuance Costs for 2023-12-31, $23.97M to $367.09M.</summary>
+    <content type="html">&lt;p&gt;JLL INCOME PROPERTY TRUST, INC. filed a 10-K on 2025-03-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments of Stock Issuance Costs&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$23.97M&lt;/td&gt;&lt;td&gt;$367.09M&lt;/td&gt;&lt;td&gt;+1431.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for Repurchase of Common Stock&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$367.09M&lt;/td&gt;&lt;td&gt;$23.97M&lt;/td&gt;&lt;td&gt;-93.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1314152.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1314152:0001314152-24-000120</id>
+    <title>JLL INCOME PROPERTY TRUST, INC.: 1 reported figure changed in a 10-Q filed 2024-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1314152/000131415224000120/0001314152-24-000120-index.htm" />
+    <published>2024-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Issuance of Common Stock for 2023-09-30, $405.74M to $135.16M.</summary>
+    <content type="html">&lt;p&gt;JLL INCOME PROPERTY TRUST, INC. filed a 10-Q on 2024-11-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$405.74M&lt;/td&gt;&lt;td&gt;$135.16M&lt;/td&gt;&lt;td&gt;-66.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1314152.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1314152:0001314152-24-000089</id>
+    <title>JLL INCOME PROPERTY TRUST, INC.: 1 reported figure changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1314152/000131415224000089/0001314152-24-000089-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Issuance of Common Stock for 2023-06-30, $285.87M to $94.44M.</summary>
+    <content type="html">&lt;p&gt;JLL INCOME PROPERTY TRUST, INC. filed a 10-Q on 2024-08-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$285.87M&lt;/td&gt;&lt;td&gt;$94.44M&lt;/td&gt;&lt;td&gt;-67.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1314152.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1314152:0001314152-24-000062</id>
+    <title>JLL INCOME PROPERTY TRUST, INC.: 7 reported figures changed in a 10-Q filed 2024-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1314152/000131415224000062/0001314152-24-000062-index.htm" />
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Proceeds from Issuance of Common Stock for 2023-03-31, $172.43M to $71.93M.</summary>
+    <content type="html">&lt;p&gt;JLL INCOME PROPERTY TRUST, INC. filed a 10-Q on 2024-05-09 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$172.43M&lt;/td&gt;&lt;td&gt;$71.93M&lt;/td&gt;&lt;td&gt;-58.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$81.02M&lt;/td&gt;&lt;td&gt;-$89.70M&lt;/td&gt;&lt;td&gt;-10.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$84.98M&lt;/td&gt;&lt;td&gt;$94.06M&lt;/td&gt;&lt;td&gt;+10.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Profit (Loss) from Real Estate Operations&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$85.08M&lt;/td&gt;&lt;td&gt;-$94.16M&lt;/td&gt;&lt;td&gt;-10.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$85.11M&lt;/td&gt;&lt;td&gt;-$94.19M&lt;/td&gt;&lt;td&gt;-10.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss) Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$4.09M&lt;/td&gt;&lt;td&gt;-$4.49M&lt;/td&gt;&lt;td&gt;-9.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$98.24M&lt;/td&gt;&lt;td&gt;-$107.32M&lt;/td&gt;&lt;td&gt;-9.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1314152.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1314152:0001314152-24-000028</id>
+    <title>JLL INCOME PROPERTY TRUST, INC.: 4 reported figures changed in a 10-K filed 2024-03-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1314152/000131415224000028/0001314152-24-000028-index.htm" />
+    <published>2024-03-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Payments of Stock Issuance Costs for 2022-12-31, $23.53M to $253.86M.</summary>
+    <content type="html">&lt;p&gt;JLL INCOME PROPERTY TRUST, INC. filed a 10-K on 2024-03-14 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments of Stock Issuance Costs&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$23.53M&lt;/td&gt;&lt;td&gt;$253.86M&lt;/td&gt;&lt;td&gt;+979.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for Repurchase of Common Stock&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$253.86M&lt;/td&gt;&lt;td&gt;$23.53M&lt;/td&gt;&lt;td&gt;-90.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$809.57M&lt;/td&gt;&lt;td&gt;$512.11M&lt;/td&gt;&lt;td&gt;-36.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$965.52M&lt;/td&gt;&lt;td&gt;$701.18M&lt;/td&gt;&lt;td&gt;-27.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1314152.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

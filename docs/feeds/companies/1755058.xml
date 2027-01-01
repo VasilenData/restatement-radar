@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1755058</id>
   <title>Restatement Radar: ATIF HOLDINGS LTD</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1755058.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1755058.json" />
   <author>
@@ -11,11 +11,38 @@
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1755058:0001213900-25-052099</id>
-    <title>ATIF HOLDINGS LTD: 1 reported figure changed in a 10-Q filed 2025-06-06</title>
+    <title>ATIF HOLDINGS LTD: 16 reported figures changed in a 10-Q filed 2025-06-06</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1755058/000121390025052099/0001213900-25-052099-index.htm" />
     <published>2025-06-06T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation for 2024-07-31, $1.25M to $2.12M.</summary>
-    <content type="html">&lt;p&gt;ATIF HOLDINGS LTD filed a 10-Q on 2025-06-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$1.25M&lt;/td&gt;&lt;td&gt;$2.12M&lt;/td&gt;&lt;td&gt;+69.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1755058.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>16 changes (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Period Increase (Decrease), Excluding Exchange Rate Effect, Including Discontinued Operation for 2024-07-31, $643,354 to $1.51M.</summary>
+    <content type="html">&lt;p&gt;ATIF HOLDINGS LTD filed a 10-Q on 2025-06-06 that changed 16 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Period Increase (Decrease), Excluding Exchange Rate Effect, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$643,354&lt;/td&gt;&lt;td&gt;$1.51M&lt;/td&gt;&lt;td&gt;+134.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Deposit Assets&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$83,000&lt;/td&gt;&lt;td&gt;$13,000&lt;/td&gt;&lt;td&gt;+115.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$1.30M&lt;/td&gt;&lt;td&gt;$178,994&lt;/td&gt;&lt;td&gt;-86.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$1.25M&lt;/td&gt;&lt;td&gt;$2.12M&lt;/td&gt;&lt;td&gt;+69.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$1.58M&lt;/td&gt;&lt;td&gt;-$749,470&lt;/td&gt;&lt;td&gt;+52.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable, Related Parties&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$400,000&lt;/td&gt;&lt;td&gt;-$600,000&lt;/td&gt;&lt;td&gt;-50.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$3.19M&lt;/td&gt;&lt;td&gt;-$1.84M&lt;/td&gt;&lt;td&gt;+42.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$650,000&lt;/td&gt;&lt;td&gt;-$450,000&lt;/td&gt;&lt;td&gt;+30.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$309,636&lt;/td&gt;&lt;td&gt;-$214,846&lt;/td&gt;&lt;td&gt;+30.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$120,483&lt;/td&gt;&lt;td&gt;-$84,188&lt;/td&gt;&lt;td&gt;+30.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Income Taxes Payable&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$11,215&lt;/td&gt;&lt;td&gt;-$14,515&lt;/td&gt;&lt;td&gt;-29.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$349,145&lt;/td&gt;&lt;td&gt;-$289,728&lt;/td&gt;&lt;td&gt;+17.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;4 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1755058.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1755058:0001213900-24-052878</id>
+    <title>ATIF HOLDINGS LTD: 1 reported figure changed in a 10-Q filed 2024-06-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1755058/000121390024052878/0001213900-24-052878-index.htm" />
+    <published>2024-06-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Gain (Loss) on Disposition of Stock in Subsidiary for 2023-04-30, -$69,045 to $56,038.</summary>
+    <content type="html">&lt;p&gt;ATIF HOLDINGS LTD filed a 10-Q on 2024-06-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Stock in Subsidiary&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;-$69,045&lt;/td&gt;&lt;td&gt;$56,038&lt;/td&gt;&lt;td&gt;+181.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1755058.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1755058:0001213900-24-023396</id>
+    <title>ATIF HOLDINGS LTD: 3 reported figures changed in a 10-Q filed 2024-03-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1755058/000121390024023396/0001213900-24-023396-index.htm" />
+    <published>2024-03-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Gain (Loss) on Disposition of Stock in Subsidiary for 2023-01-31, -$69,045 to $56,038.</summary>
+    <content type="html">&lt;p&gt;ATIF HOLDINGS LTD filed a 10-Q on 2024-03-18 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Stock in Subsidiary&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$69,045&lt;/td&gt;&lt;td&gt;$56,038&lt;/td&gt;&lt;td&gt;+181.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$581,112&lt;/td&gt;&lt;td&gt;$518,112&lt;/td&gt;&lt;td&gt;-10.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-07-31&lt;/td&gt;&lt;td&gt;$4.72M&lt;/td&gt;&lt;td&gt;$4.35M&lt;/td&gt;&lt;td&gt;-7.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1755058.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1755058:0001213900-23-086177</id>
+    <title>ATIF HOLDINGS LTD: 1 reported figure changed in a 10-K filed 2023-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1755058/000121390023086177/0001213900-23-086177-index.htm" />
+    <published>2023-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Retained Earnings (Accumulated Deficit) for 2022-07-31, -$25.14M to -$24.78M.</summary>
+    <content type="html">&lt;p&gt;ATIF HOLDINGS LTD filed a 10-K on 2023-11-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2022-07-31&lt;/td&gt;&lt;td&gt;-$25.14M&lt;/td&gt;&lt;td&gt;-$24.78M&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1755058.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

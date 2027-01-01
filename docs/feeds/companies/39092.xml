@@ -2,11 +2,56 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:39092</id>
   <title>Restatement Radar: FRIEDMAN INDUSTRIES INC</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/39092.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/39092.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:39092:0001437749-25-003166</id>
+    <title>FRIEDMAN INDUSTRIES INC: 5 reported figures changed in a 10-Q filed 2025-02-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/39092/000143774925003166/0001437749-25-003166-index.htm" />
+    <published>2025-02-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report, sign_flip). Largest: Proceeds from Long-Term Lines of Credit for 2023-12-31, $12.85M to $609.99M.</summary>
+    <content type="html">&lt;p&gt;FRIEDMAN INDUSTRIES INC filed a 10-Q on 2025-02-07 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Long-Term Lines of Credit&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$12.85M&lt;/td&gt;&lt;td&gt;$609.99M&lt;/td&gt;&lt;td&gt;+4648.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$2.13M&lt;/td&gt;&lt;td&gt;$2.13M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$790,000&lt;/td&gt;&lt;td&gt;$790,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$4.27M&lt;/td&gt;&lt;td&gt;$4.24M&lt;/td&gt;&lt;td&gt;-0.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$15.01M&lt;/td&gt;&lt;td&gt;$14.90M&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/39092.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:39092:0001437749-24-034552</id>
+    <title>FRIEDMAN INDUSTRIES INC: 5 reported figures changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/39092/000143774924034552/0001437749-24-034552-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report, sign_flip). Largest: Proceeds from Long-Term Lines of Credit for 2023-09-30, $21.24M to $420.18M.</summary>
+    <content type="html">&lt;p&gt;FRIEDMAN INDUSTRIES INC filed a 10-Q on 2024-11-12 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Long-Term Lines of Credit&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$21.24M&lt;/td&gt;&lt;td&gt;$420.18M&lt;/td&gt;&lt;td&gt;+1877.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$805,000&lt;/td&gt;&lt;td&gt;$805,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$1.34M&lt;/td&gt;&lt;td&gt;$1.34M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$4.77M&lt;/td&gt;&lt;td&gt;$4.73M&lt;/td&gt;&lt;td&gt;-0.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$10.74M&lt;/td&gt;&lt;td&gt;$10.67M&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/39092.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:39092:0001437749-24-025535</id>
+    <title>FRIEDMAN INDUSTRIES INC: 2 reported figures changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/39092/000143774924025535/0001437749-24-025535-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from Long-Term Lines of Credit for 2023-06-30, $6.18M to $204.31M.</summary>
+    <content type="html">&lt;p&gt;FRIEDMAN INDUSTRIES INC filed a 10-Q on 2024-08-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Long-Term Lines of Credit&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$6.18M&lt;/td&gt;&lt;td&gt;$204.31M&lt;/td&gt;&lt;td&gt;+3205.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$5.97M&lt;/td&gt;&lt;td&gt;$5.94M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/39092.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:39092:0001437749-24-019948</id>
+    <title>FRIEDMAN INDUSTRIES INC: 2 reported figures changed in a 10-K filed 2024-06-11</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/39092/000143774924019948/0001437749-24-019948-index.htm" />
+    <published>2024-06-11T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from Long-Term Lines of Credit for 2023-03-31, $14.68M to $740.94M.</summary>
+    <content type="html">&lt;p&gt;FRIEDMAN INDUSTRIES INC filed a 10-K on 2024-06-11 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Long-Term Lines of Credit&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$14.68M&lt;/td&gt;&lt;td&gt;$740.94M&lt;/td&gt;&lt;td&gt;+4947.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$22.01M&lt;/td&gt;&lt;td&gt;$21.89M&lt;/td&gt;&lt;td&gt;-0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/39092.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:39092:0001437749-24-004167</id>
+    <title>FRIEDMAN INDUSTRIES INC: 9 reported figures changed in a 10-Q filed 2024-02-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/39092/000143774924004167/0001437749-24-004167-index.htm" />
+    <published>2024-02-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>9 changes (recast_in_later_report). Largest: Interest expense for 2022-12-31, $447,551 to -$448,000.</summary>
+    <content type="html">&lt;p&gt;FRIEDMAN INDUSTRIES INC filed a 10-Q on 2024-02-14 that changed 9 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$447,551&lt;/td&gt;&lt;td&gt;-$448,000&lt;/td&gt;&lt;td&gt;-200.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.50M&lt;/td&gt;&lt;td&gt;-$1.50M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$7.35M&lt;/td&gt;&lt;td&gt;$24,000&lt;/td&gt;&lt;td&gt;-99.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$826,039&lt;/td&gt;&lt;td&gt;$4,000&lt;/td&gt;&lt;td&gt;-99.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payment to Acquire Life Insurance Policy, Investing Activities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$10,389&lt;/td&gt;&lt;td&gt;$10,000&lt;/td&gt;&lt;td&gt;-3.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$16,416&lt;/td&gt;&lt;td&gt;-$17,000&lt;/td&gt;&lt;td&gt;-3.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Pension and Other Postretirement Benefits Cost (Reversal of Cost)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$8,237&lt;/td&gt;&lt;td&gt;$8,000&lt;/td&gt;&lt;td&gt;-2.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for Repurchase of Common Stock&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$36,572&lt;/td&gt;&lt;td&gt;$37,000&lt;/td&gt;&lt;td&gt;+1.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finance Lease, Principal Payments&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$78,327&lt;/td&gt;&lt;td&gt;$79,000&lt;/td&gt;&lt;td&gt;+0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/39092.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

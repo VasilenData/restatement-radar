@@ -2,11 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1295514</id>
   <title>Restatement Radar: MDWERKS, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1295514.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1295514.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1295514:0001493152-25-023180</id>
+    <title>MDWERKS, INC.: 1 reported figure changed in a 10-Q filed 2025-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1295514/000149315225023180/0001493152-25-023180-index.htm" />
+    <published>2025-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Total assets for 2024-09-30, $3.29M to $2.92M.</summary>
+    <content type="html">&lt;p&gt;MDWERKS, INC. filed a 10-Q on 2025-11-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$3.29M&lt;/td&gt;&lt;td&gt;$2.92M&lt;/td&gt;&lt;td&gt;-11.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1295514.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1295514:0001641172-25-023536</id>
+    <title>MDWERKS, INC.: 1 reported figure changed in a 10-Q filed 2025-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1295514/000164117225023536/0001641172-25-023536-index.htm" />
+    <published>2025-08-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Total assets for 2024-06-30, $3.12M to $2.92M.</summary>
+    <content type="html">&lt;p&gt;MDWERKS, INC. filed a 10-Q on 2025-08-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$3.12M&lt;/td&gt;&lt;td&gt;$2.92M&lt;/td&gt;&lt;td&gt;-6.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1295514.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1295514:0001641172-25-010009</id>
+    <title>MDWERKS, INC.: 6 reported figures changed in a 10-Q filed 2025-05-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1295514/000164117225010009/0001641172-25-010009-index.htm" />
+    <published>2025-05-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Cost of Revenue for 2024-03-31, $180,445 to $389,841.</summary>
+    <content type="html">&lt;p&gt;MDWERKS, INC. filed a 10-Q on 2025-05-13 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$180,445&lt;/td&gt;&lt;td&gt;$389,841&lt;/td&gt;&lt;td&gt;+116.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Salary and Wage, NonOfficer, Excluding Cost of Good and Service Sold&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$195,294&lt;/td&gt;&lt;td&gt;$16,148&lt;/td&gt;&lt;td&gt;-91.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gross Profit&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$504,215&lt;/td&gt;&lt;td&gt;$294,819&lt;/td&gt;&lt;td&gt;-41.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$5,600&lt;/td&gt;&lt;td&gt;$3,700&lt;/td&gt;&lt;td&gt;-33.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$809,362&lt;/td&gt;&lt;td&gt;$599,966&lt;/td&gt;&lt;td&gt;-25.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$3.67M&lt;/td&gt;&lt;td&gt;$2.92M&lt;/td&gt;&lt;td&gt;-20.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1295514.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1295514:0001641172-25-000596</id>
+    <title>MDWERKS, INC.: 3 reported figures changed in a 10-K filed 2025-03-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1295514/000164117225000596/0001641172-25-000596-index.htm" />
+    <published>2025-03-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Cost of Revenue for 2023-12-31, $28,551 to $81,656.</summary>
+    <content type="html">&lt;p&gt;MDWERKS, INC. filed a 10-K on 2025-03-25 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$28,551&lt;/td&gt;&lt;td&gt;$81,656&lt;/td&gt;&lt;td&gt;+186.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gross Profit&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$75,515&lt;/td&gt;&lt;td&gt;$22,410&lt;/td&gt;&lt;td&gt;-70.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$528,114&lt;/td&gt;&lt;td&gt;$475,009&lt;/td&gt;&lt;td&gt;-10.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1295514.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1295514:0001493152-24-032204</id>
+    <title>MDWERKS, INC.: 1 reported figure changed in a 10-Q filed 2024-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1295514/000149315224032204/0001493152-24-032204-index.htm" />
+    <published>2024-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accounts Payable for 2023-06-30, -$32,792 to -$29,954.</summary>
+    <content type="html">&lt;p&gt;MDWERKS, INC. filed a 10-Q on 2024-08-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$32,792&lt;/td&gt;&lt;td&gt;-$29,954&lt;/td&gt;&lt;td&gt;+8.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1295514.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1295514:0001493152-23-019579</id>
+    <title>MDWERKS, INC.: 13 reported figures changed in a 10-K/A filed 2023-05-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1295514/000149315223019579/0001493152-23-019579-index.htm" />
+    <published>2023-05-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>13 changes (amendment). Largest: Increase (Decrease) in Accounts Payable for 2022-12-31, $22,732 to $33,339.</summary>
+    <content type="html">&lt;p&gt;MDWERKS, INC. filed a 10-K/A on 2023-05-31 that changed 13 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$22,732&lt;/td&gt;&lt;td&gt;$33,339&lt;/td&gt;&lt;td&gt;+46.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$23,871&lt;/td&gt;&lt;td&gt;$34,478&lt;/td&gt;&lt;td&gt;+44.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$113,989&lt;/td&gt;&lt;td&gt;$144,089&lt;/td&gt;&lt;td&gt;+26.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$171,431&lt;/td&gt;&lt;td&gt;$201,531&lt;/td&gt;&lt;td&gt;+17.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$136,721&lt;/td&gt;&lt;td&gt;$153,713&lt;/td&gt;&lt;td&gt;+12.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$136,721&lt;/td&gt;&lt;td&gt;-$153,713&lt;/td&gt;&lt;td&gt;-12.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$136,721&lt;/td&gt;&lt;td&gt;$153,713&lt;/td&gt;&lt;td&gt;+12.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$136,721&lt;/td&gt;&lt;td&gt;-$153,713&lt;/td&gt;&lt;td&gt;-12.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$128,075&lt;/td&gt;&lt;td&gt;-$114,967&lt;/td&gt;&lt;td&gt;+10.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$128,075&lt;/td&gt;&lt;td&gt;$138,682&lt;/td&gt;&lt;td&gt;+8.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$128,075&lt;/td&gt;&lt;td&gt;$138,682&lt;/td&gt;&lt;td&gt;+8.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$113,989&lt;/td&gt;&lt;td&gt;-$120,374&lt;/td&gt;&lt;td&gt;-5.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;1 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1295514.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

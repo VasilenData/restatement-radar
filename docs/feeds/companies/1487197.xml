@@ -2,11 +2,74 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1487197</id>
   <title>Restatement Radar: BARFRESH FOOD GROUP INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1487197.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1487197.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1487197:0001641172-25-023503</id>
+    <title>BARFRESH FOOD GROUP INC.: 2 reported figures changed in a 10-Q filed 2025-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1487197/000164117225023503/0001641172-25-023503-index.htm" />
+    <published>2025-08-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: General and Administrative Expense for 2024-06-30, $1.73M to $1.72M.</summary>
+    <content type="html">&lt;p&gt;BARFRESH FOOD GROUP INC. filed a 10-Q on 2025-08-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.73M&lt;/td&gt;&lt;td&gt;$1.72M&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$871,000&lt;/td&gt;&lt;td&gt;$865,000&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1487197.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1487197:0001641172-25-000931</id>
+    <title>BARFRESH FOOD GROUP INC.: 5 reported figures changed in a 10-K filed 2025-03-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1487197/000164117225000931/0001641172-25-000931-index.htm" />
+    <published>2025-03-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: APIC, Share-Based Payment Arrangement, Increase for Cost Recognition for 2023-12-31, -$24,000 to $562,000.</summary>
+    <content type="html">&lt;p&gt;BARFRESH FOOD GROUP INC. filed a 10-K on 2025-03-27 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$24,000&lt;/td&gt;&lt;td&gt;$562,000&lt;/td&gt;&lt;td&gt;+2441.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shares Issued, Value, Share-Based Payment Arrangement, before Forfeiture&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$544,000&lt;/td&gt;&lt;td&gt;$18,000&lt;/td&gt;&lt;td&gt;-96.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$544,000&lt;/td&gt;&lt;td&gt;$562,000&lt;/td&gt;&lt;td&gt;+3.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1.83M&lt;/td&gt;&lt;td&gt;$1.81M&lt;/td&gt;&lt;td&gt;-1.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$2.96M&lt;/td&gt;&lt;td&gt;-$2.94M&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1487197.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1487197:0001493152-24-042368</id>
+    <title>BARFRESH FOOD GROUP INC.: 2 reported figures changed in a 10-Q filed 2024-10-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1487197/000149315224042368/0001493152-24-042368-index.htm" />
+    <published>2024-10-24T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Share-Based Payment Arrangement, Noncash Expense for 2023-09-30, $496,000 to $514,000.</summary>
+    <content type="html">&lt;p&gt;BARFRESH FOOD GROUP INC. filed a 10-Q on 2024-10-24 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$496,000&lt;/td&gt;&lt;td&gt;$514,000&lt;/td&gt;&lt;td&gt;+3.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$2.01M&lt;/td&gt;&lt;td&gt;-$1.99M&lt;/td&gt;&lt;td&gt;+0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1487197.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1487197:0001493152-24-032201</id>
+    <title>BARFRESH FOOD GROUP INC.: 3 reported figures changed in a 10-Q filed 2024-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1487197/000149315224032201/0001493152-24-032201-index.htm" />
+    <published>2024-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Issuance of Stock and Warrants for Services or Claims for 2023-06-30, $83,000 to $8,000.</summary>
+    <content type="html">&lt;p&gt;BARFRESH FOOD GROUP INC. filed a 10-Q on 2024-08-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Issuance of Stock and Warrants for Services or Claims&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$83,000&lt;/td&gt;&lt;td&gt;$8,000&lt;/td&gt;&lt;td&gt;-90.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$118,000&lt;/td&gt;&lt;td&gt;$211,000&lt;/td&gt;&lt;td&gt;+78.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$2.07M&lt;/td&gt;&lt;td&gt;-$2.05M&lt;/td&gt;&lt;td&gt;+0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1487197.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1487197:0001493152-24-019816</id>
+    <title>BARFRESH FOOD GROUP INC.: 7 reported figures changed in a 10-Q filed 2024-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1487197/000149315224019816/0001493152-24-019816-index.htm" />
+    <published>2024-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Issuance of Stock and Warrants for Services or Claims for 2023-03-31, $83,000 to $8,000.</summary>
+    <content type="html">&lt;p&gt;BARFRESH FOOD GROUP INC. filed a 10-Q on 2024-05-15 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Issuance of Stock and Warrants for Services or Claims&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$83,000&lt;/td&gt;&lt;td&gt;$8,000&lt;/td&gt;&lt;td&gt;-90.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$175,000&lt;/td&gt;&lt;td&gt;$268,000&lt;/td&gt;&lt;td&gt;+53.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$1.84M&lt;/td&gt;&lt;td&gt;$2.28M&lt;/td&gt;&lt;td&gt;+23.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Depletion and Amortization, Nonproduction&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$107,000&lt;/td&gt;&lt;td&gt;$83,000&lt;/td&gt;&lt;td&gt;-22.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$910,000&lt;/td&gt;&lt;td&gt;-$889,000&lt;/td&gt;&lt;td&gt;+2.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$1.24M&lt;/td&gt;&lt;td&gt;-$1.22M&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$1.76M&lt;/td&gt;&lt;td&gt;$1.74M&lt;/td&gt;&lt;td&gt;-1.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1487197.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1487197:0001493152-24-010975</id>
+    <title>BARFRESH FOOD GROUP INC.: 6 reported figures changed in a 10-K filed 2024-03-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1487197/000149315224010975/0001493152-24-010975-index.htm" />
+    <published>2024-03-22T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities for 2022-12-31, $79,000 to $45,000.</summary>
+    <content type="html">&lt;p&gt;BARFRESH FOOD GROUP INC. filed a 10-K on 2024-03-22 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$79,000&lt;/td&gt;&lt;td&gt;$45,000&lt;/td&gt;&lt;td&gt;-43.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Depletion and Amortization, Nonproduction&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$503,000&lt;/td&gt;&lt;td&gt;$418,000&lt;/td&gt;&lt;td&gt;-16.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Depletion and Amortization&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$529,000&lt;/td&gt;&lt;td&gt;$444,000&lt;/td&gt;&lt;td&gt;-16.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;+2.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$6.22M&lt;/td&gt;&lt;td&gt;-$6.13M&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$7.66M&lt;/td&gt;&lt;td&gt;$7.57M&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1487197.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1487197:0001493152-23-028441</id>
+    <title>BARFRESH FOOD GROUP INC.: 6 reported figures changed in a 10-Q filed 2023-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1487197/000149315223028441/0001493152-23-028441-index.htm" />
+    <published>2023-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Property, Plant and Equipment, Net for 2022-12-31, $389,000 to $801,000.</summary>
+    <content type="html">&lt;p&gt;BARFRESH FOOD GROUP INC. filed a 10-Q on 2023-08-14 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Property, Plant and Equipment, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$389,000&lt;/td&gt;&lt;td&gt;$801,000&lt;/td&gt;&lt;td&gt;+105.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.52M&lt;/td&gt;&lt;td&gt;$2.93M&lt;/td&gt;&lt;td&gt;+16.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$5.09M&lt;/td&gt;&lt;td&gt;$5.50M&lt;/td&gt;&lt;td&gt;+8.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$5.09M&lt;/td&gt;&lt;td&gt;$5.50M&lt;/td&gt;&lt;td&gt;+8.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$8.18M&lt;/td&gt;&lt;td&gt;$8.50M&lt;/td&gt;&lt;td&gt;+4.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$58.38M&lt;/td&gt;&lt;td&gt;-$57.97M&lt;/td&gt;&lt;td&gt;+0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1487197.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

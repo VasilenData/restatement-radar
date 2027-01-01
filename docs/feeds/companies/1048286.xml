@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1048286</id>
   <title>Restatement Radar: MARRIOTT INTERNATIONAL INC /MD/</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1048286.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1048286.json" />
   <author>
@@ -35,5 +35,41 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: General and Administrative Expense for 2023-12-31, $1.01B to $867.00M.</summary>
     <content type="html">&lt;p&gt;MARRIOTT INTERNATIONAL INC /MD/ filed a 10-K on 2026-02-10 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1.01B&lt;/td&gt;&lt;td&gt;$867.00M&lt;/td&gt;&lt;td&gt;-14.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.07B&lt;/td&gt;&lt;td&gt;$945.00M&lt;/td&gt;&lt;td&gt;-12.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1048286.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1048286:0001048286-25-000013</id>
+    <title>MARRIOTT INTERNATIONAL INC /MD/: 1 reported figure changed in a 10-Q filed 2025-11-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1048286/000104828625000013/0001048286-25-000013-index.htm" />
+    <published>2025-11-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2024-09-30, $250.00M to $100.00M.</summary>
+    <content type="html">&lt;p&gt;MARRIOTT INTERNATIONAL INC /MD/ filed a 10-Q on 2025-11-04 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$250.00M&lt;/td&gt;&lt;td&gt;$100.00M&lt;/td&gt;&lt;td&gt;-60.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1048286.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1048286:0001048286-25-000006</id>
+    <title>MARRIOTT INTERNATIONAL INC /MD/: 1 reported figure changed in a 10-Q filed 2025-08-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1048286/000104828625000006/0001048286-25-000006-index.htm" />
+    <published>2025-08-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2024-06-30, $26.00M to -$72.00M.</summary>
+    <content type="html">&lt;p&gt;MARRIOTT INTERNATIONAL INC /MD/ filed a 10-Q on 2025-08-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$26.00M&lt;/td&gt;&lt;td&gt;-$72.00M&lt;/td&gt;&lt;td&gt;-376.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1048286.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1048286:0001628280-25-022485</id>
+    <title>MARRIOTT INTERNATIONAL INC /MD/: 1 reported figure changed in a 10-Q filed 2025-05-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1048286/000162828025022485/0001628280-25-022485-index.htm" />
+    <published>2025-05-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2024-03-31, $119.00M to $71.00M.</summary>
+    <content type="html">&lt;p&gt;MARRIOTT INTERNATIONAL INC /MD/ filed a 10-Q on 2025-05-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$119.00M&lt;/td&gt;&lt;td&gt;$71.00M&lt;/td&gt;&lt;td&gt;-40.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1048286.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1048286:0001628280-25-004818</id>
+    <title>MARRIOTT INTERNATIONAL INC /MD/: 2 reported figures changed in a 10-K filed 2025-02-11</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1048286/000162828025004818/0001628280-25-004818-index.htm" />
+    <published>2025-02-11T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2023-12-31, $21.00M to -$138.00M.</summary>
+    <content type="html">&lt;p&gt;MARRIOTT INTERNATIONAL INC /MD/ filed a 10-K on 2025-02-11 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$21.00M&lt;/td&gt;&lt;td&gt;-$138.00M&lt;/td&gt;&lt;td&gt;-757.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$69.00M&lt;/td&gt;&lt;td&gt;-$49.00M&lt;/td&gt;&lt;td&gt;-171.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1048286.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1467760</id>
   <title>Restatement Radar: APOLLO COMMERCIAL REAL ESTATE FINANCE, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1467760.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467760.json" />
   <author>
@@ -26,5 +26,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Other Nonoperating Income for 2025-03-31, $1.19M to $1.88M.</summary>
     <content type="html">&lt;p&gt;APOLLO COMMERCIAL REAL ESTATE FINANCE, INC. filed a 10-Q on 2026-04-28 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$1.19M&lt;/td&gt;&lt;td&gt;$1.88M&lt;/td&gt;&lt;td&gt;+57.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$3.57M&lt;/td&gt;&lt;td&gt;$4.26M&lt;/td&gt;&lt;td&gt;+19.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467760.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1467760:0001193125-25-258572</id>
+    <title>APOLLO COMMERCIAL REAL ESTATE FINANCE, INC.: 1 reported figure changed in a 10-Q filed 2025-10-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1467760/000119312525258572/0001193125-25-258572-index.htm" />
+    <published>2025-10-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Financing Receivable, Allowance for Credit Loss, Excluding Accrued Interest for 2024-09-30, $34.19M to $342.50M.</summary>
+    <content type="html">&lt;p&gt;APOLLO COMMERCIAL REAL ESTATE FINANCE, INC. filed a 10-Q on 2025-10-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Financing Receivable, Allowance for Credit Loss, Excluding Accrued Interest&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$34.19M&lt;/td&gt;&lt;td&gt;$342.50M&lt;/td&gt;&lt;td&gt;+901.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467760.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1467760:0000950170-25-058066</id>
+    <title>APOLLO COMMERCIAL REAL ESTATE FINANCE, INC.: 1 reported figure changed in a 10-Q filed 2025-04-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1467760/000095017025058066/0000950170-25-058066-index.htm" />
+    <published>2025-04-24T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Repayments of Secured Debt for 2024-03-31, $2.00M to $433.60M.</summary>
+    <content type="html">&lt;p&gt;APOLLO COMMERCIAL REAL ESTATE FINANCE, INC. filed a 10-Q on 2025-04-24 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Secured Debt&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;$433.60M&lt;/td&gt;&lt;td&gt;+21580.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467760.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1467760:0000950170-25-017122</id>
+    <title>APOLLO COMMERCIAL REAL ESTATE FINANCE, INC.: 2 reported figures changed in a 10-K filed 2025-02-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1467760/000095017025017122/0000950170-25-017122-index.htm" />
+    <published>2025-02-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Repayments of Secured Debt for 2022-12-31, $8.00M to $1.45B.</summary>
+    <content type="html">&lt;p&gt;APOLLO COMMERCIAL REAL ESTATE FINANCE, INC. filed a 10-K on 2025-02-10 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Secured Debt&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$8.00M&lt;/td&gt;&lt;td&gt;$1.45B&lt;/td&gt;&lt;td&gt;+18074.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Secured Debt&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$8.00M&lt;/td&gt;&lt;td&gt;$679.34M&lt;/td&gt;&lt;td&gt;+8391.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467760.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1467760:0000950170-24-119007</id>
+    <title>APOLLO COMMERCIAL REAL ESTATE FINANCE, INC.: 1 reported figure changed in a 10-Q filed 2024-10-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1467760/000095017024119007/0000950170-24-119007-index.htm" />
+    <published>2024-10-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Repayments of Secured Debt for 2023-09-30, $6.00M to $508.25M.</summary>
+    <content type="html">&lt;p&gt;APOLLO COMMERCIAL REAL ESTATE FINANCE, INC. filed a 10-Q on 2024-10-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Secured Debt&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$6.00M&lt;/td&gt;&lt;td&gt;$508.25M&lt;/td&gt;&lt;td&gt;+8370.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467760.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1467760:0000950170-24-091841</id>
+    <title>APOLLO COMMERCIAL REAL ESTATE FINANCE, INC.: 2 reported figures changed in a 10-Q filed 2024-08-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1467760/000095017024091841/0000950170-24-091841-index.htm" />
+    <published>2024-08-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Repayments of Secured Debt for 2023-06-30, $4.00M to $343.23M.</summary>
+    <content type="html">&lt;p&gt;APOLLO COMMERCIAL REAL ESTATE FINANCE, INC. filed a 10-Q on 2024-08-06 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Secured Debt&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$4.00M&lt;/td&gt;&lt;td&gt;$343.23M&lt;/td&gt;&lt;td&gt;+8480.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Financing Receivable, Allowance for Credit Loss, Excluding Accrued Interest&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$193.00M&lt;/td&gt;&lt;td&gt;$26.48M&lt;/td&gt;&lt;td&gt;-86.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467760.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

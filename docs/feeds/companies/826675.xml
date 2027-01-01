@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:826675</id>
   <title>Restatement Radar: DYNEX CAPITAL INC</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/826675.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826675.json" />
   <author>
@@ -17,5 +17,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Shares Issued, Value, Share-Based Payment Arrangement, before Forfeiture for 2025-03-31, $1.84M to $2.03M.</summary>
     <content type="html">&lt;p&gt;DYNEX CAPITAL INC filed a 10-Q on 2026-04-27 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shares Issued, Value, Share-Based Payment Arrangement, before Forfeiture&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$1.84M&lt;/td&gt;&lt;td&gt;$2.03M&lt;/td&gt;&lt;td&gt;+10.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826675.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826675:0000826675-25-000118</id>
+    <title>DYNEX CAPITAL INC: 1 reported figure changed in a 10-Q filed 2025-07-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826675/000082667525000118/0000826675-25-000118-index.htm" />
+    <published>2025-07-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Share-Based Payment Arrangement, Noncash Expense for 2024-06-30, $900,000 to $1.00M.</summary>
+    <content type="html">&lt;p&gt;DYNEX CAPITAL INC filed a 10-Q on 2025-07-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;+11.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826675.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826675:0000826675-24-000128</id>
+    <title>DYNEX CAPITAL INC: 2 reported figures changed in a 10-Q filed 2024-10-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826675/000082667524000128/0000826675-24-000128-index.htm" />
+    <published>2024-10-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Adjustments to Additional Paid in Capital, Stock Issued, Issuance Costs for 2023-09-30, $16,000 to $0.</summary>
+    <content type="html">&lt;p&gt;DYNEX CAPITAL INC filed a 10-Q on 2024-10-28 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustments to Additional Paid in Capital, Stock Issued, Issuance Costs&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$16,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.46M&lt;/td&gt;&lt;td&gt;$1.50M&lt;/td&gt;&lt;td&gt;+2.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826675.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826675:0000826675-24-000093</id>
+    <title>DYNEX CAPITAL INC: 3 reported figures changed in a 10-Q filed 2024-07-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826675/000082667524000093/0000826675-24-000093-index.htm" />
+    <published>2024-07-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Prepaid Expense and Other Assets for 2023-12-31, $9.85M to $8.54M.</summary>
+    <content type="html">&lt;p&gt;DYNEX CAPITAL INC filed a 10-Q on 2024-07-26 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$9.85M&lt;/td&gt;&lt;td&gt;$8.54M&lt;/td&gt;&lt;td&gt;-13.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.13M&lt;/td&gt;&lt;td&gt;$1.10M&lt;/td&gt;&lt;td&gt;-2.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$8.40M&lt;/td&gt;&lt;td&gt;$8.30M&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826675.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826675:0000826675-24-000051</id>
+    <title>DYNEX CAPITAL INC: 2 reported figures changed in a 10-Q filed 2024-04-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826675/000082667524000051/0000826675-24-000051-index.htm" />
+    <published>2024-04-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Prepaid Expense and Other Assets for 2023-12-31, $8.54M to $9.85M.</summary>
+    <content type="html">&lt;p&gt;DYNEX CAPITAL INC filed a 10-Q on 2024-04-26 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$8.54M&lt;/td&gt;&lt;td&gt;$9.85M&lt;/td&gt;&lt;td&gt;+15.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$8.30M&lt;/td&gt;&lt;td&gt;$8.40M&lt;/td&gt;&lt;td&gt;+1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826675.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826675:0000826675-23-000056</id>
+    <title>DYNEX CAPITAL INC: 1 reported figure changed in a 10-Q filed 2023-04-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826675/000082667523000056/0000826675-23-000056-index.htm" />
+    <published>2023-04-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Prepaid Expense and Other Assets for 2022-12-31, $7.33M to $9.94M.</summary>
+    <content type="html">&lt;p&gt;DYNEX CAPITAL INC filed a 10-Q on 2023-04-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$7.33M&lt;/td&gt;&lt;td&gt;$9.94M&lt;/td&gt;&lt;td&gt;+35.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826675.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

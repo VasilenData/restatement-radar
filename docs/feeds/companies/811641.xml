@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:811641</id>
   <title>Restatement Radar: IMMUCELL CORP /DE/</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/811641.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811641.json" />
   <author>
@@ -17,5 +17,68 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Total assets for 2025-06-30, $46.72M to $42.53M.</summary>
     <content type="html">&lt;p&gt;IMMUCELL CORP /DE/ filed a 10-Q on 2026-08-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$46.72M&lt;/td&gt;&lt;td&gt;$42.53M&lt;/td&gt;&lt;td&gt;-9.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811641.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811641:0001437749-25-034817</id>
+    <title>IMMUCELL CORP /DE/: 7 reported figures changed in a 10-Q filed 2025-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811641/000143774925034817/0001437749-25-034817-index.htm" />
+    <published>2025-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Gross Profit for 2023-09-30, $2.61M to $3.87M.</summary>
+    <content type="html">&lt;p&gt;IMMUCELL CORP /DE/ filed a 10-Q on 2025-11-13 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gross Profit&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$2.61M&lt;/td&gt;&lt;td&gt;$3.87M&lt;/td&gt;&lt;td&gt;+48.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.61M&lt;/td&gt;&lt;td&gt;$2.13M&lt;/td&gt;&lt;td&gt;+32.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$3.33M&lt;/td&gt;&lt;td&gt;$4.39M&lt;/td&gt;&lt;td&gt;+32.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$7.36M&lt;/td&gt;&lt;td&gt;$9.62M&lt;/td&gt;&lt;td&gt;+30.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling and Marketing Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$2.42M&lt;/td&gt;&lt;td&gt;$3.09M&lt;/td&gt;&lt;td&gt;+27.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$4.74M&lt;/td&gt;&lt;td&gt;-$5.75M&lt;/td&gt;&lt;td&gt;-21.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$3.83M&lt;/td&gt;&lt;td&gt;$4.11M&lt;/td&gt;&lt;td&gt;+7.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811641.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811641:0001213900-25-076635</id>
+    <title>IMMUCELL CORP /DE/: 2 reported figures changed in a 10-Q filed 2025-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811641/000121390025076635/0001213900-25-076635-index.htm" />
+    <published>2025-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Amortization of Debt Issuance Costs for 2024-06-30, $10,608 to $21,054.</summary>
+    <content type="html">&lt;p&gt;IMMUCELL CORP /DE/ filed a 10-Q on 2025-08-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Amortization of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$10,608&lt;/td&gt;&lt;td&gt;$21,054&lt;/td&gt;&lt;td&gt;+98.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$252,749&lt;/td&gt;&lt;td&gt;$417,551&lt;/td&gt;&lt;td&gt;+65.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811641.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811641:0001213900-25-043287</id>
+    <title>IMMUCELL CORP /DE/: 1 reported figure changed in a 10-Q filed 2025-05-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811641/000121390025043287/0001213900-25-043287-index.htm" />
+    <published>2025-05-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Amortization of Debt Issuance Costs for 2024-03-31, $5,024 to $10,247.</summary>
+    <content type="html">&lt;p&gt;IMMUCELL CORP /DE/ filed a 10-Q on 2025-05-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Amortization of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$5,024&lt;/td&gt;&lt;td&gt;$10,247&lt;/td&gt;&lt;td&gt;+104.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811641.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811641:0001013762-25-004072</id>
+    <title>IMMUCELL CORP /DE/: 1 reported figure changed in a 10-K filed 2025-03-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811641/000101376225004072/0001013762-25-004072-index.htm" />
+    <published>2025-03-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Amortization of Debt Issuance Costs for 2023-12-31, $13,072 to $22,619.</summary>
+    <content type="html">&lt;p&gt;IMMUCELL CORP /DE/ filed a 10-K on 2025-03-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Amortization of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$13,072&lt;/td&gt;&lt;td&gt;$22,619&lt;/td&gt;&lt;td&gt;+73.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811641.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811641:0001213900-24-097450</id>
+    <title>IMMUCELL CORP /DE/: 2 reported figures changed in a 10-Q filed 2024-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811641/000121390024097450/0001213900-24-097450-index.htm" />
+    <published>2024-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Payments of Debt Issuance Costs for 2023-09-30, $35,425 to $98,098.</summary>
+    <content type="html">&lt;p&gt;IMMUCELL CORP /DE/ filed a 10-Q on 2024-11-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$35,425&lt;/td&gt;&lt;td&gt;$98,098&lt;/td&gt;&lt;td&gt;+176.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Amortization of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$8,201&lt;/td&gt;&lt;td&gt;$12,525&lt;/td&gt;&lt;td&gt;+52.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811641.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811641:0001213900-24-042925</id>
+    <title>IMMUCELL CORP /DE/: 1 reported figure changed in a 10-Q filed 2024-05-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811641/000121390024042925/0001213900-24-042925-index.htm" />
+    <published>2024-05-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Noncurrent for 2023-12-31, $11.47M to $57,655.</summary>
+    <content type="html">&lt;p&gt;IMMUCELL CORP /DE/ filed a 10-Q on 2024-05-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$11.47M&lt;/td&gt;&lt;td&gt;$57,655&lt;/td&gt;&lt;td&gt;-99.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811641.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811641:0001213900-24-028718</id>
+    <title>IMMUCELL CORP /DE/: 2 reported figures changed in a 10-K filed 2024-04-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811641/000121390024028718/0001213900-24-028718-index.htm" />
+    <published>2024-04-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Assets, Noncurrent for 2022-12-31, $76,628 to $13.99M.</summary>
+    <content type="html">&lt;p&gt;IMMUCELL CORP /DE/ filed a 10-K on 2024-04-01 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$76,628&lt;/td&gt;&lt;td&gt;$13.99M&lt;/td&gt;&lt;td&gt;+18163.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$7,658&lt;/td&gt;&lt;td&gt;$28,476&lt;/td&gt;&lt;td&gt;+271.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811641.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

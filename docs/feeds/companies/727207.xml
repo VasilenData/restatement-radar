@@ -2,11 +2,74 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:727207</id>
   <title>Restatement Radar: ACCELERATE DIAGNOSTICS, INC</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/727207.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/727207.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:727207:0001628280-25-014205</id>
+    <title>ACCELERATE DIAGNOSTICS, INC: 4 reported figures changed in a 10-K filed 2025-03-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/727207/000162828025014205/0001628280-25-014205-index.htm" />
+    <published>2025-03-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Notes Issued for 2023-12-31, $0 to $56.89M.</summary>
+    <content type="html">&lt;p&gt;ACCELERATE DIAGNOSTICS, INC filed a 10-K on 2025-03-21 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Notes Issued&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$56.89M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$411,000&lt;/td&gt;&lt;td&gt;-$121,000&lt;/td&gt;&lt;td&gt;+70.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$965,000&lt;/td&gt;&lt;td&gt;-$926,000&lt;/td&gt;&lt;td&gt;+4.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Receivables, Net, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.42M&lt;/td&gt;&lt;td&gt;$2.40M&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/727207.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:727207:0001628280-24-046408</id>
+    <title>ACCELERATE DIAGNOSTICS, INC: 4 reported figures changed in a 10-Q filed 2024-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/727207/000162828024046408/0001628280-24-046408-index.htm" />
+    <published>2024-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Notes Issued for 2023-09-30, $0 to $56.89M.</summary>
+    <content type="html">&lt;p&gt;ACCELERATE DIAGNOSTICS, INC filed a 10-Q on 2024-11-07 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Notes Issued&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$56.89M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$67,000&lt;/td&gt;&lt;td&gt;$261,000&lt;/td&gt;&lt;td&gt;+289.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$956,000&lt;/td&gt;&lt;td&gt;-$737,000&lt;/td&gt;&lt;td&gt;+22.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$250,000&lt;/td&gt;&lt;td&gt;$283,000&lt;/td&gt;&lt;td&gt;+13.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/727207.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:727207:0001628280-24-036256</id>
+    <title>ACCELERATE DIAGNOSTICS, INC: 1 reported figure changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/727207/000162828024036256/0001628280-24-036256-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities for 2023-06-30, $125,000 to $348,000.</summary>
+    <content type="html">&lt;p&gt;ACCELERATE DIAGNOSTICS, INC filed a 10-Q on 2024-08-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$125,000&lt;/td&gt;&lt;td&gt;$348,000&lt;/td&gt;&lt;td&gt;+178.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/727207.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:727207:0001628280-24-022710</id>
+    <title>ACCELERATE DIAGNOSTICS, INC: 2 reported figures changed in a 10-Q filed 2024-05-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/727207/000162828024022710/0001628280-24-022710-index.htm" />
+    <published>2024-05-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2023-03-31, -$0 to -$2.</summary>
+    <content type="html">&lt;p&gt;ACCELERATE DIAGNOSTICS, INC filed a 10-Q on 2024-05-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$2&lt;/td&gt;&lt;td&gt;-905.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$2&lt;/td&gt;&lt;td&gt;-905.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/727207.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:727207:0001628280-24-013670</id>
+    <title>ACCELERATE DIAGNOSTICS, INC: 10 reported figures changed in a 10-K filed 2024-03-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/727207/000162828024013670/0001628280-24-013670-index.htm" />
+    <published>2024-03-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>10 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2022-12-31, -$1 to -$8.</summary>
+    <content type="html">&lt;p&gt;ACCELERATE DIAGNOSTICS, INC filed a 10-K on 2024-03-29 that changed 10 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$8&lt;/td&gt;&lt;td&gt;-901.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$8&lt;/td&gt;&lt;td&gt;-901.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$13&lt;/td&gt;&lt;td&gt;-899.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$13&lt;/td&gt;&lt;td&gt;-899.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$235,000&lt;/td&gt;&lt;td&gt;-$227,000&lt;/td&gt;&lt;td&gt;-196.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$138,000&lt;/td&gt;&lt;td&gt;$62,000&lt;/td&gt;&lt;td&gt;+144.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$6.10M&lt;/td&gt;&lt;td&gt;-$20,000&lt;/td&gt;&lt;td&gt;+99.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$770,000&lt;/td&gt;&lt;td&gt;$893,000&lt;/td&gt;&lt;td&gt;+16.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$7,000&lt;/td&gt;&lt;td&gt;$6,000&lt;/td&gt;&lt;td&gt;-14.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$96,000&lt;/td&gt;&lt;td&gt;$100,000&lt;/td&gt;&lt;td&gt;+4.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/727207.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:727207:0001628280-23-038327</id>
+    <title>ACCELERATE DIAGNOSTICS, INC: 4 reported figures changed in a 10-Q filed 2023-11-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/727207/000162828023038327/0001628280-23-038327-index.htm" />
+    <published>2023-11-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2022-09-30, -$0 to -$2.</summary>
+    <content type="html">&lt;p&gt;ACCELERATE DIAGNOSTICS, INC filed a 10-Q on 2023-11-09 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$2&lt;/td&gt;&lt;td&gt;-916.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$2&lt;/td&gt;&lt;td&gt;-916.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$6&lt;/td&gt;&lt;td&gt;-901.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$6&lt;/td&gt;&lt;td&gt;-901.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/727207.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:727207:0001628280-23-029348</id>
+    <title>ACCELERATE DIAGNOSTICS, INC: 5 reported figures changed in a 10-Q filed 2023-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/727207/000162828023029348/0001628280-23-029348-index.htm" />
+    <published>2023-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2022-06-30, -$0 to -$2.</summary>
+    <content type="html">&lt;p&gt;ACCELERATE DIAGNOSTICS, INC filed a 10-Q on 2023-08-14 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$2&lt;/td&gt;&lt;td&gt;-912.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$2&lt;/td&gt;&lt;td&gt;-912.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$4&lt;/td&gt;&lt;td&gt;-909.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$4&lt;/td&gt;&lt;td&gt;-909.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Outstanding&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$97,000&lt;/td&gt;&lt;td&gt;$10,000&lt;/td&gt;&lt;td&gt;-89.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/727207.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1437402</id>
   <title>Restatement Radar: ARDELYX, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1437402.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1437402.json" />
   <author>
@@ -35,5 +35,32 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Costs and Expenses for 2024-12-31, $311.01M to $361.56M.</summary>
     <content type="html">&lt;p&gt;ARDELYX, INC. filed a 10-K on 2026-02-19 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$311.01M&lt;/td&gt;&lt;td&gt;$361.56M&lt;/td&gt;&lt;td&gt;+16.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$169.94M&lt;/td&gt;&lt;td&gt;$187.73M&lt;/td&gt;&lt;td&gt;+10.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1437402.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1437402:0001628280-25-021516</id>
+    <title>ARDELYX, INC.: 1 reported figure changed in a 10-Q filed 2025-05-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1437402/000162828025021516/0001628280-25-021516-index.htm" />
+    <published>2025-05-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities for 2024-03-31, $6.79M to $7.16M.</summary>
+    <content type="html">&lt;p&gt;ARDELYX, INC. filed a 10-Q on 2025-05-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$6.79M&lt;/td&gt;&lt;td&gt;$7.16M&lt;/td&gt;&lt;td&gt;+5.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1437402.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1437402:0001628280-24-019990</id>
+    <title>ARDELYX, INC.: 1 reported figure changed in a 10-Q filed 2024-05-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1437402/000162828024019990/0001628280-24-019990-index.htm" />
+    <published>2024-05-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Costs and Expenses for 2023-03-31, $37.43M to $35.90M.</summary>
+    <content type="html">&lt;p&gt;ARDELYX, INC. filed a 10-Q on 2024-05-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$37.43M&lt;/td&gt;&lt;td&gt;$35.90M&lt;/td&gt;&lt;td&gt;-4.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1437402.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1437402:0001628280-24-006393</id>
+    <title>ARDELYX, INC.: 2 reported figures changed in a 10-K filed 2024-02-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1437402/000162828024006393/0001628280-24-006393-index.htm" />
+    <published>2024-02-22T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Costs and Expenses for 2022-12-31, $115.92M to $111.80M.</summary>
+    <content type="html">&lt;p&gt;ARDELYX, INC. filed a 10-K on 2024-02-22 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$115.92M&lt;/td&gt;&lt;td&gt;$111.80M&lt;/td&gt;&lt;td&gt;-3.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$164.44M&lt;/td&gt;&lt;td&gt;$163.44M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1437402.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

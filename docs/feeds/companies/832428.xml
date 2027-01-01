@@ -2,11 +2,47 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:832428</id>
   <title>Restatement Radar: E.W. SCRIPPS CO</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/832428.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/832428.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:832428:0000832428-25-000012</id>
+    <title>E.W. SCRIPPS CO: 3 reported figures changed in a 10-K filed 2025-03-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/832428/000083242825000012/0000832428-25-000012-index.htm" />
+    <published>2025-03-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2023-12-31, -$21,000 to $0.</summary>
+    <content type="html">&lt;p&gt;E.W. SCRIPPS CO filed a 10-K on 2025-03-12 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$21,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$64.95M&lt;/td&gt;&lt;td&gt;$29.09M&lt;/td&gt;&lt;td&gt;-55.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.10M&lt;/td&gt;&lt;td&gt;$2.47M&lt;/td&gt;&lt;td&gt;+17.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/832428.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:832428:0000832428-24-000015</id>
+    <title>E.W. SCRIPPS CO: 1 reported figure changed in a 10-K filed 2024-02-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/832428/000083242824000015/0000832428-24-000015-index.htm" />
+    <published>2024-02-23T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Gain (Loss) on Extinguishment of Debt for 2021-12-31, $1.50M to -$15.30M.</summary>
+    <content type="html">&lt;p&gt;E.W. SCRIPPS CO filed a 10-K on 2024-02-23 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$1.50M&lt;/td&gt;&lt;td&gt;-$15.30M&lt;/td&gt;&lt;td&gt;-1120.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/832428.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:832428:0000832428-23-000026</id>
+    <title>E.W. SCRIPPS CO: 1 reported figure changed in a 10-Q filed 2023-08-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/832428/000083242823000026/0000832428-23-000026-index.htm" />
+    <published>2023-08-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Gain (Loss) on Extinguishment of Debt for 2022-03-31, $1.23M to $1.20M.</summary>
+    <content type="html">&lt;p&gt;E.W. SCRIPPS CO filed a 10-Q on 2023-08-04 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$1.23M&lt;/td&gt;&lt;td&gt;$1.20M&lt;/td&gt;&lt;td&gt;-2.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/832428.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:832428:0000832428-23-000019</id>
+    <title>E.W. SCRIPPS CO: 1 reported figure changed in a 10-Q filed 2023-05-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/832428/000083242823000019/0000832428-23-000019-index.htm" />
+    <published>2023-05-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Gain (Loss) on Extinguishment of Debt for 2022-03-31, $1.20M to $1.23M.</summary>
+    <content type="html">&lt;p&gt;E.W. SCRIPPS CO filed a 10-Q on 2023-05-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$1.20M&lt;/td&gt;&lt;td&gt;$1.23M&lt;/td&gt;&lt;td&gt;+2.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/832428.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

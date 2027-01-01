@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1141103</id>
   <title>Restatement Radar: CROSS COUNTRY HEALTHCARE INC</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1141103.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json" />
   <author>
@@ -20,20 +20,83 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1141103:0001628280-25-038395</id>
-    <title>CROSS COUNTRY HEALTHCARE INC: 1 reported figure changed in a 10-Q filed 2025-08-06</title>
+    <title>CROSS COUNTRY HEALTHCARE INC: 3 reported figures changed in a 10-Q filed 2025-08-06</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1141103/000162828025038395/0001628280-25-038395-index.htm" />
     <published>2025-08-06T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Restructuring Charges for 2024-06-30, $2.10M to $2.12M.</summary>
-    <content type="html">&lt;p&gt;CROSS COUNTRY HEALTHCARE INC filed a 10-Q on 2025-08-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$2.10M&lt;/td&gt;&lt;td&gt;$2.12M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-06-30, $212,000 to -$23,000.</summary>
+    <content type="html">&lt;p&gt;CROSS COUNTRY HEALTHCARE INC filed a 10-Q on 2025-08-06 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$212,000&lt;/td&gt;&lt;td&gt;-$23,000&lt;/td&gt;&lt;td&gt;-110.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.44M&lt;/td&gt;&lt;td&gt;$1.03M&lt;/td&gt;&lt;td&gt;-28.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$2.10M&lt;/td&gt;&lt;td&gt;$2.12M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1141103:0001628280-25-023234</id>
-    <title>CROSS COUNTRY HEALTHCARE INC: 1 reported figure changed in a 10-Q filed 2025-05-07</title>
+    <title>CROSS COUNTRY HEALTHCARE INC: 3 reported figures changed in a 10-Q filed 2025-05-07</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1141103/000162828025023234/0001628280-25-023234-index.htm" />
     <published>2025-05-07T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Restructuring Charges for 2024-03-31, $900,000 to $938,000.</summary>
-    <content type="html">&lt;p&gt;CROSS COUNTRY HEALTHCARE INC filed a 10-Q on 2025-05-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;$938,000&lt;/td&gt;&lt;td&gt;+4.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-03-31, $1.23M to $1.06M.</summary>
+    <content type="html">&lt;p&gt;CROSS COUNTRY HEALTHCARE INC filed a 10-Q on 2025-05-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.23M&lt;/td&gt;&lt;td&gt;$1.06M&lt;/td&gt;&lt;td&gt;-14.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;$938,000&lt;/td&gt;&lt;td&gt;+4.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$468.19M&lt;/td&gt;&lt;td&gt;$462.45M&lt;/td&gt;&lt;td&gt;-1.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1141103:0001628280-25-010519</id>
+    <title>CROSS COUNTRY HEALTHCARE INC: 6 reported figures changed in a 10-K filed 2025-03-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1141103/000162828025010519/0001628280-25-010519-index.htm" />
+    <published>2025-03-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2023-12-31, -$2,000 to -$85,000.</summary>
+    <content type="html">&lt;p&gt;CROSS COUNTRY HEALTHCARE INC filed a 10-K on 2025-03-05 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$2,000&lt;/td&gt;&lt;td&gt;-$85,000&lt;/td&gt;&lt;td&gt;-4150.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$938,000&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;-4.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$913,000&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;-1.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$1.72M&lt;/td&gt;&lt;td&gt;-$1.70M&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$2.12M&lt;/td&gt;&lt;td&gt;$2.10M&lt;/td&gt;&lt;td&gt;-0.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.34M&lt;/td&gt;&lt;td&gt;$1.33M&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1141103:0001628280-24-046218</id>
+    <title>CROSS COUNTRY HEALTHCARE INC: 28 reported figures changed in a 10-Q filed 2024-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1141103/000162828024046218/0001628280-24-046218-index.htm" />
+    <published>2024-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>28 changes (recast_in_later_report). Largest: Income Taxes Receivable, Current for 2023-12-31, $6.90M to $8.62M.</summary>
+    <content type="html">&lt;p&gt;CROSS COUNTRY HEALTHCARE INC filed a 10-Q on 2024-11-07 that changed 28 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Taxes Receivable, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$6.90M&lt;/td&gt;&lt;td&gt;$8.62M&lt;/td&gt;&lt;td&gt;+25.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Taxes Receivable, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$10.91M&lt;/td&gt;&lt;td&gt;$12.64M&lt;/td&gt;&lt;td&gt;+15.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$133,000&lt;/td&gt;&lt;td&gt;-$145,000&lt;/td&gt;&lt;td&gt;-9.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Other Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$85.33M&lt;/td&gt;&lt;td&gt;$92.82M&lt;/td&gt;&lt;td&gt;+8.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$148.59M&lt;/td&gt;&lt;td&gt;$156.08M&lt;/td&gt;&lt;td&gt;+5.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$79.71M&lt;/td&gt;&lt;td&gt;$82.94M&lt;/td&gt;&lt;td&gt;+4.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Other Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$185.51M&lt;/td&gt;&lt;td&gt;$193.00M&lt;/td&gt;&lt;td&gt;+4.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Income Taxes Payable&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$20.11M&lt;/td&gt;&lt;td&gt;-$20.91M&lt;/td&gt;&lt;td&gt;-4.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$134,000&lt;/td&gt;&lt;td&gt;-$139,000&lt;/td&gt;&lt;td&gt;-3.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$205.92M&lt;/td&gt;&lt;td&gt;$213.41M&lt;/td&gt;&lt;td&gt;+3.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$165.73M&lt;/td&gt;&lt;td&gt;$159.98M&lt;/td&gt;&lt;td&gt;-3.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$271.64M&lt;/td&gt;&lt;td&gt;$279.13M&lt;/td&gt;&lt;td&gt;+2.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;16 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1141103:0001628280-24-033927</id>
+    <title>CROSS COUNTRY HEALTHCARE INC: 2 reported figures changed in a 10-Q filed 2024-08-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1141103/000162828024033927/0001628280-24-033927-index.htm" />
+    <published>2024-08-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Restructuring Charges for 2023-06-30, $900,000 to $913,000.</summary>
+    <content type="html">&lt;p&gt;CROSS COUNTRY HEALTHCARE INC filed a 10-Q on 2024-08-01 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;$913,000&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$1.70M&lt;/td&gt;&lt;td&gt;-$1.72M&lt;/td&gt;&lt;td&gt;-1.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1141103:0001628280-24-006454</id>
+    <title>CROSS COUNTRY HEALTHCARE INC: 5 reported figures changed in a 10-K filed 2024-02-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1141103/000162828024006454/0001628280-24-006454-index.htm" />
+    <published>2024-02-23T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2021-12-31, -$45,000 to -$255,000.</summary>
+    <content type="html">&lt;p&gt;CROSS COUNTRY HEALTHCARE INC filed a 10-K on 2024-02-23 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$45,000&lt;/td&gt;&lt;td&gt;-$255,000&lt;/td&gt;&lt;td&gt;-466.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Litigation Settlement, Fee Expense&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$1.12M&lt;/td&gt;&lt;td&gt;$1.10M&lt;/td&gt;&lt;td&gt;-2.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$913,000&lt;/td&gt;&lt;td&gt;$900,000&lt;/td&gt;&lt;td&gt;-1.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$1.72M&lt;/td&gt;&lt;td&gt;-$1.70M&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$1.91M&lt;/td&gt;&lt;td&gt;-$1.90M&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1141103:0001628280-23-036246</id>
+    <title>CROSS COUNTRY HEALTHCARE INC: 1 reported figure changed in a 10-Q filed 2023-11-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1141103/000162828023036246/0001628280-23-036246-index.htm" />
+    <published>2023-11-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Noncurrent for 2022-12-31, $11.11M to $6.65M.</summary>
+    <content type="html">&lt;p&gt;CROSS COUNTRY HEALTHCARE INC filed a 10-Q on 2023-11-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$11.11M&lt;/td&gt;&lt;td&gt;$6.65M&lt;/td&gt;&lt;td&gt;-40.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1141103:0001628280-23-027039</id>
+    <title>CROSS COUNTRY HEALTHCARE INC: 1 reported figure changed in a 10-Q filed 2023-08-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1141103/000162828023027039/0001628280-23-027039-index.htm" />
+    <published>2023-08-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Gain (Loss) on Extinguishment of Debt for 2022-06-30, -$1.90M to -$1.91M.</summary>
+    <content type="html">&lt;p&gt;CROSS COUNTRY HEALTHCARE INC filed a 10-Q on 2023-08-03 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$1.90M&lt;/td&gt;&lt;td&gt;-$1.91M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1141103:0001628280-23-015490</id>
+    <title>CROSS COUNTRY HEALTHCARE INC: 2 reported figures changed in a 10-Q filed 2023-05-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1141103/000162828023015490/0001628280-23-015490-index.htm" />
+    <published>2023-05-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Restructuring Charges for 2022-03-31, $0 to $480,000.</summary>
+    <content type="html">&lt;p&gt;CROSS COUNTRY HEALTHCARE INC filed a 10-Q on 2023-05-04 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$480,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.88M&lt;/td&gt;&lt;td&gt;$1.90M&lt;/td&gt;&lt;td&gt;+1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1141103.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

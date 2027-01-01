@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1672688</id>
   <title>Restatement Radar: ABSCI CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1672688.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1672688.json" />
   <author>
@@ -35,5 +35,41 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accounts Payable for 2024-12-31, $2.03M to $1.73M.</summary>
     <content type="html">&lt;p&gt;ABSCI CORP filed a 10-K on 2026-03-24 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$2.03M&lt;/td&gt;&lt;td&gt;$1.73M&lt;/td&gt;&lt;td&gt;-14.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1672688.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1672688:0001628280-25-039938</id>
+    <title>ABSCI CORP: 1 reported figure changed in a 10-Q filed 2025-08-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1672688/000162828025039938/0001628280-25-039938-index.htm" />
+    <published>2025-08-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2024-06-30, $0 to -$11,000.</summary>
+    <content type="html">&lt;p&gt;ABSCI CORP filed a 10-Q on 2025-08-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$11,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1672688.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1672688:0001628280-25-025077</id>
+    <title>ABSCI CORP: 2 reported figures changed in a 10-Q filed 2025-05-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1672688/000162828025025077/0001628280-25-025077-index.htm" />
+    <published>2025-05-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2024-03-31, -$45,000 to -$56,000.</summary>
+    <content type="html">&lt;p&gt;ABSCI CORP filed a 10-Q on 2025-05-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$45,000&lt;/td&gt;&lt;td&gt;-$56,000&lt;/td&gt;&lt;td&gt;-24.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$82.46M&lt;/td&gt;&lt;td&gt;$80.83M&lt;/td&gt;&lt;td&gt;-2.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1672688.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1672688:0001628280-25-013464</id>
+    <title>ABSCI CORP: 3 reported figures changed in a 10-K filed 2025-03-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1672688/000162828025013464/0001628280-25-013464-index.htm" />
+    <published>2025-03-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2023-12-31, $33,000 to $295,000.</summary>
+    <content type="html">&lt;p&gt;ABSCI CORP filed a 10-K on 2025-03-18 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$33,000&lt;/td&gt;&lt;td&gt;$295,000&lt;/td&gt;&lt;td&gt;+793.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$19.30M&lt;/td&gt;&lt;td&gt;$6.55M&lt;/td&gt;&lt;td&gt;-66.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$386,000&lt;/td&gt;&lt;td&gt;$334,000&lt;/td&gt;&lt;td&gt;-13.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1672688.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1672688:0001628280-24-046862</id>
+    <title>ABSCI CORP: 1 reported figure changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1672688/000162828024046862/0001628280-24-046862-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2023-09-30, -$490,000 to -$479,000.</summary>
+    <content type="html">&lt;p&gt;ABSCI CORP filed a 10-Q on 2024-11-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$490,000&lt;/td&gt;&lt;td&gt;-$479,000&lt;/td&gt;&lt;td&gt;+2.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1672688.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

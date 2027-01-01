@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1478454</id>
   <title>Restatement Radar: EAGLE BANCORP MONTANA, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1478454.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json" />
   <author>
@@ -28,12 +28,84 @@
     <content type="html">&lt;p&gt;EAGLE BANCORP MONTANA, INC. filed a 10-K on 2026-03-09 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$26.63M&lt;/td&gt;&lt;td&gt;$16.27M&lt;/td&gt;&lt;td&gt;-38.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$516,000&lt;/td&gt;&lt;td&gt;-$527,000&lt;/td&gt;&lt;td&gt;-2.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478454:0001437749-25-033182</id>
+    <title>EAGLE BANCORP MONTANA, INC.: 2 reported figures changed in a 10-Q filed 2025-11-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478454/000143774925033182/0001437749-25-033182-index.htm" />
+    <published>2025-11-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Noninterest Expense for 2024-09-30, $5.58M to $4.03M.</summary>
+    <content type="html">&lt;p&gt;EAGLE BANCORP MONTANA, INC. filed a 10-Q on 2025-11-05 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$5.58M&lt;/td&gt;&lt;td&gt;$4.03M&lt;/td&gt;&lt;td&gt;-27.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$1.92M&lt;/td&gt;&lt;td&gt;$1.41M&lt;/td&gt;&lt;td&gt;-26.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1478454:0001437749-25-025323</id>
-    <title>EAGLE BANCORP MONTANA, INC.: 1 reported figure changed in a 10-Q filed 2025-08-07</title>
+    <title>EAGLE BANCORP MONTANA, INC.: 3 reported figures changed in a 10-Q filed 2025-08-07</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478454/000143774925025323/0001437749-25-025323-index.htm" />
     <published>2025-08-07T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Other assets for 2024-12-31, $16.27M to $26.63M.</summary>
-    <content type="html">&lt;p&gt;EAGLE BANCORP MONTANA, INC. filed a 10-Q on 2025-08-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$16.27M&lt;/td&gt;&lt;td&gt;$26.63M&lt;/td&gt;&lt;td&gt;+63.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other assets for 2024-12-31, $16.27M to $26.63M.</summary>
+    <content type="html">&lt;p&gt;EAGLE BANCORP MONTANA, INC. filed a 10-Q on 2025-08-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$16.27M&lt;/td&gt;&lt;td&gt;$26.63M&lt;/td&gt;&lt;td&gt;+63.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.76M&lt;/td&gt;&lt;td&gt;$1.25M&lt;/td&gt;&lt;td&gt;-29.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$3.65M&lt;/td&gt;&lt;td&gt;$2.61M&lt;/td&gt;&lt;td&gt;-28.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478454:0001437749-25-015368</id>
+    <title>EAGLE BANCORP MONTANA, INC.: 2 reported figures changed in a 10-Q filed 2025-05-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478454/000143774925015368/0001437749-25-015368-index.htm" />
+    <published>2025-05-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Noninterest Expense for 2024-03-31, $1.89M to $1.36M.</summary>
+    <content type="html">&lt;p&gt;EAGLE BANCORP MONTANA, INC. filed a 10-Q on 2025-05-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.89M&lt;/td&gt;&lt;td&gt;$1.36M&lt;/td&gt;&lt;td&gt;-28.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$2.77M&lt;/td&gt;&lt;td&gt;-$2.48M&lt;/td&gt;&lt;td&gt;+10.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478454:0001437749-25-007739</id>
+    <title>EAGLE BANCORP MONTANA, INC.: 4 reported figures changed in a 10-K filed 2025-03-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478454/000143774925007739/0001437749-25-007739-index.htm" />
+    <published>2025-03-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Proceeds from FHLBank Borrowings, Financing Activities for 2024-09-30, $29.17M to $105.00M.</summary>
+    <content type="html">&lt;p&gt;EAGLE BANCORP MONTANA, INC. filed a 10-K on 2025-03-14 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from FHLBank Borrowings, Financing Activities&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$29.17M&lt;/td&gt;&lt;td&gt;$105.00M&lt;/td&gt;&lt;td&gt;+260.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$28.86M&lt;/td&gt;&lt;td&gt;$19.09M&lt;/td&gt;&lt;td&gt;-33.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$7.18M&lt;/td&gt;&lt;td&gt;$5.12M&lt;/td&gt;&lt;td&gt;-28.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$9.99M&lt;/td&gt;&lt;td&gt;$10.27M&lt;/td&gt;&lt;td&gt;+2.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478454:0001437749-24-034837</id>
+    <title>EAGLE BANCORP MONTANA, INC.: 4 reported figures changed in a 10-Q filed 2024-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478454/000143774924034837/0001437749-24-034837-index.htm" />
+    <published>2024-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Gain (Loss) on Disposition of Property Plant Equipment, Excluding Oil and Gas Property and Timber Property for 2023-09-30, $0 to $225,000.</summary>
+    <content type="html">&lt;p&gt;EAGLE BANCORP MONTANA, INC. filed a 10-Q on 2024-11-13 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Property Plant Equipment, Excluding Oil and Gas Property and Timber Property&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$225,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Property Plant Equipment, Excluding Oil and Gas Property and Timber Property&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$83,000&lt;/td&gt;&lt;td&gt;$1.54M&lt;/td&gt;&lt;td&gt;+1756.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Bank Owned Life Insurance Income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$382,000&lt;/td&gt;&lt;td&gt;$83,000&lt;/td&gt;&lt;td&gt;-78.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Bank Owned Life Insurance Income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.17M&lt;/td&gt;&lt;td&gt;$294,000&lt;/td&gt;&lt;td&gt;-74.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478454:0001437749-24-025408</id>
+    <title>EAGLE BANCORP MONTANA, INC.: 3 reported figures changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478454/000143774924025408/0001437749-24-025408-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Gain (Loss) on Disposition of Property Plant Equipment, Excluding Oil and Gas Property and Timber Property for 2023-06-30, $83,000 to $1.32M.</summary>
+    <content type="html">&lt;p&gt;EAGLE BANCORP MONTANA, INC. filed a 10-Q on 2024-08-08 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Property Plant Equipment, Excluding Oil and Gas Property and Timber Property&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$83,000&lt;/td&gt;&lt;td&gt;$1.32M&lt;/td&gt;&lt;td&gt;+1485.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Property Plant Equipment, Excluding Oil and Gas Property and Timber Property&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$70,000&lt;/td&gt;&lt;td&gt;$667,000&lt;/td&gt;&lt;td&gt;+852.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$4.68M&lt;/td&gt;&lt;td&gt;$4.77M&lt;/td&gt;&lt;td&gt;+1.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478454:0001437749-24-015286</id>
+    <title>EAGLE BANCORP MONTANA, INC.: 2 reported figures changed in a 10-Q filed 2024-05-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478454/000143774924015286/0001437749-24-015286-index.htm" />
+    <published>2024-05-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other assets for 2023-12-31, $19.09M to $28.86M.</summary>
+    <content type="html">&lt;p&gt;EAGLE BANCORP MONTANA, INC. filed a 10-Q on 2024-05-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$19.09M&lt;/td&gt;&lt;td&gt;$28.86M&lt;/td&gt;&lt;td&gt;+51.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$2.39M&lt;/td&gt;&lt;td&gt;$2.40M&lt;/td&gt;&lt;td&gt;+0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478454:0001437749-24-006812</id>
+    <title>EAGLE BANCORP MONTANA, INC.: 2 reported figures changed in a 10-K filed 2024-03-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478454/000143774924006812/0001437749-24-006812-index.htm" />
+    <published>2024-03-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Debt Securities, Available-for-Sale, Realized Gain (Loss) for 2022-12-31, $203,000 to -$6,000.</summary>
+    <content type="html">&lt;p&gt;EAGLE BANCORP MONTANA, INC. filed a 10-K on 2024-03-06 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Debt Securities, Available-for-Sale, Realized Gain (Loss)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$203,000&lt;/td&gt;&lt;td&gt;-$6,000&lt;/td&gt;&lt;td&gt;-103.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$17.68M&lt;/td&gt;&lt;td&gt;$6.88M&lt;/td&gt;&lt;td&gt;-61.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478454:0001437749-23-014190</id>
+    <title>EAGLE BANCORP MONTANA, INC.: 1 reported figure changed in a 10-Q filed 2023-05-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478454/000143774923014190/0001437749-23-014190-index.htm" />
+    <published>2023-05-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other assets for 2022-12-31, $6.88M to $17.68M.</summary>
+    <content type="html">&lt;p&gt;EAGLE BANCORP MONTANA, INC. filed a 10-Q on 2023-05-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$6.88M&lt;/td&gt;&lt;td&gt;$17.68M&lt;/td&gt;&lt;td&gt;+157.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478454.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

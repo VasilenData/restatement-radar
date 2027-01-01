@@ -1,5 +1,13 @@
 {
   "quarters_initial": [
+    "2023q1",
+    "2023q2",
+    "2023q3",
+    "2023q4",
+    "2024q1",
+    "2024q2",
+    "2024q3",
+    "2024q4",
     "2025q1",
     "2025q2",
     "2025q3",
@@ -9,12 +17,12 @@
   ],
   "quarter_added": "2026q3",
   "incremental": {
-    "rows": 7421308,
-    "digest": "b471e1b2ec8f4dfc99644ba3c233c770"
+    "rows": 16645833,
+    "digest": "5301472417a47cb4c8813d46f77943a3"
   },
   "full_refresh": {
-    "rows": 7421308,
-    "digest": "b471e1b2ec8f4dfc99644ba3c233c770"
+    "rows": 16645833,
+    "digest": "5301472417a47cb4c8813d46f77943a3"
   },
   "identical": true
 }

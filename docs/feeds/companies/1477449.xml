@@ -2,11 +2,110 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1477449</id>
   <title>Restatement Radar: TELADOC HEALTH, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1477449.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1477449:0001477449-25-000120</id>
+    <title>TELADOC HEALTH, INC.: 1 reported figure changed in a 10-Q filed 2025-10-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1477449/000147744925000120/0001477449-25-000120-index.htm" />
+    <published>2025-10-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2024-09-30, -$2,000 to -$178,000.</summary>
+    <content type="html">&lt;p&gt;TELADOC HEALTH, INC. filed a 10-Q on 2025-10-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$2,000&lt;/td&gt;&lt;td&gt;-$178,000&lt;/td&gt;&lt;td&gt;-8800.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1477449:0001477449-25-000099</id>
+    <title>TELADOC HEALTH, INC.: 1 reported figure changed in a 10-Q filed 2025-07-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1477449/000147744925000099/0001477449-25-000099-index.htm" />
+    <published>2025-07-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2024-06-30, -$2,000 to $81,000.</summary>
+    <content type="html">&lt;p&gt;TELADOC HEALTH, INC. filed a 10-Q on 2025-07-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$2,000&lt;/td&gt;&lt;td&gt;$81,000&lt;/td&gt;&lt;td&gt;+4150.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1477449:0001477449-25-000049</id>
+    <title>TELADOC HEALTH, INC.: 1 reported figure changed in a 10-Q filed 2025-05-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1477449/000147744925000049/0001477449-25-000049-index.htm" />
+    <published>2025-05-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2024-03-31, -$2,000 to $104,000.</summary>
+    <content type="html">&lt;p&gt;TELADOC HEALTH, INC. filed a 10-Q on 2025-05-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$2,000&lt;/td&gt;&lt;td&gt;$104,000&lt;/td&gt;&lt;td&gt;+5300.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1477449:0001477449-25-000005</id>
+    <title>TELADOC HEALTH, INC.: 4 reported figures changed in a 10-K filed 2025-02-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1477449/000147744925000005/0001477449-25-000005-index.htm" />
+    <published>2025-02-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-12-31, $0 to -$278,000.</summary>
+    <content type="html">&lt;p&gt;TELADOC HEALTH, INC. filed a 10-K on 2025-02-27 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$278,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$310,000&lt;/td&gt;&lt;td&gt;-$5.69M&lt;/td&gt;&lt;td&gt;-1936.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$7.58M&lt;/td&gt;&lt;td&gt;-$13.79M&lt;/td&gt;&lt;td&gt;-81.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$6.01M&lt;/td&gt;&lt;td&gt;-$5.89M&lt;/td&gt;&lt;td&gt;+2.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1477449:0001477449-24-000225</id>
+    <title>TELADOC HEALTH, INC.: 1 reported figure changed in a 10-Q filed 2024-10-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1477449/000147744924000225/0001477449-24-000225-index.htm" />
+    <published>2024-10-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-09-30, -$5.25M to -$9.76M.</summary>
+    <content type="html">&lt;p&gt;TELADOC HEALTH, INC. filed a 10-Q on 2024-10-31 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$5.25M&lt;/td&gt;&lt;td&gt;-$9.76M&lt;/td&gt;&lt;td&gt;-85.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1477449:0001477449-24-000174</id>
+    <title>TELADOC HEALTH, INC.: 1 reported figure changed in a 10-Q filed 2024-08-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1477449/000147744924000174/0001477449-24-000174-index.htm" />
+    <published>2024-08-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-06-30, -$4.57M to -$7.59M.</summary>
+    <content type="html">&lt;p&gt;TELADOC HEALTH, INC. filed a 10-Q on 2024-08-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$4.57M&lt;/td&gt;&lt;td&gt;-$7.59M&lt;/td&gt;&lt;td&gt;-66.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1477449:0001477449-24-000101</id>
+    <title>TELADOC HEALTH, INC.: 3 reported figures changed in a 10-Q filed 2024-04-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1477449/000147744924000101/0001477449-24-000101-index.htm" />
+    <published>2024-04-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-03-31, $3,000 to -$170,000.</summary>
+    <content type="html">&lt;p&gt;TELADOC HEALTH, INC. filed a 10-Q on 2024-04-26 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$3,000&lt;/td&gt;&lt;td&gt;-$170,000&lt;/td&gt;&lt;td&gt;-5766.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$3.52M&lt;/td&gt;&lt;td&gt;-$3.24M&lt;/td&gt;&lt;td&gt;-192.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$9.03M&lt;/td&gt;&lt;td&gt;$3.79M&lt;/td&gt;&lt;td&gt;-58.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1477449:0001477449-24-000023</id>
+    <title>TELADOC HEALTH, INC.: 8 reported figures changed in a 10-K filed 2024-02-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1477449/000147744924000023/0001477449-24-000023-index.htm" />
+    <published>2024-02-23T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2022-12-31, -$2.87M to -$6.01M.</summary>
+    <content type="html">&lt;p&gt;TELADOC HEALTH, INC. filed a 10-K on 2024-02-23 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$2.87M&lt;/td&gt;&lt;td&gt;-$6.01M&lt;/td&gt;&lt;td&gt;-109.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$15.40M&lt;/td&gt;&lt;td&gt;$2.81M&lt;/td&gt;&lt;td&gt;-81.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$16.94M&lt;/td&gt;&lt;td&gt;$10.60M&lt;/td&gt;&lt;td&gt;-37.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$17.51M&lt;/td&gt;&lt;td&gt;$11.17M&lt;/td&gt;&lt;td&gt;-36.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill, Impairment Loss&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$9.63B&lt;/td&gt;&lt;td&gt;$12.27B&lt;/td&gt;&lt;td&gt;+27.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$4.15M&lt;/td&gt;&lt;td&gt;-$5.07M&lt;/td&gt;&lt;td&gt;-22.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$61.64M&lt;/td&gt;&lt;td&gt;$49.06M&lt;/td&gt;&lt;td&gt;-20.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill, Impairment Loss&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;$3.03B&lt;/td&gt;&lt;td&gt;$3.00B&lt;/td&gt;&lt;td&gt;-1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1477449:0001477449-23-000066</id>
+    <title>TELADOC HEALTH, INC.: 1 reported figure changed in a 10-Q filed 2023-10-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1477449/000147744923000066/0001477449-23-000066-index.htm" />
+    <published>2023-10-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Goodwill, Impairment Loss for 2022-09-30, $12.27B to $9.63B.</summary>
+    <content type="html">&lt;p&gt;TELADOC HEALTH, INC. filed a 10-Q on 2023-10-27 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill, Impairment Loss&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$12.27B&lt;/td&gt;&lt;td&gt;$9.63B&lt;/td&gt;&lt;td&gt;-21.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1477449:0001477449-23-000012</id>
+    <title>TELADOC HEALTH, INC.: 1 reported figure changed in a 10-Q filed 2023-07-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1477449/000147744923000012/0001477449-23-000012-index.htm" />
+    <published>2023-07-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Goodwill, Impairment Loss for 2022-06-30, $3.00B to $3.03B.</summary>
+    <content type="html">&lt;p&gt;TELADOC HEALTH, INC. filed a 10-Q on 2023-07-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill, Impairment Loss&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;$3.00B&lt;/td&gt;&lt;td&gt;$3.03B&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1477449:0001558370-23-007654</id>
+    <title>TELADOC HEALTH, INC.: 1 reported figure changed in a 10-Q filed 2023-05-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1477449/000155837023007654/0001558370-23-007654-index.htm" />
+    <published>2023-05-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accounts Receivable, Allowance for Credit Loss, Current for 2022-12-31, $14.80M to $4.32M.</summary>
+    <content type="html">&lt;p&gt;TELADOC HEALTH, INC. filed a 10-Q on 2023-05-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$14.80M&lt;/td&gt;&lt;td&gt;$4.32M&lt;/td&gt;&lt;td&gt;-70.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1477449.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

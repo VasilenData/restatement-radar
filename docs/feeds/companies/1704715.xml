@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1704715</id>
   <title>Restatement Radar: ALPHA METALLURGICAL RESOURCES, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1704715.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1704715.json" />
   <author>
@@ -35,5 +35,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>4 changes (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2023-12-31, -$363,000 to $1.58M.</summary>
     <content type="html">&lt;p&gt;ALPHA METALLURGICAL RESOURCES, INC. filed a 10-K on 2026-02-27 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$363,000&lt;/td&gt;&lt;td&gt;$1.58M&lt;/td&gt;&lt;td&gt;+536.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$787,000&lt;/td&gt;&lt;td&gt;$1.91M&lt;/td&gt;&lt;td&gt;+142.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Noncurrent Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$45.51M&lt;/td&gt;&lt;td&gt;-$528,000&lt;/td&gt;&lt;td&gt;+98.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Noncurrent Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$33.84M&lt;/td&gt;&lt;td&gt;-$2.86M&lt;/td&gt;&lt;td&gt;+91.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1704715.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1704715:0001704715-25-000010</id>
+    <title>ALPHA METALLURGICAL RESOURCES, INC.: 3 reported figures changed in a 10-K filed 2025-02-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1704715/000170471525000010/0001704715-25-000010-index.htm" />
+    <published>2025-02-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2022-12-31, -$1.73M to $3.92M.</summary>
+    <content type="html">&lt;p&gt;ALPHA METALLURGICAL RESOURCES, INC. filed a 10-K on 2025-02-28 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1.73M&lt;/td&gt;&lt;td&gt;$3.92M&lt;/td&gt;&lt;td&gt;+326.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$3.36M&lt;/td&gt;&lt;td&gt;-$12.24M&lt;/td&gt;&lt;td&gt;-264.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$5.35M&lt;/td&gt;&lt;td&gt;-$1.03M&lt;/td&gt;&lt;td&gt;+80.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1704715.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1704715:0001704715-24-000136</id>
+    <title>ALPHA METALLURGICAL RESOURCES, INC.: 1 reported figure changed in a 10-Q filed 2024-11-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1704715/000170471524000136/0001704715-24-000136-index.htm" />
+    <published>2024-11-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-09-30, -$1.02M to $3.30M.</summary>
+    <content type="html">&lt;p&gt;ALPHA METALLURGICAL RESOURCES, INC. filed a 10-Q on 2024-11-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$1.02M&lt;/td&gt;&lt;td&gt;$3.30M&lt;/td&gt;&lt;td&gt;+423.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1704715.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1704715:0001704715-24-000119</id>
+    <title>ALPHA METALLURGICAL RESOURCES, INC.: 1 reported figure changed in a 10-Q filed 2024-08-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1704715/000170471524000119/0001704715-24-000119-index.htm" />
+    <published>2024-08-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-06-30, -$659,000 to -$100,000.</summary>
+    <content type="html">&lt;p&gt;ALPHA METALLURGICAL RESOURCES, INC. filed a 10-Q on 2024-08-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$659,000&lt;/td&gt;&lt;td&gt;-$100,000&lt;/td&gt;&lt;td&gt;+84.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1704715.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1704715:0001704715-24-000097</id>
+    <title>ALPHA METALLURGICAL RESOURCES, INC.: 2 reported figures changed in a 10-Q filed 2024-05-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1704715/000170471524000097/0001704715-24-000097-index.htm" />
+    <published>2024-05-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-03-31, -$338,000 to -$116,000.</summary>
+    <content type="html">&lt;p&gt;ALPHA METALLURGICAL RESOURCES, INC. filed a 10-Q on 2024-05-06 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$338,000&lt;/td&gt;&lt;td&gt;-$116,000&lt;/td&gt;&lt;td&gt;+65.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Dividends Payable&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$6.83M&lt;/td&gt;&lt;td&gt;$8.97M&lt;/td&gt;&lt;td&gt;+31.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1704715.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1704715:0001704715-24-000028</id>
+    <title>ALPHA METALLURGICAL RESOURCES, INC.: 2 reported figures changed in a 10-K filed 2024-02-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1704715/000170471524000028/0001704715-24-000028-index.htm" />
+    <published>2024-02-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2022-12-31, -$994,000 to -$761,000.</summary>
+    <content type="html">&lt;p&gt;ALPHA METALLURGICAL RESOURCES, INC. filed a 10-K on 2024-02-26 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$994,000&lt;/td&gt;&lt;td&gt;-$761,000&lt;/td&gt;&lt;td&gt;+23.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$6.57M&lt;/td&gt;&lt;td&gt;-$5.87M&lt;/td&gt;&lt;td&gt;+10.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1704715.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

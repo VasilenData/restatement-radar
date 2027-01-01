@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1867949</id>
   <title>Restatement Radar: CHICAGO ATLANTIC REAL ESTATE FINANCE, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1867949.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1867949.json" />
   <author>
@@ -38,11 +38,56 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1867949:0001193125-25-263522</id>
-    <title>CHICAGO ATLANTIC REAL ESTATE FINANCE, INC.: 1 reported figure changed in a 10-Q filed 2025-11-04</title>
+    <title>CHICAGO ATLANTIC REAL ESTATE FINANCE, INC.: 2 reported figures changed in a 10-Q filed 2025-11-04</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1867949/000119312525263522/0001193125-25-263522-index.htm" />
     <published>2025-11-04T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Shareholders' equity for 2024-09-30, $310.03M to $295.47M.</summary>
-    <content type="html">&lt;p&gt;CHICAGO ATLANTIC REAL ESTATE FINANCE, INC. filed a 10-Q on 2025-11-04 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$310.03M&lt;/td&gt;&lt;td&gt;$295.47M&lt;/td&gt;&lt;td&gt;-4.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1867949.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Shareholders' equity for 2024-09-30, $310.03M to $295.47M.</summary>
+    <content type="html">&lt;p&gt;CHICAGO ATLANTIC REAL ESTATE FINANCE, INC. filed a 10-Q on 2025-11-04 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$310.03M&lt;/td&gt;&lt;td&gt;$295.47M&lt;/td&gt;&lt;td&gt;-4.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustments to Additional Paid in Capital, Dividends in Excess of Retained Earnings&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$27.77M&lt;/td&gt;&lt;td&gt;$27.46M&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1867949.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1867949:0000950170-25-104543</id>
+    <title>CHICAGO ATLANTIC REAL ESTATE FINANCE, INC.: 4 reported figures changed in a 10-Q filed 2025-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1867949/000095017025104543/0000950170-25-104543-index.htm" />
+    <published>2025-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Common Stock, Dividends, Per Share, Declared for 2024-06-30, $94 to $0.</summary>
+    <content type="html">&lt;p&gt;CHICAGO ATLANTIC REAL ESTATE FINANCE, INC. filed a 10-Q on 2025-08-07 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Dividends, Per Share, Declared&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$94&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-99.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$295.47M&lt;/td&gt;&lt;td&gt;$310.03M&lt;/td&gt;&lt;td&gt;+4.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustments to Additional Paid in Capital, Dividends in Excess of Retained Earnings&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$9.49M&lt;/td&gt;&lt;td&gt;$9.22M&lt;/td&gt;&lt;td&gt;-2.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustments to Additional Paid in Capital, Dividends in Excess of Retained Earnings&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$18.50M&lt;/td&gt;&lt;td&gt;$18.23M&lt;/td&gt;&lt;td&gt;-1.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1867949.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1867949:0000950170-24-122763</id>
+    <title>CHICAGO ATLANTIC REAL ESTATE FINANCE, INC.: 1 reported figure changed in a 10-Q filed 2024-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1867949/000095017024122763/0000950170-24-122763-index.htm" />
+    <published>2024-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accounts Receivable, Related Parties for 2023-09-30, $3.82M to $3.28M.</summary>
+    <content type="html">&lt;p&gt;CHICAGO ATLANTIC REAL ESTATE FINANCE, INC. filed a 10-Q on 2024-11-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable, Related Parties&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$3.82M&lt;/td&gt;&lt;td&gt;$3.28M&lt;/td&gt;&lt;td&gt;-14.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1867949.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1867949:0000950170-24-092263</id>
+    <title>CHICAGO ATLANTIC REAL ESTATE FINANCE, INC.: 5 reported figures changed in a 10-Q filed 2024-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1867949/000095017024092263/0000950170-24-092263-index.htm" />
+    <published>2024-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Common Stock, Dividends, Per Share, Declared for 2023-06-30, $0 to $94.</summary>
+    <content type="html">&lt;p&gt;CHICAGO ATLANTIC REAL ESTATE FINANCE, INC. filed a 10-Q on 2024-08-07 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Dividends, Per Share, Declared&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$94&lt;/td&gt;&lt;td&gt;+19900.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Management Fee Payable&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$2.05M&lt;/td&gt;&lt;td&gt;$3.24M&lt;/td&gt;&lt;td&gt;+58.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$3.24M&lt;/td&gt;&lt;td&gt;$2.05M&lt;/td&gt;&lt;td&gt;-36.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), Operating&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$31.19M&lt;/td&gt;&lt;td&gt;$28.57M&lt;/td&gt;&lt;td&gt;-8.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), Operating&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$14.66M&lt;/td&gt;&lt;td&gt;$13.66M&lt;/td&gt;&lt;td&gt;-6.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1867949.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1867949:0000950170-24-053919</id>
+    <title>CHICAGO ATLANTIC REAL ESTATE FINANCE, INC.: 3 reported figures changed in a 10-Q filed 2024-05-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1867949/000095017024053919/0000950170-24-053919-index.htm" />
+    <published>2024-05-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Management Fee Payable for 2023-12-31, $3.24M to $2.05M.</summary>
+    <content type="html">&lt;p&gt;CHICAGO ATLANTIC REAL ESTATE FINANCE, INC. filed a 10-Q on 2024-05-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Management Fee Payable&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$3.24M&lt;/td&gt;&lt;td&gt;$2.05M&lt;/td&gt;&lt;td&gt;-36.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), Operating&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$16.53M&lt;/td&gt;&lt;td&gt;$14.91M&lt;/td&gt;&lt;td&gt;-9.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shares Issued, Value, Share-Based Payment Arrangement, after Forfeiture&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$139,389&lt;/td&gt;&lt;td&gt;$138,335&lt;/td&gt;&lt;td&gt;-0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1867949.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1867949:0000950170-24-029644</id>
+    <title>CHICAGO ATLANTIC REAL ESTATE FINANCE, INC.: 1 reported figure changed in a 10-K filed 2024-03-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1867949/000095017024029644/0000950170-24-029644-index.htm" />
+    <published>2024-03-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Interest Income (Expense), Operating for 2022-12-31, $51.47M to $48.86M.</summary>
+    <content type="html">&lt;p&gt;CHICAGO ATLANTIC REAL ESTATE FINANCE, INC. filed a 10-K on 2024-03-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), Operating&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$51.47M&lt;/td&gt;&lt;td&gt;$48.86M&lt;/td&gt;&lt;td&gt;-5.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1867949.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:39368</id>
   <title>Restatement Radar: FULLER H B CO</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/39368.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/39368.json" />
   <author>
@@ -26,5 +26,14 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets for 2025-05-31, $4.11M to -$2.36M.</summary>
     <content type="html">&lt;p&gt;FULLER H B CO filed a 10-Q on 2026-06-25 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2025-05-31&lt;/td&gt;&lt;td&gt;$4.11M&lt;/td&gt;&lt;td&gt;-$2.36M&lt;/td&gt;&lt;td&gt;-157.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Pension and Other Postretirement Benefits Expense (Reversal of Expense), Noncash&lt;/td&gt;&lt;td&gt;2025-05-31&lt;/td&gt;&lt;td&gt;-$4.49M&lt;/td&gt;&lt;td&gt;-$11.04M&lt;/td&gt;&lt;td&gt;-145.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/39368.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:39368:0001437749-25-001699</id>
+    <title>FULLER H B CO: 1 reported figure changed in a 10-K filed 2025-01-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/39368/000143774925001699/0001437749-25-001699-index.htm" />
+    <published>2025-01-23T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Equity, Including Portion Attributable to Noncontrolling Interest for 2020-11-30, $1.38B to $1.60B.</summary>
+    <content type="html">&lt;p&gt;FULLER H B CO filed a 10-K on 2025-01-23 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2020-11-30&lt;/td&gt;&lt;td&gt;$1.38B&lt;/td&gt;&lt;td&gt;$1.60B&lt;/td&gt;&lt;td&gt;+15.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/39368.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

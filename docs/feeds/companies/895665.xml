@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:895665</id>
+  <title>Restatement Radar: CLEARDAY, INC.</title>
+  <updated>2027-01-01T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/895665.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/895665.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:895665:0001493152-24-002270</id>
+    <title>CLEARDAY, INC.: 1 reported figure changed in a 10-Q filed 2024-01-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/895665/000149315224002270/0001493152-24-002270-index.htm" />
+    <published>2024-01-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Equity, Including Portion Attributable to Noncontrolling Interest for 2021-12-31, -$36.79M to $36.79M.</summary>
+    <content type="html">&lt;p&gt;CLEARDAY, INC. filed a 10-Q on 2024-01-16 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$36.79M&lt;/td&gt;&lt;td&gt;$36.79M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/895665.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:895665:0001493152-23-038868</id>
+    <title>CLEARDAY, INC.: 38 reported figures changed in a 10-Q/A filed 2023-10-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/895665/000149315223038868/0001493152-23-038868-index.htm" />
+    <published>2023-10-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>38 changes (amendment, sign_flip). Largest: Stock Issued During Period, Value, Issued for Services for 2023-03-31, $0 to $61,116.</summary>
+    <content type="html">&lt;p&gt;CLEARDAY, INC. filed a 10-Q/A on 2023-10-31 that changed 38 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Issued for Services&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$61,116&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Property, Plant and Equipment, Net&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$1,795&lt;/td&gt;&lt;td&gt;$6.32M&lt;/td&gt;&lt;td&gt;+352086.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$10,897&lt;/td&gt;&lt;td&gt;-$498,124&lt;/td&gt;&lt;td&gt;-4471.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations, Net of Tax, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$109,090&lt;/td&gt;&lt;td&gt;-$486,608&lt;/td&gt;&lt;td&gt;-546.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$109,090&lt;/td&gt;&lt;td&gt;-$486,608&lt;/td&gt;&lt;td&gt;-546.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$109,090&lt;/td&gt;&lt;td&gt;-$486,608&lt;/td&gt;&lt;td&gt;-546.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$136,564&lt;/td&gt;&lt;td&gt;$136,564&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$36.79M&lt;/td&gt;&lt;td&gt;-$36.79M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Payable, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$471,684&lt;/td&gt;&lt;td&gt;$895,013&lt;/td&gt;&lt;td&gt;+89.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Due to Related Parties&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$35,769&lt;/td&gt;&lt;td&gt;$66,128&lt;/td&gt;&lt;td&gt;+84.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations, Per Basic Share&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-61.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$746,362&lt;/td&gt;&lt;td&gt;$1.19M&lt;/td&gt;&lt;td&gt;+59.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;26 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/895665.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:895665:0001493152-23-037425</id>
+    <title>CLEARDAY, INC.: 4 reported figures changed in a 10-Q filed 2023-10-17</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/895665/000149315223037425/0001493152-23-037425-index.htm" />
+    <published>2023-10-17T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report, sign_flip). Largest: Property, Plant and Equipment, Net for 2022-12-31, $76,848 to $6.52M.</summary>
+    <content type="html">&lt;p&gt;CLEARDAY, INC. filed a 10-Q on 2023-10-17 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Property, Plant and Equipment, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$76,848&lt;/td&gt;&lt;td&gt;$6.52M&lt;/td&gt;&lt;td&gt;+8388.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$10,000&lt;/td&gt;&lt;td&gt;$205,638&lt;/td&gt;&lt;td&gt;+1956.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$36.79M&lt;/td&gt;&lt;td&gt;$36.79M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Liquidation Preference&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$101.16M&lt;/td&gt;&lt;td&gt;$96.30M&lt;/td&gt;&lt;td&gt;-4.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/895665.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:895665:0001493152-23-024846</id>
+    <title>CLEARDAY, INC.: 1 reported figure changed in a 10-Q filed 2023-07-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/895665/000149315223024846/0001493152-23-024846-index.htm" />
+    <published>2023-07-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation for 2022-12-31, $205,638 to $10,000.</summary>
+    <content type="html">&lt;p&gt;CLEARDAY, INC. filed a 10-Q on 2023-07-18 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$205,638&lt;/td&gt;&lt;td&gt;$10,000&lt;/td&gt;&lt;td&gt;-95.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/895665.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

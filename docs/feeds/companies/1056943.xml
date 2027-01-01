@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1056943</id>
   <title>Restatement Radar: PEOPLES FINANCIAL SERVICES CORP.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1056943.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1056943.json" />
   <author>
@@ -35,5 +35,32 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets for 2024-12-31, -$6.97M to -$7.77M.</summary>
     <content type="html">&lt;p&gt;PEOPLES FINANCIAL SERVICES CORP. filed a 10-K on 2026-03-16 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$6.97M&lt;/td&gt;&lt;td&gt;-$7.77M&lt;/td&gt;&lt;td&gt;-11.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$33.92M&lt;/td&gt;&lt;td&gt;$34.73M&lt;/td&gt;&lt;td&gt;+2.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1056943.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1056943:0001104659-25-108874</id>
+    <title>PEOPLES FINANCIAL SERVICES CORP.: 6 reported figures changed in a 10-Q filed 2025-11-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1056943/000110465925108874/0001104659-25-108874-index.htm" />
+    <published>2025-11-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Operating cash flow for 2024-09-30, $30.60M to $26.86M.</summary>
+    <content type="html">&lt;p&gt;PEOPLES FINANCIAL SERVICES CORP. filed a 10-Q on 2025-11-10 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$30.60M&lt;/td&gt;&lt;td&gt;$26.86M&lt;/td&gt;&lt;td&gt;-12.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$2.24M&lt;/td&gt;&lt;td&gt;$2.01M&lt;/td&gt;&lt;td&gt;-10.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$6.91M&lt;/td&gt;&lt;td&gt;$6.40M&lt;/td&gt;&lt;td&gt;-7.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$267.63M&lt;/td&gt;&lt;td&gt;$272.38M&lt;/td&gt;&lt;td&gt;+1.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Deposits&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$68.17M&lt;/td&gt;&lt;td&gt;-$69.00M&lt;/td&gt;&lt;td&gt;-1.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$200.13M&lt;/td&gt;&lt;td&gt;-$201.14M&lt;/td&gt;&lt;td&gt;-0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1056943.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1056943:0001558370-25-007366</id>
+    <title>PEOPLES FINANCIAL SERVICES CORP.: 1 reported figure changed in a 10-Q filed 2025-05-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1056943/000155837025007366/0001558370-25-007366-index.htm" />
+    <published>2025-05-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Noninterest Expense for 2024-03-31, $2.33M to $2.17M.</summary>
+    <content type="html">&lt;p&gt;PEOPLES FINANCIAL SERVICES CORP. filed a 10-Q on 2025-05-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$2.33M&lt;/td&gt;&lt;td&gt;$2.17M&lt;/td&gt;&lt;td&gt;-6.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1056943.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1056943:0001558370-24-011338</id>
+    <title>PEOPLES FINANCIAL SERVICES CORP.: 2 reported figures changed in a 10-Q filed 2024-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1056943/000155837024011338/0001558370-24-011338-index.htm" />
+    <published>2024-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Professional Fees for 2023-06-30, $628,000 to $507,000.</summary>
+    <content type="html">&lt;p&gt;PEOPLES FINANCIAL SERVICES CORP. filed a 10-Q on 2024-08-07 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$628,000&lt;/td&gt;&lt;td&gt;$507,000&lt;/td&gt;&lt;td&gt;-19.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.39M&lt;/td&gt;&lt;td&gt;$1.27M&lt;/td&gt;&lt;td&gt;-8.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1056943.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

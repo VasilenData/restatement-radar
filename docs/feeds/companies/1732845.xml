@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1732845</id>
+  <title>Restatement Radar: WESTROCK CO</title>
+  <updated>2027-01-01T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1732845.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1732845.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1732845:0000950170-24-052908</id>
+    <title>WESTROCK CO: 1 reported figure changed in a 10-Q filed 2024-05-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1732845/000095017024052908/0000950170-24-052908-index.htm" />
+    <published>2024-05-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-03-31, $500,000 to -$15.80M.</summary>
+    <content type="html">&lt;p&gt;WESTROCK CO filed a 10-Q on 2024-05-03 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$500,000&lt;/td&gt;&lt;td&gt;-$15.80M&lt;/td&gt;&lt;td&gt;-3260.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1732845.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1732845:0000950170-24-010481</id>
+    <title>WESTROCK CO: 1 reported figure changed in a 10-Q filed 2024-02-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1732845/000095017024010481/0000950170-24-010481-index.htm" />
+    <published>2024-02-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2022-12-31, -$400,000 to $2.00M.</summary>
+    <content type="html">&lt;p&gt;WESTROCK CO filed a 10-Q on 2024-02-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$400,000&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;+600.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1732845.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1732845:0000950170-23-038588</id>
+    <title>WESTROCK CO: 12 reported figures changed in a 10-Q filed 2023-08-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1732845/000095017023038588/0000950170-23-038588-index.htm" />
+    <published>2023-08-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>12 changes (recast_in_later_report). Largest: Proceeds from Issuance of Debt for 2021-12-31, $31.30M to $206.30M.</summary>
+    <content type="html">&lt;p&gt;WESTROCK CO filed a 10-Q on 2023-08-04 that changed 12 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Debt&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$31.30M&lt;/td&gt;&lt;td&gt;$206.30M&lt;/td&gt;&lt;td&gt;+559.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Debt&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$52.20M&lt;/td&gt;&lt;td&gt;$227.20M&lt;/td&gt;&lt;td&gt;+335.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Lines of Credit&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$10.20M&lt;/td&gt;&lt;td&gt;$20.80M&lt;/td&gt;&lt;td&gt;+103.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Debt&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$375.10M&lt;/td&gt;&lt;td&gt;$760.10M&lt;/td&gt;&lt;td&gt;+102.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Debt&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$416.20M&lt;/td&gt;&lt;td&gt;$801.20M&lt;/td&gt;&lt;td&gt;+92.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Debt&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$516.70M&lt;/td&gt;&lt;td&gt;$841.70M&lt;/td&gt;&lt;td&gt;+62.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Debt&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$510.70M&lt;/td&gt;&lt;td&gt;$648.80M&lt;/td&gt;&lt;td&gt;+27.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Lines of Credit&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$42.30M&lt;/td&gt;&lt;td&gt;$52.90M&lt;/td&gt;&lt;td&gt;+25.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Debt&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$1.38B&lt;/td&gt;&lt;td&gt;$1.70B&lt;/td&gt;&lt;td&gt;+23.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Debt&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.39B&lt;/td&gt;&lt;td&gt;$1.53B&lt;/td&gt;&lt;td&gt;+9.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Lines of Credit&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$116.30M&lt;/td&gt;&lt;td&gt;$126.90M&lt;/td&gt;&lt;td&gt;+9.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Lines of Credit&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$116.30M&lt;/td&gt;&lt;td&gt;$126.90M&lt;/td&gt;&lt;td&gt;+9.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1732845.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

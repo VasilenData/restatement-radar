@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1546853</id>
   <title>Restatement Radar: SKKYNET CLOUD SYSTEMS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1546853.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1546853.json" />
   <author>
@@ -47,20 +47,74 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1546853:0001477932-25-006754</id>
-    <title>SKKYNET CLOUD SYSTEMS, INC.: 3 reported figures changed in a 10-Q filed 2025-09-15</title>
+    <title>SKKYNET CLOUD SYSTEMS, INC.: 6 reported figures changed in a 10-Q filed 2025-09-15</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1546853/000147793225006754/0001477932-25-006754-index.htm" />
     <published>2025-09-15T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>3 changes (recast_in_later_report). Largest: Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment for 2024-10-31, $99,764 to $88,746.</summary>
-    <content type="html">&lt;p&gt;SKKYNET CLOUD SYSTEMS, INC. filed a 10-Q on 2025-09-15 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$99,764&lt;/td&gt;&lt;td&gt;$88,746&lt;/td&gt;&lt;td&gt;-11.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$169,408&lt;/td&gt;&lt;td&gt;-$166,503&lt;/td&gt;&lt;td&gt;+1.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;-$230,628&lt;/td&gt;&lt;td&gt;-$227,723&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1546853.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report, sign_flip). Largest: Income Tax Expense (Benefit) for 2024-07-31, $28,274 to -$28,274.</summary>
+    <content type="html">&lt;p&gt;SKKYNET CLOUD SYSTEMS, INC. filed a 10-Q on 2025-09-15 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$28,274&lt;/td&gt;&lt;td&gt;-$28,274&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$78,213&lt;/td&gt;&lt;td&gt;-$78,213&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$11,677&lt;/td&gt;&lt;td&gt;-$11,677&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$99,764&lt;/td&gt;&lt;td&gt;$88,746&lt;/td&gt;&lt;td&gt;-11.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$169,408&lt;/td&gt;&lt;td&gt;-$166,503&lt;/td&gt;&lt;td&gt;+1.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;-$230,628&lt;/td&gt;&lt;td&gt;-$227,723&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1546853.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1546853:0001477932-25-004591</id>
+    <title>SKKYNET CLOUD SYSTEMS, INC.: 6 reported figures changed in a 10-Q filed 2025-06-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1546853/000147793225004591/0001477932-25-004591-index.htm" />
+    <published>2025-06-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report, sign_flip). Largest: Income Tax Expense (Benefit) for 2024-04-30, $28,383 to -$28,383.</summary>
+    <content type="html">&lt;p&gt;SKKYNET CLOUD SYSTEMS, INC. filed a 10-Q on 2025-06-13 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$28,383&lt;/td&gt;&lt;td&gt;-$28,383&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$28,383&lt;/td&gt;&lt;td&gt;-$28,383&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$27,472&lt;/td&gt;&lt;td&gt;-$27,472&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$14,681&lt;/td&gt;&lt;td&gt;-$14,681&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$145,119&lt;/td&gt;&lt;td&gt;-$150,929&lt;/td&gt;&lt;td&gt;-4.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$166,503&lt;/td&gt;&lt;td&gt;-$169,408&lt;/td&gt;&lt;td&gt;-1.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1546853.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1546853:0001477932-25-001769</id>
-    <title>SKKYNET CLOUD SYSTEMS, INC.: 1 reported figure changed in a 10-Q filed 2025-03-17</title>
+    <title>SKKYNET CLOUD SYSTEMS, INC.: 3 reported figures changed in a 10-Q filed 2025-03-17</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1546853/000147793225001769/0001477932-25-001769-index.htm" />
     <published>2025-03-17T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment for 2024-10-31, $88,746 to $99,764.</summary>
-    <content type="html">&lt;p&gt;SKKYNET CLOUD SYSTEMS, INC. filed a 10-Q on 2025-03-17 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$88,746&lt;/td&gt;&lt;td&gt;$99,764&lt;/td&gt;&lt;td&gt;+12.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1546853.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report, sign_flip). Largest: Net Income (Loss), Including Portion Attributable to Noncontrolling Interest for 2024-01-31, -$21,384 to $21,384.</summary>
+    <content type="html">&lt;p&gt;SKKYNET CLOUD SYSTEMS, INC. filed a 10-Q on 2025-03-17 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;-$21,384&lt;/td&gt;&lt;td&gt;$21,384&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;$21,384&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$88,746&lt;/td&gt;&lt;td&gt;$99,764&lt;/td&gt;&lt;td&gt;+12.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1546853.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1546853:0001477932-25-000608</id>
+    <title>SKKYNET CLOUD SYSTEMS, INC.: 3 reported figures changed in a 10-K filed 2025-01-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1546853/000147793225000608/0001477932-25-000608-index.htm" />
+    <published>2025-01-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (sign_flip). Largest: Increase (Decrease) in Accounts Receivable for 2023-10-31, $71,236 to -$71,236.</summary>
+    <content type="html">&lt;p&gt;SKKYNET CLOUD SYSTEMS, INC. filed a 10-K on 2025-01-31 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;$71,236&lt;/td&gt;&lt;td&gt;-$71,236&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;$1,472&lt;/td&gt;&lt;td&gt;-$1,472&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;-$97,872&lt;/td&gt;&lt;td&gt;$97,872&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1546853.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1546853:0001477932-24-005698</id>
+    <title>SKKYNET CLOUD SYSTEMS, INC.: 3 reported figures changed in a 10-Q filed 2024-09-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1546853/000147793224005698/0001477932-24-005698-index.htm" />
+    <published>2024-09-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report, sign_flip). Largest: Income Tax Expense (Benefit) for 2023-07-31, -$29,968 to $29,968.</summary>
+    <content type="html">&lt;p&gt;SKKYNET CLOUD SYSTEMS, INC. filed a 10-Q on 2024-09-13 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;-$29,968&lt;/td&gt;&lt;td&gt;$29,968&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Adjustment, Net of Tax&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$5,305&lt;/td&gt;&lt;td&gt;$5,305&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;$69,680&lt;/td&gt;&lt;td&gt;$55,746&lt;/td&gt;&lt;td&gt;-20.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1546853.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1546853:0001477932-24-003702</id>
+    <title>SKKYNET CLOUD SYSTEMS, INC.: 5 reported figures changed in a 10-Q filed 2024-06-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1546853/000147793224003702/0001477932-24-003702-index.htm" />
+    <published>2024-06-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (sign_flip). Largest: Income Tax Expense (Benefit) for 2023-04-30, -$29,839 to $29,839.</summary>
+    <content type="html">&lt;p&gt;SKKYNET CLOUD SYSTEMS, INC. filed a 10-Q on 2024-06-14 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;-$29,839&lt;/td&gt;&lt;td&gt;$29,839&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;-$29,839&lt;/td&gt;&lt;td&gt;$29,839&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;-$40,957&lt;/td&gt;&lt;td&gt;$40,957&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;-$11,571&lt;/td&gt;&lt;td&gt;$11,571&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$231,021&lt;/td&gt;&lt;td&gt;-$231,021&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1546853.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1546853:0001477932-24-001185</id>
+    <title>SKKYNET CLOUD SYSTEMS, INC.: 1 reported figure changed in a 10-Q filed 2024-03-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1546853/000147793224001185/0001477932-24-001185-index.htm" />
+    <published>2024-03-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Increase (Decrease) in Accounts Receivable for 2023-01-31, $156,461 to -$156,461.</summary>
+    <content type="html">&lt;p&gt;SKKYNET CLOUD SYSTEMS, INC. filed a 10-Q on 2024-03-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$156,461&lt;/td&gt;&lt;td&gt;-$156,461&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1546853.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1546853:0001477932-24-000359</id>
+    <title>SKKYNET CLOUD SYSTEMS, INC.: 1 reported figure changed in a 10-K filed 2024-01-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1546853/000147793224000359/0001477932-24-000359-index.htm" />
+    <published>2024-01-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Income Taxes Paid for 2022-10-31, $38,743 to $0.</summary>
+    <content type="html">&lt;p&gt;SKKYNET CLOUD SYSTEMS, INC. filed a 10-K on 2024-01-25 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Taxes Paid&lt;/td&gt;&lt;td&gt;2022-10-31&lt;/td&gt;&lt;td&gt;$38,743&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1546853.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

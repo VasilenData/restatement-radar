@@ -2,11 +2,74 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1842356</id>
   <title>Restatement Radar: WAG! GROUP CO.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1842356.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1842356.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1842356:0001842356-24-000267</id>
+    <title>WAG! GROUP CO.: 3 reported figures changed in a 10-Q filed 2024-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1842356/000184235624000267/0001842356-24-000267-index.htm" />
+    <published>2024-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Operating Lease Liability for 2023-09-30, $48,000 to -$208,000.</summary>
+    <content type="html">&lt;p&gt;WAG! GROUP CO. filed a 10-Q on 2024-11-13 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$48,000&lt;/td&gt;&lt;td&gt;-$208,000&lt;/td&gt;&lt;td&gt;-533.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$4.97M&lt;/td&gt;&lt;td&gt;$5.69M&lt;/td&gt;&lt;td&gt;+14.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.68M&lt;/td&gt;&lt;td&gt;$1.92M&lt;/td&gt;&lt;td&gt;+13.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1842356.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1842356:0001842356-24-000217</id>
+    <title>WAG! GROUP CO.: 6 reported figures changed in a 10-Q filed 2024-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1842356/000184235624000217/0001842356-24-000217-index.htm" />
+    <published>2024-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Paid-in-Kind Interest for 2023-06-30, $36,000 to $1.35M.</summary>
+    <content type="html">&lt;p&gt;WAG! GROUP CO. filed a 10-Q on 2024-08-07 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Paid-in-Kind Interest&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$36,000&lt;/td&gt;&lt;td&gt;$1.35M&lt;/td&gt;&lt;td&gt;+3650.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$8,000&lt;/td&gt;&lt;td&gt;-$176,000&lt;/td&gt;&lt;td&gt;-2100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$461,000&lt;/td&gt;&lt;td&gt;-$843,000&lt;/td&gt;&lt;td&gt;-82.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$3.29M&lt;/td&gt;&lt;td&gt;$3.77M&lt;/td&gt;&lt;td&gt;+14.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.66M&lt;/td&gt;&lt;td&gt;$1.90M&lt;/td&gt;&lt;td&gt;+14.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$11.39M&lt;/td&gt;&lt;td&gt;-$11.00M&lt;/td&gt;&lt;td&gt;+3.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1842356.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1842356:0001842356-24-000088</id>
+    <title>WAG! GROUP CO.: 4 reported figures changed in a 10-Q filed 2024-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1842356/000184235624000088/0001842356-24-000088-index.htm" />
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Increase (Decrease) in Operating Lease Liability for 2023-03-31, $0 to -$78,000.</summary>
+    <content type="html">&lt;p&gt;WAG! GROUP CO. filed a 10-Q on 2024-05-09 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$78,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Paid-in-Kind Interest&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$28,000&lt;/td&gt;&lt;td&gt;$685,000&lt;/td&gt;&lt;td&gt;+2346.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$223,000&lt;/td&gt;&lt;td&gt;-$398,000&lt;/td&gt;&lt;td&gt;-78.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$10.66M&lt;/td&gt;&lt;td&gt;-$10.49M&lt;/td&gt;&lt;td&gt;+1.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1842356.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1842356:0001842356-24-000042</id>
+    <title>WAG! GROUP CO.: 4 reported figures changed in a 10-K filed 2024-03-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1842356/000184235624000042/0001842356-24-000042-index.htm" />
+    <published>2024-03-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: APIC, Share-Based Payment Arrangement, Increase for Cost Recognition for 2022-12-31, $625,000 to $24.49M.</summary>
+    <content type="html">&lt;p&gt;WAG! GROUP CO. filed a 10-K on 2024-03-20 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$625,000&lt;/td&gt;&lt;td&gt;$24.49M&lt;/td&gt;&lt;td&gt;+3818.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Paid-in-Kind Interest&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$81,000&lt;/td&gt;&lt;td&gt;$1.11M&lt;/td&gt;&lt;td&gt;+1276.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$32,000&lt;/td&gt;&lt;td&gt;-$334,000&lt;/td&gt;&lt;td&gt;-1143.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Long-Term Debt&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$404,000&lt;/td&gt;&lt;td&gt;$565,000&lt;/td&gt;&lt;td&gt;+39.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1842356.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1842356:0001842356-23-000045</id>
+    <title>WAG! GROUP CO.: 5 reported figures changed in a 10-Q filed 2023-11-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1842356/000184235623000045/0001842356-23-000045-index.htm" />
+    <published>2023-11-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Temporary Equity, Carrying Amount, Attributable to Parent for 2021-12-31, $110,000 to $110.27M.</summary>
+    <content type="html">&lt;p&gt;WAG! GROUP CO. filed a 10-Q on 2023-11-09 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Carrying Amount, Attributable to Parent&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$110,000&lt;/td&gt;&lt;td&gt;$110.27M&lt;/td&gt;&lt;td&gt;+100140.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Carrying Amount, Attributable to Parent&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$121,000&lt;/td&gt;&lt;td&gt;$121.19M&lt;/td&gt;&lt;td&gt;+100057.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Carrying Amount, Attributable to Parent&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;$121,000&lt;/td&gt;&lt;td&gt;$121.19M&lt;/td&gt;&lt;td&gt;+100057.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$11,000&lt;/td&gt;&lt;td&gt;$10.93M&lt;/td&gt;&lt;td&gt;+99218.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$2.63M&lt;/td&gt;&lt;td&gt;$2.85M&lt;/td&gt;&lt;td&gt;+8.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1842356.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1842356:0001842356-23-000025</id>
+    <title>WAG! GROUP CO.: 2 reported figures changed in a 10-Q filed 2023-08-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1842356/000184235623000025/0001842356-23-000025-index.htm" />
+    <published>2023-08-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Temporary Equity, Carrying Amount, Attributable to Parent for 2021-12-31, $110.27M to $110,000.</summary>
+    <content type="html">&lt;p&gt;WAG! GROUP CO. filed a 10-Q on 2023-08-09 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Carrying Amount, Attributable to Parent&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$110.27M&lt;/td&gt;&lt;td&gt;$110,000&lt;/td&gt;&lt;td&gt;-99.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Carrying Amount, Attributable to Parent&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$121.19M&lt;/td&gt;&lt;td&gt;$121,000&lt;/td&gt;&lt;td&gt;-99.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1842356.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1842356:0001842356-23-000014</id>
+    <title>WAG! GROUP CO.: 1 reported figure changed in a 10-Q filed 2023-05-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1842356/000184235623000014/0001842356-23-000014-index.htm" />
+    <published>2023-05-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation for 2021-12-31, $2.85M to $2.63M.</summary>
+    <content type="html">&lt;p&gt;WAG! GROUP CO. filed a 10-Q on 2023-05-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$2.85M&lt;/td&gt;&lt;td&gt;$2.63M&lt;/td&gt;&lt;td&gt;-7.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1842356.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

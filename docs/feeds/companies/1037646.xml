@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1037646</id>
   <title>Restatement Radar: METTLER TOLEDO INTERNATIONAL INC/</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1037646.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1037646.json" />
   <author>
@@ -19,6 +19,15 @@
     <content type="html">&lt;p&gt;METTLER TOLEDO INTERNATIONAL INC/ filed a 10-Q on 2026-07-31 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2025-12-31&lt;/td&gt;&lt;td&gt;$20.10M&lt;/td&gt;&lt;td&gt;$22.43M&lt;/td&gt;&lt;td&gt;+11.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Revenue&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$232.83M&lt;/td&gt;&lt;td&gt;$243.83M&lt;/td&gt;&lt;td&gt;+4.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1037646.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1037646:0001037646-25-000058</id>
+    <title>METTLER TOLEDO INTERNATIONAL INC/: 2 reported figures changed in a 10-Q filed 2025-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1037646/000103764625000058/0001037646-25-000058-index.htm" />
+    <published>2025-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report, sign_flip). Largest: Treasury Stock, Value, Acquired, Cost Method for 2024-09-30, -$212.50M to $212.50M.</summary>
+    <content type="html">&lt;p&gt;METTLER TOLEDO INTERNATIONAL INC/ filed a 10-Q on 2025-11-07 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Treasury Stock, Value, Acquired, Cost Method&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$212.50M&lt;/td&gt;&lt;td&gt;$212.50M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Revenue&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$214.21M&lt;/td&gt;&lt;td&gt;$210.65M&lt;/td&gt;&lt;td&gt;-1.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1037646.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1037646:0001037646-25-000040</id>
     <title>METTLER TOLEDO INTERNATIONAL INC/: 2 reported figures changed in a 10-Q filed 2025-08-01</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1037646/000103764625000040/0001037646-25-000040-index.htm" />
@@ -26,5 +35,59 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Accounts Receivable, Allowance for Credit Loss, Current for 2024-12-31, $20.10M to $22.43M.</summary>
     <content type="html">&lt;p&gt;METTLER TOLEDO INTERNATIONAL INC/ filed a 10-Q on 2025-08-01 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$20.10M&lt;/td&gt;&lt;td&gt;$22.43M&lt;/td&gt;&lt;td&gt;+11.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Revenue&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$216.66M&lt;/td&gt;&lt;td&gt;$214.21M&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1037646.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1037646:0001037646-25-000021</id>
+    <title>METTLER TOLEDO INTERNATIONAL INC/: 1 reported figure changed in a 10-Q filed 2025-05-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1037646/000103764625000021/0001037646-25-000021-index.htm" />
+    <published>2025-05-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Sales and Excise Tax Payable for 2024-03-31, -$2.08M to $2.08M.</summary>
+    <content type="html">&lt;p&gt;METTLER TOLEDO INTERNATIONAL INC/ filed a 10-Q on 2025-05-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Sales and Excise Tax Payable&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$2.08M&lt;/td&gt;&lt;td&gt;$2.08M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1037646.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1037646:0001037646-24-000034</id>
+    <title>METTLER TOLEDO INTERNATIONAL INC/: 2 reported figures changed in a 10-Q filed 2024-11-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1037646/000103764624000034/0001037646-24-000034-index.htm" />
+    <published>2024-11-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Net income for 2023-03-31, $213.93M to $188.43M.</summary>
+    <content type="html">&lt;p&gt;METTLER TOLEDO INTERNATIONAL INC/ filed a 10-Q on 2024-11-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$213.93M&lt;/td&gt;&lt;td&gt;$188.43M&lt;/td&gt;&lt;td&gt;-11.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Revenue&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$204.55M&lt;/td&gt;&lt;td&gt;$190.78M&lt;/td&gt;&lt;td&gt;-6.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1037646.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1037646:0001037646-24-000027</id>
+    <title>METTLER TOLEDO INTERNATIONAL INC/: 3 reported figures changed in a 10-Q filed 2024-08-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1037646/000103764624000027/0001037646-24-000027-index.htm" />
+    <published>2024-08-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Net income for 2023-03-31, $188.43M to $213.93M.</summary>
+    <content type="html">&lt;p&gt;METTLER TOLEDO INTERNATIONAL INC/ filed a 10-Q on 2024-08-02 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$188.43M&lt;/td&gt;&lt;td&gt;$213.93M&lt;/td&gt;&lt;td&gt;+13.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$20.10M&lt;/td&gt;&lt;td&gt;$22.43M&lt;/td&gt;&lt;td&gt;+11.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Revenue&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$211.30M&lt;/td&gt;&lt;td&gt;$204.55M&lt;/td&gt;&lt;td&gt;-3.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1037646.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1037646:0001037646-24-000007</id>
+    <title>METTLER TOLEDO INTERNATIONAL INC/: 1 reported figure changed in a 10-K filed 2024-02-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1037646/000103764624000007/0001037646-24-000007-index.htm" />
+    <published>2024-02-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Goodwill for 2021-12-31, $636.09M to $648.62M.</summary>
+    <content type="html">&lt;p&gt;METTLER TOLEDO INTERNATIONAL INC/ filed a 10-K on 2024-02-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$636.09M&lt;/td&gt;&lt;td&gt;$648.62M&lt;/td&gt;&lt;td&gt;+2.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1037646.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1037646:0001037646-23-000035</id>
+    <title>METTLER TOLEDO INTERNATIONAL INC/: 1 reported figure changed in a 10-Q filed 2023-11-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1037646/000103764623000035/0001037646-23-000035-index.htm" />
+    <published>2023-11-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Goodwill for 2021-12-31, $648.62M to $636.09M.</summary>
+    <content type="html">&lt;p&gt;METTLER TOLEDO INTERNATIONAL INC/ filed a 10-Q on 2023-11-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$648.62M&lt;/td&gt;&lt;td&gt;$636.09M&lt;/td&gt;&lt;td&gt;-1.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1037646.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1037646:0001037646-23-000024</id>
+    <title>METTLER TOLEDO INTERNATIONAL INC/: 1 reported figure changed in a 10-Q filed 2023-07-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1037646/000103764623000024/0001037646-23-000024-index.htm" />
+    <published>2023-07-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accounts Receivable, Allowance for Credit Loss, Current for 2022-12-31, $22.43M to $22.18M.</summary>
+    <content type="html">&lt;p&gt;METTLER TOLEDO INTERNATIONAL INC/ filed a 10-Q on 2023-07-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$22.43M&lt;/td&gt;&lt;td&gt;$22.18M&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1037646.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

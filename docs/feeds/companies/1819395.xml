@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1819395</id>
   <title>Restatement Radar: SONDER HOLDINGS INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1819395.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1819395.json" />
   <author>
@@ -10,12 +10,84 @@
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1819395:0001819395-25-000133</id>
+    <title>SONDER HOLDINGS INC.: 3 reported figures changed in a 10-Q filed 2025-10-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1819395/000181939525000133/0001819395-25-000133-index.htm" />
+    <published>2025-10-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2024-06-30, -$1.86M to -$1.34M.</summary>
+    <content type="html">&lt;p&gt;SONDER HOLDINGS INC. filed a 10-Q on 2025-10-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$1.86M&lt;/td&gt;&lt;td&gt;-$1.34M&lt;/td&gt;&lt;td&gt;+27.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.64M&lt;/td&gt;&lt;td&gt;$1.58M&lt;/td&gt;&lt;td&gt;-3.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$2.33M&lt;/td&gt;&lt;td&gt;$2.36M&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1819395.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1819395:0001819395-25-000107</id>
+    <title>SONDER HOLDINGS INC.: 2 reported figures changed in a 10-Q filed 2025-08-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1819395/000181939525000107/0001819395-25-000107-index.htm" />
+    <published>2025-08-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2024-03-31, $555,000 to -$228,000.</summary>
+    <content type="html">&lt;p&gt;SONDER HOLDINGS INC. filed a 10-Q on 2025-08-25 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$555,000&lt;/td&gt;&lt;td&gt;-$228,000&lt;/td&gt;&lt;td&gt;-141.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$686,000&lt;/td&gt;&lt;td&gt;$783,000&lt;/td&gt;&lt;td&gt;+14.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1819395.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1819395:0001819395-25-000088</id>
-    <title>SONDER HOLDINGS INC.: 2 reported figures changed in a 10-K filed 2025-07-24</title>
+    <title>SONDER HOLDINGS INC.: 7 reported figures changed in a 10-K filed 2025-07-24</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1819395/000181939525000088/0001819395-25-000088-index.htm" />
     <published>2025-07-24T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Current for 2023-12-31, $127,000 to $2.59M.</summary>
-    <content type="html">&lt;p&gt;SONDER HOLDINGS INC. filed a 10-K on 2025-07-24 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$127,000&lt;/td&gt;&lt;td&gt;$2.59M&lt;/td&gt;&lt;td&gt;+1936.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$38.50M&lt;/td&gt;&lt;td&gt;$36.04M&lt;/td&gt;&lt;td&gt;-6.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1819395.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Fair Value Adjustment of Warrants for 2023-12-31, $0 to -$615,000.</summary>
+    <content type="html">&lt;p&gt;SONDER HOLDINGS INC. filed a 10-K on 2025-07-24 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Fair Value Adjustment of Warrants&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$615,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$127,000&lt;/td&gt;&lt;td&gt;$2.59M&lt;/td&gt;&lt;td&gt;+1936.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$3.86M&lt;/td&gt;&lt;td&gt;-$6.28M&lt;/td&gt;&lt;td&gt;-262.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$1.12M&lt;/td&gt;&lt;td&gt;-$40,000&lt;/td&gt;&lt;td&gt;+96.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$38.50M&lt;/td&gt;&lt;td&gt;$36.04M&lt;/td&gt;&lt;td&gt;-6.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Right-of-Use Asset, Periodic Reduction&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$184.72M&lt;/td&gt;&lt;td&gt;$194.86M&lt;/td&gt;&lt;td&gt;+5.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$10.57M&lt;/td&gt;&lt;td&gt;$10.64M&lt;/td&gt;&lt;td&gt;+0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1819395.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1819395:0001819395-25-000020</id>
+    <title>SONDER HOLDINGS INC.: 5 reported figures changed in a 10-Q filed 2025-02-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1819395/000181939525000020/0001819395-25-000020-index.htm" />
+    <published>2025-02-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2023-09-30, $6.81M to -$1.76M.</summary>
+    <content type="html">&lt;p&gt;SONDER HOLDINGS INC. filed a 10-Q on 2025-02-12 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$6.81M&lt;/td&gt;&lt;td&gt;-$1.76M&lt;/td&gt;&lt;td&gt;-125.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$776,000&lt;/td&gt;&lt;td&gt;-$915,000&lt;/td&gt;&lt;td&gt;-17.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Translation Adjustment Functional to Reporting Currency, Net of Tax, Period Increase (Decrease)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$3.26M&lt;/td&gt;&lt;td&gt;$3.55M&lt;/td&gt;&lt;td&gt;+8.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Right-of-Use Asset, Periodic Reduction&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$130.19M&lt;/td&gt;&lt;td&gt;$138.77M&lt;/td&gt;&lt;td&gt;+6.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$10.99M&lt;/td&gt;&lt;td&gt;$11.32M&lt;/td&gt;&lt;td&gt;+3.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1819395.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1819395:0001819395-24-000096</id>
+    <title>SONDER HOLDINGS INC.: 4 reported figures changed in a 10-Q filed 2024-11-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1819395/000181939524000096/0001819395-24-000096-index.htm" />
+    <published>2024-11-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2023-06-30, $7.59M to -$847,000.</summary>
+    <content type="html">&lt;p&gt;SONDER HOLDINGS INC. filed a 10-Q on 2024-11-04 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$7.59M&lt;/td&gt;&lt;td&gt;-$847,000&lt;/td&gt;&lt;td&gt;-111.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$2.61M&lt;/td&gt;&lt;td&gt;$1.95M&lt;/td&gt;&lt;td&gt;-25.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Translation Adjustment Functional to Reporting Currency, Net of Tax, Period Increase (Decrease)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$2.70M&lt;/td&gt;&lt;td&gt;-$3.38M&lt;/td&gt;&lt;td&gt;-25.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Right-of-Use Asset, Periodic Reduction&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$83.00M&lt;/td&gt;&lt;td&gt;$91.44M&lt;/td&gt;&lt;td&gt;+10.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1819395.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1819395:0001819395-24-000095</id>
+    <title>SONDER HOLDINGS INC.: 4 reported figures changed in a 10-Q filed 2024-11-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1819395/000181939524000095/0001819395-24-000095-index.htm" />
+    <published>2024-11-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2023-03-31, $4.98M to -$2.79M.</summary>
+    <content type="html">&lt;p&gt;SONDER HOLDINGS INC. filed a 10-Q on 2024-11-04 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$4.98M&lt;/td&gt;&lt;td&gt;-$2.79M&lt;/td&gt;&lt;td&gt;-156.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Translation Adjustment Functional to Reporting Currency, Net of Tax, Period Increase (Decrease)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$2.64M&lt;/td&gt;&lt;td&gt;-$3.41M&lt;/td&gt;&lt;td&gt;-29.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Right-of-Use Asset, Periodic Reduction&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$45.63M&lt;/td&gt;&lt;td&gt;$53.40M&lt;/td&gt;&lt;td&gt;+17.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$12.18M&lt;/td&gt;&lt;td&gt;$10.80M&lt;/td&gt;&lt;td&gt;-11.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1819395.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1819395:0001819395-24-000075</id>
+    <title>SONDER HOLDINGS INC.: 326 reported figures changed in a 10-K filed 2024-09-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1819395/000181939524000075/0001819395-24-000075-index.htm" />
+    <published>2024-09-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>326 changes (recast_in_later_report). Largest: Fair Value Adjustment of Warrants for 2021-12-31, $0 to $2.15M.</summary>
+    <content type="html">&lt;p&gt;SONDER HOLDINGS INC. filed a 10-K on 2024-09-27 that changed 326 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Fair Value Adjustment of Warrants&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$2.15M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$23,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$12,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;+2880.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$24&lt;/td&gt;&lt;td&gt;-2873.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$24&lt;/td&gt;&lt;td&gt;-2873.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$5&lt;/td&gt;&lt;td&gt;-2319.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$5&lt;/td&gt;&lt;td&gt;-2319.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$4&lt;/td&gt;&lt;td&gt;-2233.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$4&lt;/td&gt;&lt;td&gt;-2233.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$25&lt;/td&gt;&lt;td&gt;-$500&lt;/td&gt;&lt;td&gt;-1897.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$25&lt;/td&gt;&lt;td&gt;-$500&lt;/td&gt;&lt;td&gt;-1897.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;314 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1819395.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1819395:0001819395-23-000168</id>
+    <title>SONDER HOLDINGS INC.: 1 reported figure changed in a 10-Q filed 2023-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1819395/000181939523000168/0001819395-23-000168-index.htm" />
+    <published>2023-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Common Stock, Value, Issued for 2022-12-31, $21,000 to $1,000.</summary>
+    <content type="html">&lt;p&gt;SONDER HOLDINGS INC. filed a 10-Q on 2023-11-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$21,000&lt;/td&gt;&lt;td&gt;$1,000&lt;/td&gt;&lt;td&gt;-95.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1819395.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1819395:0001819395-23-000074</id>
+    <title>SONDER HOLDINGS INC.: 1 reported figure changed in a 10-Q filed 2023-05-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1819395/000181939523000074/0001819395-23-000074-index.htm" />
+    <published>2023-05-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Derivative, Gain (Loss) on Derivative, Net for 2022-12-31, $95.70M to $30.32M.</summary>
+    <content type="html">&lt;p&gt;SONDER HOLDINGS INC. filed a 10-Q on 2023-05-10 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Derivative, Gain (Loss) on Derivative, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$95.70M&lt;/td&gt;&lt;td&gt;$30.32M&lt;/td&gt;&lt;td&gt;-68.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1819395.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

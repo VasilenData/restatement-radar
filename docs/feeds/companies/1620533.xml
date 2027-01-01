@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1620533</id>
   <title>Restatement Radar: SHAKE SHACK INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1620533.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1620533.json" />
   <author>
@@ -26,5 +26,41 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment for 2024-12-31, $457.19M to $481.87M.</summary>
     <content type="html">&lt;p&gt;SHAKE SHACK INC. filed a 10-Q on 2025-05-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$457.19M&lt;/td&gt;&lt;td&gt;$481.87M&lt;/td&gt;&lt;td&gt;+5.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1620533.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1620533:0001620533-25-000016</id>
+    <title>SHAKE SHACK INC.: 1 reported figure changed in a 10-K filed 2025-02-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1620533/000162053325000016/0001620533-25-000016-index.htm" />
+    <published>2025-02-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment for 2023-12-31, $442.38M to $376.76M.</summary>
+    <content type="html">&lt;p&gt;SHAKE SHACK INC. filed a 10-K on 2025-02-21 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$442.38M&lt;/td&gt;&lt;td&gt;$376.76M&lt;/td&gt;&lt;td&gt;-14.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1620533.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1620533:0001620533-24-000110</id>
+    <title>SHAKE SHACK INC.: 1 reported figure changed in a 10-Q filed 2024-10-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1620533/000162053324000110/0001620533-24-000110-index.htm" />
+    <published>2024-10-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment for 2023-12-31, $425.43M to $442.38M.</summary>
+    <content type="html">&lt;p&gt;SHAKE SHACK INC. filed a 10-Q on 2024-10-31 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$425.43M&lt;/td&gt;&lt;td&gt;$442.38M&lt;/td&gt;&lt;td&gt;+4.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1620533.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1620533:0001620533-24-000086</id>
+    <title>SHAKE SHACK INC.: 1 reported figure changed in a 10-Q filed 2024-08-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1620533/000162053324000086/0001620533-24-000086-index.htm" />
+    <published>2024-08-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment for 2023-12-31, $376.76M to $425.43M.</summary>
+    <content type="html">&lt;p&gt;SHAKE SHACK INC. filed a 10-Q on 2024-08-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$376.76M&lt;/td&gt;&lt;td&gt;$425.43M&lt;/td&gt;&lt;td&gt;+12.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1620533.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1620533:0001620533-24-000023</id>
+    <title>SHAKE SHACK INC.: 62 reported figures changed in a 10-K filed 2024-02-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1620533/000162053324000023/0001620533-24-000023-index.htm" />
+    <published>2024-02-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>62 changes (recast_in_later_report). Largest: Retained Earnings (Accumulated Deficit) for 2021-12-31, $3.55M to $17.74M.</summary>
+    <content type="html">&lt;p&gt;SHAKE SHACK INC. filed a 10-K on 2024-02-29 that changed 62 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$3.55M&lt;/td&gt;&lt;td&gt;$17.74M&lt;/td&gt;&lt;td&gt;+399.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$7.50M&lt;/td&gt;&lt;td&gt;$9.55M&lt;/td&gt;&lt;td&gt;+227.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.68M&lt;/td&gt;&lt;td&gt;-$1.18M&lt;/td&gt;&lt;td&gt;-170.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$15.12M&lt;/td&gt;&lt;td&gt;$1.93M&lt;/td&gt;&lt;td&gt;+112.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$20.54M&lt;/td&gt;&lt;td&gt;-$3.49M&lt;/td&gt;&lt;td&gt;+83.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$22.07M&lt;/td&gt;&lt;td&gt;-$5.02M&lt;/td&gt;&lt;td&gt;+77.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$7.22M&lt;/td&gt;&lt;td&gt;-$11.32M&lt;/td&gt;&lt;td&gt;-56.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$4,000&lt;/td&gt;&lt;td&gt;$2,000&lt;/td&gt;&lt;td&gt;-50.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$3.36M&lt;/td&gt;&lt;td&gt;-$5.01M&lt;/td&gt;&lt;td&gt;-49.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$8.65M&lt;/td&gt;&lt;td&gt;-$4.56M&lt;/td&gt;&lt;td&gt;+47.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$8.66M&lt;/td&gt;&lt;td&gt;-$4.56M&lt;/td&gt;&lt;td&gt;+47.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;50 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1620533.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

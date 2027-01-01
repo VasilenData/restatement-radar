@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:100122</id>
   <title>Restatement Radar: TUCSON ELECTRIC POWER CO</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/100122.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json" />
   <author>
@@ -37,21 +37,84 @@
     <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-K on 2026-02-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$8.62M&lt;/td&gt;&lt;td&gt;$9.00M&lt;/td&gt;&lt;td&gt;+4.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:100122:0000100122-25-000026</id>
+    <title>TUCSON ELECTRIC POWER CO: 4 reported figures changed in a 10-Q filed 2025-11-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/100122/000010012225000026/0000100122-25-000026-index.htm" />
+    <published>2025-11-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-09-30, $2.12M to -$1.43M.</summary>
+    <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-Q on 2025-11-04 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$2.12M&lt;/td&gt;&lt;td&gt;-$1.43M&lt;/td&gt;&lt;td&gt;-167.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$3.83M&lt;/td&gt;&lt;td&gt;-$1.78M&lt;/td&gt;&lt;td&gt;-146.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$13.83M&lt;/td&gt;&lt;td&gt;-$12.28M&lt;/td&gt;&lt;td&gt;+11.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$12.82M&lt;/td&gt;&lt;td&gt;$13.00M&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:100122:0000100122-25-000023</id>
-    <title>TUCSON ELECTRIC POWER CO: 1 reported figure changed in a 10-Q filed 2025-08-01</title>
+    <title>TUCSON ELECTRIC POWER CO: 4 reported figures changed in a 10-Q filed 2025-08-01</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/100122/000010012225000023/0000100122-25-000023-index.htm" />
     <published>2025-08-01T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Accounts Receivable, Allowance for Credit Loss, Current for 2025-03-31, $11.58M to $12.00M.</summary>
-    <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-Q on 2025-08-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$11.58M&lt;/td&gt;&lt;td&gt;$12.00M&lt;/td&gt;&lt;td&gt;+3.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-06-30, $421,000 to -$438,000.</summary>
+    <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-Q on 2025-08-01 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$421,000&lt;/td&gt;&lt;td&gt;-$438,000&lt;/td&gt;&lt;td&gt;-204.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.72M&lt;/td&gt;&lt;td&gt;-$355,000&lt;/td&gt;&lt;td&gt;-120.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$11.58M&lt;/td&gt;&lt;td&gt;$12.00M&lt;/td&gt;&lt;td&gt;+3.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$14.80M&lt;/td&gt;&lt;td&gt;$15.00M&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:100122:0000100122-25-000013</id>
-    <title>TUCSON ELECTRIC POWER CO: 2 reported figures changed in a 10-Q filed 2025-05-07</title>
+    <title>TUCSON ELECTRIC POWER CO: 4 reported figures changed in a 10-Q filed 2025-05-07</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/100122/000010012225000013/0000100122-25-000013-index.htm" />
     <published>2025-05-07T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2024-12-31, $230.10M to $71.04M.</summary>
-    <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-Q on 2025-05-07 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$230.10M&lt;/td&gt;&lt;td&gt;$71.04M&lt;/td&gt;&lt;td&gt;-69.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$11.68M&lt;/td&gt;&lt;td&gt;$12.00M&lt;/td&gt;&lt;td&gt;+2.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-03-31, $1.30M to $83,000.</summary>
+    <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-Q on 2025-05-07 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.30M&lt;/td&gt;&lt;td&gt;$83,000&lt;/td&gt;&lt;td&gt;-93.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$230.10M&lt;/td&gt;&lt;td&gt;$71.04M&lt;/td&gt;&lt;td&gt;-69.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$11.68M&lt;/td&gt;&lt;td&gt;$12.00M&lt;/td&gt;&lt;td&gt;+2.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$57.30M&lt;/td&gt;&lt;td&gt;$57.00M&lt;/td&gt;&lt;td&gt;-0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:100122:0000100122-25-000004</id>
+    <title>TUCSON ELECTRIC POWER CO: 3 reported figures changed in a 10-K filed 2025-02-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/100122/000010012225000004/0000100122-25-000004-index.htm" />
+    <published>2025-02-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2023-12-31, $9.41M to -$1.96M.</summary>
+    <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-K on 2025-02-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$9.41M&lt;/td&gt;&lt;td&gt;-$1.96M&lt;/td&gt;&lt;td&gt;-120.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$14.41M&lt;/td&gt;&lt;td&gt;$12.23M&lt;/td&gt;&lt;td&gt;-15.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$16.24M&lt;/td&gt;&lt;td&gt;$16.00M&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:100122:0000100122-24-000016</id>
+    <title>TUCSON ELECTRIC POWER CO: 2 reported figures changed in a 10-Q filed 2024-11-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/100122/000010012224000016/0000100122-24-000016-index.htm" />
+    <published>2024-11-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Accounts Receivable, Allowance for Credit Loss, Current for 2023-09-30, $11.46M to $11.00M.</summary>
+    <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-Q on 2024-11-05 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$11.46M&lt;/td&gt;&lt;td&gt;$11.00M&lt;/td&gt;&lt;td&gt;-4.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$11.68M&lt;/td&gt;&lt;td&gt;$12.00M&lt;/td&gt;&lt;td&gt;+2.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:100122:0000100122-24-000012</id>
+    <title>TUCSON ELECTRIC POWER CO: 1 reported figure changed in a 10-Q filed 2024-07-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/100122/000010012224000012/0000100122-24-000012-index.htm" />
+    <published>2024-07-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accounts Receivable, Allowance for Credit Loss, Current for 2024-03-31, $11.26M to $11.00M.</summary>
+    <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-Q on 2024-07-31 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$11.26M&lt;/td&gt;&lt;td&gt;$11.00M&lt;/td&gt;&lt;td&gt;-2.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:100122:0000100122-24-000002</id>
+    <title>TUCSON ELECTRIC POWER CO: 2 reported figures changed in a 10-K filed 2024-02-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/100122/000010012224000002/0000100122-24-000002-index.htm" />
+    <published>2024-02-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2021-12-31, $8.72M to -$8.47M.</summary>
+    <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-K on 2024-02-09 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$8.72M&lt;/td&gt;&lt;td&gt;-$8.47M&lt;/td&gt;&lt;td&gt;-197.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$56.78M&lt;/td&gt;&lt;td&gt;$1.26M&lt;/td&gt;&lt;td&gt;-97.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:100122:0000100122-23-000031</id>
+    <title>TUCSON ELECTRIC POWER CO: 1 reported figure changed in a 10-Q filed 2023-10-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/100122/000010012223000031/0000100122-23-000031-index.htm" />
+    <published>2023-10-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accounts Receivable, Allowance for Credit Loss, Current for 2023-06-30, $8.76M to $9.00M.</summary>
+    <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-Q on 2023-10-27 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$8.76M&lt;/td&gt;&lt;td&gt;$9.00M&lt;/td&gt;&lt;td&gt;+2.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:100122:0000100122-23-000018</id>
+    <title>TUCSON ELECTRIC POWER CO: 1 reported figure changed in a 10-Q filed 2023-08-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/100122/000010012223000018/0000100122-23-000018-index.htm" />
+    <published>2023-08-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accounts Receivable, Allowance for Credit Loss, Current for 2023-03-31, $8.11M to $8.00M.</summary>
+    <content type="html">&lt;p&gt;TUCSON ELECTRIC POWER CO filed a 10-Q on 2023-08-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$8.11M&lt;/td&gt;&lt;td&gt;$8.00M&lt;/td&gt;&lt;td&gt;-1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/100122.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

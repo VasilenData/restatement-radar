@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:826253</id>
   <title>Restatement Radar: AURA SYSTEMS INC</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/826253.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826253.json" />
   <author>
@@ -17,5 +17,68 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Gain (Loss) on Extinguishment of Debt for 2025-02-28, -$19.32M to $179,000.</summary>
     <content type="html">&lt;p&gt;AURA SYSTEMS INC filed a 10-K on 2026-09-10 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2025-02-28&lt;/td&gt;&lt;td&gt;-$19.32M&lt;/td&gt;&lt;td&gt;$179,000&lt;/td&gt;&lt;td&gt;+100.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826253.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826253:0001213900-25-066157</id>
+    <title>AURA SYSTEMS INC: 2 reported figures changed in a 10-Q filed 2025-07-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826253/000121390025066157/0001213900-25-066157-index.htm" />
+    <published>2025-07-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report, sign_flip). Largest: Cost of Goods and Services Sold for 2024-05-31, -$47,000 to $47,000.</summary>
+    <content type="html">&lt;p&gt;AURA SYSTEMS INC filed a 10-Q on 2025-07-21 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Goods and Services Sold&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;-$47,000&lt;/td&gt;&lt;td&gt;$47,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;$275,000&lt;/td&gt;&lt;td&gt;$271,000&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826253.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826253:0001213900-25-054252</id>
+    <title>AURA SYSTEMS INC: 1 reported figure changed in a 10-K filed 2025-06-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826253/000121390025054252/0001213900-25-054252-index.htm" />
+    <published>2025-06-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Interest expense for 2024-02-29, $1.47M to $1.06M.</summary>
+    <content type="html">&lt;p&gt;AURA SYSTEMS INC filed a 10-K on 2025-06-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$1.47M&lt;/td&gt;&lt;td&gt;$1.06M&lt;/td&gt;&lt;td&gt;-27.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826253.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826253:0001213900-25-004951</id>
+    <title>AURA SYSTEMS INC: 1 reported figure changed in a 10-Q filed 2025-01-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826253/000121390025004951/0001213900-25-004951-index.htm" />
+    <published>2025-01-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Inventory Write-down for 2023-11-30, $90,000 to $99,000.</summary>
+    <content type="html">&lt;p&gt;AURA SYSTEMS INC filed a 10-Q on 2025-01-21 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Inventory Write-down&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$90,000&lt;/td&gt;&lt;td&gt;$99,000&lt;/td&gt;&lt;td&gt;+10.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826253.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826253:0001213900-24-049745</id>
+    <title>AURA SYSTEMS INC: 2 reported figures changed in a 10-K filed 2024-06-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826253/000121390024049745/0001213900-24-049745-index.htm" />
+    <published>2024-06-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Accounts Payable, Other, Current for 2023-02-28, $376,000 to $226,000.</summary>
+    <content type="html">&lt;p&gt;AURA SYSTEMS INC filed a 10-K on 2024-06-04 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable, Other, Current&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$376,000&lt;/td&gt;&lt;td&gt;$226,000&lt;/td&gt;&lt;td&gt;-39.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$995,000&lt;/td&gt;&lt;td&gt;$1.15M&lt;/td&gt;&lt;td&gt;+15.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826253.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826253:0001213900-24-003660</id>
+    <title>AURA SYSTEMS INC: 7 reported figures changed in a 10-Q filed 2024-01-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826253/000121390024003660/0001213900-24-003660-index.htm" />
+    <published>2024-01-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Accrued Liabilities, Current for 2023-02-28, $1.39M to $1.47M.</summary>
+    <content type="html">&lt;p&gt;AURA SYSTEMS INC filed a 10-Q on 2024-01-16 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$1.39M&lt;/td&gt;&lt;td&gt;$1.47M&lt;/td&gt;&lt;td&gt;+5.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gross Profit&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$14,551&lt;/td&gt;&lt;td&gt;$15,000&lt;/td&gt;&lt;td&gt;+3.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$28,502&lt;/td&gt;&lt;td&gt;$29,000&lt;/td&gt;&lt;td&gt;+1.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Goods and Services Sold&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$55,827&lt;/td&gt;&lt;td&gt;$55,000&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gross Profit&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$27,744&lt;/td&gt;&lt;td&gt;$28,000&lt;/td&gt;&lt;td&gt;+0.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Depletion and Amortization, Nonproduction&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$57,320&lt;/td&gt;&lt;td&gt;$57,000&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue (Revenues)&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$70,378&lt;/td&gt;&lt;td&gt;$70,000&lt;/td&gt;&lt;td&gt;-0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826253.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826253:0001213900-23-059041</id>
+    <title>AURA SYSTEMS INC: 4 reported figures changed in a 10-Q filed 2023-07-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826253/000121390023059041/0001213900-23-059041-index.htm" />
+    <published>2023-07-24T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Accounts Payable, Other, Current for 2023-02-28, $226,000 to $376,000.</summary>
+    <content type="html">&lt;p&gt;AURA SYSTEMS INC filed a 10-Q on 2023-07-24 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable, Other, Current&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$226,000&lt;/td&gt;&lt;td&gt;$376,000&lt;/td&gt;&lt;td&gt;+66.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$1.83M&lt;/td&gt;&lt;td&gt;$1.39M&lt;/td&gt;&lt;td&gt;-24.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable, Current&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$2.32M&lt;/td&gt;&lt;td&gt;$2.76M&lt;/td&gt;&lt;td&gt;+19.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$1.15M&lt;/td&gt;&lt;td&gt;$995,000&lt;/td&gt;&lt;td&gt;-13.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826253.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:826253:0001213900-23-043575</id>
+    <title>AURA SYSTEMS INC: 1 reported figure changed in a 10-K filed 2023-05-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/826253/000121390023043575/0001213900-23-043575-index.htm" />
+    <published>2023-05-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Common Stock, Value, Issued for 2022-02-28, $8,312 to $8,000.</summary>
+    <content type="html">&lt;p&gt;AURA SYSTEMS INC filed a 10-K on 2023-05-26 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2022-02-28&lt;/td&gt;&lt;td&gt;$8,312&lt;/td&gt;&lt;td&gt;$8,000&lt;/td&gt;&lt;td&gt;-3.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/826253.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1822886</id>
+  <title>Restatement Radar: HHG CAPITAL CORP</title>
+  <updated>2027-01-01T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1822886.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1822886.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1822886:0001493152-24-012466</id>
+    <title>HHG CAPITAL CORP: 22 reported figures changed in a 10-K filed 2024-04-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1822886/000149315224012466/0001493152-24-012466-index.htm" />
+    <published>2024-04-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>22 changes (recast_in_later_report). Largest: Net income for 2022-12-31, -$46,734 to $63,207.</summary>
+    <content type="html">&lt;p&gt;HHG CAPITAL CORP filed a 10-K on 2024-04-01 that changed 22 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$46,734&lt;/td&gt;&lt;td&gt;$63,207&lt;/td&gt;&lt;td&gt;+235.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$47,058&lt;/td&gt;&lt;td&gt;$62,883&lt;/td&gt;&lt;td&gt;+233.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Repayments of) Related Party Debt&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$119,550&lt;/td&gt;&lt;td&gt;-$450&lt;/td&gt;&lt;td&gt;-100.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$534,228&lt;/td&gt;&lt;td&gt;-$414,228&lt;/td&gt;&lt;td&gt;+22.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$137,702&lt;/td&gt;&lt;td&gt;-$107,702&lt;/td&gt;&lt;td&gt;+21.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Dividend&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$506,602&lt;/td&gt;&lt;td&gt;$616,543&lt;/td&gt;&lt;td&gt;+21.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$507,209&lt;/td&gt;&lt;td&gt;$617,150&lt;/td&gt;&lt;td&gt;+21.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$295,004&lt;/td&gt;&lt;td&gt;-$235,004&lt;/td&gt;&lt;td&gt;+20.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$264,291&lt;/td&gt;&lt;td&gt;$286,493&lt;/td&gt;&lt;td&gt;+8.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$264,291&lt;/td&gt;&lt;td&gt;$286,493&lt;/td&gt;&lt;td&gt;+8.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$462,279&lt;/td&gt;&lt;td&gt;$498,432&lt;/td&gt;&lt;td&gt;+7.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$197,988&lt;/td&gt;&lt;td&gt;$211,939&lt;/td&gt;&lt;td&gt;+7.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;10 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1822886.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

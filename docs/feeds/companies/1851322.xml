@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1851322</id>
   <title>Restatement Radar: NORTH HAVEN PRIVATE INCOME FUND LLC</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1851322.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1851322.json" />
   <author>
@@ -47,11 +47,47 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1851322:0001851322-25-000070</id>
-    <title>NORTH HAVEN PRIVATE INCOME FUND LLC: 1 reported figure changed in a 10-Q filed 2025-08-11</title>
+    <title>NORTH HAVEN PRIVATE INCOME FUND LLC: 2 reported figures changed in a 10-Q filed 2025-08-11</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1851322/000185132225000070/0001851322-25-000070-index.htm" />
     <published>2025-08-11T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation for 2024-12-31, $218.00M to $159.79M.</summary>
-    <content type="html">&lt;p&gt;NORTH HAVEN PRIVATE INCOME FUND LLC filed a 10-Q on 2025-08-11 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$218.00M&lt;/td&gt;&lt;td&gt;$159.79M&lt;/td&gt;&lt;td&gt;-26.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1851322.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Unrealized Gain (Loss) on Derivatives for 2024-06-30, $7.55M to -$17.53M.</summary>
+    <content type="html">&lt;p&gt;NORTH HAVEN PRIVATE INCOME FUND LLC filed a 10-Q on 2025-08-11 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$7.55M&lt;/td&gt;&lt;td&gt;-$17.53M&lt;/td&gt;&lt;td&gt;-332.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$218.00M&lt;/td&gt;&lt;td&gt;$159.79M&lt;/td&gt;&lt;td&gt;-26.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1851322.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1851322:0001851322-25-000044</id>
+    <title>NORTH HAVEN PRIVATE INCOME FUND LLC: 1 reported figure changed in a 10-Q filed 2025-05-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1851322/000185132225000044/0001851322-25-000044-index.htm" />
+    <published>2025-05-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Unrealized Gain (Loss) on Derivatives for 2024-03-31, $7.55M to -$17.53M.</summary>
+    <content type="html">&lt;p&gt;NORTH HAVEN PRIVATE INCOME FUND LLC filed a 10-Q on 2025-05-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$7.55M&lt;/td&gt;&lt;td&gt;-$17.53M&lt;/td&gt;&lt;td&gt;-332.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1851322.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1851322:0001851322-25-000023</id>
+    <title>NORTH HAVEN PRIVATE INCOME FUND LLC: 3 reported figures changed in a 10-K filed 2025-03-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1851322/000185132225000023/0001851322-25-000023-index.htm" />
+    <published>2025-03-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Shareholders' equity for 2023-09-30, $1.90B to $1.27B.</summary>
+    <content type="html">&lt;p&gt;NORTH HAVEN PRIVATE INCOME FUND LLC filed a 10-K on 2025-03-04 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.90B&lt;/td&gt;&lt;td&gt;$1.27B&lt;/td&gt;&lt;td&gt;-33.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$3.14B&lt;/td&gt;&lt;td&gt;$2.30B&lt;/td&gt;&lt;td&gt;-26.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$7.89M&lt;/td&gt;&lt;td&gt;$7.55M&lt;/td&gt;&lt;td&gt;-4.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1851322.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1851322:0001851322-24-000148</id>
+    <title>NORTH HAVEN PRIVATE INCOME FUND LLC: 1 reported figure changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1851322/000185132224000148/0001851322-24-000148-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Unrealized Gain (Loss) on Derivatives for 2024-06-30, -$17.14M to $7.55M.</summary>
+    <content type="html">&lt;p&gt;NORTH HAVEN PRIVATE INCOME FUND LLC filed a 10-Q on 2024-11-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$17.14M&lt;/td&gt;&lt;td&gt;$7.55M&lt;/td&gt;&lt;td&gt;+144.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1851322.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1851322:0001851322-24-000115</id>
+    <title>NORTH HAVEN PRIVATE INCOME FUND LLC: 1 reported figure changed in a 10-Q filed 2024-08-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1851322/000185132224000115/0001851322-24-000115-index.htm" />
+    <published>2024-08-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Unrealized Gain (Loss) on Derivatives for 2024-03-31, -$12.84M to $7.55M.</summary>
+    <content type="html">&lt;p&gt;NORTH HAVEN PRIVATE INCOME FUND LLC filed a 10-Q on 2024-08-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$12.84M&lt;/td&gt;&lt;td&gt;$7.55M&lt;/td&gt;&lt;td&gt;+158.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1851322.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

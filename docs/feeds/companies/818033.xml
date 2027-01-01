@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:818033</id>
   <title>Restatement Radar: HERON THERAPEUTICS, INC. /DE/</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/818033.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/818033.json" />
   <author>
@@ -26,5 +26,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Amortization of Debt Discount (Premium) for 2025-03-31, $158,000 to $211,000.</summary>
     <content type="html">&lt;p&gt;HERON THERAPEUTICS, INC. /DE/ filed a 10-Q on 2026-05-11 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Amortization of Debt Discount (Premium)&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$158,000&lt;/td&gt;&lt;td&gt;$211,000&lt;/td&gt;&lt;td&gt;+33.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/818033.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:818033:0000950170-25-028374</id>
+    <title>HERON THERAPEUTICS, INC. /DE/: 4 reported figures changed in a 10-K filed 2025-02-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/818033/000095017025028374/0000950170-25-028374-index.htm" />
+    <published>2025-02-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: General and Administrative Expense for 2022-12-31, $37.44M to $62.24M.</summary>
+    <content type="html">&lt;p&gt;HERON THERAPEUTICS, INC. /DE/ filed a 10-K on 2025-02-27 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$37.44M&lt;/td&gt;&lt;td&gt;$62.24M&lt;/td&gt;&lt;td&gt;+66.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$49.01M&lt;/td&gt;&lt;td&gt;$65.78M&lt;/td&gt;&lt;td&gt;+34.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$55.90M&lt;/td&gt;&lt;td&gt;$39.13M&lt;/td&gt;&lt;td&gt;-30.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$107.51M&lt;/td&gt;&lt;td&gt;$82.70M&lt;/td&gt;&lt;td&gt;-23.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/818033.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:818033:0000950170-24-124698</id>
+    <title>HERON THERAPEUTICS, INC. /DE/: 4 reported figures changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/818033/000095017024124698/0000950170-24-124698-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: General and Administrative Expense for 2023-09-30, $11.64M to $15.91M.</summary>
+    <content type="html">&lt;p&gt;HERON THERAPEUTICS, INC. /DE/ filed a 10-Q on 2024-11-12 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$11.64M&lt;/td&gt;&lt;td&gt;$15.91M&lt;/td&gt;&lt;td&gt;+36.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$37.72M&lt;/td&gt;&lt;td&gt;$51.34M&lt;/td&gt;&lt;td&gt;+36.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$13.56M&lt;/td&gt;&lt;td&gt;$9.29M&lt;/td&gt;&lt;td&gt;-31.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$44.95M&lt;/td&gt;&lt;td&gt;$31.33M&lt;/td&gt;&lt;td&gt;-30.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/818033.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:818033:0000950170-24-091764</id>
+    <title>HERON THERAPEUTICS, INC. /DE/: 6 reported figures changed in a 10-Q filed 2024-08-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/818033/000095017024091764/0000950170-24-091764-index.htm" />
+    <published>2024-08-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: General and Administrative Expense for 2023-06-30, $26.08M to $35.43M.</summary>
+    <content type="html">&lt;p&gt;HERON THERAPEUTICS, INC. /DE/ filed a 10-Q on 2024-08-06 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$26.08M&lt;/td&gt;&lt;td&gt;$35.43M&lt;/td&gt;&lt;td&gt;+35.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$31.39M&lt;/td&gt;&lt;td&gt;$22.05M&lt;/td&gt;&lt;td&gt;-29.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$15.23M&lt;/td&gt;&lt;td&gt;$19.59M&lt;/td&gt;&lt;td&gt;+28.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$74.17M&lt;/td&gt;&lt;td&gt;$54.01M&lt;/td&gt;&lt;td&gt;-27.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$136.84M&lt;/td&gt;&lt;td&gt;$99.83M&lt;/td&gt;&lt;td&gt;-27.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$17.57M&lt;/td&gt;&lt;td&gt;$13.21M&lt;/td&gt;&lt;td&gt;-24.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/818033.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:818033:0000950170-24-053964</id>
+    <title>HERON THERAPEUTICS, INC. /DE/: 3 reported figures changed in a 10-Q filed 2024-05-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/818033/000095017024053964/0000950170-24-053964-index.htm" />
+    <published>2024-05-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: General and Administrative Expense for 2023-03-31, $10.85M to $15.83M.</summary>
+    <content type="html">&lt;p&gt;HERON THERAPEUTICS, INC. /DE/ filed a 10-Q on 2024-05-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$10.85M&lt;/td&gt;&lt;td&gt;$15.83M&lt;/td&gt;&lt;td&gt;+45.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$13.82M&lt;/td&gt;&lt;td&gt;$8.84M&lt;/td&gt;&lt;td&gt;-36.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$62.68M&lt;/td&gt;&lt;td&gt;$45.82M&lt;/td&gt;&lt;td&gt;-26.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/818033.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:818033:0000950170-24-029951</id>
+    <title>HERON THERAPEUTICS, INC. /DE/: 1 reported figure changed in a 10-K filed 2024-03-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/818033/000095017024029951/0000950170-24-029951-index.htm" />
+    <published>2024-03-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Costs and Expenses for 2022-12-31, $282.33M to $227.46M.</summary>
+    <content type="html">&lt;p&gt;HERON THERAPEUTICS, INC. /DE/ filed a 10-K on 2024-03-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$282.33M&lt;/td&gt;&lt;td&gt;$227.46M&lt;/td&gt;&lt;td&gt;-19.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/818033.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

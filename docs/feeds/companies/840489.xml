@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:840489</id>
   <title>Restatement Radar: FIRSTCASH HOLDINGS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/840489.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/840489.json" />
   <author>
@@ -35,5 +35,32 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>4 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-12-31, $522,000 to $5.30M.</summary>
     <content type="html">&lt;p&gt;FIRSTCASH HOLDINGS, INC. filed a 10-K on 2026-02-09 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$522,000&lt;/td&gt;&lt;td&gt;$5.30M&lt;/td&gt;&lt;td&gt;+915.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1.40M&lt;/td&gt;&lt;td&gt;$6.74M&lt;/td&gt;&lt;td&gt;+380.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$176.31M&lt;/td&gt;&lt;td&gt;$181.65M&lt;/td&gt;&lt;td&gt;+3.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$173.20M&lt;/td&gt;&lt;td&gt;$177.98M&lt;/td&gt;&lt;td&gt;+2.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/840489.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:840489:0000840489-25-000120</id>
+    <title>FIRSTCASH HOLDINGS, INC.: 5 reported figures changed in a 10-Q filed 2025-11-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/840489/000084048925000120/0000840489-25-000120-index.htm" />
+    <published>2025-11-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-09-30, $841,000 to $4.13M.</summary>
+    <content type="html">&lt;p&gt;FIRSTCASH HOLDINGS, INC. filed a 10-Q on 2025-11-03 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$841,000&lt;/td&gt;&lt;td&gt;$4.13M&lt;/td&gt;&lt;td&gt;+391.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Loans and Leases&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$86.19M&lt;/td&gt;&lt;td&gt;-$204.53M&lt;/td&gt;&lt;td&gt;-337.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$490,000&lt;/td&gt;&lt;td&gt;$1.80M&lt;/td&gt;&lt;td&gt;+266.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$40.93M&lt;/td&gt;&lt;td&gt;$42.24M&lt;/td&gt;&lt;td&gt;+3.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$129.56M&lt;/td&gt;&lt;td&gt;$132.86M&lt;/td&gt;&lt;td&gt;+2.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/840489.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:840489:0000840489-25-000098</id>
+    <title>FIRSTCASH HOLDINGS, INC.: 4 reported figures changed in a 10-Q filed 2025-07-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/840489/000084048925000098/0000840489-25-000098-index.htm" />
+    <published>2025-07-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-06-30, $351,000 to $2.34M.</summary>
+    <content type="html">&lt;p&gt;FIRSTCASH HOLDINGS, INC. filed a 10-Q on 2025-07-28 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$351,000&lt;/td&gt;&lt;td&gt;$2.34M&lt;/td&gt;&lt;td&gt;+566.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;$26,000&lt;/td&gt;&lt;td&gt;+102.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$45.58M&lt;/td&gt;&lt;td&gt;$46.60M&lt;/td&gt;&lt;td&gt;+2.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$88.63M&lt;/td&gt;&lt;td&gt;$90.62M&lt;/td&gt;&lt;td&gt;+2.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/840489.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:840489:0000840489-25-000061</id>
+    <title>FIRSTCASH HOLDINGS, INC.: 2 reported figures changed in a 10-Q filed 2025-04-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/840489/000084048925000061/0000840489-25-000061-index.htm" />
+    <published>2025-04-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-03-31, $1.35M to $2.31M.</summary>
+    <content type="html">&lt;p&gt;FIRSTCASH HOLDINGS, INC. filed a 10-Q on 2025-04-28 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.35M&lt;/td&gt;&lt;td&gt;$2.31M&lt;/td&gt;&lt;td&gt;+71.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$43.06M&lt;/td&gt;&lt;td&gt;$44.02M&lt;/td&gt;&lt;td&gt;+2.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/840489.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:815097</id>
   <title>Restatement Radar: CARNIVAL CORP LTD.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/815097.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/815097.json" />
   <author>
@@ -44,5 +44,68 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>5 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2024-11-30, -$34.00M to -$98.00M.</summary>
     <content type="html">&lt;p&gt;CARNIVAL CORP LTD. filed a 10-K on 2026-01-27 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-11-30&lt;/td&gt;&lt;td&gt;-$34.00M&lt;/td&gt;&lt;td&gt;-$98.00M&lt;/td&gt;&lt;td&gt;-188.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$56.00M&lt;/td&gt;&lt;td&gt;$90.00M&lt;/td&gt;&lt;td&gt;+60.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$13.00M&lt;/td&gt;&lt;td&gt;$20.00M&lt;/td&gt;&lt;td&gt;+53.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;-$134.00M&lt;/td&gt;&lt;td&gt;-$155.00M&lt;/td&gt;&lt;td&gt;-15.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-11-30&lt;/td&gt;&lt;td&gt;$71.00M&lt;/td&gt;&lt;td&gt;$63.00M&lt;/td&gt;&lt;td&gt;-11.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/815097.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:815097:0000815097-25-000084</id>
+    <title>CARNIVAL CORP LTD.: 2 reported figures changed in a 10-Q filed 2025-09-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/815097/000081509725000084/0000815097-25-000084-index.htm" />
+    <published>2025-09-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2024-08-31, -$57.00M to -$100.00M.</summary>
+    <content type="html">&lt;p&gt;CARNIVAL CORP LTD. filed a 10-Q on 2025-09-29 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;-$57.00M&lt;/td&gt;&lt;td&gt;-$100.00M&lt;/td&gt;&lt;td&gt;-75.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$92.00M&lt;/td&gt;&lt;td&gt;$59.00M&lt;/td&gt;&lt;td&gt;-35.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/815097.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:815097:0000815097-25-000052</id>
+    <title>CARNIVAL CORP LTD.: 1 reported figure changed in a 10-Q filed 2025-06-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/815097/000081509725000052/0000815097-25-000052-index.htm" />
+    <published>2025-06-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2024-05-31, $55.00M to $39.00M.</summary>
+    <content type="html">&lt;p&gt;CARNIVAL CORP LTD. filed a 10-Q on 2025-06-26 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;$55.00M&lt;/td&gt;&lt;td&gt;$39.00M&lt;/td&gt;&lt;td&gt;-29.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/815097.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:815097:0000815097-25-000025</id>
+    <title>CARNIVAL CORP LTD.: 1 reported figure changed in a 10-Q filed 2025-03-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/815097/000081509725000025/0000815097-25-000025-index.htm" />
+    <published>2025-03-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2024-02-29, $16.00M to $13.00M.</summary>
+    <content type="html">&lt;p&gt;CARNIVAL CORP LTD. filed a 10-Q on 2025-03-25 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$16.00M&lt;/td&gt;&lt;td&gt;$13.00M&lt;/td&gt;&lt;td&gt;-18.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/815097.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:815097:0000815097-25-000007</id>
+    <title>CARNIVAL CORP LTD.: 2 reported figures changed in a 10-K filed 2025-01-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/815097/000081509725000007/0000815097-25-000007-index.htm" />
+    <published>2025-01-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Payments of Debt Issuance Costs for 2023-11-30, $40.00M to $131.00M.</summary>
+    <content type="html">&lt;p&gt;CARNIVAL CORP LTD. filed a 10-K on 2025-01-27 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$40.00M&lt;/td&gt;&lt;td&gt;$131.00M&lt;/td&gt;&lt;td&gt;+227.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$96.00M&lt;/td&gt;&lt;td&gt;$97.00M&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/815097.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:815097:0000815097-24-000057</id>
+    <title>CARNIVAL CORP LTD.: 1 reported figure changed in a 10-Q filed 2024-06-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/815097/000081509724000057/0000815097-24-000057-index.htm" />
+    <published>2024-06-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-05-31, -$81.00M to $13.00M.</summary>
+    <content type="html">&lt;p&gt;CARNIVAL CORP LTD. filed a 10-Q on 2024-06-27 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;-$81.00M&lt;/td&gt;&lt;td&gt;$13.00M&lt;/td&gt;&lt;td&gt;+116.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/815097.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:815097:0000815097-24-000035</id>
+    <title>CARNIVAL CORP LTD.: 3 reported figures changed in a 10-Q filed 2024-03-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/815097/000081509724000035/0000815097-24-000035-index.htm" />
+    <published>2024-03-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-02-28, -$40.00M to -$1.00M.</summary>
+    <content type="html">&lt;p&gt;CARNIVAL CORP LTD. filed a 10-Q on 2024-03-27 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;-$40.00M&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;+97.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments of Debt Issuance Costs&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$131.00M&lt;/td&gt;&lt;td&gt;$40.00M&lt;/td&gt;&lt;td&gt;-69.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$1.76B&lt;/td&gt;&lt;td&gt;$1.77B&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/815097.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:815097:0000815097-24-000011</id>
+    <title>CARNIVAL CORP LTD.: 2 reported figures changed in a 10-K filed 2024-01-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/815097/000081509724000011/0000815097-24-000011-index.htm" />
+    <published>2024-01-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2022-11-30, -$154.00M to -$1.00M.</summary>
+    <content type="html">&lt;p&gt;CARNIVAL CORP LTD. filed a 10-K on 2024-01-26 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;-$154.00M&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;+99.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2021-11-30&lt;/td&gt;&lt;td&gt;-$327.00M&lt;/td&gt;&lt;td&gt;-$7.00M&lt;/td&gt;&lt;td&gt;+97.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/815097.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

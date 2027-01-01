@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1907108</id>
   <title>Restatement Radar: LEXEO THERAPEUTICS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1907108.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1907108.json" />
   <author>
@@ -26,5 +26,59 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Proceeds from Issuance of Private Placement for 2024-12-31, $88.71M to $95.00M.</summary>
     <content type="html">&lt;p&gt;LEXEO THERAPEUTICS, INC. filed a 10-K on 2026-03-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Private Placement&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$88.71M&lt;/td&gt;&lt;td&gt;$95.00M&lt;/td&gt;&lt;td&gt;+7.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1907108.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1907108:0001193125-25-265757</id>
+    <title>LEXEO THERAPEUTICS, INC.: 1 reported figure changed in a 10-Q filed 2025-11-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1907108/000119312525265757/0001193125-25-265757-index.htm" />
+    <published>2025-11-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Issuance of Private Placement for 2024-09-30, $88.71M to $95.00M.</summary>
+    <content type="html">&lt;p&gt;LEXEO THERAPEUTICS, INC. filed a 10-Q on 2025-11-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Private Placement&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$88.71M&lt;/td&gt;&lt;td&gt;$95.00M&lt;/td&gt;&lt;td&gt;+7.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1907108.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1907108:0000950170-25-108427</id>
+    <title>LEXEO THERAPEUTICS, INC.: 1 reported figure changed in a 10-Q filed 2025-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1907108/000095017025108427/0000950170-25-108427-index.htm" />
+    <published>2025-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from Issuance of Private Placement for 2024-06-30, $88.71M to $95.00M.</summary>
+    <content type="html">&lt;p&gt;LEXEO THERAPEUTICS, INC. filed a 10-Q on 2025-08-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Private Placement&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$88.71M&lt;/td&gt;&lt;td&gt;$95.00M&lt;/td&gt;&lt;td&gt;+7.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1907108.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1907108:0000950170-25-043486</id>
+    <title>LEXEO THERAPEUTICS, INC.: 1 reported figure changed in a 10-K filed 2025-03-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1907108/000095017025043486/0000950170-25-043486-index.htm" />
+    <published>2025-03-24T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities for 2023-12-31, $2.44M to $2.09M.</summary>
+    <content type="html">&lt;p&gt;LEXEO THERAPEUTICS, INC. filed a 10-K on 2025-03-24 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$2.44M&lt;/td&gt;&lt;td&gt;$2.09M&lt;/td&gt;&lt;td&gt;-14.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1907108.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1907108:0000950170-24-125943</id>
+    <title>LEXEO THERAPEUTICS, INC.: 1 reported figure changed in a 10-Q filed 2024-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1907108/000095017024125943/0000950170-24-125943-index.htm" />
+    <published>2024-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities for 2023-09-30, $4.70M to $4.21M.</summary>
+    <content type="html">&lt;p&gt;LEXEO THERAPEUTICS, INC. filed a 10-Q on 2024-11-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$4.70M&lt;/td&gt;&lt;td&gt;$4.21M&lt;/td&gt;&lt;td&gt;-10.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1907108.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1907108:0000950170-24-095057</id>
+    <title>LEXEO THERAPEUTICS, INC.: 1 reported figure changed in a 10-Q filed 2024-08-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1907108/000095017024095057/0000950170-24-095057-index.htm" />
+    <published>2024-08-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Retained Earnings (Accumulated Deficit) for 2024-03-31, -$203.52M to -$224.80M.</summary>
+    <content type="html">&lt;p&gt;LEXEO THERAPEUTICS, INC. filed a 10-Q on 2024-08-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$203.52M&lt;/td&gt;&lt;td&gt;-$224.80M&lt;/td&gt;&lt;td&gt;-10.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1907108.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1907108:0000950170-24-028941</id>
+    <title>LEXEO THERAPEUTICS, INC.: 1 reported figure changed in a 10-K filed 2024-03-11</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1907108/000095017024028941/0000950170-24-028941-index.htm" />
+    <published>2024-03-11T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Net income for 2022-12-31, $59.28M to -$59.28M.</summary>
+    <content type="html">&lt;p&gt;LEXEO THERAPEUTICS, INC. filed a 10-K on 2024-03-11 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$59.28M&lt;/td&gt;&lt;td&gt;-$59.28M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1907108.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,11 +2,74 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1883788</id>
   <title>Restatement Radar: DIH HOLDING US, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1883788.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1883788.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1883788:0001493152-25-018682</id>
+    <title>DIH HOLDING US, INC.: 2 reported figures changed in a 10-K filed 2025-10-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1883788/000149315225018682/0001493152-25-018682-index.htm" />
+    <published>2025-10-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2024-03-31, -$0 to -$8.</summary>
+    <content type="html">&lt;p&gt;DIH HOLDING US, INC. filed a 10-K on 2025-10-20 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$8&lt;/td&gt;&lt;td&gt;-2400.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$8&lt;/td&gt;&lt;td&gt;-2400.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1883788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1883788:0000950170-25-021465</id>
+    <title>DIH HOLDING US, INC.: 1 reported figure changed in a 10-Q filed 2025-02-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1883788/000095017025021465/0000950170-25-021465-index.htm" />
+    <published>2025-02-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Shareholders' equity for 2023-12-31, -$11.95M to -$31.57M.</summary>
+    <content type="html">&lt;p&gt;DIH HOLDING US, INC. filed a 10-Q on 2025-02-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$11.95M&lt;/td&gt;&lt;td&gt;-$31.57M&lt;/td&gt;&lt;td&gt;-164.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1883788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1883788:0000950170-24-127654</id>
+    <title>DIH HOLDING US, INC.: 27 reported figures changed in a 10-Q/A filed 2024-11-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1883788/000095017024127654/0000950170-24-127654-index.htm" />
+    <published>2024-11-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>27 changes (amendment). Largest: Increase (Decrease) in Other Noncurrent Liabilities for 2024-06-30, $0 to $154,000.</summary>
+    <content type="html">&lt;p&gt;DIH HOLDING US, INC. filed a 10-Q/A on 2024-11-15 that changed 27 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Noncurrent Liabilities&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$154,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$109,000&lt;/td&gt;&lt;td&gt;$413,000&lt;/td&gt;&lt;td&gt;+278.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$489,000&lt;/td&gt;&lt;td&gt;$1.26M&lt;/td&gt;&lt;td&gt;+158.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$1.65M&lt;/td&gt;&lt;td&gt;-$799,000&lt;/td&gt;&lt;td&gt;+51.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;+50.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;+50.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$614,000&lt;/td&gt;&lt;td&gt;-$310,000&lt;/td&gt;&lt;td&gt;+49.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$872,000&lt;/td&gt;&lt;td&gt;$474,000&lt;/td&gt;&lt;td&gt;-45.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.76M&lt;/td&gt;&lt;td&gt;$1.21M&lt;/td&gt;&lt;td&gt;-31.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.90M&lt;/td&gt;&lt;td&gt;$1.35M&lt;/td&gt;&lt;td&gt;-29.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$5.69M&lt;/td&gt;&lt;td&gt;$6.46M&lt;/td&gt;&lt;td&gt;+13.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$2.29M&lt;/td&gt;&lt;td&gt;-$1.99M&lt;/td&gt;&lt;td&gt;+13.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;15 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1883788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1883788:0000950170-24-127650</id>
+    <title>DIH HOLDING US, INC.: 4 reported figures changed in a 10-Q filed 2024-11-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1883788/000095017024127650/0000950170-24-127650-index.htm" />
+    <published>2024-11-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Net income for 2023-09-30, $522,136 to -$2.48M.</summary>
+    <content type="html">&lt;p&gt;DIH HOLDING US, INC. filed a 10-Q on 2024-11-15 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$522,136&lt;/td&gt;&lt;td&gt;-$2.48M&lt;/td&gt;&lt;td&gt;-575.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$479,300&lt;/td&gt;&lt;td&gt;-$2.55M&lt;/td&gt;&lt;td&gt;-431.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$11.11M&lt;/td&gt;&lt;td&gt;-$34.47M&lt;/td&gt;&lt;td&gt;-210.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;$116,000&lt;/td&gt;&lt;td&gt;-88.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1883788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1883788:0000950170-24-098507</id>
+    <title>DIH HOLDING US, INC.: 4 reported figures changed in a 10-Q filed 2024-08-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1883788/000095017024098507/0000950170-24-098507-index.htm" />
+    <published>2024-08-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Net income for 2023-06-30, $150,844 to -$2.91M.</summary>
+    <content type="html">&lt;p&gt;DIH HOLDING US, INC. filed a 10-Q on 2024-08-19 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$150,844&lt;/td&gt;&lt;td&gt;-$2.91M&lt;/td&gt;&lt;td&gt;-2031.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$10.47M&lt;/td&gt;&lt;td&gt;-$31.45M&lt;/td&gt;&lt;td&gt;-200.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$988,399&lt;/td&gt;&lt;td&gt;-$809,000&lt;/td&gt;&lt;td&gt;-181.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$837,555&lt;/td&gt;&lt;td&gt;-$1.88M&lt;/td&gt;&lt;td&gt;-124.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1883788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1883788:0000950170-24-083628</id>
+    <title>DIH HOLDING US, INC.: 10 reported figures changed in a 10-K filed 2024-07-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1883788/000095017024083628/0000950170-24-083628-index.htm" />
+    <published>2024-07-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>10 changes (recast_in_later_report). Largest: Assets, Current for 2023-03-31, $264,425 to $25.26M.</summary>
+    <content type="html">&lt;p&gt;DIH HOLDING US, INC. filed a 10-K on 2024-07-15 that changed 10 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$264,425&lt;/td&gt;&lt;td&gt;$25.26M&lt;/td&gt;&lt;td&gt;+9453.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$2.05M&lt;/td&gt;&lt;td&gt;$36.77M&lt;/td&gt;&lt;td&gt;+1695.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$345,866&lt;/td&gt;&lt;td&gt;$2.19M&lt;/td&gt;&lt;td&gt;+533.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$9.79M&lt;/td&gt;&lt;td&gt;$60.73M&lt;/td&gt;&lt;td&gt;+520.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;-$8.27M&lt;/td&gt;&lt;td&gt;-$26.89M&lt;/td&gt;&lt;td&gt;-225.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$9.52M&lt;/td&gt;&lt;td&gt;-$28.95M&lt;/td&gt;&lt;td&gt;-204.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$9.52M&lt;/td&gt;&lt;td&gt;-$26.77M&lt;/td&gt;&lt;td&gt;-181.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Preferred Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$59.36M&lt;/td&gt;&lt;td&gt;$31.78M&lt;/td&gt;&lt;td&gt;-46.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$59.36M&lt;/td&gt;&lt;td&gt;$31.78M&lt;/td&gt;&lt;td&gt;-46.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1883788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1883788:0001493152-24-017073</id>
+    <title>DIH HOLDING US, INC.: 1 reported figure changed in a 10-K filed 2024-04-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1883788/000149315224017073/0001493152-24-017073-index.htm" />
+    <published>2024-04-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Stock Issued During Period, Value, New Issues for 2022-12-31, $0 to $25,000.</summary>
+    <content type="html">&lt;p&gt;DIH HOLDING US, INC. filed a 10-K on 2024-04-29 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$25,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1883788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1497770</id>
   <title>Restatement Radar: WALKER &amp; DUNLOP, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1497770.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1497770.json" />
   <author>
@@ -37,6 +37,24 @@
     <content type="html">&lt;p&gt;WALKER &amp;amp; DUNLOP, INC. filed a 10-K on 2026-02-26 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$1.79M&lt;/td&gt;&lt;td&gt;$653,000&lt;/td&gt;&lt;td&gt;+136.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$4.72M&lt;/td&gt;&lt;td&gt;$9.69M&lt;/td&gt;&lt;td&gt;+105.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$5.65M&lt;/td&gt;&lt;td&gt;$185,000&lt;/td&gt;&lt;td&gt;+103.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$769.25M&lt;/td&gt;&lt;td&gt;$527.86M&lt;/td&gt;&lt;td&gt;-31.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Expenses&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$140.99M&lt;/td&gt;&lt;td&gt;$129.24M&lt;/td&gt;&lt;td&gt;-8.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$42.86M&lt;/td&gt;&lt;td&gt;$43.58M&lt;/td&gt;&lt;td&gt;+1.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Expenses&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$117.68M&lt;/td&gt;&lt;td&gt;$118.28M&lt;/td&gt;&lt;td&gt;+0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1497770.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1497770:0001104659-25-107312</id>
+    <title>WALKER &amp; DUNLOP, INC.: 1 reported figure changed in a 10-Q filed 2025-11-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1497770/000110465925107312/0001104659-25-107312-index.htm" />
+    <published>2025-11-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2024-09-30, -$1.15M to -$6.15M.</summary>
+    <content type="html">&lt;p&gt;WALKER &amp;amp; DUNLOP, INC. filed a 10-Q on 2025-11-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1.15M&lt;/td&gt;&lt;td&gt;-$6.15M&lt;/td&gt;&lt;td&gt;-435.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1497770.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1497770:0001558370-25-010622</id>
+    <title>WALKER &amp; DUNLOP, INC.: 1 reported figure changed in a 10-Q filed 2025-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1497770/000155837025010622/0001558370-25-010622-index.htm" />
+    <published>2025-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2024-06-30, -$476,000 to -$4.48M.</summary>
+    <content type="html">&lt;p&gt;WALKER &amp;amp; DUNLOP, INC. filed a 10-Q on 2025-08-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$476,000&lt;/td&gt;&lt;td&gt;-$4.48M&lt;/td&gt;&lt;td&gt;-840.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1497770.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1497770:0001558370-25-006483</id>
     <title>WALKER &amp; DUNLOP, INC.: 1 reported figure changed in a 10-Q filed 2025-05-06</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1497770/000155837025006483/0001558370-25-006483-index.htm" />
@@ -44,5 +62,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Other Liabilities for 2024-12-31, $527.86M to $769.25M.</summary>
     <content type="html">&lt;p&gt;WALKER &amp;amp; DUNLOP, INC. filed a 10-Q on 2025-05-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$527.86M&lt;/td&gt;&lt;td&gt;$769.25M&lt;/td&gt;&lt;td&gt;+45.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1497770.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1497770:0001558370-25-001503</id>
+    <title>WALKER &amp; DUNLOP, INC.: 1 reported figure changed in a 10-K filed 2025-02-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1497770/000155837025001503/0001558370-25-001503-index.htm" />
+    <published>2025-02-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities for 2023-12-31, $764.82M to $519.45M.</summary>
+    <content type="html">&lt;p&gt;WALKER &amp;amp; DUNLOP, INC. filed a 10-K on 2025-02-25 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$764.82M&lt;/td&gt;&lt;td&gt;$519.45M&lt;/td&gt;&lt;td&gt;-32.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1497770.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1497770:0001558370-24-006445</id>
+    <title>WALKER &amp; DUNLOP, INC.: 1 reported figure changed in a 10-Q filed 2024-05-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1497770/000155837024006445/0001558370-24-006445-index.htm" />
+    <published>2024-05-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities for 2023-12-31, $519.45M to $764.82M.</summary>
+    <content type="html">&lt;p&gt;WALKER &amp;amp; DUNLOP, INC. filed a 10-Q on 2024-05-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$519.45M&lt;/td&gt;&lt;td&gt;$764.82M&lt;/td&gt;&lt;td&gt;+47.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1497770.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1497770:0001558370-24-001538</id>
+    <title>WALKER &amp; DUNLOP, INC.: 3 reported figures changed in a 10-K filed 2024-02-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1497770/000155837024001538/0001558370-24-001538-index.htm" />
+    <published>2024-02-22T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Liabilities for 2022-12-31, $803.56M to $560.07M.</summary>
+    <content type="html">&lt;p&gt;WALKER &amp;amp; DUNLOP, INC. filed a 10-K on 2024-02-22 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$803.56M&lt;/td&gt;&lt;td&gt;$560.07M&lt;/td&gt;&lt;td&gt;-30.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Expenses&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$129.14M&lt;/td&gt;&lt;td&gt;$142.65M&lt;/td&gt;&lt;td&gt;+10.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Expenses&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$98.66M&lt;/td&gt;&lt;td&gt;$91.77M&lt;/td&gt;&lt;td&gt;-7.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1497770.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1497770:0001558370-23-013040</id>
+    <title>WALKER &amp; DUNLOP, INC.: 1 reported figure changed in a 10-Q filed 2023-08-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1497770/000155837023013040/0001558370-23-013040-index.htm" />
+    <published>2023-08-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other assets for 2022-12-31, $457.88M to $658.12M.</summary>
+    <content type="html">&lt;p&gt;WALKER &amp;amp; DUNLOP, INC. filed a 10-Q on 2023-08-03 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$457.88M&lt;/td&gt;&lt;td&gt;$658.12M&lt;/td&gt;&lt;td&gt;+43.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1497770.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1497770:0001558370-23-007959</id>
+    <title>WALKER &amp; DUNLOP, INC.: 2 reported figures changed in a 10-Q filed 2023-05-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1497770/000155837023007959/0001558370-23-007959-index.htm" />
+    <published>2023-05-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Liabilities for 2022-12-31, $554.16M to $803.56M.</summary>
+    <content type="html">&lt;p&gt;WALKER &amp;amp; DUNLOP, INC. filed a 10-Q on 2023-05-04 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$554.16M&lt;/td&gt;&lt;td&gt;$803.56M&lt;/td&gt;&lt;td&gt;+45.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Long-Term Line of Credit&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$543.45M&lt;/td&gt;&lt;td&gt;$537.53M&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1497770.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

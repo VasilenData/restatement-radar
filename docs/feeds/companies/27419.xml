@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:27419</id>
   <title>Restatement Radar: TARGET CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/27419.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/27419.json" />
   <author>
@@ -17,5 +17,41 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2024-01-31, -$22.00M to -$46.00M.</summary>
     <content type="html">&lt;p&gt;TARGET CORP filed a 10-K on 2026-03-11 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;-$22.00M&lt;/td&gt;&lt;td&gt;-$46.00M&lt;/td&gt;&lt;td&gt;-109.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2025-01-31&lt;/td&gt;&lt;td&gt;-$28.00M&lt;/td&gt;&lt;td&gt;-$31.00M&lt;/td&gt;&lt;td&gt;-10.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/27419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:27419:0000027419-25-000126</id>
+    <title>TARGET CORP: 1 reported figure changed in a 10-Q filed 2025-11-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/27419/000002741925000126/0000027419-25-000126-index.htm" />
+    <published>2025-11-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2024-10-31, -$24.00M to -$26.00M.</summary>
+    <content type="html">&lt;p&gt;TARGET CORP filed a 10-Q on 2025-11-26 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;-$24.00M&lt;/td&gt;&lt;td&gt;-$26.00M&lt;/td&gt;&lt;td&gt;-8.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/27419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:27419:0000027419-25-000118</id>
+    <title>TARGET CORP: 2 reported figures changed in a 10-Q filed 2025-08-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/27419/000002741925000118/0000027419-25-000118-index.htm" />
+    <published>2025-08-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2024-07-31, -$6.00M to -$8.00M.</summary>
+    <content type="html">&lt;p&gt;TARGET CORP filed a 10-Q on 2025-08-29 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$6.00M&lt;/td&gt;&lt;td&gt;-$8.00M&lt;/td&gt;&lt;td&gt;-33.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$5.39B&lt;/td&gt;&lt;td&gt;$5.37B&lt;/td&gt;&lt;td&gt;-0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/27419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:27419:0000027419-25-000101</id>
+    <title>TARGET CORP: 1 reported figure changed in a 10-Q filed 2025-05-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/27419/000002741925000101/0000027419-25-000101-index.htm" />
+    <published>2025-05-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2024-04-30, -$2.00M to -$3.00M.</summary>
+    <content type="html">&lt;p&gt;TARGET CORP filed a 10-Q on 2025-05-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$2.00M&lt;/td&gt;&lt;td&gt;-$3.00M&lt;/td&gt;&lt;td&gt;-50.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/27419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:27419:0000027419-24-000032</id>
+    <title>TARGET CORP: 2 reported figures changed in a 10-K filed 2024-03-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/27419/000002741924000032/0000027419-24-000032-index.htm" />
+    <published>2024-03-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Payments for Repurchase of Common Stock for 2023-01-31, $2.83B to $2.65B.</summary>
+    <content type="html">&lt;p&gt;TARGET CORP filed a 10-K on 2024-03-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for Repurchase of Common Stock&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$2.83B&lt;/td&gt;&lt;td&gt;$2.65B&lt;/td&gt;&lt;td&gt;-6.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for Repurchase of Common Stock&lt;/td&gt;&lt;td&gt;2022-01-31&lt;/td&gt;&lt;td&gt;$7.36B&lt;/td&gt;&lt;td&gt;$7.19B&lt;/td&gt;&lt;td&gt;-2.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/27419.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

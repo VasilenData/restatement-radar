@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1832466</id>
   <title>Restatement Radar: ALIGNMENT HEALTHCARE, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1832466.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1832466.json" />
   <author>
@@ -26,5 +26,59 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Other Accounts Payable and Accrued Liabilities for 2025-03-31, $5.21M to $5.37M.</summary>
     <content type="html">&lt;p&gt;ALIGNMENT HEALTHCARE, INC. filed a 10-Q on 2026-04-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$5.21M&lt;/td&gt;&lt;td&gt;$5.37M&lt;/td&gt;&lt;td&gt;+3.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1832466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1832466:0001628280-25-021571</id>
+    <title>ALIGNMENT HEALTHCARE, INC.: 1 reported figure changed in a 10-Q filed 2025-05-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1832466/000162828025021571/0001628280-25-021571-index.htm" />
+    <published>2025-05-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-03-31, -$5.47M to -$42,000.</summary>
+    <content type="html">&lt;p&gt;ALIGNMENT HEALTHCARE, INC. filed a 10-Q on 2025-05-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$5.47M&lt;/td&gt;&lt;td&gt;-$42,000&lt;/td&gt;&lt;td&gt;+99.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1832466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1832466:0001628280-25-008730</id>
+    <title>ALIGNMENT HEALTHCARE, INC.: 4 reported figures changed in a 10-K filed 2025-02-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1832466/000162828025008730/0001628280-25-008730-index.htm" />
+    <published>2025-02-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Capital Expenditures Incurred but Not yet Paid for 2023-12-31, $0 to $59,000.</summary>
+    <content type="html">&lt;p&gt;ALIGNMENT HEALTHCARE, INC. filed a 10-K on 2025-02-27 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Capital Expenditures Incurred but Not yet Paid&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$59,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$20.38M&lt;/td&gt;&lt;td&gt;$853,000&lt;/td&gt;&lt;td&gt;+104.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$20.66M&lt;/td&gt;&lt;td&gt;-$176,000&lt;/td&gt;&lt;td&gt;+99.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Capital Expenditures Incurred but Not yet Paid&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$505,000&lt;/td&gt;&lt;td&gt;$47,000&lt;/td&gt;&lt;td&gt;-90.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1832466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1832466:0001628280-24-044092</id>
+    <title>ALIGNMENT HEALTHCARE, INC.: 3 reported figures changed in a 10-Q filed 2024-10-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1832466/000162828024044092/0001628280-24-044092-index.htm" />
+    <published>2024-10-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Capital Expenditures Incurred but Not yet Paid for 2023-09-30, $0 to $117,000.</summary>
+    <content type="html">&lt;p&gt;ALIGNMENT HEALTHCARE, INC. filed a 10-Q on 2024-10-29 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Capital Expenditures Incurred but Not yet Paid&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$117,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$15.04M&lt;/td&gt;&lt;td&gt;$711,000&lt;/td&gt;&lt;td&gt;+104.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$5.32M&lt;/td&gt;&lt;td&gt;$145,000&lt;/td&gt;&lt;td&gt;+102.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1832466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1832466:0001628280-24-034114</id>
+    <title>ALIGNMENT HEALTHCARE, INC.: 3 reported figures changed in a 10-Q filed 2024-08-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1832466/000162828024034114/0001628280-24-034114-index.htm" />
+    <published>2024-08-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Capital Expenditures Incurred but Not yet Paid for 2023-06-30, $0 to $42,000.</summary>
+    <content type="html">&lt;p&gt;ALIGNMENT HEALTHCARE, INC. filed a 10-Q on 2024-08-01 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Capital Expenditures Incurred but Not yet Paid&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$42,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$4.83M&lt;/td&gt;&lt;td&gt;$428,000&lt;/td&gt;&lt;td&gt;+108.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$9.71M&lt;/td&gt;&lt;td&gt;$566,000&lt;/td&gt;&lt;td&gt;+105.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1832466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1832466:0000950170-24-021154</id>
+    <title>ALIGNMENT HEALTHCARE, INC.: 1 reported figure changed in a 10-K filed 2024-02-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1832466/000095017024021154/0000950170-24-021154-index.htm" />
+    <published>2024-02-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accounts Payable and Accrued Liabilities, Current for 2022-12-31, $31.98M to $32.29M.</summary>
+    <content type="html">&lt;p&gt;ALIGNMENT HEALTHCARE, INC. filed a 10-K on 2024-02-27 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$31.98M&lt;/td&gt;&lt;td&gt;$32.29M&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1832466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1832466:0000950170-23-017873</id>
+    <title>ALIGNMENT HEALTHCARE, INC.: 1 reported figure changed in a 10-Q filed 2023-05-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1832466/000095017023017873/0000950170-23-017873-index.htm" />
+    <published>2023-05-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accounts Payable and Accrued Liabilities, Current for 2022-12-31, $32.29M to $31.98M.</summary>
+    <content type="html">&lt;p&gt;ALIGNMENT HEALTHCARE, INC. filed a 10-Q on 2023-05-04 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$32.29M&lt;/td&gt;&lt;td&gt;$31.98M&lt;/td&gt;&lt;td&gt;-1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1832466.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

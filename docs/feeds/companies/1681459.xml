@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1681459</id>
   <title>Restatement Radar: TECHNIPFMC PLC</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1681459.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1681459.json" />
   <author>
@@ -35,5 +35,77 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>4 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2023-12-31, -$19.00M to -$49.10M.</summary>
     <content type="html">&lt;p&gt;TECHNIPFMC PLC filed a 10-K on 2026-02-19 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$19.00M&lt;/td&gt;&lt;td&gt;-$49.10M&lt;/td&gt;&lt;td&gt;-158.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$346.40M&lt;/td&gt;&lt;td&gt;$463.30M&lt;/td&gt;&lt;td&gt;+33.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$566.20M&lt;/td&gt;&lt;td&gt;$751.50M&lt;/td&gt;&lt;td&gt;+32.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$10.20M&lt;/td&gt;&lt;td&gt;$9.00M&lt;/td&gt;&lt;td&gt;-11.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1681459.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1681459:0001681459-25-000112</id>
+    <title>TECHNIPFMC PLC: 2 reported figures changed in a 10-Q filed 2025-10-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1681459/000168145925000112/0001681459-25-000112-index.htm" />
+    <published>2025-10-23T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2024-09-30, -$500,000 to -$6.00M.</summary>
+    <content type="html">&lt;p&gt;TECHNIPFMC PLC filed a 10-Q on 2025-10-23 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$500,000&lt;/td&gt;&lt;td&gt;-$6.00M&lt;/td&gt;&lt;td&gt;-1100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$17.20M&lt;/td&gt;&lt;td&gt;$13.70M&lt;/td&gt;&lt;td&gt;+179.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1681459.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1681459:0001681459-25-000079</id>
+    <title>TECHNIPFMC PLC: 1 reported figure changed in a 10-Q filed 2025-04-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1681459/000168145925000079/0001681459-25-000079-index.htm" />
+    <published>2025-04-24T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax for 2024-03-31, -$1.00M to $1.00M.</summary>
+    <content type="html">&lt;p&gt;TECHNIPFMC PLC filed a 10-Q on 2025-04-24 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1681459.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1681459:0001681459-25-000036</id>
+    <title>TECHNIPFMC PLC: 4 reported figures changed in a 10-K filed 2025-02-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1681459/000168145925000036/0001681459-25-000036-index.htm" />
+    <published>2025-02-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2022-12-31, -$6.70M to -$11.40M.</summary>
+    <content type="html">&lt;p&gt;TECHNIPFMC PLC filed a 10-K on 2025-02-27 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$6.70M&lt;/td&gt;&lt;td&gt;-$11.40M&lt;/td&gt;&lt;td&gt;-70.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$24.80M&lt;/td&gt;&lt;td&gt;-$19.90M&lt;/td&gt;&lt;td&gt;+19.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$40.70M&lt;/td&gt;&lt;td&gt;-$42.40M&lt;/td&gt;&lt;td&gt;-4.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$19.50M&lt;/td&gt;&lt;td&gt;-$19.00M&lt;/td&gt;&lt;td&gt;+2.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1681459.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1681459:0001681459-24-000138</id>
+    <title>TECHNIPFMC PLC: 4 reported figures changed in a 10-Q filed 2024-10-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1681459/000168145924000138/0001681459-24-000138-index.htm" />
+    <published>2024-10-24T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report, sign_flip). Largest: Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax for 2023-09-30, $500,000 to -$500,000.</summary>
+    <content type="html">&lt;p&gt;TECHNIPFMC PLC filed a 10-Q on 2024-10-24 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$500,000&lt;/td&gt;&lt;td&gt;-$500,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$1.50M&lt;/td&gt;&lt;td&gt;$1.50M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$32.10M&lt;/td&gt;&lt;td&gt;-$55.00M&lt;/td&gt;&lt;td&gt;-71.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$36.50M&lt;/td&gt;&lt;td&gt;-$49.40M&lt;/td&gt;&lt;td&gt;-35.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1681459.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1681459:0001681459-24-000119</id>
+    <title>TECHNIPFMC PLC: 5 reported figures changed in a 10-Q filed 2024-07-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1681459/000168145924000119/0001681459-24-000119-index.htm" />
+    <published>2024-07-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report, sign_flip). Largest: Payments for (Proceeds from) Other Investing Activities for 2023-06-30, -$9.80M to -$30.70M.</summary>
+    <content type="html">&lt;p&gt;TECHNIPFMC PLC filed a 10-Q on 2024-07-25 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$9.80M&lt;/td&gt;&lt;td&gt;-$30.70M&lt;/td&gt;&lt;td&gt;-213.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$2.00M&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$3.00M&lt;/td&gt;&lt;td&gt;$3.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$35.60M&lt;/td&gt;&lt;td&gt;-$48.50M&lt;/td&gt;&lt;td&gt;-36.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Defined Benefit Plan, Gain (Loss), Reclassification Adjustment from AOCI, after Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$4.40M&lt;/td&gt;&lt;td&gt;-$4.50M&lt;/td&gt;&lt;td&gt;-2.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1681459.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1681459:0001681459-24-000099</id>
+    <title>TECHNIPFMC PLC: 3 reported figures changed in a 10-Q filed 2024-04-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1681459/000168145924000099/0001681459-24-000099-index.htm" />
+    <published>2024-04-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report, sign_flip). Largest: Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax for 2023-03-31, -$4.60M to $4.60M.</summary>
+    <content type="html">&lt;p&gt;TECHNIPFMC PLC filed a 10-Q on 2024-04-26 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$4.60M&lt;/td&gt;&lt;td&gt;$4.60M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$15.40M&lt;/td&gt;&lt;td&gt;-$13.70M&lt;/td&gt;&lt;td&gt;+11.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1681459.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1681459:0001681459-24-000070</id>
+    <title>TECHNIPFMC PLC: 3 reported figures changed in a 10-K filed 2024-02-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1681459/000168145924000070/0001681459-24-000070-index.htm" />
+    <published>2024-02-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2021-12-31, $0 to -$8.00M.</summary>
+    <content type="html">&lt;p&gt;TECHNIPFMC PLC filed a 10-K on 2024-02-27 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$8.00M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$20.80M&lt;/td&gt;&lt;td&gt;-$1.40M&lt;/td&gt;&lt;td&gt;-106.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$736.50M&lt;/td&gt;&lt;td&gt;$560.90M&lt;/td&gt;&lt;td&gt;-23.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1681459.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1681459:0001681459-23-000097</id>
+    <title>TECHNIPFMC PLC: 1 reported figure changed in a 10-Q filed 2023-10-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1681459/000168145923000097/0001681459-23-000097-index.htm" />
+    <published>2023-10-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2022-12-31, $560.90M to $736.50M.</summary>
+    <content type="html">&lt;p&gt;TECHNIPFMC PLC filed a 10-Q on 2023-10-26 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$560.90M&lt;/td&gt;&lt;td&gt;$736.50M&lt;/td&gt;&lt;td&gt;+31.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1681459.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

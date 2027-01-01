@@ -2,11 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:888471</id>
   <title>Restatement Radar: NESTOR PARTNERS</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/888471.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/888471.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:888471:0000888471-25-000008</id>
+    <title>NESTOR PARTNERS: 10 reported figures changed in a 10-Q filed 2025-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/888471/000088847125000008/0000888471-25-000008-index.htm" />
+    <published>2025-08-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>10 changes (recast_in_later_report). Largest: Realized Gain (Loss), Foreign Currency Transaction, before Tax for 2023-06-30, $3,609 to -$71,021.</summary>
+    <content type="html">&lt;p&gt;NESTOR PARTNERS filed a 10-Q on 2025-08-13 that changed 10 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Realized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$3,609&lt;/td&gt;&lt;td&gt;-$71,021&lt;/td&gt;&lt;td&gt;-2067.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) Attributable to Parent, before Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$3.37M&lt;/td&gt;&lt;td&gt;$7.07M&lt;/td&gt;&lt;td&gt;+109.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss) Allocated to Limited Partners&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$3.37M&lt;/td&gt;&lt;td&gt;$6.66M&lt;/td&gt;&lt;td&gt;+97.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$2.02M&lt;/td&gt;&lt;td&gt;$1.24M&lt;/td&gt;&lt;td&gt;-38.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Interest&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.24M&lt;/td&gt;&lt;td&gt;$1.64M&lt;/td&gt;&lt;td&gt;+31.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$16,935&lt;/td&gt;&lt;td&gt;-$13,286&lt;/td&gt;&lt;td&gt;+21.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$75,244&lt;/td&gt;&lt;td&gt;$78,802&lt;/td&gt;&lt;td&gt;+4.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$693,459&lt;/td&gt;&lt;td&gt;$720,120&lt;/td&gt;&lt;td&gt;+3.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Sales Commissions and Fees&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$206,460&lt;/td&gt;&lt;td&gt;$209,632&lt;/td&gt;&lt;td&gt;+1.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Custody Fees&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$5,519&lt;/td&gt;&lt;td&gt;$5,572&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/888471.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

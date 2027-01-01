@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:732717</id>
   <title>Restatement Radar: AT&amp;T INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/732717.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/732717.json" />
   <author>
@@ -17,5 +17,77 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>7 changes (recast_in_later_report, sign_flip). Largest: Increase (Decrease) in Other Operating Assets for 2023-12-31, $642.00M to -$747.00M.</summary>
     <content type="html">&lt;p&gt;AT&amp;amp;T INC. filed a 10-K on 2026-02-09 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$642.00M&lt;/td&gt;&lt;td&gt;-$747.00M&lt;/td&gt;&lt;td&gt;-216.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Reclassification Adjustment from AOCI, Realized upon Sale or Liquidation, Tax&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$14.00M&lt;/td&gt;&lt;td&gt;$14.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$383.00M&lt;/td&gt;&lt;td&gt;-$70.00M&lt;/td&gt;&lt;td&gt;-118.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$810.00M&lt;/td&gt;&lt;td&gt;-$1.10B&lt;/td&gt;&lt;td&gt;-36.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$1.66B&lt;/td&gt;&lt;td&gt;-$1.43B&lt;/td&gt;&lt;td&gt;+13.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$1.76B&lt;/td&gt;&lt;td&gt;-$1.57B&lt;/td&gt;&lt;td&gt;+10.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$1.42B&lt;/td&gt;&lt;td&gt;-$1.27B&lt;/td&gt;&lt;td&gt;+10.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/732717.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:732717:0000732717-25-000171</id>
+    <title>AT&amp;T INC.: 3 reported figures changed in a 10-Q filed 2025-10-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/732717/000073271725000171/0000732717-25-000171-index.htm" />
+    <published>2025-10-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets for 2024-09-30, -$147.00M to $658.00M.</summary>
+    <content type="html">&lt;p&gt;AT&amp;amp;T INC. filed a 10-Q on 2025-10-31 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$147.00M&lt;/td&gt;&lt;td&gt;$658.00M&lt;/td&gt;&lt;td&gt;+547.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1.17B&lt;/td&gt;&lt;td&gt;-$954.00M&lt;/td&gt;&lt;td&gt;+18.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$4.50B&lt;/td&gt;&lt;td&gt;-$4.43B&lt;/td&gt;&lt;td&gt;+1.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/732717.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:732717:0000732717-25-000080</id>
+    <title>AT&amp;T INC.: 3 reported figures changed in a 10-Q filed 2025-07-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/732717/000073271725000080/0000732717-25-000080-index.htm" />
+    <published>2025-07-24T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets for 2024-06-30, -$1.15B to -$419.00M.</summary>
+    <content type="html">&lt;p&gt;AT&amp;amp;T INC. filed a 10-Q on 2025-07-24 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$1.15B&lt;/td&gt;&lt;td&gt;-$419.00M&lt;/td&gt;&lt;td&gt;+63.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$464.00M&lt;/td&gt;&lt;td&gt;-$324.00M&lt;/td&gt;&lt;td&gt;+30.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$4.83B&lt;/td&gt;&lt;td&gt;-$4.76B&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/732717.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:732717:0000732717-25-000023</id>
+    <title>AT&amp;T INC.: 4 reported figures changed in a 10-Q filed 2025-04-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/732717/000073271725000023/0000732717-25-000023-index.htm" />
+    <published>2025-04-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report, sign_flip). Largest: Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax for 2024-03-31, -$2.00M to $2.00M.</summary>
+    <content type="html">&lt;p&gt;AT&amp;amp;T INC. filed a 10-Q on 2025-04-29 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$2.00M&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$629.00M&lt;/td&gt;&lt;td&gt;$24.00M&lt;/td&gt;&lt;td&gt;+103.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$192.00M&lt;/td&gt;&lt;td&gt;-$107.00M&lt;/td&gt;&lt;td&gt;+44.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$3.50B&lt;/td&gt;&lt;td&gt;-$3.42B&lt;/td&gt;&lt;td&gt;+2.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/732717.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:732717:0000732717-24-000059</id>
+    <title>AT&amp;T INC.: 3 reported figures changed in a 10-Q filed 2024-10-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/732717/000073271724000059/0000732717-24-000059-index.htm" />
+    <published>2024-10-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (sign_flip). Largest: Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax for 2023-09-30, -$3.00M to $3.00M.</summary>
+    <content type="html">&lt;p&gt;AT&amp;amp;T INC. filed a 10-Q on 2024-10-29 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$3.00M&lt;/td&gt;&lt;td&gt;$3.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$3.00M&lt;/td&gt;&lt;td&gt;$3.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/732717.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:732717:0000732717-24-000053</id>
+    <title>AT&amp;T INC.: 3 reported figures changed in a 10-Q filed 2024-07-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/732717/000073271724000053/0000732717-24-000053-index.htm" />
+    <published>2024-07-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (sign_flip). Largest: Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax for 2023-06-30, -$3.00M to $3.00M.</summary>
+    <content type="html">&lt;p&gt;AT&amp;amp;T INC. filed a 10-Q on 2024-07-25 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$3.00M&lt;/td&gt;&lt;td&gt;$3.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$2.00M&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Reclassification Adjustment from AOCI for Sale of Securities, Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/732717.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:732717:0000732717-24-000022</id>
+    <title>AT&amp;T INC.: 1 reported figure changed in a 10-Q filed 2024-05-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/732717/000073271724000022/0000732717-24-000022-index.htm" />
+    <published>2024-05-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2023-03-31, -$19.00M to $0.</summary>
+    <content type="html">&lt;p&gt;AT&amp;amp;T INC. filed a 10-Q on 2024-05-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$19.00M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/732717.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:732717:0000732717-24-000009</id>
+    <title>AT&amp;T INC.: 2 reported figures changed in a 10-K filed 2024-02-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/732717/000073271724000009/0000732717-24-000009-index.htm" />
+    <published>2024-02-23T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2022-12-31, -$79.00M to $3.00M.</summary>
+    <content type="html">&lt;p&gt;AT&amp;amp;T INC. filed a 10-K on 2024-02-23 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$79.00M&lt;/td&gt;&lt;td&gt;$3.00M&lt;/td&gt;&lt;td&gt;+103.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$50.00M&lt;/td&gt;&lt;td&gt;-$6.00M&lt;/td&gt;&lt;td&gt;+88.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/732717.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:732717:0000732717-23-000047</id>
+    <title>AT&amp;T INC.: 1 reported figure changed in a 10-Q filed 2023-07-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/732717/000073271723000047/0000732717-23-000047-index.htm" />
+    <published>2023-07-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Current for 2022-12-31, $3.92B to $130.00M.</summary>
+    <content type="html">&lt;p&gt;AT&amp;amp;T INC. filed a 10-Q on 2023-07-27 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3.92B&lt;/td&gt;&lt;td&gt;$130.00M&lt;/td&gt;&lt;td&gt;-96.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/732717.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

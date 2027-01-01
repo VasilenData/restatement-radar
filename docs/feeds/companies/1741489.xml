@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1741489</id>
   <title>Restatement Radar: ELVICTOR GROUP, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1741489.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1741489.json" />
   <author>
@@ -44,5 +44,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Assets, Noncurrent for 2024-12-31, $356,551 to $1.22M.</summary>
     <content type="html">&lt;p&gt;ELVICTOR GROUP, INC. filed a 10-Q on 2025-08-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$356,551&lt;/td&gt;&lt;td&gt;$1.22M&lt;/td&gt;&lt;td&gt;+243.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.48M&lt;/td&gt;&lt;td&gt;$617,240&lt;/td&gt;&lt;td&gt;-58.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1741489.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1741489:0001213900-25-043968</id>
+    <title>ELVICTOR GROUP, INC.: 2 reported figures changed in a 10-Q filed 2025-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1741489/000121390025043968/0001213900-25-043968-index.htm" />
+    <published>2025-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Accounts Payable for 2024-03-31, -$3,879 to -$377,845.</summary>
+    <content type="html">&lt;p&gt;ELVICTOR GROUP, INC. filed a 10-Q on 2025-05-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Accounts Payable&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$3,879&lt;/td&gt;&lt;td&gt;-$377,845&lt;/td&gt;&lt;td&gt;-9640.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$4,415&lt;/td&gt;&lt;td&gt;$56&lt;/td&gt;&lt;td&gt;-98.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1741489.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1741489:0001213900-25-031497</id>
+    <title>ELVICTOR GROUP, INC.: 3 reported figures changed in a 10-K filed 2025-04-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1741489/000121390025031497/0001213900-25-031497-index.htm" />
+    <published>2025-04-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Operating Lease Liability for 2023-12-31, -$34,402 to -$31,572.</summary>
+    <content type="html">&lt;p&gt;ELVICTOR GROUP, INC. filed a 10-K on 2025-04-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$34,402&lt;/td&gt;&lt;td&gt;-$31,572&lt;/td&gt;&lt;td&gt;+8.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Right-of-Use Asset, Periodic Reduction&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$34,402&lt;/td&gt;&lt;td&gt;$31,572&lt;/td&gt;&lt;td&gt;-8.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$83,997&lt;/td&gt;&lt;td&gt;$90,125&lt;/td&gt;&lt;td&gt;+7.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1741489.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1741489:0001213900-24-067367</id>
+    <title>ELVICTOR GROUP, INC.: 2 reported figures changed in a 10-Q filed 2024-08-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1741489/000121390024067367/0001213900-24-067367-index.htm" />
+    <published>2024-08-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Cost of Revenue for 2023-06-30, $217,918 to $254,908.</summary>
+    <content type="html">&lt;p&gt;ELVICTOR GROUP, INC. filed a 10-Q on 2024-08-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$217,918&lt;/td&gt;&lt;td&gt;$254,908&lt;/td&gt;&lt;td&gt;+17.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$107,962&lt;/td&gt;&lt;td&gt;$125,912&lt;/td&gt;&lt;td&gt;+16.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1741489.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1741489:0001213900-24-043310</id>
+    <title>ELVICTOR GROUP, INC.: 1 reported figure changed in a 10-Q filed 2024-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1741489/000121390024043310/0001213900-24-043310-index.htm" />
+    <published>2024-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Cost of Revenue for 2023-03-31, $109,956 to $128,996.</summary>
+    <content type="html">&lt;p&gt;ELVICTOR GROUP, INC. filed a 10-Q on 2024-05-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$109,956&lt;/td&gt;&lt;td&gt;$128,996&lt;/td&gt;&lt;td&gt;+17.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1741489.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1741489:0001213900-24-028567</id>
+    <title>ELVICTOR GROUP, INC.: 1 reported figure changed in a 10-K filed 2024-04-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1741489/000121390024028567/0001213900-24-028567-index.htm" />
+    <published>2024-04-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Cost of Revenue for 2022-12-31, $399,717 to $499,607.</summary>
+    <content type="html">&lt;p&gt;ELVICTOR GROUP, INC. filed a 10-K on 2024-04-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$399,717&lt;/td&gt;&lt;td&gt;$499,607&lt;/td&gt;&lt;td&gt;+25.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1741489.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

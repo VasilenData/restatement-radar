@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1763329</id>
   <title>Restatement Radar: AIBOTICS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1763329.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json" />
   <author>
@@ -44,5 +44,122 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Depreciation for 2024-12-31, $498 to $249.</summary>
     <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-Q on 2025-05-20 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$498&lt;/td&gt;&lt;td&gt;$249&lt;/td&gt;&lt;td&gt;-50.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-25-000487</id>
+    <title>AIBOTICS, INC.: 1 reported figure changed in a 10-K filed 2025-04-11</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690625000487/0001096906-25-000487-index.htm" />
+    <published>2025-04-11T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Depreciation for 2023-12-31, $747 to $998.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-K on 2025-04-11 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$747&lt;/td&gt;&lt;td&gt;$998&lt;/td&gt;&lt;td&gt;+33.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-24-002137</id>
+    <title>AIBOTICS, INC.: 3 reported figures changed in a 10-Q filed 2024-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690624002137/0001096906-24-002137-index.htm" />
+    <published>2024-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Share-Based Payment Arrangement, Noncash Expense for 2023-09-30, $44,385 to $635.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-Q on 2024-11-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$44,385&lt;/td&gt;&lt;td&gt;$635&lt;/td&gt;&lt;td&gt;-98.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$495&lt;/td&gt;&lt;td&gt;$747&lt;/td&gt;&lt;td&gt;+50.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$173,937&lt;/td&gt;&lt;td&gt;$141,490&lt;/td&gt;&lt;td&gt;-18.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-24-001763</id>
+    <title>AIBOTICS, INC.: 2 reported figures changed in a 10-Q filed 2024-08-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690624001763/0001096906-24-001763-index.htm" />
+    <published>2024-08-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Depreciation for 2023-12-31, $246 to $495.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-Q on 2024-08-19 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$246&lt;/td&gt;&lt;td&gt;$495&lt;/td&gt;&lt;td&gt;+101.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$73,062&lt;/td&gt;&lt;td&gt;$26,480&lt;/td&gt;&lt;td&gt;-63.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-24-001146</id>
+    <title>AIBOTICS, INC.: 2 reported figures changed in a 10-Q filed 2024-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690624001146/0001096906-24-001146-index.htm" />
+    <published>2024-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Depreciation for 2023-12-31, $998 to $246.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-Q on 2024-05-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$998&lt;/td&gt;&lt;td&gt;$246&lt;/td&gt;&lt;td&gt;-75.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$138,270&lt;/td&gt;&lt;td&gt;$43,894&lt;/td&gt;&lt;td&gt;-68.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-24-000907</id>
+    <title>AIBOTICS, INC.: 6 reported figures changed in a 10-K filed 2024-04-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690624000907/0001096906-24-000907-index.htm" />
+    <published>2024-04-23T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Accrued Liabilities, Current for 2022-12-31, $0 to $110,590.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-K on 2024-04-23 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$110,590&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Debt&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$325,000&lt;/td&gt;&lt;td&gt;$514,230&lt;/td&gt;&lt;td&gt;+58.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$330,153&lt;/td&gt;&lt;td&gt;$140,923&lt;/td&gt;&lt;td&gt;-57.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$749&lt;/td&gt;&lt;td&gt;$1,001&lt;/td&gt;&lt;td&gt;+33.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$335,590&lt;/td&gt;&lt;td&gt;$225,000&lt;/td&gt;&lt;td&gt;-33.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$868,330&lt;/td&gt;&lt;td&gt;$863,330&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-23-002130</id>
+    <title>AIBOTICS, INC.: 1 reported figure changed in a 10-Q filed 2023-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690623002130/0001096906-23-002130-index.htm" />
+    <published>2023-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Depreciation for 2022-12-31, $1,001 to $749.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-Q on 2023-11-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1,001&lt;/td&gt;&lt;td&gt;$749&lt;/td&gt;&lt;td&gt;-25.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-23-002096</id>
+    <title>AIBOTICS, INC.: 11 reported figures changed in a 10-K/A filed 2023-11-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690623002096/0001096906-23-002096-index.htm" />
+    <published>2023-11-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>11 changes (amendment). Largest: Increase (Decrease) in Accounts Payable and Accrued Liabilities for 2021-12-31, $120,811 to $408,811.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-K/A on 2023-11-06 that changed 11 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$120,811&lt;/td&gt;&lt;td&gt;$408,811&lt;/td&gt;&lt;td&gt;+238.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$465,704&lt;/td&gt;&lt;td&gt;$227,704&lt;/td&gt;&lt;td&gt;+148.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$498&lt;/td&gt;&lt;td&gt;$1,001&lt;/td&gt;&lt;td&gt;+101.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Issued for Services&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$2.28M&lt;/td&gt;&lt;td&gt;$4.31M&lt;/td&gt;&lt;td&gt;+89.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$953,743&lt;/td&gt;&lt;td&gt;$764,513&lt;/td&gt;&lt;td&gt;-19.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$874,438&lt;/td&gt;&lt;td&gt;$1.02M&lt;/td&gt;&lt;td&gt;+17.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.88M&lt;/td&gt;&lt;td&gt;$1.74M&lt;/td&gt;&lt;td&gt;-7.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.88M&lt;/td&gt;&lt;td&gt;$1.74M&lt;/td&gt;&lt;td&gt;-7.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1.88M&lt;/td&gt;&lt;td&gt;-$1.74M&lt;/td&gt;&lt;td&gt;+7.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$2.75M&lt;/td&gt;&lt;td&gt;-$2.61M&lt;/td&gt;&lt;td&gt;+5.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$2.75M&lt;/td&gt;&lt;td&gt;-$2.61M&lt;/td&gt;&lt;td&gt;+5.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-23-002094</id>
+    <title>AIBOTICS, INC.: 1 reported figure changed in a 10-Q/A filed 2023-11-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690623002094/0001096906-23-002094-index.htm" />
+    <published>2023-11-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (amendment). Largest: Depreciation for 2021-12-31, $0 to $249.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-Q/A on 2023-11-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$249&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-23-002008</id>
+    <title>AIBOTICS, INC.: 1 reported figure changed in a 10-Q/A filed 2023-10-17</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690623002008/0001096906-23-002008-index.htm" />
+    <published>2023-10-17T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (amendment). Largest: Operating cash flow for 2022-06-30, -$259,142 to -$257,712.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-Q/A on 2023-10-17 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$259,142&lt;/td&gt;&lt;td&gt;-$257,712&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-23-002006</id>
+    <title>AIBOTICS, INC.: 4 reported figures changed in a 10-Q/A filed 2023-10-17</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690623002006/0001096906-23-002006-index.htm" />
+    <published>2023-10-17T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (amendment). Largest: Depreciation for 2021-12-31, $249 to $0.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-Q/A on 2023-10-17 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$249&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;-$52,025&lt;/td&gt;&lt;td&gt;-$74,025&lt;/td&gt;&lt;td&gt;-42.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;-$180,044&lt;/td&gt;&lt;td&gt;-$185,044&lt;/td&gt;&lt;td&gt;-2.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$395,000&lt;/td&gt;&lt;td&gt;$400,000&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-23-002003</id>
+    <title>AIBOTICS, INC.: 8 reported figures changed in a 10-K/A filed 2023-10-17</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690623002003/0001096906-23-002003-index.htm" />
+    <published>2023-10-17T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (amendment). Largest: Increase (Decrease) in Accounts Payable and Accrued Liabilities for 2021-12-31, -$170,811 to $120,811.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-K/A on 2023-10-17 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$170,811&lt;/td&gt;&lt;td&gt;$120,811&lt;/td&gt;&lt;td&gt;+170.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$2.28M&lt;/td&gt;&lt;td&gt;$4.31M&lt;/td&gt;&lt;td&gt;+89.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$2.67M&lt;/td&gt;&lt;td&gt;$4.99M&lt;/td&gt;&lt;td&gt;+86.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$2.67M&lt;/td&gt;&lt;td&gt;$4.99M&lt;/td&gt;&lt;td&gt;+86.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$2.67M&lt;/td&gt;&lt;td&gt;-$4.99M&lt;/td&gt;&lt;td&gt;-86.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$2.82M&lt;/td&gt;&lt;td&gt;-$5.14M&lt;/td&gt;&lt;td&gt;-82.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$2.82M&lt;/td&gt;&lt;td&gt;-$5.14M&lt;/td&gt;&lt;td&gt;-82.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$171,031&lt;/td&gt;&lt;td&gt;$121,031&lt;/td&gt;&lt;td&gt;-29.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-23-001623</id>
+    <title>AIBOTICS, INC.: 6 reported figures changed in a 10-Q filed 2023-08-17</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690623001623/0001096906-23-001623-index.htm" />
+    <published>2023-08-17T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Depreciation for 2022-12-31, $248 to $498.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-Q on 2023-08-17 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$248&lt;/td&gt;&lt;td&gt;$498&lt;/td&gt;&lt;td&gt;+100.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$306,370&lt;/td&gt;&lt;td&gt;$594,370&lt;/td&gt;&lt;td&gt;+94.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$2.85M&lt;/td&gt;&lt;td&gt;-$5.17M&lt;/td&gt;&lt;td&gt;-81.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$3.18M&lt;/td&gt;&lt;td&gt;$5.21M&lt;/td&gt;&lt;td&gt;+63.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$623,590&lt;/td&gt;&lt;td&gt;$335,590&lt;/td&gt;&lt;td&gt;-46.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$929,995&lt;/td&gt;&lt;td&gt;$1.22M&lt;/td&gt;&lt;td&gt;+31.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1763329:0001096906-23-001409</id>
+    <title>AIBOTICS, INC.: 7 reported figures changed in a 10-Q filed 2023-07-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1763329/000109690623001409/0001096906-23-001409-index.htm" />
+    <published>2023-07-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Convertible Notes Payable, Current for 2022-12-31, $140,923 to $330,153.</summary>
+    <content type="html">&lt;p&gt;AIBOTICS, INC. filed a 10-Q on 2023-07-14 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$140,923&lt;/td&gt;&lt;td&gt;$330,153&lt;/td&gt;&lt;td&gt;+134.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$340,021&lt;/td&gt;&lt;td&gt;$52,021&lt;/td&gt;&lt;td&gt;-84.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1,001&lt;/td&gt;&lt;td&gt;$248&lt;/td&gt;&lt;td&gt;-75.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$4.70M&lt;/td&gt;&lt;td&gt;$6.87M&lt;/td&gt;&lt;td&gt;+46.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$5.60M&lt;/td&gt;&lt;td&gt;-$7.78M&lt;/td&gt;&lt;td&gt;-38.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Debt&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$514,230&lt;/td&gt;&lt;td&gt;$325,000&lt;/td&gt;&lt;td&gt;-36.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$764,513&lt;/td&gt;&lt;td&gt;$953,743&lt;/td&gt;&lt;td&gt;+24.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1763329.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

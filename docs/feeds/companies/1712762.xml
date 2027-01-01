@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1712762</id>
   <title>Restatement Radar: BIOAFFINITY TECHNOLOGIES, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1712762.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1712762.json" />
   <author>
@@ -38,11 +38,56 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1712762:0001493152-25-023405</id>
-    <title>BIOAFFINITY TECHNOLOGIES, INC.: 1 reported figure changed in a 10-Q filed 2025-11-14</title>
+    <title>BIOAFFINITY TECHNOLOGIES, INC.: 6 reported figures changed in a 10-Q filed 2025-11-14</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1712762/000149315225023405/0001493152-25-023405-index.htm" />
     <published>2025-11-14T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Common Stock, Value, Issued for 2024-12-31, $106,593 to $3,553.</summary>
-    <content type="html">&lt;p&gt;BIOAFFINITY TECHNOLOGIES, INC. filed a 10-Q on 2025-11-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$106,593&lt;/td&gt;&lt;td&gt;$3,553&lt;/td&gt;&lt;td&gt;-96.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1712762.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2024-09-30, -$0 to -$5.</summary>
+    <content type="html">&lt;p&gt;BIOAFFINITY TECHNOLOGIES, INC. filed a 10-Q on 2025-11-14 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$5&lt;/td&gt;&lt;td&gt;-2925.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$5&lt;/td&gt;&lt;td&gt;-2925.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$16&lt;/td&gt;&lt;td&gt;-2903.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$16&lt;/td&gt;&lt;td&gt;-2903.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$106,593&lt;/td&gt;&lt;td&gt;$3,553&lt;/td&gt;&lt;td&gt;-96.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance Initial Public Offering&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$2.16M&lt;/td&gt;&lt;td&gt;$2.95M&lt;/td&gt;&lt;td&gt;+36.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1712762.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1712762:0001641172-25-024163</id>
+    <title>BIOAFFINITY TECHNOLOGIES, INC.: 1 reported figure changed in a 10-Q filed 2025-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1712762/000164117225024163/0001641172-25-024163-index.htm" />
+    <published>2025-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Finance Lease, Principal Payments for 2024-06-30, $88,665 to $90,440.</summary>
+    <content type="html">&lt;p&gt;BIOAFFINITY TECHNOLOGIES, INC. filed a 10-Q on 2025-08-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finance Lease, Principal Payments&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$88,665&lt;/td&gt;&lt;td&gt;$90,440&lt;/td&gt;&lt;td&gt;+2.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1712762.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1712762:0001493152-24-045954</id>
+    <title>BIOAFFINITY TECHNOLOGIES, INC.: 2 reported figures changed in a 10-Q filed 2024-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1712762/000149315224045954/0001493152-24-045954-index.htm" />
+    <published>2024-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Operating Expenses for 2023-09-30, $2.52M to $2.59M.</summary>
+    <content type="html">&lt;p&gt;BIOAFFINITY TECHNOLOGIES, INC. filed a 10-Q on 2024-11-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$2.52M&lt;/td&gt;&lt;td&gt;$2.59M&lt;/td&gt;&lt;td&gt;+3.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$5.87M&lt;/td&gt;&lt;td&gt;$5.95M&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1712762.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1712762:0001493152-24-031943</id>
+    <title>BIOAFFINITY TECHNOLOGIES, INC.: 2 reported figures changed in a 10-Q filed 2024-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1712762/000149315224031943/0001493152-24-031943-index.htm" />
+    <published>2024-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Selling, General and Administrative Expense for 2023-06-30, $2.60M to $2.55M.</summary>
+    <content type="html">&lt;p&gt;BIOAFFINITY TECHNOLOGIES, INC. filed a 10-Q on 2024-08-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$2.60M&lt;/td&gt;&lt;td&gt;$2.55M&lt;/td&gt;&lt;td&gt;-1.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.43M&lt;/td&gt;&lt;td&gt;$1.40M&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1712762.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1712762:0001493152-24-019615</id>
+    <title>BIOAFFINITY TECHNOLOGIES, INC.: 3 reported figures changed in a 10-Q filed 2024-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1712762/000149315224019615/0001493152-24-019615-index.htm" />
+    <published>2024-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Interest Paid, Excluding Capitalized Interest, Operating Activity for 2023-03-31, $1,655 to $11,819.</summary>
+    <content type="html">&lt;p&gt;BIOAFFINITY TECHNOLOGIES, INC. filed a 10-Q on 2024-05-15 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Paid, Excluding Capitalized Interest, Operating Activity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$1,655&lt;/td&gt;&lt;td&gt;$11,819&lt;/td&gt;&lt;td&gt;+614.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Taxes Paid, Net&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$11,819&lt;/td&gt;&lt;td&gt;$1,655&lt;/td&gt;&lt;td&gt;-86.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$1.17M&lt;/td&gt;&lt;td&gt;$1.15M&lt;/td&gt;&lt;td&gt;-1.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1712762.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1712762:0001493152-24-012358</id>
+    <title>BIOAFFINITY TECHNOLOGIES, INC.: 5 reported figures changed in a 10-K filed 2024-04-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1712762/000149315224012358/0001493152-24-012358-index.htm" />
+    <published>2024-04-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Income Taxes Paid, Net for 2022-12-31, $2,459 to $30,637.</summary>
+    <content type="html">&lt;p&gt;BIOAFFINITY TECHNOLOGIES, INC. filed a 10-K on 2024-04-01 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Taxes Paid, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2,459&lt;/td&gt;&lt;td&gt;$30,637&lt;/td&gt;&lt;td&gt;+1145.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustments to Additional Paid in Capital, Convertible Debt with Conversion Feature&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$462,344&lt;/td&gt;&lt;td&gt;-$185&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Paid, Excluding Capitalized Interest, Operating Activity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$30,637&lt;/td&gt;&lt;td&gt;$2,459&lt;/td&gt;&lt;td&gt;-92.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Research and development expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.14M&lt;/td&gt;&lt;td&gt;$1.38M&lt;/td&gt;&lt;td&gt;+20.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.73M&lt;/td&gt;&lt;td&gt;$2.48M&lt;/td&gt;&lt;td&gt;-9.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1712762.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

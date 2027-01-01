@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:14693</id>
   <title>Restatement Radar: BROWN FORMAN CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/14693.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/14693.json" />
   <author>
@@ -19,6 +19,15 @@
     <content type="html">&lt;p&gt;BROWN FORMAN CORP filed a 10-K on 2026-06-12 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;$52.00M&lt;/td&gt;&lt;td&gt;$99.00M&lt;/td&gt;&lt;td&gt;+90.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;-$66.00M&lt;/td&gt;&lt;td&gt;-$15.00M&lt;/td&gt;&lt;td&gt;+77.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$24.00M&lt;/td&gt;&lt;td&gt;-$17.00M&lt;/td&gt;&lt;td&gt;+29.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;$17.00M&lt;/td&gt;&lt;td&gt;$15.00M&lt;/td&gt;&lt;td&gt;-11.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/14693.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:14693:0000014693-25-000112</id>
+    <title>BROWN FORMAN CORP: 2 reported figures changed in a 10-Q filed 2025-12-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/14693/000001469325000112/0000014693-25-000112-index.htm" />
+    <published>2025-12-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Selling, General and Administrative Expense for 2024-10-31, $187.00M to $185.00M.</summary>
+    <content type="html">&lt;p&gt;BROWN FORMAN CORP filed a 10-Q on 2025-12-04 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$187.00M&lt;/td&gt;&lt;td&gt;$185.00M&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$375.00M&lt;/td&gt;&lt;td&gt;$373.00M&lt;/td&gt;&lt;td&gt;-0.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/14693.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:14693:0000014693-25-000096</id>
     <title>BROWN FORMAN CORP: 1 reported figure changed in a 10-Q filed 2025-08-28</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/14693/000001469325000096/0000014693-25-000096-index.htm" />
@@ -26,5 +35,23 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Other Assets, Noncurrent for 2025-04-30, $260.00M to $263.00M.</summary>
     <content type="html">&lt;p&gt;BROWN FORMAN CORP filed a 10-Q on 2025-08-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2025-04-30&lt;/td&gt;&lt;td&gt;$260.00M&lt;/td&gt;&lt;td&gt;$263.00M&lt;/td&gt;&lt;td&gt;+1.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/14693.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:14693:0000014693-25-000018</id>
+    <title>BROWN FORMAN CORP: 2 reported figures changed in a 10-Q filed 2025-03-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/14693/000001469325000018/0000014693-25-000018-index.htm" />
+    <published>2025-03-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Operating Income (Expense), Net for 2024-01-31, $84.00M to -$6.00M.</summary>
+    <content type="html">&lt;p&gt;BROWN FORMAN CORP filed a 10-Q on 2025-03-05 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;$84.00M&lt;/td&gt;&lt;td&gt;-$6.00M&lt;/td&gt;&lt;td&gt;-107.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;$91.00M&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;-98.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/14693.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:14693:0000014693-24-000086</id>
+    <title>BROWN FORMAN CORP: 1 reported figure changed in a 10-K filed 2024-06-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/14693/000001469324000086/0000014693-24-000086-index.htm" />
+    <published>2024-06-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Noncurrent for 2023-04-30, $258.00M to $255.00M.</summary>
+    <content type="html">&lt;p&gt;BROWN FORMAN CORP filed a 10-K on 2024-06-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$258.00M&lt;/td&gt;&lt;td&gt;$255.00M&lt;/td&gt;&lt;td&gt;-1.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/14693.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

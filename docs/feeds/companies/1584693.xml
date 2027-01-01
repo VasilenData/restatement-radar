@@ -2,11 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1584693</id>
   <title>Restatement Radar: SAFESPACE GLOBAL CORP</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1584693.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1584693.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1584693:0001493152-25-010277</id>
+    <title>SAFESPACE GLOBAL CORP: 1 reported figure changed in a 10-Q filed 2025-03-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1584693/000149315225010277/0001493152-25-010277-index.htm" />
+    <published>2025-03-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Shareholders' equity for 2024-01-31, -$835,553 to -$923,696.</summary>
+    <content type="html">&lt;p&gt;SAFESPACE GLOBAL CORP filed a 10-Q on 2025-03-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;-$835,553&lt;/td&gt;&lt;td&gt;-$923,696&lt;/td&gt;&lt;td&gt;-10.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1584693.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1584693:0001493152-24-049910</id>
+    <title>SAFESPACE GLOBAL CORP: 1 reported figure changed in a 10-Q filed 2024-12-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1584693/000149315224049910/0001493152-24-049910-index.htm" />
+    <published>2024-12-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Shareholders' equity for 2023-10-31, -$923,696 to -$872,426.</summary>
+    <content type="html">&lt;p&gt;SAFESPACE GLOBAL CORP filed a 10-Q on 2024-12-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;-$923,696&lt;/td&gt;&lt;td&gt;-$872,426&lt;/td&gt;&lt;td&gt;+5.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1584693.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1584693:0001493152-24-042789</id>
+    <title>SAFESPACE GLOBAL CORP: 1 reported figure changed in a 10-K filed 2024-10-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1584693/000149315224042789/0001493152-24-042789-index.htm" />
+    <published>2024-10-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Selling, General and Administrative Expense for 2023-07-31, $674,552 to $657,667.</summary>
+    <content type="html">&lt;p&gt;SAFESPACE GLOBAL CORP filed a 10-K on 2024-10-29 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;$674,552&lt;/td&gt;&lt;td&gt;$657,667&lt;/td&gt;&lt;td&gt;-2.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1584693.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1584693:0001493152-24-024375</id>
+    <title>SAFESPACE GLOBAL CORP: 6 reported figures changed in a 10-Q filed 2024-06-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1584693/000149315224024375/0001493152-24-024375-index.htm" />
+    <published>2024-06-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Issuance of Stock and Warrants for Services or Claims for 2023-04-30, $28,750 to $15,000.</summary>
+    <content type="html">&lt;p&gt;SAFESPACE GLOBAL CORP filed a 10-Q on 2024-06-20 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Issuance of Stock and Warrants for Services or Claims&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$28,750&lt;/td&gt;&lt;td&gt;$15,000&lt;/td&gt;&lt;td&gt;-47.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$255,614&lt;/td&gt;&lt;td&gt;$161,161&lt;/td&gt;&lt;td&gt;-37.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$744,256&lt;/td&gt;&lt;td&gt;$487,776&lt;/td&gt;&lt;td&gt;-34.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$3.03M&lt;/td&gt;&lt;td&gt;-$2.63M&lt;/td&gt;&lt;td&gt;+13.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;-$923,696&lt;/td&gt;&lt;td&gt;-$835,553&lt;/td&gt;&lt;td&gt;+9.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Share-Based Payment Arrangement, Noncash Expense&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$229,255&lt;/td&gt;&lt;td&gt;$243,005&lt;/td&gt;&lt;td&gt;+6.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1584693.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1584693:0001493152-24-010237</id>
+    <title>SAFESPACE GLOBAL CORP: 5 reported figures changed in a 10-Q filed 2024-03-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1584693/000149315224010237/0001493152-24-010237-index.htm" />
+    <published>2024-03-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Selling, General and Administrative Expense for 2023-01-31, $255,161 to $152,542.</summary>
+    <content type="html">&lt;p&gt;SAFESPACE GLOBAL CORP filed a 10-Q on 2024-03-18 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$255,161&lt;/td&gt;&lt;td&gt;$152,542&lt;/td&gt;&lt;td&gt;-40.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$488,642&lt;/td&gt;&lt;td&gt;$312,866&lt;/td&gt;&lt;td&gt;-36.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$2.63M&lt;/td&gt;&lt;td&gt;-$3.03M&lt;/td&gt;&lt;td&gt;-15.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;-$872,426&lt;/td&gt;&lt;td&gt;-$923,696&lt;/td&gt;&lt;td&gt;-5.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-10-31&lt;/td&gt;&lt;td&gt;-$2.98M&lt;/td&gt;&lt;td&gt;-$3.03M&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1584693.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1584693:0001493152-23-020911</id>
+    <title>SAFESPACE GLOBAL CORP: 2 reported figures changed in a 10-Q filed 2023-06-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1584693/000149315223020911/0001493152-23-020911-index.htm" />
+    <published>2023-06-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Shareholders' equity for 2023-01-31, -$3.03M to -$2.63M.</summary>
+    <content type="html">&lt;p&gt;SAFESPACE GLOBAL CORP filed a 10-Q on 2023-06-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$3.03M&lt;/td&gt;&lt;td&gt;-$2.63M&lt;/td&gt;&lt;td&gt;+13.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-01-31&lt;/td&gt;&lt;td&gt;-$2.19M&lt;/td&gt;&lt;td&gt;-$2.39M&lt;/td&gt;&lt;td&gt;-8.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1584693.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

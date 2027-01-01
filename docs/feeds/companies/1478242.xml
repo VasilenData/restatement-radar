@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1478242</id>
   <title>Restatement Radar: IQVIA HOLDINGS INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1478242.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478242.json" />
   <author>
@@ -19,6 +19,15 @@
     <content type="html">&lt;p&gt;IQVIA HOLDINGS INC. filed a 10-K on 2026-02-17 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, after Tax&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$7.00M&lt;/td&gt;&lt;td&gt;$7.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Reclassification from Accumulated Other Comprehensive Income, Current Period, Net of Tax&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$51.00M&lt;/td&gt;&lt;td&gt;-$51.00M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478242.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478242:0001628280-25-046794</id>
+    <title>IQVIA HOLDINGS INC.: 1 reported figure changed in a 10-Q filed 2025-10-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478242/000162828025046794/0001628280-25-046794-index.htm" />
+    <published>2025-10-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Stock Issued During Period, Value, New Issues for 2024-09-30, -$1.00M to $1.00M.</summary>
+    <content type="html">&lt;p&gt;IQVIA HOLDINGS INC. filed a 10-Q on 2025-10-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478242.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1478242:0001478242-25-000106</id>
     <title>IQVIA HOLDINGS INC.: 2 reported figures changed in a 10-Q filed 2025-07-22</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478242/000147824225000106/0001478242-25-000106-index.htm" />
@@ -26,5 +35,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (sign_flip). Largest: Stock Issued During Period, Value, New Issues for 2024-03-31, $61.00M to -$61.00M.</summary>
     <content type="html">&lt;p&gt;IQVIA HOLDINGS INC. filed a 10-Q on 2025-07-22 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$61.00M&lt;/td&gt;&lt;td&gt;-$61.00M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$35.00M&lt;/td&gt;&lt;td&gt;-$35.00M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478242.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478242:0001478242-25-000045</id>
+    <title>IQVIA HOLDINGS INC.: 2 reported figures changed in a 10-K filed 2025-02-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478242/000147824225000045/0001478242-25-000045-index.htm" />
+    <published>2025-02-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (sign_flip). Largest: Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, after Tax for 2022-12-31, $10.00M to -$10.00M.</summary>
+    <content type="html">&lt;p&gt;IQVIA HOLDINGS INC. filed a 10-K on 2025-02-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, after Tax&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$10.00M&lt;/td&gt;&lt;td&gt;-$10.00M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Reclassification from Accumulated Other Comprehensive Income, Current Period, Net of Tax&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$10.00M&lt;/td&gt;&lt;td&gt;$10.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478242.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478242:0001478242-24-000117</id>
+    <title>IQVIA HOLDINGS INC.: 4 reported figures changed in a 10-Q filed 2024-10-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478242/000147824224000117/0001478242-24-000117-index.htm" />
+    <published>2024-10-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Gain (Loss) Arising During Period, Net of Tax for 2023-09-30, -$69.00M to -$136.00M.</summary>
+    <content type="html">&lt;p&gt;IQVIA HOLDINGS INC. filed a 10-Q on 2024-10-31 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Gain (Loss) Arising During Period, Net of Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$69.00M&lt;/td&gt;&lt;td&gt;-$136.00M&lt;/td&gt;&lt;td&gt;-97.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), before Reclassification, after Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$34.00M&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;-94.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$6.34B&lt;/td&gt;&lt;td&gt;$5.80B&lt;/td&gt;&lt;td&gt;-8.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$288.00M&lt;/td&gt;&lt;td&gt;$303.00M&lt;/td&gt;&lt;td&gt;+5.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478242.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478242:0001478242-24-000068</id>
+    <title>IQVIA HOLDINGS INC.: 9 reported figures changed in a 10-Q filed 2024-05-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478242/000147824224000068/0001478242-24-000068-index.htm" />
+    <published>2024-05-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>9 changes (recast_in_later_report). Largest: Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), before Reclassification, after Tax for 2023-09-30, $2.00M to $34.00M.</summary>
+    <content type="html">&lt;p&gt;IQVIA HOLDINGS INC. filed a 10-Q on 2024-05-02 that changed 9 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), before Reclassification, after Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;$34.00M&lt;/td&gt;&lt;td&gt;+1600.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Gain (Loss) Arising During Period, Net of Tax&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$218.00M&lt;/td&gt;&lt;td&gt;$10.00M&lt;/td&gt;&lt;td&gt;+104.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, after Tax&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$10.00M&lt;/td&gt;&lt;td&gt;-$1.00M&lt;/td&gt;&lt;td&gt;+90.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), before Reclassification, after Tax&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$6.00M&lt;/td&gt;&lt;td&gt;$10.00M&lt;/td&gt;&lt;td&gt;+66.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Gain (Loss) Arising During Period, Net of Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$136.00M&lt;/td&gt;&lt;td&gt;-$69.00M&lt;/td&gt;&lt;td&gt;+49.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$5.35B&lt;/td&gt;&lt;td&gt;$5.93B&lt;/td&gt;&lt;td&gt;+10.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$5.80B&lt;/td&gt;&lt;td&gt;$6.34B&lt;/td&gt;&lt;td&gt;+9.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$303.00M&lt;/td&gt;&lt;td&gt;$288.00M&lt;/td&gt;&lt;td&gt;-5.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$283.00M&lt;/td&gt;&lt;td&gt;$289.00M&lt;/td&gt;&lt;td&gt;+2.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478242.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478242:0001478242-24-000038</id>
+    <title>IQVIA HOLDINGS INC.: 4 reported figures changed in a 10-K filed 2024-02-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478242/000147824224000038/0001478242-24-000038-index.htm" />
+    <published>2024-02-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (sign_flip). Largest: Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, after Tax for 2021-12-31, -$69.00M to $69.00M.</summary>
+    <content type="html">&lt;p&gt;IQVIA HOLDINGS INC. filed a 10-K on 2024-02-15 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, after Tax&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$69.00M&lt;/td&gt;&lt;td&gt;$69.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Reclassification from Accumulated Other Comprehensive Income, Current Period, Net of Tax&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$12.00M&lt;/td&gt;&lt;td&gt;$12.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$59.00M&lt;/td&gt;&lt;td&gt;$59.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$71.00M&lt;/td&gt;&lt;td&gt;$71.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478242.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1478242:0001478242-23-000086</id>
+    <title>IQVIA HOLDINGS INC.: 2 reported figures changed in a 10-Q filed 2023-08-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1478242/000147824223000086/0001478242-23-000086-index.htm" />
+    <published>2023-08-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (sign_flip). Largest: Stock Issued During Period, Value, New Issues for 2022-03-31, -$67.00M to $67.00M.</summary>
+    <content type="html">&lt;p&gt;IQVIA HOLDINGS INC. filed a 10-Q on 2023-08-01 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;-$67.00M&lt;/td&gt;&lt;td&gt;$67.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$58.00M&lt;/td&gt;&lt;td&gt;$58.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1478242.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

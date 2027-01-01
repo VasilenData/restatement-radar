@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1621672</id>
   <title>Restatement Radar: SUPER LEAGUE ENTERPRISE, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1621672.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1621672.json" />
   <author>
@@ -38,11 +38,65 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1621672:0001437749-25-035238</id>
-    <title>SUPER LEAGUE ENTERPRISE, INC.: 1 reported figure changed in a 10-Q filed 2025-11-14</title>
+    <title>SUPER LEAGUE ENTERPRISE, INC.: 5 reported figures changed in a 10-Q filed 2025-11-14</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1621672/000143774925035238/0001437749-25-035238-index.htm" />
     <published>2025-11-14T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Stock Issued During Period, Value, Stock Dividend for 2024-12-31, $4.39M to $3.29M.</summary>
-    <content type="html">&lt;p&gt;SUPER LEAGUE ENTERPRISE, INC. filed a 10-Q on 2025-11-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Dividend&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$4.39M&lt;/td&gt;&lt;td&gt;$3.29M&lt;/td&gt;&lt;td&gt;-25.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1621672.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Gain (Loss) on Disposition of Intangible Assets for 2024-09-30, $0 to $144,000.</summary>
+    <content type="html">&lt;p&gt;SUPER LEAGUE ENTERPRISE, INC. filed a 10-Q on 2025-11-14 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Intangible Assets&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$144,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$2&lt;/td&gt;&lt;td&gt;-$80&lt;/td&gt;&lt;td&gt;-3905.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$21&lt;/td&gt;&lt;td&gt;-3875.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Business Combination, Contingent Consideration, Change in Contingent Consideration, Liability, Increase (Decrease)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$158,000&lt;/td&gt;&lt;td&gt;-$15,000&lt;/td&gt;&lt;td&gt;+90.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Dividend&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$4.39M&lt;/td&gt;&lt;td&gt;$3.29M&lt;/td&gt;&lt;td&gt;-25.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1621672.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1621672:0001437749-25-027014</id>
+    <title>SUPER LEAGUE ENTERPRISE, INC.: 4 reported figures changed in a 10-Q filed 2025-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1621672/000143774925027014/0001437749-25-027014-index.htm" />
+    <published>2025-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Gain (Loss) on Disposition of Intangible Assets for 2024-06-30, $0 to $144,000.</summary>
+    <content type="html">&lt;p&gt;SUPER LEAGUE ENTERPRISE, INC. filed a 10-Q on 2025-08-14 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Intangible Assets&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$144,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$2&lt;/td&gt;&lt;td&gt;-$62&lt;/td&gt;&lt;td&gt;-3911.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$24&lt;/td&gt;&lt;td&gt;-3901.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Business Combination, Contingent Consideration, Change in Contingent Consideration, Liability, Increase (Decrease)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$90,000&lt;/td&gt;&lt;td&gt;$53,000&lt;/td&gt;&lt;td&gt;+158.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1621672.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1621672:0001437749-25-017257</id>
+    <title>SUPER LEAGUE ENTERPRISE, INC.: 1 reported figure changed in a 10-Q filed 2025-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1621672/000143774925017257/0001437749-25-017257-index.htm" />
+    <published>2025-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Business Combination, Contingent Consideration, Change in Contingent Consideration, Liability, Increase (Decrease) for 2024-03-31, $116,000 to $259,000.</summary>
+    <content type="html">&lt;p&gt;SUPER LEAGUE ENTERPRISE, INC. filed a 10-Q on 2025-05-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Business Combination, Contingent Consideration, Change in Contingent Consideration, Liability, Increase (Decrease)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$116,000&lt;/td&gt;&lt;td&gt;$259,000&lt;/td&gt;&lt;td&gt;+123.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1621672.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1621672:0001437749-24-035353</id>
+    <title>SUPER LEAGUE ENTERPRISE, INC.: 2 reported figures changed in a 10-Q filed 2024-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1621672/000143774924035353/0001437749-24-035353-index.htm" />
+    <published>2024-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Net income for 2023-09-30, -$9.43M to -$2.98M.</summary>
+    <content type="html">&lt;p&gt;SUPER LEAGUE ENTERPRISE, INC. filed a 10-Q on 2024-11-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$9.43M&lt;/td&gt;&lt;td&gt;-$2.98M&lt;/td&gt;&lt;td&gt;+68.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$23.50M&lt;/td&gt;&lt;td&gt;-$17.06M&lt;/td&gt;&lt;td&gt;+27.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1621672.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1621672:0001437749-24-026873</id>
+    <title>SUPER LEAGUE ENTERPRISE, INC.: 2 reported figures changed in a 10-Q filed 2024-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1621672/000143774924026873/0001437749-24-026873-index.htm" />
+    <published>2024-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2023-06-30, -$0 to -$7.</summary>
+    <content type="html">&lt;p&gt;SUPER LEAGUE ENTERPRISE, INC. filed a 10-Q on 2024-08-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$7&lt;/td&gt;&lt;td&gt;-1900.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$3&lt;/td&gt;&lt;td&gt;-1888.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1621672.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1621672:0001437749-24-017138</id>
+    <title>SUPER LEAGUE ENTERPRISE, INC.: 2 reported figures changed in a 10-Q filed 2024-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1621672/000143774924017138/0001437749-24-017138-index.htm" />
+    <published>2024-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2023-03-31, -$0 to -$4.</summary>
+    <content type="html">&lt;p&gt;SUPER LEAGUE ENTERPRISE, INC. filed a 10-Q on 2024-05-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$4&lt;/td&gt;&lt;td&gt;-1921.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Business Combination, Contingent Consideration, Change in Contingent Consideration, Liability, Increase (Decrease)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$468,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1621672.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1621672:0001437749-24-011939</id>
+    <title>SUPER LEAGUE ENTERPRISE, INC.: 8 reported figures changed in a 10-K filed 2024-04-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1621672/000143774924011939/0001437749-24-011939-index.htm" />
+    <published>2024-04-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report, scale_error). Largest: Goodwill for 2022-09-30, $50.30M to $50,263.00B.</summary>
+    <content type="html">&lt;p&gt;SUPER LEAGUE ENTERPRISE, INC. filed a 10-K on 2024-04-15 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$50.30M&lt;/td&gt;&lt;td&gt;$50,263.00B&lt;/td&gt;&lt;td&gt;+99926341.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$2&lt;/td&gt;&lt;td&gt;-$46&lt;/td&gt;&lt;td&gt;-1897.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$2.98M&lt;/td&gt;&lt;td&gt;-$9.43M&lt;/td&gt;&lt;td&gt;-216.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$1&lt;/td&gt;&lt;td&gt;-$3&lt;/td&gt;&lt;td&gt;-215.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$17.06M&lt;/td&gt;&lt;td&gt;-$23.50M&lt;/td&gt;&lt;td&gt;-37.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$7&lt;/td&gt;&lt;td&gt;-$10&lt;/td&gt;&lt;td&gt;-37.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$227.80M&lt;/td&gt;&lt;td&gt;-$234.25M&lt;/td&gt;&lt;td&gt;-2.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$244.33M&lt;/td&gt;&lt;td&gt;$250.78M&lt;/td&gt;&lt;td&gt;+2.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1621672.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

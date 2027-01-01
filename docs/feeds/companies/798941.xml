@@ -2,11 +2,92 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:798941</id>
   <title>Restatement Radar: FIRST CITIZENS BANCSHARES INC /DE/</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/798941.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/798941.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:798941:0000798941-26-000015</id>
+    <title>FIRST CITIZENS BANCSHARES INC /DE/: 1 reported figure changed in a 10-K filed 2026-02-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/798941/000079894126000015/0000798941-26-000015-index.htm" />
+    <published>2026-02-24T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Real Estate Owned, Transfer to Real Estate Owned for 2023-12-31, $20.00M to $0.</summary>
+    <content type="html">&lt;p&gt;FIRST CITIZENS BANCSHARES INC /DE/ filed a 10-K on 2026-02-24 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Real Estate Owned, Transfer to Real Estate Owned&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$20.00M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/798941.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:798941:0000798941-25-000050</id>
+    <title>FIRST CITIZENS BANCSHARES INC /DE/: 2 reported figures changed in a 10-Q filed 2025-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/798941/000079894125000050/0000798941-25-000050-index.htm" />
+    <published>2025-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Noninterest Income, Other for 2024-09-30, $19.00M to $21.00M.</summary>
+    <content type="html">&lt;p&gt;FIRST CITIZENS BANCSHARES INC /DE/ filed a 10-Q on 2025-11-07 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$19.00M&lt;/td&gt;&lt;td&gt;$21.00M&lt;/td&gt;&lt;td&gt;+10.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$92.00M&lt;/td&gt;&lt;td&gt;$98.00M&lt;/td&gt;&lt;td&gt;+6.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/798941.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:798941:0000798941-25-000040</id>
+    <title>FIRST CITIZENS BANCSHARES INC /DE/: 2 reported figures changed in a 10-Q filed 2025-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/798941/000079894125000040/0000798941-25-000040-index.htm" />
+    <published>2025-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Noninterest Income, Other for 2024-06-30, $73.00M to $77.00M.</summary>
+    <content type="html">&lt;p&gt;FIRST CITIZENS BANCSHARES INC /DE/ filed a 10-Q on 2025-08-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$73.00M&lt;/td&gt;&lt;td&gt;$77.00M&lt;/td&gt;&lt;td&gt;+5.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$37.00M&lt;/td&gt;&lt;td&gt;$39.00M&lt;/td&gt;&lt;td&gt;+5.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/798941.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:798941:0000798941-25-000024</id>
+    <title>FIRST CITIZENS BANCSHARES INC /DE/: 1 reported figure changed in a 10-Q filed 2025-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/798941/000079894125000024/0000798941-25-000024-index.htm" />
+    <published>2025-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Noninterest Income, Other for 2024-03-31, $36.00M to $38.00M.</summary>
+    <content type="html">&lt;p&gt;FIRST CITIZENS BANCSHARES INC /DE/ filed a 10-Q on 2025-05-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$36.00M&lt;/td&gt;&lt;td&gt;$38.00M&lt;/td&gt;&lt;td&gt;+5.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/798941.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:798941:0000798941-25-000010</id>
+    <title>FIRST CITIZENS BANCSHARES INC /DE/: 3 reported figures changed in a 10-K filed 2025-02-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/798941/000079894125000010/0000798941-25-000010-index.htm" />
+    <published>2025-02-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Noninterest Income, Other for 2022-12-31, $97.00M to $139.00M.</summary>
+    <content type="html">&lt;p&gt;FIRST CITIZENS BANCSHARES INC /DE/ filed a 10-K on 2025-02-21 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$97.00M&lt;/td&gt;&lt;td&gt;$139.00M&lt;/td&gt;&lt;td&gt;+43.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$120.00M&lt;/td&gt;&lt;td&gt;$136.00M&lt;/td&gt;&lt;td&gt;+13.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$73.00M&lt;/td&gt;&lt;td&gt;$71.00M&lt;/td&gt;&lt;td&gt;-2.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/798941.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:798941:0000798941-24-000047</id>
+    <title>FIRST CITIZENS BANCSHARES INC /DE/: 9 reported figures changed in a 10-Q filed 2024-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/798941/000079894124000047/0000798941-24-000047-index.htm" />
+    <published>2024-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>9 changes (recast_in_later_report). Largest: Common Stock, Dividends, Per Share, Declared for 2023-09-30, $1 to $2.</summary>
+    <content type="html">&lt;p&gt;FIRST CITIZENS BANCSHARES INC /DE/ filed a 10-Q on 2024-11-07 that changed 9 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Dividends, Per Share, Declared&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;$2&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$1.41B&lt;/td&gt;&lt;td&gt;-$312.00M&lt;/td&gt;&lt;td&gt;+77.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$21.00M&lt;/td&gt;&lt;td&gt;$25.00M&lt;/td&gt;&lt;td&gt;+19.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$89.00M&lt;/td&gt;&lt;td&gt;$102.00M&lt;/td&gt;&lt;td&gt;+14.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Marketing Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$25.00M&lt;/td&gt;&lt;td&gt;$22.00M&lt;/td&gt;&lt;td&gt;-12.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Marketing Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$81.00M&lt;/td&gt;&lt;td&gt;$78.00M&lt;/td&gt;&lt;td&gt;-3.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$96.00M&lt;/td&gt;&lt;td&gt;$99.00M&lt;/td&gt;&lt;td&gt;+3.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$44.00M&lt;/td&gt;&lt;td&gt;$43.00M&lt;/td&gt;&lt;td&gt;-2.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$263.00M&lt;/td&gt;&lt;td&gt;$266.00M&lt;/td&gt;&lt;td&gt;+1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/798941.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:798941:0000798941-24-000037</id>
+    <title>FIRST CITIZENS BANCSHARES INC /DE/: 6 reported figures changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/798941/000079894124000037/0000798941-24-000037-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Common Stock, Dividends, Per Share, Declared for 2023-06-30, $1 to $2.</summary>
+    <content type="html">&lt;p&gt;FIRST CITIZENS BANCSHARES INC /DE/ filed a 10-Q on 2024-08-08 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Dividends, Per Share, Declared&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;$2&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$1.37B&lt;/td&gt;&lt;td&gt;-$1.14B&lt;/td&gt;&lt;td&gt;+17.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$68.00M&lt;/td&gt;&lt;td&gt;$77.00M&lt;/td&gt;&lt;td&gt;+13.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$32.00M&lt;/td&gt;&lt;td&gt;$36.00M&lt;/td&gt;&lt;td&gt;+12.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$21.00M&lt;/td&gt;&lt;td&gt;$20.00M&lt;/td&gt;&lt;td&gt;-4.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$32.00M&lt;/td&gt;&lt;td&gt;$31.00M&lt;/td&gt;&lt;td&gt;-3.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/798941.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:798941:0000798941-24-000031</id>
+    <title>FIRST CITIZENS BANCSHARES INC /DE/: 3 reported figures changed in a 10-Q filed 2024-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/798941/000079894124000031/0000798941-24-000031-index.htm" />
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2023-03-31, -$353.00M to -$115.00M.</summary>
+    <content type="html">&lt;p&gt;FIRST CITIZENS BANCSHARES INC /DE/ filed a 10-Q on 2024-05-09 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$353.00M&lt;/td&gt;&lt;td&gt;-$115.00M&lt;/td&gt;&lt;td&gt;+67.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$37.00M&lt;/td&gt;&lt;td&gt;$41.00M&lt;/td&gt;&lt;td&gt;+10.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$12.00M&lt;/td&gt;&lt;td&gt;$11.00M&lt;/td&gt;&lt;td&gt;-8.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/798941.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:798941:0000798941-24-000018</id>
+    <title>FIRST CITIZENS BANCSHARES INC /DE/: 5 reported figures changed in a 10-K filed 2024-02-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/798941/000079894124000018/0000798941-24-000018-index.htm" />
+    <published>2024-02-23T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Payments for (Proceeds from) Other Investing Activities for 2022-12-31, -$49.00M to $108.00M.</summary>
+    <content type="html">&lt;p&gt;FIRST CITIZENS BANCSHARES INC /DE/ filed a 10-K on 2024-02-23 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$49.00M&lt;/td&gt;&lt;td&gt;$108.00M&lt;/td&gt;&lt;td&gt;+320.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$57.00M&lt;/td&gt;&lt;td&gt;$45.00M&lt;/td&gt;&lt;td&gt;-21.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Occupancy, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$194.00M&lt;/td&gt;&lt;td&gt;$191.00M&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noninterest Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$237.00M&lt;/td&gt;&lt;td&gt;$240.00M&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Labor and Related Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.40B&lt;/td&gt;&lt;td&gt;$1.41B&lt;/td&gt;&lt;td&gt;+0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/798941.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

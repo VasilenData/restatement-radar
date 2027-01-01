@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1512499</id>
   <title>Restatement Radar: LINDBLAD EXPEDITIONS HOLDINGS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1512499.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1512499.json" />
   <author>
@@ -26,5 +26,68 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>4 changes (recast_in_later_report). Largest: General and Administrative Expense for 2024-12-31, $139.92M to $121.01M.</summary>
     <content type="html">&lt;p&gt;LINDBLAD EXPEDITIONS HOLDINGS, INC. filed a 10-K on 2026-02-26 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$139.92M&lt;/td&gt;&lt;td&gt;$121.01M&lt;/td&gt;&lt;td&gt;-13.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$118.43M&lt;/td&gt;&lt;td&gt;$102.60M&lt;/td&gt;&lt;td&gt;-13.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$343.67M&lt;/td&gt;&lt;td&gt;$362.58M&lt;/td&gt;&lt;td&gt;+5.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$322.38M&lt;/td&gt;&lt;td&gt;$338.21M&lt;/td&gt;&lt;td&gt;+4.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1512499.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1512499:0001437749-25-033060</id>
+    <title>LINDBLAD EXPEDITIONS HOLDINGS, INC.: 4 reported figures changed in a 10-Q filed 2025-11-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1512499/000143774925033060/0001437749-25-033060-index.htm" />
+    <published>2025-11-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: General and Administrative Expense for 2024-09-30, $34.30M to $29.00M.</summary>
+    <content type="html">&lt;p&gt;LINDBLAD EXPEDITIONS HOLDINGS, INC. filed a 10-Q on 2025-11-04 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$34.30M&lt;/td&gt;&lt;td&gt;$29.00M&lt;/td&gt;&lt;td&gt;-15.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$100.83M&lt;/td&gt;&lt;td&gt;$86.07M&lt;/td&gt;&lt;td&gt;-14.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$262.43M&lt;/td&gt;&lt;td&gt;$277.19M&lt;/td&gt;&lt;td&gt;+5.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$104.49M&lt;/td&gt;&lt;td&gt;$109.79M&lt;/td&gt;&lt;td&gt;+5.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1512499.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1512499:0001437749-25-024642</id>
+    <title>LINDBLAD EXPEDITIONS HOLDINGS, INC.: 4 reported figures changed in a 10-Q filed 2025-08-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1512499/000143774925024642/0001437749-25-024642-index.htm" />
+    <published>2025-08-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: General and Administrative Expense for 2024-06-30, $66.53M to $57.07M.</summary>
+    <content type="html">&lt;p&gt;LINDBLAD EXPEDITIONS HOLDINGS, INC. filed a 10-Q on 2025-08-04 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$66.53M&lt;/td&gt;&lt;td&gt;$57.07M&lt;/td&gt;&lt;td&gt;-14.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$34.15M&lt;/td&gt;&lt;td&gt;$29.84M&lt;/td&gt;&lt;td&gt;-12.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$157.94M&lt;/td&gt;&lt;td&gt;$167.41M&lt;/td&gt;&lt;td&gt;+6.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$78.64M&lt;/td&gt;&lt;td&gt;$82.95M&lt;/td&gt;&lt;td&gt;+5.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1512499.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1512499:0001437749-25-014765</id>
+    <title>LINDBLAD EXPEDITIONS HOLDINGS, INC.: 5 reported figures changed in a 10-Q filed 2025-05-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1512499/000143774925014765/0001437749-25-014765-index.htm" />
+    <published>2025-05-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Other Comprehensive Income (Loss), Net of Tax for 2024-03-31, $0 to $288,000.</summary>
+    <content type="html">&lt;p&gt;LINDBLAD EXPEDITIONS HOLDINGS, INC. filed a 10-Q on 2025-05-06 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$288,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$32.39M&lt;/td&gt;&lt;td&gt;$27.24M&lt;/td&gt;&lt;td&gt;-15.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$3.98M&lt;/td&gt;&lt;td&gt;-$3.69M&lt;/td&gt;&lt;td&gt;+7.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$4.21M&lt;/td&gt;&lt;td&gt;-$3.92M&lt;/td&gt;&lt;td&gt;+6.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$79.30M&lt;/td&gt;&lt;td&gt;$84.45M&lt;/td&gt;&lt;td&gt;+6.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1512499.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1512499:0001437749-24-033357</id>
+    <title>LINDBLAD EXPEDITIONS HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2024-11-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1512499/000143774924033357/0001437749-24-033357-index.htm" />
+    <published>2024-11-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expense and Other Assets for 2023-09-30, $2.94M to $633,000.</summary>
+    <content type="html">&lt;p&gt;LINDBLAD EXPEDITIONS HOLDINGS, INC. filed a 10-Q on 2024-11-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$2.94M&lt;/td&gt;&lt;td&gt;$633,000&lt;/td&gt;&lt;td&gt;-78.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1512499.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1512499:0001437749-24-025584</id>
+    <title>LINDBLAD EXPEDITIONS HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1512499/000143774924025584/0001437749-24-025584-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expense and Other Assets for 2023-06-30, $10.62M to $7.74M.</summary>
+    <content type="html">&lt;p&gt;LINDBLAD EXPEDITIONS HOLDINGS, INC. filed a 10-Q on 2024-08-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$10.62M&lt;/td&gt;&lt;td&gt;$7.74M&lt;/td&gt;&lt;td&gt;-27.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1512499.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1512499:0001437749-24-014073</id>
+    <title>LINDBLAD EXPEDITIONS HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2024-05-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1512499/000143774924014073/0001437749-24-014073-index.htm" />
+    <published>2024-05-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expense and Other Assets for 2023-03-31, $2.32M to $1.50M.</summary>
+    <content type="html">&lt;p&gt;LINDBLAD EXPEDITIONS HOLDINGS, INC. filed a 10-Q on 2024-05-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$2.32M&lt;/td&gt;&lt;td&gt;$1.50M&lt;/td&gt;&lt;td&gt;-35.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1512499.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1512499:0001437749-24-006838</id>
+    <title>LINDBLAD EXPEDITIONS HOLDINGS, INC.: 6 reported figures changed in a 10-K filed 2024-03-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1512499/000143774924006838/0001437749-24-006838-index.htm" />
+    <published>2024-03-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2022-12-31, $88,000 to $3.05M.</summary>
+    <content type="html">&lt;p&gt;LINDBLAD EXPEDITIONS HOLDINGS, INC. filed a 10-K on 2024-03-06 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$88,000&lt;/td&gt;&lt;td&gt;$3.05M&lt;/td&gt;&lt;td&gt;+3364.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$5.50M&lt;/td&gt;&lt;td&gt;$12.01M&lt;/td&gt;&lt;td&gt;+118.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$8.86M&lt;/td&gt;&lt;td&gt;$11.77M&lt;/td&gt;&lt;td&gt;+32.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$41.78M&lt;/td&gt;&lt;td&gt;$53.70M&lt;/td&gt;&lt;td&gt;+28.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Noncurrent Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$844,000&lt;/td&gt;&lt;td&gt;$689,000&lt;/td&gt;&lt;td&gt;-18.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$18.32M&lt;/td&gt;&lt;td&gt;$19.70M&lt;/td&gt;&lt;td&gt;+7.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1512499.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

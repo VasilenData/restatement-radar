@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1013272</id>
   <title>Restatement Radar: NORWOOD FINANCIAL CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1013272.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1013272.json" />
   <author>
@@ -35,5 +35,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>3 changes (recast_in_later_report). Largest: Interest-Bearing Deposit Liabilities, Domestic for 2024-12-31, $316.28M to $1.48B.</summary>
     <content type="html">&lt;p&gt;NORWOOD FINANCIAL CORP filed a 10-Q on 2025-05-09 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest-Bearing Deposit Liabilities, Domestic&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$316.28M&lt;/td&gt;&lt;td&gt;$1.48B&lt;/td&gt;&lt;td&gt;+367.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$98.51M&lt;/td&gt;&lt;td&gt;$126.51M&lt;/td&gt;&lt;td&gt;+28.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$152.96M&lt;/td&gt;&lt;td&gt;$124.96M&lt;/td&gt;&lt;td&gt;-18.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1013272.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1013272:0001562762-25-000042</id>
+    <title>NORWOOD FINANCIAL CORP: 2 reported figures changed in a 10-K filed 2025-03-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1013272/000156276225000042/0001562762-25-000042-index.htm" />
+    <published>2025-03-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Interest-Bearing Deposit Liabilities, Domestic for 2023-12-31, $1.40B to $253.13M.</summary>
+    <content type="html">&lt;p&gt;NORWOOD FINANCIAL CORP filed a 10-K on 2025-03-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest-Bearing Deposit Liabilities, Domestic&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1.40B&lt;/td&gt;&lt;td&gt;$253.13M&lt;/td&gt;&lt;td&gt;-81.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Dividends, Per Share, Declared&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;+3.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1013272.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1013272:0001562762-24-000265</id>
+    <title>NORWOOD FINANCIAL CORP: 2 reported figures changed in a 10-Q filed 2024-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1013272/000156276224000265/0001562762-24-000265-index.htm" />
+    <published>2024-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Loan, Held-for-Sale for 2023-09-30, $3.31M to -$3.34M.</summary>
+    <content type="html">&lt;p&gt;NORWOOD FINANCIAL CORP filed a 10-Q on 2024-11-07 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Loan, Held-for-Sale&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$3.31M&lt;/td&gt;&lt;td&gt;-$3.34M&lt;/td&gt;&lt;td&gt;-200.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Loan, Mortgage, Held-for-Sale&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$3.34M&lt;/td&gt;&lt;td&gt;$3.31M&lt;/td&gt;&lt;td&gt;+199.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1013272.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1013272:0001562762-24-000132</id>
+    <title>NORWOOD FINANCIAL CORP: 1 reported figure changed in a 10-Q filed 2024-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1013272/000156276224000132/0001562762-24-000132-index.htm" />
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Interest-Bearing Deposit Liabilities, Domestic for 2023-12-31, $253.13M to $1.40B.</summary>
+    <content type="html">&lt;p&gt;NORWOOD FINANCIAL CORP filed a 10-Q on 2024-05-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest-Bearing Deposit Liabilities, Domestic&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$253.13M&lt;/td&gt;&lt;td&gt;$1.40B&lt;/td&gt;&lt;td&gt;+451.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1013272.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1013272:0001562762-24-000057</id>
+    <title>NORWOOD FINANCIAL CORP: 2 reported figures changed in a 10-K filed 2024-03-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1013272/000156276224000057/0001562762-24-000057-index.htm" />
+    <published>2024-03-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Interest-Bearing Deposit Liabilities, Domestic for 2022-12-31, $1.29B to $237.89M.</summary>
+    <content type="html">&lt;p&gt;NORWOOD FINANCIAL CORP filed a 10-K on 2024-03-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest-Bearing Deposit Liabilities, Domestic&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.29B&lt;/td&gt;&lt;td&gt;$237.89M&lt;/td&gt;&lt;td&gt;-81.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Dividends, Per Share, Declared&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;+3.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1013272.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1013272:0001562762-23-000242</id>
+    <title>NORWOOD FINANCIAL CORP: 1 reported figure changed in a 10-Q filed 2023-05-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1013272/000156276223000242/0001562762-23-000242-index.htm" />
+    <published>2023-05-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Interest-Bearing Deposit Liabilities, Domestic for 2022-12-31, $237.89M to $1.29B.</summary>
+    <content type="html">&lt;p&gt;NORWOOD FINANCIAL CORP filed a 10-Q on 2023-05-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest-Bearing Deposit Liabilities, Domestic&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$237.89M&lt;/td&gt;&lt;td&gt;$1.29B&lt;/td&gt;&lt;td&gt;+443.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1013272.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

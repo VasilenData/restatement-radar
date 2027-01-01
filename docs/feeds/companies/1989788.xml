@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1989788</id>
   <title>Restatement Radar: GURU APP FACTORY CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1989788.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1989788.json" />
   <author>
@@ -26,5 +26,41 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Operating Expenses for 2025-01-31, $94,174 to $24,174.</summary>
     <content type="html">&lt;p&gt;GURU APP FACTORY CORP filed a 10-Q on 2026-03-17 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2025-01-31&lt;/td&gt;&lt;td&gt;$94,174&lt;/td&gt;&lt;td&gt;$24,174&lt;/td&gt;&lt;td&gt;-74.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2025-01-31&lt;/td&gt;&lt;td&gt;$102,230&lt;/td&gt;&lt;td&gt;$32,230&lt;/td&gt;&lt;td&gt;-68.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1989788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1989788:0001683168-26-000243</id>
+    <title>GURU APP FACTORY CORP: 2 reported figures changed in a 10-Q filed 2026-01-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1989788/000168316826000243/0001683168-26-000243-index.htm" />
+    <published>2026-01-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: General and Administrative Expense for 2024-10-31, $8,056 to $5,556.</summary>
+    <content type="html">&lt;p&gt;GURU APP FACTORY CORP filed a 10-Q on 2026-01-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$8,056&lt;/td&gt;&lt;td&gt;$5,556&lt;/td&gt;&lt;td&gt;-31.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$8,056&lt;/td&gt;&lt;td&gt;$5,556&lt;/td&gt;&lt;td&gt;-31.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1989788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1989788:0001683168-25-005102</id>
+    <title>GURU APP FACTORY CORP: 3 reported figures changed in a 10-Q filed 2025-07-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1989788/000168316825005102/0001683168-25-005102-index.htm" />
+    <published>2025-07-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (sign_flip). Largest: Increase (Decrease) in Accounts Receivable for 2024-04-30, -$25,000 to $25,000.</summary>
+    <content type="html">&lt;p&gt;GURU APP FACTORY CORP filed a 10-Q on 2025-07-15 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$25,000&lt;/td&gt;&lt;td&gt;$25,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$69,223&lt;/td&gt;&lt;td&gt;$69,223&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$97,425&lt;/td&gt;&lt;td&gt;$97,425&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1989788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1989788:0001477932-25-001671</id>
+    <title>GURU APP FACTORY CORP: 3 reported figures changed in a 10-Q filed 2025-03-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1989788/000147793225001671/0001477932-25-001671-index.htm" />
+    <published>2025-03-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (sign_flip). Largest: Operating Expenses for 2024-01-31, -$11,387 to $11,387.</summary>
+    <content type="html">&lt;p&gt;GURU APP FACTORY CORP filed a 10-Q on 2025-03-13 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;-$11,387&lt;/td&gt;&lt;td&gt;$11,387&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;-$28,202&lt;/td&gt;&lt;td&gt;$28,202&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;-$1,424&lt;/td&gt;&lt;td&gt;$1,424&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1989788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1989788:0001477932-24-008076</id>
+    <title>GURU APP FACTORY CORP: 2 reported figures changed in a 10-Q filed 2024-12-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1989788/000147793224008076/0001477932-24-008076-index.htm" />
+    <published>2024-12-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (sign_flip). Largest: Operating Expenses for 2023-10-31, -$16,815 to $16,815.</summary>
+    <content type="html">&lt;p&gt;GURU APP FACTORY CORP filed a 10-Q on 2024-12-16 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;-$16,815&lt;/td&gt;&lt;td&gt;$16,815&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;$1,424&lt;/td&gt;&lt;td&gt;-$1,424&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1989788.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1646188</id>
   <title>Restatement Radar: ONDAS INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1646188.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json" />
   <author>
@@ -38,11 +38,92 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1646188:0001213900-25-109604</id>
-    <title>ONDAS INC.: 1 reported figure changed in a 10-Q filed 2025-11-13</title>
+    <title>ONDAS INC.: 3 reported figures changed in a 10-Q filed 2025-11-13</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1646188/000121390025109604/0001213900-25-109604-index.htm" />
     <published>2025-11-13T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Stock Issued During Period, Value, Stock Options Exercised for 2024-06-30, $6,485 to $5,078.</summary>
-    <content type="html">&lt;p&gt;ONDAS INC. filed a 10-Q on 2025-11-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$6,485&lt;/td&gt;&lt;td&gt;$5,078&lt;/td&gt;&lt;td&gt;-21.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-09-30, -$865,553 to -$1,786.</summary>
+    <content type="html">&lt;p&gt;ONDAS INC. filed a 10-Q on 2025-11-13 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$865,553&lt;/td&gt;&lt;td&gt;-$1,786&lt;/td&gt;&lt;td&gt;+99.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1.58M&lt;/td&gt;&lt;td&gt;-$3,853&lt;/td&gt;&lt;td&gt;+99.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$6,485&lt;/td&gt;&lt;td&gt;$5,078&lt;/td&gt;&lt;td&gt;-21.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1646188:0001213900-25-074655</id>
+    <title>ONDAS INC.: 4 reported figures changed in a 10-Q filed 2025-08-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1646188/000121390025074655/0001213900-25-074655-index.htm" />
+    <published>2025-08-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Proceeds from Warrant Exercises for 2024-06-30, $1,407 to $8,702.</summary>
+    <content type="html">&lt;p&gt;ONDAS INC. filed a 10-Q on 2025-08-12 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Warrant Exercises&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1,407&lt;/td&gt;&lt;td&gt;$8,702&lt;/td&gt;&lt;td&gt;+518.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$715,035&lt;/td&gt;&lt;td&gt;-$2,067&lt;/td&gt;&lt;td&gt;+99.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$33,854&lt;/td&gt;&lt;td&gt;$257&lt;/td&gt;&lt;td&gt;-99.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Stock Options Exercised&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$5,078&lt;/td&gt;&lt;td&gt;$6,485&lt;/td&gt;&lt;td&gt;+27.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1646188:0001213900-25-043731</id>
+    <title>ONDAS INC.: 1 reported figure changed in a 10-Q filed 2025-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1646188/000121390025043731/0001213900-25-043731-index.htm" />
+    <published>2025-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-03-31, -$748,889 to -$2,324.</summary>
+    <content type="html">&lt;p&gt;ONDAS INC. filed a 10-Q on 2025-05-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$748,889&lt;/td&gt;&lt;td&gt;-$2,324&lt;/td&gt;&lt;td&gt;+99.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1646188:0001213900-25-022968</id>
+    <title>ONDAS INC.: 3 reported figures changed in a 10-K filed 2025-03-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1646188/000121390025022968/0001213900-25-022968-index.htm" />
+    <published>2025-03-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Stock Issued During Period, Value, Acquisitions for 2023-12-31, $85,800 to $5.26M.</summary>
+    <content type="html">&lt;p&gt;ONDAS INC. filed a 10-K on 2025-03-12 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Acquisitions&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$85,800&lt;/td&gt;&lt;td&gt;$5.26M&lt;/td&gt;&lt;td&gt;+6032.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$5.12M&lt;/td&gt;&lt;td&gt;-$180,904&lt;/td&gt;&lt;td&gt;+96.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$3.21M&lt;/td&gt;&lt;td&gt;$4.26M&lt;/td&gt;&lt;td&gt;+32.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1646188:0001213900-24-096251</id>
+    <title>ONDAS INC.: 6 reported figures changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1646188/000121390024096251/0001213900-24-096251-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Goodwill for 2022-12-31, $2.56M to $25.61M.</summary>
+    <content type="html">&lt;p&gt;ONDAS INC. filed a 10-Q on 2024-11-12 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.56M&lt;/td&gt;&lt;td&gt;$25.61M&lt;/td&gt;&lt;td&gt;+899.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Convertible Debt&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$4.35M&lt;/td&gt;&lt;td&gt;$9.31M&lt;/td&gt;&lt;td&gt;+313.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Notes Payable&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.14M&lt;/td&gt;&lt;td&gt;$4.35M&lt;/td&gt;&lt;td&gt;+281.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$419,730&lt;/td&gt;&lt;td&gt;-$124,636&lt;/td&gt;&lt;td&gt;+70.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$349,343&lt;/td&gt;&lt;td&gt;-$136,066&lt;/td&gt;&lt;td&gt;+61.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-7.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1646188:0001213900-24-068614</id>
+    <title>ONDAS INC.: 6 reported figures changed in a 10-Q filed 2024-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1646188/000121390024068614/0001213900-24-068614-index.htm" />
+    <published>2024-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Stock Issued During Period, Value, Acquisitions for 2023-03-31, $85,800 to $5.26M.</summary>
+    <content type="html">&lt;p&gt;ONDAS INC. filed a 10-Q on 2024-08-14 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Acquisitions&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$85,800&lt;/td&gt;&lt;td&gt;$5.26M&lt;/td&gt;&lt;td&gt;+6032.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Notes Payable&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.14M&lt;/td&gt;&lt;td&gt;$4.35M&lt;/td&gt;&lt;td&gt;+281.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$70,387&lt;/td&gt;&lt;td&gt;-$11,430&lt;/td&gt;&lt;td&gt;-116.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$103,604&lt;/td&gt;&lt;td&gt;-$11,430&lt;/td&gt;&lt;td&gt;-111.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$25.61M&lt;/td&gt;&lt;td&gt;$2.56M&lt;/td&gt;&lt;td&gt;-90.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustments to Additional Paid in Capital, Warrant Issued&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.47M&lt;/td&gt;&lt;td&gt;$954,737&lt;/td&gt;&lt;td&gt;-35.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1646188:0001213900-24-043218</id>
+    <title>ONDAS INC.: 5 reported figures changed in a 10-Q filed 2024-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1646188/000121390024043218/0001213900-24-043218-index.htm" />
+    <published>2024-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Repayments of Notes Payable for 2023-03-31, $1.14M to $2.50M.</summary>
+    <content type="html">&lt;p&gt;ONDAS INC. filed a 10-Q on 2024-05-15 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Notes Payable&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$1.14M&lt;/td&gt;&lt;td&gt;$2.50M&lt;/td&gt;&lt;td&gt;+119.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Preferred Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$1.58M&lt;/td&gt;&lt;td&gt;-$1.71M&lt;/td&gt;&lt;td&gt;-8.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$3.74M&lt;/td&gt;&lt;td&gt;-$3.65M&lt;/td&gt;&lt;td&gt;+2.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$12.74M&lt;/td&gt;&lt;td&gt;-$12.83M&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1646188:0001213900-23-086734</id>
+    <title>ONDAS INC.: 1 reported figure changed in a 10-Q filed 2023-11-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1646188/000121390023086734/0001213900-23-086734-index.htm" />
+    <published>2023-11-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Stock Issued During Period, Value, Acquisitions for 2023-03-31, $5.26M to $85,800.</summary>
+    <content type="html">&lt;p&gt;ONDAS INC. filed a 10-Q on 2023-11-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Acquisitions&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$5.26M&lt;/td&gt;&lt;td&gt;$85,800&lt;/td&gt;&lt;td&gt;-98.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1646188:0001213900-23-066533</id>
+    <title>ONDAS INC.: 7 reported figures changed in a 10-Q filed 2023-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1646188/000121390023066533/0001213900-23-066533-index.htm" />
+    <published>2023-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Accounts Payable and Accrued Liabilities, Noncurrent for 2022-12-31, $217,594 to $40,965.</summary>
+    <content type="html">&lt;p&gt;ONDAS INC. filed a 10-Q on 2023-08-14 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$217,594&lt;/td&gt;&lt;td&gt;$40,965&lt;/td&gt;&lt;td&gt;-81.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Debt Instrument, Unamortized Discount, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3.25M&lt;/td&gt;&lt;td&gt;$2.30M&lt;/td&gt;&lt;td&gt;-29.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$14.90M&lt;/td&gt;&lt;td&gt;$15.85M&lt;/td&gt;&lt;td&gt;+6.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Notes Payable, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$15.15M&lt;/td&gt;&lt;td&gt;$14.20M&lt;/td&gt;&lt;td&gt;-6.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$18.12M&lt;/td&gt;&lt;td&gt;$17.00M&lt;/td&gt;&lt;td&gt;-6.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Other Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3.09M&lt;/td&gt;&lt;td&gt;$3.27M&lt;/td&gt;&lt;td&gt;+5.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$21.60M&lt;/td&gt;&lt;td&gt;$22.73M&lt;/td&gt;&lt;td&gt;+5.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1646188:0001213900-23-039353</id>
+    <title>ONDAS INC.: 1 reported figure changed in a 10-Q filed 2023-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1646188/000121390023039353/0001213900-23-039353-index.htm" />
+    <published>2023-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Property, Plant and Equipment, Net for 2022-12-31, $3.10M to $3.02M.</summary>
+    <content type="html">&lt;p&gt;ONDAS INC. filed a 10-Q on 2023-05-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Property, Plant and Equipment, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3.10M&lt;/td&gt;&lt;td&gt;$3.02M&lt;/td&gt;&lt;td&gt;-2.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1646188.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

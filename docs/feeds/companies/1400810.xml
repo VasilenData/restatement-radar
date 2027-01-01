@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1400810</id>
   <title>Restatement Radar: HCI GROUP, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1400810.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1400810.json" />
   <author>
@@ -38,11 +38,47 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1400810:0001193125-25-272275</id>
-    <title>HCI GROUP, INC.: 2 reported figures changed in a 10-Q filed 2025-11-07</title>
+    <title>HCI GROUP, INC.: 3 reported figures changed in a 10-Q filed 2025-11-07</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1400810/000119312525272275/0001193125-25-272275-index.htm" />
     <published>2025-11-07T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>2 changes (recast_in_later_report). Largest: Earnings Per Share, Diluted for 2025-06-30, $5 to $1.</summary>
-    <content type="html">&lt;p&gt;HCI GROUP, INC. filed a 10-Q on 2025-11-07 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$5&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-90.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Dividends, Per Share, Cash Paid&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;+50.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1400810.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report, sign_flip). Largest: Stock Repurchased and Retired During Period, Value for 2024-09-30, -$1.04M to $1.04M.</summary>
+    <content type="html">&lt;p&gt;HCI GROUP, INC. filed a 10-Q on 2025-11-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Repurchased and Retired During Period, Value&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1.04M&lt;/td&gt;&lt;td&gt;$1.04M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$5&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-90.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Dividends, Per Share, Cash Paid&lt;/td&gt;&lt;td&gt;2025-06-30&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;+50.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1400810.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1400810:0000950170-25-105801</id>
+    <title>HCI GROUP, INC.: 2 reported figures changed in a 10-Q filed 2025-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1400810/000095017025105801/0000950170-25-105801-index.htm" />
+    <published>2025-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (sign_flip). Largest: Stock Repurchased and Retired During Period, Value for 2024-06-30, -$480,000 to $480,000.</summary>
+    <content type="html">&lt;p&gt;HCI GROUP, INC. filed a 10-Q on 2025-08-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Repurchased and Retired During Period, Value&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$480,000&lt;/td&gt;&lt;td&gt;$480,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Repurchased and Retired During Period, Value&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$1.04M&lt;/td&gt;&lt;td&gt;$1.04M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1400810.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1400810:0000950170-25-029999</id>
+    <title>HCI GROUP, INC.: 2 reported figures changed in a 10-K filed 2025-02-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1400810/000095017025029999/0000950170-25-029999-index.htm" />
+    <published>2025-02-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (sign_flip). Largest: OCI, Debt Securities, Available-for-Sale, Gain (Loss), after Adjustment and Tax for 2022-12-31, -$10.77M to $10.77M.</summary>
+    <content type="html">&lt;p&gt;HCI GROUP, INC. filed a 10-K on 2025-02-28 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;OCI, Debt Securities, Available-for-Sale, Gain (Loss), after Adjustment and Tax&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$10.77M&lt;/td&gt;&lt;td&gt;$10.77M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;OCI, Debt Securities, Available-for-Sale, Gain (Loss), after Adjustment and Tax&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$6.96M&lt;/td&gt;&lt;td&gt;-$6.96M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1400810.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1400810:0000950170-24-124033</id>
+    <title>HCI GROUP, INC.: 1 reported figure changed in a 10-Q filed 2024-11-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1400810/000095017024124033/0000950170-24-124033-index.htm" />
+    <published>2024-11-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Reinsurance Recoverable, Credit Loss Expense (Reversal) for 2023-09-30, $33,000 to -$33,000.</summary>
+    <content type="html">&lt;p&gt;HCI GROUP, INC. filed a 10-Q on 2024-11-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Reinsurance Recoverable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$33,000&lt;/td&gt;&lt;td&gt;-$33,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1400810.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1400810:0000950170-24-028620</id>
+    <title>HCI GROUP, INC.: 2 reported figures changed in a 10-K filed 2024-03-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1400810/000095017024028620/0000950170-24-028620-index.htm" />
+    <published>2024-03-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (sign_flip). Largest: Stock Repurchased and Retired During Period, Value for 2021-12-31, -$1.31M to $1.31M.</summary>
+    <content type="html">&lt;p&gt;HCI GROUP, INC. filed a 10-K on 2024-03-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Repurchased and Retired During Period, Value&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$1.31M&lt;/td&gt;&lt;td&gt;$1.31M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Repurchased and Retired During Period, Value&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$71.24M&lt;/td&gt;&lt;td&gt;$71.24M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1400810.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

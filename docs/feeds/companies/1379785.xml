@@ -2,11 +2,56 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1379785</id>
   <title>Restatement Radar: BARINGS BDC, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1379785.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1379785.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1379785:0001379785-25-000010</id>
+    <title>BARINGS BDC, INC.: 8 reported figures changed in a 10-K filed 2025-02-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1379785/000137978525000010/0001379785-25-000010-index.htm" />
+    <published>2025-02-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report). Largest: Payment for Purchase, Investment, Operating Activity for 2023-12-31, $264.60M to $614.65M.</summary>
+    <content type="html">&lt;p&gt;BARINGS BDC, INC. filed a 10-K on 2025-02-20 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payment for Purchase, Investment, Operating Activity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$264.60M&lt;/td&gt;&lt;td&gt;$614.65M&lt;/td&gt;&lt;td&gt;+132.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$6.71M&lt;/td&gt;&lt;td&gt;-$14.95M&lt;/td&gt;&lt;td&gt;-122.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss), Investment and Derivative, Operating, Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$321,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payment for Purchase, Investment, Operating Activity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$884.80M&lt;/td&gt;&lt;td&gt;$1.16B&lt;/td&gt;&lt;td&gt;+31.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Operating, Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$2.01M&lt;/td&gt;&lt;td&gt;$1.69M&lt;/td&gt;&lt;td&gt;-16.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Operating, after Expense and Tax&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$33.31M&lt;/td&gt;&lt;td&gt;$33.57M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1379785.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1379785:0001379785-24-000065</id>
+    <title>BARINGS BDC, INC.: 3 reported figures changed in a 10-Q filed 2024-11-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1379785/000137978524000065/0001379785-24-000065-index.htm" />
+    <published>2024-11-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Unrealized Gain (Loss) on Derivatives for 2023-09-30, $1.11M to $23.14M.</summary>
+    <content type="html">&lt;p&gt;BARINGS BDC, INC. filed a 10-Q on 2024-11-06 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.11M&lt;/td&gt;&lt;td&gt;$23.14M&lt;/td&gt;&lt;td&gt;+1977.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$6.45M&lt;/td&gt;&lt;td&gt;$7.38M&lt;/td&gt;&lt;td&gt;+214.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payment for Purchase, Investment, Operating Activity&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$156.80M&lt;/td&gt;&lt;td&gt;$400.51M&lt;/td&gt;&lt;td&gt;+155.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1379785.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1379785:0001379785-24-000055</id>
+    <title>BARINGS BDC, INC.: 7 reported figures changed in a 10-Q filed 2024-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1379785/000137978524000055/0001379785-24-000055-index.htm" />
+    <published>2024-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Unrealized Gain (Loss), Foreign Currency Transaction, before Tax for 2023-06-30, -$577,000 to -$2.84M.</summary>
+    <content type="html">&lt;p&gt;BARINGS BDC, INC. filed a 10-Q on 2024-08-07 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$577,000&lt;/td&gt;&lt;td&gt;-$2.84M&lt;/td&gt;&lt;td&gt;-392.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$4.80M&lt;/td&gt;&lt;td&gt;-$10.97M&lt;/td&gt;&lt;td&gt;-328.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payment for Purchase, Investment, Operating Activity&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$81.40M&lt;/td&gt;&lt;td&gt;$255.74M&lt;/td&gt;&lt;td&gt;+214.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Realized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$12.84M&lt;/td&gt;&lt;td&gt;$4.07M&lt;/td&gt;&lt;td&gt;+131.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Realized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$2.32M&lt;/td&gt;&lt;td&gt;$372,000&lt;/td&gt;&lt;td&gt;+116.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$7.56M&lt;/td&gt;&lt;td&gt;$15.76M&lt;/td&gt;&lt;td&gt;+108.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.98M&lt;/td&gt;&lt;td&gt;$2.26M&lt;/td&gt;&lt;td&gt;+14.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1379785.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1379785:0001379785-24-000043</id>
+    <title>BARINGS BDC, INC.: 3 reported figures changed in a 10-Q filed 2024-05-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1379785/000137978524000043/0001379785-24-000043-index.htm" />
+    <published>2024-05-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Unrealized Gain (Loss), Foreign Currency Transaction, before Tax for 2023-03-31, $5.38M to -$8.13M.</summary>
+    <content type="html">&lt;p&gt;BARINGS BDC, INC. filed a 10-Q on 2024-05-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$5.38M&lt;/td&gt;&lt;td&gt;-$8.13M&lt;/td&gt;&lt;td&gt;-251.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss) on Derivatives&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$5.59M&lt;/td&gt;&lt;td&gt;$13.50M&lt;/td&gt;&lt;td&gt;+141.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Realized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$10.52M&lt;/td&gt;&lt;td&gt;$3.70M&lt;/td&gt;&lt;td&gt;+135.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1379785.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1379785:0001379785-24-000015</id>
+    <title>BARINGS BDC, INC.: 4 reported figures changed in a 10-K filed 2024-02-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1379785/000137978524000015/0001379785-24-000015-index.htm" />
+    <published>2024-02-22T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Unrealized Gain (Loss), Foreign Currency Transaction, before Tax for 2022-12-31, $7.86M to $22.81M.</summary>
+    <content type="html">&lt;p&gt;BARINGS BDC, INC. filed a 10-K on 2024-02-22 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$7.86M&lt;/td&gt;&lt;td&gt;$22.81M&lt;/td&gt;&lt;td&gt;+190.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Realized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$23.88M&lt;/td&gt;&lt;td&gt;-$1.26M&lt;/td&gt;&lt;td&gt;-105.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Realized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$6.03M&lt;/td&gt;&lt;td&gt;-$5.65M&lt;/td&gt;&lt;td&gt;+6.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$17.28M&lt;/td&gt;&lt;td&gt;$17.01M&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1379785.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

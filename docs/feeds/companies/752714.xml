@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:752714</id>
   <title>Restatement Radar: MCGRATH RENTCORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/752714.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/752714.json" />
   <author>
@@ -17,5 +17,77 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Inventory, Net for 2023-12-31, $15.43M to $8.03M.</summary>
     <content type="html">&lt;p&gt;MCGRATH RENTCORP filed a 10-K on 2026-02-25 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Inventory, Net&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$15.43M&lt;/td&gt;&lt;td&gt;$8.03M&lt;/td&gt;&lt;td&gt;-48.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/752714.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:752714:0000950170-25-098322</id>
+    <title>MCGRATH RENTCORP: 4 reported figures changed in a 10-Q filed 2025-07-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/752714/000095017025098322/0000950170-25-098322-index.htm" />
+    <published>2025-07-24T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Operating income for 2024-06-30, $42.05M to $54.41M.</summary>
+    <content type="html">&lt;p&gt;MCGRATH RENTCORP filed a 10-Q on 2025-07-24 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$42.05M&lt;/td&gt;&lt;td&gt;$54.41M&lt;/td&gt;&lt;td&gt;+29.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$84.78M&lt;/td&gt;&lt;td&gt;$106.50M&lt;/td&gt;&lt;td&gt;+25.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$61.37M&lt;/td&gt;&lt;td&gt;$49.00M&lt;/td&gt;&lt;td&gt;-20.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$121.19M&lt;/td&gt;&lt;td&gt;$99.47M&lt;/td&gt;&lt;td&gt;-17.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/752714.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:752714:0000950170-25-057987</id>
+    <title>MCGRATH RENTCORP: 2 reported figures changed in a 10-Q filed 2025-04-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/752714/000095017025057987/0000950170-25-057987-index.htm" />
+    <published>2025-04-24T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Operating income for 2024-03-31, $42.73M to $52.09M.</summary>
+    <content type="html">&lt;p&gt;MCGRATH RENTCORP filed a 10-Q on 2025-04-24 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$42.73M&lt;/td&gt;&lt;td&gt;$52.09M&lt;/td&gt;&lt;td&gt;+21.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$59.82M&lt;/td&gt;&lt;td&gt;$50.46M&lt;/td&gt;&lt;td&gt;-15.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/752714.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:752714:0000950170-25-023116</id>
+    <title>MCGRATH RENTCORP: 2 reported figures changed in a 10-K filed 2025-02-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/752714/000095017025023116/0000950170-25-023116-index.htm" />
+    <published>2025-02-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expense and Other Assets for 2022-12-31, $16.48M to $10.43M.</summary>
+    <content type="html">&lt;p&gt;MCGRATH RENTCORP filed a 10-K on 2025-02-19 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$16.48M&lt;/td&gt;&lt;td&gt;$10.43M&lt;/td&gt;&lt;td&gt;-36.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$29.33M&lt;/td&gt;&lt;td&gt;$28.55M&lt;/td&gt;&lt;td&gt;-2.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/752714.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:752714:0000950170-24-117031</id>
+    <title>MCGRATH RENTCORP: 1 reported figure changed in a 10-Q filed 2024-10-24</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/752714/000095017024117031/0000950170-24-117031-index.htm" />
+    <published>2024-10-24T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expense and Other Assets for 2023-09-30, $7.39M to $5.40M.</summary>
+    <content type="html">&lt;p&gt;MCGRATH RENTCORP filed a 10-Q on 2024-10-24 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$7.39M&lt;/td&gt;&lt;td&gt;$5.40M&lt;/td&gt;&lt;td&gt;-26.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/752714.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:752714:0000950170-24-086480</id>
+    <title>MCGRATH RENTCORP: 1 reported figure changed in a 10-Q filed 2024-07-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/752714/000095017024086480/0000950170-24-086480-index.htm" />
+    <published>2024-07-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expense and Other Assets for 2023-06-30, $8.50M to $1.91M.</summary>
+    <content type="html">&lt;p&gt;MCGRATH RENTCORP filed a 10-Q on 2024-07-25 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$8.50M&lt;/td&gt;&lt;td&gt;$1.91M&lt;/td&gt;&lt;td&gt;-77.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/752714.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:752714:0000950170-24-048261</id>
+    <title>MCGRATH RENTCORP: 2 reported figures changed in a 10-Q filed 2024-04-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/752714/000095017024048261/0000950170-24-048261-index.htm" />
+    <published>2024-04-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expense and Other Assets for 2023-03-31, $7.34M to $2.03M.</summary>
+    <content type="html">&lt;p&gt;MCGRATH RENTCORP filed a 10-Q on 2024-04-25 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$7.34M&lt;/td&gt;&lt;td&gt;$2.03M&lt;/td&gt;&lt;td&gt;-72.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$102.79M&lt;/td&gt;&lt;td&gt;$87.36M&lt;/td&gt;&lt;td&gt;-15.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/752714.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:752714:0000950170-24-017876</id>
+    <title>MCGRATH RENTCORP: 24 reported figures changed in a 10-K filed 2024-02-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/752714/000095017024017876/0000950170-24-017876-index.htm" />
+    <published>2024-02-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>24 changes (recast_in_later_report). Largest: Interest Expense, Debt for 2021-12-31, $10.46M to $8.24M.</summary>
+    <content type="html">&lt;p&gt;MCGRATH RENTCORP filed a 10-K on 2024-02-21 that changed 24 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Debt&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$10.46M&lt;/td&gt;&lt;td&gt;$8.24M&lt;/td&gt;&lt;td&gt;-21.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Expense, Debt&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$15.17M&lt;/td&gt;&lt;td&gt;$12.23M&lt;/td&gt;&lt;td&gt;-19.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost, Depreciation&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$91.89M&lt;/td&gt;&lt;td&gt;$75.44M&lt;/td&gt;&lt;td&gt;-17.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$148.60M&lt;/td&gt;&lt;td&gt;$123.06M&lt;/td&gt;&lt;td&gt;-17.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost, Depreciation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$96.43M&lt;/td&gt;&lt;td&gt;$80.42M&lt;/td&gt;&lt;td&gt;-16.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$171.34M&lt;/td&gt;&lt;td&gt;$142.91M&lt;/td&gt;&lt;td&gt;-16.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Lease Income, Lease Payments&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$456.03M&lt;/td&gt;&lt;td&gt;$389.66M&lt;/td&gt;&lt;td&gt;-14.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$335.81M&lt;/td&gt;&lt;td&gt;$287.27M&lt;/td&gt;&lt;td&gt;-14.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Lease Income, Lease Payments&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$390.01M&lt;/td&gt;&lt;td&gt;$333.99M&lt;/td&gt;&lt;td&gt;-14.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gross Profit&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$336.91M&lt;/td&gt;&lt;td&gt;$290.21M&lt;/td&gt;&lt;td&gt;-13.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue (Revenues)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$733.82M&lt;/td&gt;&lt;td&gt;$635.66M&lt;/td&gt;&lt;td&gt;-13.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue (Revenues)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$616.83M&lt;/td&gt;&lt;td&gt;$534.59M&lt;/td&gt;&lt;td&gt;-13.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;12 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/752714.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:752714:0000950170-23-017815</id>
+    <title>MCGRATH RENTCORP: 10 reported figures changed in a 10-Q filed 2023-05-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/752714/000095017023017815/0000950170-23-017815-index.htm" />
+    <published>2023-05-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>10 changes (recast_in_later_report). Largest: Property, Plant, and Equipment, Lessor Asset under Operating Lease, Accumulated Depreciation for 2022-12-31, $701.88M to $531.22M.</summary>
+    <content type="html">&lt;p&gt;MCGRATH RENTCORP filed a 10-Q on 2023-05-04 that changed 10 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Property, Plant, and Equipment, Lessor Asset under Operating Lease, Accumulated Depreciation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$701.88M&lt;/td&gt;&lt;td&gt;$531.22M&lt;/td&gt;&lt;td&gt;-24.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$132.31M&lt;/td&gt;&lt;td&gt;$106.40M&lt;/td&gt;&lt;td&gt;-19.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Liabilities, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$246.91M&lt;/td&gt;&lt;td&gt;$203.36M&lt;/td&gt;&lt;td&gt;-17.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Property, Plant, and Equipment, Lessor Asset under Operating Lease, before Accumulated Depreciation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.83B&lt;/td&gt;&lt;td&gt;$1.52B&lt;/td&gt;&lt;td&gt;-16.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Intangible Assets, Net (Excluding Goodwill)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$41.13M&lt;/td&gt;&lt;td&gt;$35.43M&lt;/td&gt;&lt;td&gt;-13.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Property, Plant, and Equipment, Lessor Asset under Operating Lease, after Accumulated Depreciation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.13B&lt;/td&gt;&lt;td&gt;$990.32M&lt;/td&gt;&lt;td&gt;-12.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$190.02M&lt;/td&gt;&lt;td&gt;$169.94M&lt;/td&gt;&lt;td&gt;-10.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$160.83M&lt;/td&gt;&lt;td&gt;$151.21M&lt;/td&gt;&lt;td&gt;-6.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Property, Plant, and Equipment, Excluding Lessor Asset under Operating Lease, after Accumulated Depreciation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$143.94M&lt;/td&gt;&lt;td&gt;$138.71M&lt;/td&gt;&lt;td&gt;-3.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$71.43M&lt;/td&gt;&lt;td&gt;$69.84M&lt;/td&gt;&lt;td&gt;-2.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/752714.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,11 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1404935</id>
   <title>Restatement Radar: THC THERAPEUTICS, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1404935.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1404935.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1404935:0001477932-24-007106</id>
+    <title>THC THERAPEUTICS, INC.: 5 reported figures changed in a 10-Q filed 2024-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1404935/000147793224007106/0001477932-24-007106-index.htm" />
+    <published>2024-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expense for 2023-04-30, $25 to -$39,686.</summary>
+    <content type="html">&lt;p&gt;THC THERAPEUTICS, INC. filed a 10-Q on 2024-11-13 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$25&lt;/td&gt;&lt;td&gt;-$39,686&lt;/td&gt;&lt;td&gt;-158844.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Preferred Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+900.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$141,536&lt;/td&gt;&lt;td&gt;$229,206&lt;/td&gt;&lt;td&gt;+61.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$7,159&lt;/td&gt;&lt;td&gt;$7,659&lt;/td&gt;&lt;td&gt;+7.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;$32,746&lt;/td&gt;&lt;td&gt;$34,146&lt;/td&gt;&lt;td&gt;+4.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1404935.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1404935:0001477932-24-005523</id>
+    <title>THC THERAPEUTICS, INC.: 2 reported figures changed in a 10-Q filed 2024-09-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1404935/000147793224005523/0001477932-24-005523-index.htm" />
+    <published>2024-09-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report, sign_flip). Largest: Increase (Decrease) in Prepaid Expense for 2023-01-31, -$25 to -$39,162.</summary>
+    <content type="html">&lt;p&gt;THC THERAPEUTICS, INC. filed a 10-Q on 2024-09-05 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$25&lt;/td&gt;&lt;td&gt;-$39,162&lt;/td&gt;&lt;td&gt;-156548.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$448,450&lt;/td&gt;&lt;td&gt;$448,450&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1404935.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1404935:0001477932-24-000083</id>
+    <title>THC THERAPEUTICS, INC.: 3 reported figures changed in a 10-Q filed 2024-01-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1404935/000147793224000083/0001477932-24-000083-index.htm" />
+    <published>2024-01-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Net income for 2021-10-31, $0 to -$486,437.</summary>
+    <content type="html">&lt;p&gt;THC THERAPEUTICS, INC. filed a 10-Q on 2024-01-09 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2021-10-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$486,437&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2021-10-31&lt;/td&gt;&lt;td&gt;-$2.44M&lt;/td&gt;&lt;td&gt;-$2.93M&lt;/td&gt;&lt;td&gt;-19.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-01-31&lt;/td&gt;&lt;td&gt;-$2.75M&lt;/td&gt;&lt;td&gt;-$3.23M&lt;/td&gt;&lt;td&gt;-17.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1404935.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

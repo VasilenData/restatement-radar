@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1821769</id>
   <title>Restatement Radar: NAVITAS SEMICONDUCTOR CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1821769.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1821769.json" />
   <author>
@@ -47,11 +47,56 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1821769:0001821769-25-000181</id>
-    <title>NAVITAS SEMICONDUCTOR CORP: 2 reported figures changed in a 10-Q filed 2025-08-04</title>
+    <title>NAVITAS SEMICONDUCTOR CORP: 3 reported figures changed in a 10-Q filed 2025-08-04</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1821769/000182176925000181/0001821769-25-000181-index.htm" />
     <published>2025-08-04T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>2 changes (recast_in_later_report). Largest: Accounts Receivable, Credit Loss Expense (Reversal) for 2024-06-30, $7.62M to $0.</summary>
-    <content type="html">&lt;p&gt;NAVITAS SEMICONDUCTOR CORP filed a 10-Q on 2025-08-04 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$7.62M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$1.47M&lt;/td&gt;&lt;td&gt;$1.20M&lt;/td&gt;&lt;td&gt;-18.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1821769.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Accounts Receivable, Credit Loss Expense (Reversal) for 2024-09-30, $1.05M to $7.62M.</summary>
+    <content type="html">&lt;p&gt;NAVITAS SEMICONDUCTOR CORP filed a 10-Q on 2025-08-04 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$1.05M&lt;/td&gt;&lt;td&gt;$7.62M&lt;/td&gt;&lt;td&gt;+623.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$7.62M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restructuring Charges&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$1.47M&lt;/td&gt;&lt;td&gt;$1.20M&lt;/td&gt;&lt;td&gt;-18.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1821769.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1821769:0001821769-25-000068</id>
+    <title>NAVITAS SEMICONDUCTOR CORP: 2 reported figures changed in a 10-Q filed 2025-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1821769/000182176925000068/0001821769-25-000068-index.htm" />
+    <published>2025-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Interest Income (Expense), Nonoperating for 2024-03-31, $1.68M to $2,000.</summary>
+    <content type="html">&lt;p&gt;NAVITAS SEMICONDUCTOR CORP filed a 10-Q on 2025-05-09 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), Nonoperating&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.68M&lt;/td&gt;&lt;td&gt;$2,000&lt;/td&gt;&lt;td&gt;-99.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$129.68M&lt;/td&gt;&lt;td&gt;$128.91M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1821769.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1821769:0001821769-25-000021</id>
+    <title>NAVITAS SEMICONDUCTOR CORP: 9 reported figures changed in a 10-K filed 2025-03-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1821769/000182176925000021/0001821769-25-000021-index.htm" />
+    <published>2025-03-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>9 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets for 2023-12-31, $1.17M to $2.55M.</summary>
+    <content type="html">&lt;p&gt;NAVITAS SEMICONDUCTOR CORP filed a 10-K on 2025-03-19 that changed 9 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1.17M&lt;/td&gt;&lt;td&gt;$2.55M&lt;/td&gt;&lt;td&gt;+117.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Credit Loss Expense (Reversal)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$314,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), Nonoperating&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$5.37M&lt;/td&gt;&lt;td&gt;$1.31M&lt;/td&gt;&lt;td&gt;-75.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$4.11M&lt;/td&gt;&lt;td&gt;$3.17M&lt;/td&gt;&lt;td&gt;-22.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$3.00M&lt;/td&gt;&lt;td&gt;$2.56M&lt;/td&gt;&lt;td&gt;-14.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$12.20M&lt;/td&gt;&lt;td&gt;$13.68M&lt;/td&gt;&lt;td&gt;+12.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$40.10M&lt;/td&gt;&lt;td&gt;-$41.38M&lt;/td&gt;&lt;td&gt;-3.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$88.38M&lt;/td&gt;&lt;td&gt;$89.66M&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$152.84M&lt;/td&gt;&lt;td&gt;$151.89M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1821769.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1821769:0001821769-24-000122</id>
+    <title>NAVITAS SEMICONDUCTOR CORP: 2 reported figures changed in a 10-Q filed 2024-11-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1821769/000182176924000122/0001821769-24-000122-index.htm" />
+    <published>2024-11-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Interest Income (Expense), Nonoperating for 2023-09-30, $1.70M to $47,000.</summary>
+    <content type="html">&lt;p&gt;NAVITAS SEMICONDUCTOR CORP filed a 10-Q on 2024-11-05 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), Nonoperating&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$1.70M&lt;/td&gt;&lt;td&gt;$47,000&lt;/td&gt;&lt;td&gt;-97.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), Nonoperating&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$3.40M&lt;/td&gt;&lt;td&gt;$1.30M&lt;/td&gt;&lt;td&gt;-61.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1821769.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1821769:0001821769-24-000094</id>
+    <title>NAVITAS SEMICONDUCTOR CORP: 8 reported figures changed in a 10-Q filed 2024-08-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1821769/000182176924000094/0001821769-24-000094-index.htm" />
+    <published>2024-08-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report). Largest: Interest Income (Expense), Nonoperating for 2023-06-30, $806,000 to $347,000.</summary>
+    <content type="html">&lt;p&gt;NAVITAS SEMICONDUCTOR CORP filed a 10-Q on 2024-08-05 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), Nonoperating&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$806,000&lt;/td&gt;&lt;td&gt;$347,000&lt;/td&gt;&lt;td&gt;-56.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), Nonoperating&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.71M&lt;/td&gt;&lt;td&gt;$1.25M&lt;/td&gt;&lt;td&gt;-26.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$5.33M&lt;/td&gt;&lt;td&gt;$6.70M&lt;/td&gt;&lt;td&gt;+25.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Other Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$26.64M&lt;/td&gt;&lt;td&gt;$24.74M&lt;/td&gt;&lt;td&gt;-7.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$6.62M&lt;/td&gt;&lt;td&gt;$6.18M&lt;/td&gt;&lt;td&gt;-6.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Inventory, Net&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$23.17M&lt;/td&gt;&lt;td&gt;$22.23M&lt;/td&gt;&lt;td&gt;-4.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$50.38M&lt;/td&gt;&lt;td&gt;$48.49M&lt;/td&gt;&lt;td&gt;-3.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$208.48M&lt;/td&gt;&lt;td&gt;$207.11M&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1821769.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1821769:0001821769-24-000064</id>
+    <title>NAVITAS SEMICONDUCTOR CORP: 2 reported figures changed in a 10-Q filed 2024-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1821769/000182176924000064/0001821769-24-000064-index.htm" />
+    <published>2024-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2023-03-31, -$85,000 to -$86,000.</summary>
+    <content type="html">&lt;p&gt;NAVITAS SEMICONDUCTOR CORP filed a 10-Q on 2024-05-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$85,000&lt;/td&gt;&lt;td&gt;-$86,000&lt;/td&gt;&lt;td&gt;-1.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Amortization of Intangible Assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$4.50M&lt;/td&gt;&lt;td&gt;$4.54M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1821769.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

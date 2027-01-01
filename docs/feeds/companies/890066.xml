@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:890066</id>
   <title>Restatement Radar: GLEN BURNIE BANCORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/890066.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/890066.json" />
   <author>
@@ -11,21 +11,21 @@
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:890066:0001104659-25-112301</id>
-    <title>GLEN BURNIE BANCORP: 1 reported figure changed in a 10-Q filed 2025-11-14</title>
+    <title>GLEN BURNIE BANCORP: 7 reported figures changed in a 10-Q filed 2025-11-14</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/890066/000110465925112301/0001104659-25-112301-index.htm" />
     <published>2025-11-14T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Provision for Loan, Lease, and Other Losses for 2024-09-30, $79,000 to $105,000.</summary>
-    <content type="html">&lt;p&gt;GLEN BURNIE BANCORP filed a 10-Q on 2025-11-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$79,000&lt;/td&gt;&lt;td&gt;$105,000&lt;/td&gt;&lt;td&gt;+32.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/890066.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Provision for Loan, Lease, and Other Losses for 2024-09-30, $79,000 to $105,000.</summary>
+    <content type="html">&lt;p&gt;GLEN BURNIE BANCORP filed a 10-Q on 2025-11-14 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$79,000&lt;/td&gt;&lt;td&gt;$105,000&lt;/td&gt;&lt;td&gt;+32.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$617,000&lt;/td&gt;&lt;td&gt;$493,000&lt;/td&gt;&lt;td&gt;-20.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$773,000&lt;/td&gt;&lt;td&gt;$897,000&lt;/td&gt;&lt;td&gt;+16.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), after Provision for Loan Loss&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$7.41M&lt;/td&gt;&lt;td&gt;$7.28M&lt;/td&gt;&lt;td&gt;-1.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$8.77M&lt;/td&gt;&lt;td&gt;$8.65M&lt;/td&gt;&lt;td&gt;-1.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), after Provision for Loan Loss&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$2.74M&lt;/td&gt;&lt;td&gt;$2.72M&lt;/td&gt;&lt;td&gt;-1.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$3.02M&lt;/td&gt;&lt;td&gt;$2.99M&lt;/td&gt;&lt;td&gt;-0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/890066.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:890066:0001558370-25-011525</id>
-    <title>GLEN BURNIE BANCORP: 1 reported figure changed in a 10-Q filed 2025-08-14</title>
+    <title>GLEN BURNIE BANCORP: 7 reported figures changed in a 10-Q filed 2025-08-14</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/890066/000155837025011525/0001558370-25-011525-index.htm" />
     <published>2025-08-14T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Provision for Loan, Lease, and Other Losses for 2024-06-30, $525,000 to $600,000.</summary>
-    <content type="html">&lt;p&gt;GLEN BURNIE BANCORP filed a 10-Q on 2025-08-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$525,000&lt;/td&gt;&lt;td&gt;$600,000&lt;/td&gt;&lt;td&gt;+14.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/890066.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities for 2024-06-30, $24,000 to -$74,000.</summary>
+    <content type="html">&lt;p&gt;GLEN BURNIE BANCORP filed a 10-Q on 2025-08-14 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$24,000&lt;/td&gt;&lt;td&gt;-$74,000&lt;/td&gt;&lt;td&gt;-408.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$525,000&lt;/td&gt;&lt;td&gt;$600,000&lt;/td&gt;&lt;td&gt;+14.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$694,000&lt;/td&gt;&lt;td&gt;$792,000&lt;/td&gt;&lt;td&gt;+14.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), after Provision for Loan Loss&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$2.26M&lt;/td&gt;&lt;td&gt;$2.19M&lt;/td&gt;&lt;td&gt;-3.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$2.89M&lt;/td&gt;&lt;td&gt;$2.82M&lt;/td&gt;&lt;td&gt;-2.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), after Provision for Loan Loss&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$4.66M&lt;/td&gt;&lt;td&gt;$4.57M&lt;/td&gt;&lt;td&gt;-2.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$5.75M&lt;/td&gt;&lt;td&gt;$5.66M&lt;/td&gt;&lt;td&gt;-1.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/890066.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:890066:0001558370-25-008010</id>
@@ -35,5 +35,32 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Net income for 2024-03-31, $3,000 to $3,158.</summary>
     <content type="html">&lt;p&gt;GLEN BURNIE BANCORP filed a 10-Q on 2025-05-20 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$3,000&lt;/td&gt;&lt;td&gt;$3,158&lt;/td&gt;&lt;td&gt;+5.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/890066.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:890066:0001558370-25-004608</id>
+    <title>GLEN BURNIE BANCORP: 3 reported figures changed in a 10-K filed 2025-04-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/890066/000155837025004608/0001558370-25-004608-index.htm" />
+    <published>2025-04-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Depreciation, Amortization and Accretion, Net for 2023-12-31, $119,000 to $227,000.</summary>
+    <content type="html">&lt;p&gt;GLEN BURNIE BANCORP filed a 10-K on 2025-04-08 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Amortization and Accretion, Net&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$119,000&lt;/td&gt;&lt;td&gt;$227,000&lt;/td&gt;&lt;td&gt;+90.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$3,158&lt;/td&gt;&lt;td&gt;$3,000&lt;/td&gt;&lt;td&gt;-5.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$78,000&lt;/td&gt;&lt;td&gt;$79,000&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/890066.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:890066:0001558370-24-003766</id>
+    <title>GLEN BURNIE BANCORP: 1 reported figure changed in a 10-K filed 2024-03-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/890066/000155837024003766/0001558370-24-003766-index.htm" />
+    <published>2024-03-22T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Provision for Loan, Lease, and Other Losses for 2022-06-30, -$116,000 to -$117,000.</summary>
+    <content type="html">&lt;p&gt;GLEN BURNIE BANCORP filed a 10-K on 2024-03-22 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$116,000&lt;/td&gt;&lt;td&gt;-$117,000&lt;/td&gt;&lt;td&gt;-0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/890066.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:890066:0001558370-23-014458</id>
+    <title>GLEN BURNIE BANCORP: 1 reported figure changed in a 10-Q filed 2023-08-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/890066/000155837023014458/0001558370-23-014458-index.htm" />
+    <published>2023-08-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Provision for Loan, Lease, and Other Losses for 2022-06-30, -$117,000 to -$116,000.</summary>
+    <content type="html">&lt;p&gt;GLEN BURNIE BANCORP filed a 10-Q on 2023-08-10 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Provision for Loan, Lease, and Other Losses&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$117,000&lt;/td&gt;&lt;td&gt;-$116,000&lt;/td&gt;&lt;td&gt;+0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/890066.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

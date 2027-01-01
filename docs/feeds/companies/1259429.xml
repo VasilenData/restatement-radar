@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1259429</id>
   <title>Restatement Radar: OXFORD SQUARE CAPITAL CORP.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1259429.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1259429.json" />
   <author>
@@ -17,5 +17,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Gain (Loss) on Extinguishment of Debt for 2023-12-31, -$190,353 to -$17.25M.</summary>
     <content type="html">&lt;p&gt;OXFORD SQUARE CAPITAL CORP. filed a 10-K on 2026-03-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$190,353&lt;/td&gt;&lt;td&gt;-$17.25M&lt;/td&gt;&lt;td&gt;-8960.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1259429.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1259429:0001213900-25-037835</id>
+    <title>OXFORD SQUARE CAPITAL CORP.: 1 reported figure changed in a 10-Q filed 2025-05-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1259429/000121390025037835/0001213900-25-037835-index.htm" />
+    <published>2025-05-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Operating Expenses for 2024-03-31, $3.81M to $4.14M.</summary>
+    <content type="html">&lt;p&gt;OXFORD SQUARE CAPITAL CORP. filed a 10-Q on 2025-05-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$3.81M&lt;/td&gt;&lt;td&gt;$4.14M&lt;/td&gt;&lt;td&gt;+8.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1259429.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1259429:0001213900-24-095076</id>
+    <title>OXFORD SQUARE CAPITAL CORP.: 4 reported figures changed in a 10-Q filed 2024-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1259429/000121390024095076/0001213900-24-095076-index.htm" />
+    <published>2024-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Stockholders' Equity, Period Increase (Decrease) for 2023-09-30, -$1.52M to -$12.90M.</summary>
+    <content type="html">&lt;p&gt;OXFORD SQUARE CAPITAL CORP. filed a 10-Q on 2024-11-07 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stockholders&amp;#x27; Equity, Period Increase (Decrease)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$1.52M&lt;/td&gt;&lt;td&gt;-$12.90M&lt;/td&gt;&lt;td&gt;-750.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stockholders&amp;#x27; Equity, Period Increase (Decrease)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$22.22M&lt;/td&gt;&lt;td&gt;-$23.37M&lt;/td&gt;&lt;td&gt;-205.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Net&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$13.05M&lt;/td&gt;&lt;td&gt;$6.44M&lt;/td&gt;&lt;td&gt;-50.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Net&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$39.50M&lt;/td&gt;&lt;td&gt;$19.60M&lt;/td&gt;&lt;td&gt;-50.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1259429.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1259429:0001213900-24-068478</id>
+    <title>OXFORD SQUARE CAPITAL CORP.: 6 reported figures changed in a 10-Q filed 2024-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1259429/000121390024068478/0001213900-24-068478-index.htm" />
+    <published>2024-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Stockholders' Equity, Period Increase (Decrease) for 2023-06-30, $23.74M to -$10.47M.</summary>
+    <content type="html">&lt;p&gt;OXFORD SQUARE CAPITAL CORP. filed a 10-Q on 2024-08-14 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stockholders&amp;#x27; Equity, Period Increase (Decrease)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$23.74M&lt;/td&gt;&lt;td&gt;-$10.47M&lt;/td&gt;&lt;td&gt;-144.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stockholders&amp;#x27; Equity, Period Increase (Decrease)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$22.57M&lt;/td&gt;&lt;td&gt;-$5.24M&lt;/td&gt;&lt;td&gt;-123.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Net&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$13.51M&lt;/td&gt;&lt;td&gt;$6.67M&lt;/td&gt;&lt;td&gt;-50.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Net&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$26.45M&lt;/td&gt;&lt;td&gt;$13.16M&lt;/td&gt;&lt;td&gt;-50.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$730,149&lt;/td&gt;&lt;td&gt;$430,149&lt;/td&gt;&lt;td&gt;-41.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.10M&lt;/td&gt;&lt;td&gt;$803,322&lt;/td&gt;&lt;td&gt;-27.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1259429.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1259429:0001213900-24-039266</id>
+    <title>OXFORD SQUARE CAPITAL CORP.: 1 reported figure changed in a 10-Q filed 2024-05-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1259429/000121390024039266/0001213900-24-039266-index.htm" />
+    <published>2024-05-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Investment Income, Net for 2023-03-31, $12.94M to $6.49M.</summary>
+    <content type="html">&lt;p&gt;OXFORD SQUARE CAPITAL CORP. filed a 10-Q on 2024-05-03 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Net&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$12.94M&lt;/td&gt;&lt;td&gt;$6.49M&lt;/td&gt;&lt;td&gt;-49.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1259429.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1259429:0001213900-24-023660</id>
+    <title>OXFORD SQUARE CAPITAL CORP.: 4 reported figures changed in a 10-K filed 2024-03-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1259429/000121390024023660/0001213900-24-023660-index.htm" />
+    <published>2024-03-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Investment Owned, Cost for 2022-12-31, $16.84M to $314.70M.</summary>
+    <content type="html">&lt;p&gt;OXFORD SQUARE CAPITAL CORP. filed a 10-K on 2024-03-19 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Owned, Cost&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$16.84M&lt;/td&gt;&lt;td&gt;$314.70M&lt;/td&gt;&lt;td&gt;+1769.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Net&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$37.18M&lt;/td&gt;&lt;td&gt;$16.10M&lt;/td&gt;&lt;td&gt;-56.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$43.12M&lt;/td&gt;&lt;td&gt;$20.69M&lt;/td&gt;&lt;td&gt;-52.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$835,912&lt;/td&gt;&lt;td&gt;$583,740&lt;/td&gt;&lt;td&gt;-30.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1259429.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

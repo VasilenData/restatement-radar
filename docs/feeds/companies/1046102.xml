@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1046102</id>
   <title>Restatement Radar: RB GLOBAL INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1046102.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1046102.json" />
   <author>
@@ -44,5 +44,59 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Common Stock, Value, Issued for 2024-12-31, $4.16B to $4.26B.</summary>
     <content type="html">&lt;p&gt;RB GLOBAL INC. filed a 10-Q on 2025-05-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$4.16B&lt;/td&gt;&lt;td&gt;$4.26B&lt;/td&gt;&lt;td&gt;+2.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1046102.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1046102:0001628280-25-008201</id>
+    <title>RB GLOBAL INC.: 2 reported figures changed in a 10-K filed 2025-02-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1046102/000162828025008201/0001628280-25-008201-index.htm" />
+    <published>2025-02-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Comprehensive Income (Loss), Net of Tax, Attributable to Noncontrolling Interest for 2022-12-31, $78,000 to -$100,000.</summary>
+    <content type="html">&lt;p&gt;RB GLOBAL INC. filed a 10-K on 2025-02-26 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$78,000&lt;/td&gt;&lt;td&gt;-$100,000&lt;/td&gt;&lt;td&gt;-228.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$10.00M&lt;/td&gt;&lt;td&gt;$3.00M&lt;/td&gt;&lt;td&gt;-70.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1046102.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1046102:0001628280-24-046505</id>
+    <title>RB GLOBAL INC.: 1 reported figure changed in a 10-Q filed 2024-11-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1046102/000162828024046505/0001628280-24-046505-index.htm" />
+    <published>2024-11-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Finance Lease, Principal Payments for 2023-09-30, $8.30M to $13.60M.</summary>
+    <content type="html">&lt;p&gt;RB GLOBAL INC. filed a 10-Q on 2024-11-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finance Lease, Principal Payments&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$8.30M&lt;/td&gt;&lt;td&gt;$13.60M&lt;/td&gt;&lt;td&gt;+63.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1046102.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1046102:0001628280-24-034972</id>
+    <title>RB GLOBAL INC.: 3 reported figures changed in a 10-Q filed 2024-08-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1046102/000162828024034972/0001628280-24-034972-index.htm" />
+    <published>2024-08-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: APIC, Share-Based Payment Arrangement, Option, Increase for Cost Recognition for 2023-06-30, $2.00M to $11.90M.</summary>
+    <content type="html">&lt;p&gt;RB GLOBAL INC. filed a 10-Q on 2024-08-06 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Option, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;$11.90M&lt;/td&gt;&lt;td&gt;+495.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Option, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$4.70M&lt;/td&gt;&lt;td&gt;$22.60M&lt;/td&gt;&lt;td&gt;+380.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finance Lease, Principal Payments&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$6.00M&lt;/td&gt;&lt;td&gt;$9.00M&lt;/td&gt;&lt;td&gt;+50.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1046102.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1046102:0001628280-24-022241</id>
+    <title>RB GLOBAL INC.: 1 reported figure changed in a 10-Q filed 2024-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1046102/000162828024022241/0001628280-24-022241-index.htm" />
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: APIC, Share-Based Payment Arrangement, Option, Increase for Cost Recognition for 2023-03-31, $2.60M to $10.90M.</summary>
+    <content type="html">&lt;p&gt;RB GLOBAL INC. filed a 10-Q on 2024-05-09 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Option, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$2.60M&lt;/td&gt;&lt;td&gt;$10.90M&lt;/td&gt;&lt;td&gt;+319.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1046102.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1046102:0001628280-24-007570</id>
+    <title>RB GLOBAL INC.: 28 reported figures changed in a 10-K filed 2024-02-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1046102/000162828024007570/0001628280-24-007570-index.htm" />
+    <published>2024-02-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>28 changes (recast_in_later_report). Largest: APIC, Share-Based Payment Arrangement, Option, Increase for Cost Recognition for 2022-12-31, $12.14M to $34.20M.</summary>
+    <content type="html">&lt;p&gt;RB GLOBAL INC. filed a 10-K on 2024-02-28 that changed 28 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Option, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$12.14M&lt;/td&gt;&lt;td&gt;$34.20M&lt;/td&gt;&lt;td&gt;+181.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;APIC, Share-Based Payment Arrangement, Option, Increase for Cost Recognition&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$8.37M&lt;/td&gt;&lt;td&gt;$20.60M&lt;/td&gt;&lt;td&gt;+146.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$2.75M&lt;/td&gt;&lt;td&gt;$4.00M&lt;/td&gt;&lt;td&gt;+45.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$4.08M&lt;/td&gt;&lt;td&gt;$2.70M&lt;/td&gt;&lt;td&gt;-33.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$253,000&lt;/td&gt;&lt;td&gt;-$300,000&lt;/td&gt;&lt;td&gt;-18.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$340,000&lt;/td&gt;&lt;td&gt;-$300,000&lt;/td&gt;&lt;td&gt;+11.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unrealized Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$107,000&lt;/td&gt;&lt;td&gt;$100,000&lt;/td&gt;&lt;td&gt;-6.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss), Foreign Currency Transaction, before Tax&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$954,000&lt;/td&gt;&lt;td&gt;$1.00M&lt;/td&gt;&lt;td&gt;+4.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Derivative, Gain (Loss) on Derivative, Net&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$1.25M&lt;/td&gt;&lt;td&gt;-$1.20M&lt;/td&gt;&lt;td&gt;+3.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Repayments of) Short-Term Debt&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$776,000&lt;/td&gt;&lt;td&gt;$800,000&lt;/td&gt;&lt;td&gt;+3.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Derivative, Gain (Loss) on Derivative, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.26M&lt;/td&gt;&lt;td&gt;$1.30M&lt;/td&gt;&lt;td&gt;+2.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Noncontrolling Interests&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$5.56M&lt;/td&gt;&lt;td&gt;$5.70M&lt;/td&gt;&lt;td&gt;+2.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;16 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1046102.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1046102:0001558370-23-009098</id>
+    <title>RB GLOBAL INC.: 5 reported figures changed in a 10-Q filed 2023-05-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1046102/000155837023009098/0001558370-23-009098-index.htm" />
+    <published>2023-05-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2022-12-31, $147.29M to $35.40M.</summary>
+    <content type="html">&lt;p&gt;RB GLOBAL INC. filed a 10-Q on 2023-05-10 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$147.29M&lt;/td&gt;&lt;td&gt;$35.40M&lt;/td&gt;&lt;td&gt;-76.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$163.38M&lt;/td&gt;&lt;td&gt;$40.40M&lt;/td&gt;&lt;td&gt;-75.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$294.76M&lt;/td&gt;&lt;td&gt;$258.70M&lt;/td&gt;&lt;td&gt;-12.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$466,000&lt;/td&gt;&lt;td&gt;$500,000&lt;/td&gt;&lt;td&gt;+7.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3.27M&lt;/td&gt;&lt;td&gt;$3.30M&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1046102.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

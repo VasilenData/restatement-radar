@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:33002</id>
   <title>Restatement Radar: ENNIS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/33002.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/33002.json" />
   <author>
@@ -20,11 +20,56 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:33002:0001193125-25-229282</id>
-    <title>ENNIS, INC.: 1 reported figure changed in a 10-Q filed 2025-10-03</title>
+    <title>ENNIS, INC.: 3 reported figures changed in a 10-Q filed 2025-10-03</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/33002/000119312525229282/0001193125-25-229282-index.htm" />
     <published>2025-10-03T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Accounts Receivable, after Allowance for Credit Loss, Current for 2025-02-28, $38.75M to $37.04M.</summary>
-    <content type="html">&lt;p&gt;ENNIS, INC. filed a 10-Q on 2025-10-03 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2025-02-28&lt;/td&gt;&lt;td&gt;$38.75M&lt;/td&gt;&lt;td&gt;$37.04M&lt;/td&gt;&lt;td&gt;-4.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/33002.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax for 2024-08-31, -$39,000 to $1.15M.</summary>
+    <content type="html">&lt;p&gt;ENNIS, INC. filed a 10-Q on 2025-10-03 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;-$39,000&lt;/td&gt;&lt;td&gt;$1.15M&lt;/td&gt;&lt;td&gt;+3043.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;-$132,000&lt;/td&gt;&lt;td&gt;$1.02M&lt;/td&gt;&lt;td&gt;+875.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2025-02-28&lt;/td&gt;&lt;td&gt;$38.75M&lt;/td&gt;&lt;td&gt;$37.04M&lt;/td&gt;&lt;td&gt;-4.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/33002.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:33002:0000950170-25-070268</id>
+    <title>ENNIS, INC.: 2 reported figures changed in a 10-K filed 2025-05-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/33002/000095017025070268/0000950170-25-070268-index.htm" />
+    <published>2025-05-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Pension Cost (Reversal of Cost) for 2023-02-28, $894,000 to $2.89M.</summary>
+    <content type="html">&lt;p&gt;ENNIS, INC. filed a 10-K on 2025-05-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Pension Cost (Reversal of Cost)&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$894,000&lt;/td&gt;&lt;td&gt;$2.89M&lt;/td&gt;&lt;td&gt;+223.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Pension Cost (Reversal of Cost)&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$719,000&lt;/td&gt;&lt;td&gt;$1.92M&lt;/td&gt;&lt;td&gt;+166.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/33002.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:33002:0000950170-24-112399</id>
+    <title>ENNIS, INC.: 2 reported figures changed in a 10-Q filed 2024-10-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/33002/000095017024112399/0000950170-24-112399-index.htm" />
+    <published>2024-10-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2023-08-31, $1.04M to -$655,000.</summary>
+    <content type="html">&lt;p&gt;ENNIS, INC. filed a 10-Q on 2024-10-03 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;$1.04M&lt;/td&gt;&lt;td&gt;-$655,000&lt;/td&gt;&lt;td&gt;-163.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;$577,000&lt;/td&gt;&lt;td&gt;-$301,000&lt;/td&gt;&lt;td&gt;-152.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/33002.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:33002:0000950170-24-077829</id>
+    <title>ENNIS, INC.: 1 reported figure changed in a 10-Q filed 2024-06-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/33002/000095017024077829/0000950170-24-077829-index.htm" />
+    <published>2024-06-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2023-05-31, $462,000 to -$354,000.</summary>
+    <content type="html">&lt;p&gt;ENNIS, INC. filed a 10-Q on 2024-06-26 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;$462,000&lt;/td&gt;&lt;td&gt;-$354,000&lt;/td&gt;&lt;td&gt;-176.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/33002.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:33002:0000950170-24-057691</id>
+    <title>ENNIS, INC.: 2 reported figures changed in a 10-K filed 2024-05-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/33002/000095017024057691/0000950170-24-057691-index.htm" />
+    <published>2024-05-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Interest expense for 2023-02-28, $0 to -$771,000.</summary>
+    <content type="html">&lt;p&gt;ENNIS, INC. filed a 10-K on 2024-05-10 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$771,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;-$1.22M&lt;/td&gt;&lt;td&gt;-$1.99M&lt;/td&gt;&lt;td&gt;-63.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/33002.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:33002:0000950170-24-002337</id>
+    <title>ENNIS, INC.: 2 reported figures changed in a 10-Q filed 2024-01-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/33002/000095017024002337/0000950170-24-002337-index.htm" />
+    <published>2024-01-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2022-11-30, -$496,000 to -$728,000.</summary>
+    <content type="html">&lt;p&gt;ENNIS, INC. filed a 10-Q on 2024-01-05 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;-$496,000&lt;/td&gt;&lt;td&gt;-$728,000&lt;/td&gt;&lt;td&gt;-46.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;-$1.01M&lt;/td&gt;&lt;td&gt;-$1.33M&lt;/td&gt;&lt;td&gt;-31.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/33002.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

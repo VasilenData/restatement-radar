@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1320461</id>
   <title>Restatement Radar: COOPER-STANDARD HOLDINGS INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1320461.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1320461.json" />
   <author>
@@ -29,11 +29,47 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1320461:0001320461-25-000087</id>
-    <title>COOPER-STANDARD HOLDINGS INC.: 4 reported figures changed in a 10-Q filed 2025-05-02</title>
+    <title>COOPER-STANDARD HOLDINGS INC.: 5 reported figures changed in a 10-Q filed 2025-05-02</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1320461/000132046125000087/0001320461-25-000087-index.htm" />
     <published>2025-05-02T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>4 changes (recast_in_later_report). Largest: Other Assets, Noncurrent for 2024-12-31, $63.83M to $127.07M.</summary>
-    <content type="html">&lt;p&gt;COOPER-STANDARD HOLDINGS INC. filed a 10-Q on 2025-05-02 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$63.83M&lt;/td&gt;&lt;td&gt;$127.07M&lt;/td&gt;&lt;td&gt;+99.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$30.35M&lt;/td&gt;&lt;td&gt;$41.92M&lt;/td&gt;&lt;td&gt;+38.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$40.52M&lt;/td&gt;&lt;td&gt;$44.32M&lt;/td&gt;&lt;td&gt;+9.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$116.62M&lt;/td&gt;&lt;td&gt;$111.50M&lt;/td&gt;&lt;td&gt;-4.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1320461.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2024-03-31, $0 to -$5,000.</summary>
+    <content type="html">&lt;p&gt;COOPER-STANDARD HOLDINGS INC. filed a 10-Q on 2025-05-02 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$5,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$63.83M&lt;/td&gt;&lt;td&gt;$127.07M&lt;/td&gt;&lt;td&gt;+99.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$30.35M&lt;/td&gt;&lt;td&gt;$41.92M&lt;/td&gt;&lt;td&gt;+38.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$40.52M&lt;/td&gt;&lt;td&gt;$44.32M&lt;/td&gt;&lt;td&gt;+9.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$116.62M&lt;/td&gt;&lt;td&gt;$111.50M&lt;/td&gt;&lt;td&gt;-4.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1320461.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1320461:0001320461-25-000033</id>
+    <title>COOPER-STANDARD HOLDINGS INC.: 6 reported figures changed in a 10-K filed 2025-02-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1320461/000132046125000033/0001320461-25-000033-index.htm" />
+    <published>2025-02-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report, sign_flip). Largest: Gain (Loss) on Disposition of Property Plant Equipment for 2022-12-31, -$33.39M to $33.39M.</summary>
+    <content type="html">&lt;p&gt;COOPER-STANDARD HOLDINGS INC. filed a 10-K on 2025-02-14 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Property Plant Equipment&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$33.39M&lt;/td&gt;&lt;td&gt;$33.39M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$655,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$439,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$40.14M&lt;/td&gt;&lt;td&gt;$28.91M&lt;/td&gt;&lt;td&gt;-28.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$90.77M&lt;/td&gt;&lt;td&gt;$66.98M&lt;/td&gt;&lt;td&gt;-26.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$58.05M&lt;/td&gt;&lt;td&gt;$52.84M&lt;/td&gt;&lt;td&gt;-9.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1320461.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1320461:0001320461-24-000078</id>
+    <title>COOPER-STANDARD HOLDINGS INC.: 4 reported figures changed in a 10-Q filed 2024-05-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1320461/000132046124000078/0001320461-24-000078-index.htm" />
+    <published>2024-05-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Assets, Current for 2023-12-31, $28.91M to $40.14M.</summary>
+    <content type="html">&lt;p&gt;COOPER-STANDARD HOLDINGS INC. filed a 10-Q on 2024-05-07 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$28.91M&lt;/td&gt;&lt;td&gt;$40.14M&lt;/td&gt;&lt;td&gt;+38.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$66.98M&lt;/td&gt;&lt;td&gt;$90.77M&lt;/td&gt;&lt;td&gt;+35.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$48.39M&lt;/td&gt;&lt;td&gt;-$36.99M&lt;/td&gt;&lt;td&gt;+23.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$52.84M&lt;/td&gt;&lt;td&gt;$58.05M&lt;/td&gt;&lt;td&gt;+9.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1320461.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1320461:0001320461-24-000034</id>
+    <title>COOPER-STANDARD HOLDINGS INC.: 4 reported figures changed in a 10-K filed 2024-02-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1320461/000132046124000034/0001320461-24-000034-index.htm" />
+    <published>2024-02-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report, sign_flip). Largest: Gain (Loss) on Disposition of Property Plant Equipment for 2022-12-31, $33.39M to -$33.39M.</summary>
+    <content type="html">&lt;p&gt;COOPER-STANDARD HOLDINGS INC. filed a 10-K on 2024-02-16 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Disposition of Property Plant Equipment&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$33.39M&lt;/td&gt;&lt;td&gt;-$33.39M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$101.52M&lt;/td&gt;&lt;td&gt;$57.11M&lt;/td&gt;&lt;td&gt;-43.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$90.78M&lt;/td&gt;&lt;td&gt;$70.93M&lt;/td&gt;&lt;td&gt;-21.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$41.55M&lt;/td&gt;&lt;td&gt;$34.50M&lt;/td&gt;&lt;td&gt;-17.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1320461.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1320461:0001320461-23-000079</id>
+    <title>COOPER-STANDARD HOLDINGS INC.: 2 reported figures changed in a 10-Q filed 2023-05-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1320461/000132046123000079/0001320461-23-000079-index.htm" />
+    <published>2023-05-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Assets, Noncurrent for 2022-12-31, $70.93M to $90.78M.</summary>
+    <content type="html">&lt;p&gt;COOPER-STANDARD HOLDINGS INC. filed a 10-Q on 2023-05-04 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$70.93M&lt;/td&gt;&lt;td&gt;$90.78M&lt;/td&gt;&lt;td&gt;+28.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$34.50M&lt;/td&gt;&lt;td&gt;$41.55M&lt;/td&gt;&lt;td&gt;+20.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1320461.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:811830</id>
   <title>Restatement Radar: SANTANDER HOLDINGS USA, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/811830.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811830.json" />
   <author>
@@ -19,12 +19,75 @@
     <content type="html">&lt;p&gt;SANTANDER HOLDINGS USA, INC. filed a 10-K on 2026-03-02 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Sale of Other Investments&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$409.58M&lt;/td&gt;&lt;td&gt;$709.58M&lt;/td&gt;&lt;td&gt;+73.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$2.50B&lt;/td&gt;&lt;td&gt;$2.46B&lt;/td&gt;&lt;td&gt;-1.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restricted Cash&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$5.55B&lt;/td&gt;&lt;td&gt;$5.50B&lt;/td&gt;&lt;td&gt;-0.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811830.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811830:0000811830-25-000045</id>
+    <title>SANTANDER HOLDINGS USA, INC.: 1 reported figure changed in a 10-Q filed 2025-11-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811830/000081183025000045/0000811830-25-000045-index.htm" />
+    <published>2025-11-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2024-09-30, $26.33M to $77.61M.</summary>
+    <content type="html">&lt;p&gt;SANTANDER HOLDINGS USA, INC. filed a 10-Q on 2025-11-03 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$26.33M&lt;/td&gt;&lt;td&gt;$77.61M&lt;/td&gt;&lt;td&gt;+194.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811830.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811830:0000811830-25-000033</id>
+    <title>SANTANDER HOLDINGS USA, INC.: 1 reported figure changed in a 10-Q filed 2025-07-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811830/000081183025000033/0000811830-25-000033-index.htm" />
+    <published>2025-07-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2024-06-30, $19.59M to $70.87M.</summary>
+    <content type="html">&lt;p&gt;SANTANDER HOLDINGS USA, INC. filed a 10-Q on 2025-07-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$19.59M&lt;/td&gt;&lt;td&gt;$70.87M&lt;/td&gt;&lt;td&gt;+261.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811830.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:811830:0000811830-25-000023</id>
-    <title>SANTANDER HOLDINGS USA, INC.: 1 reported figure changed in a 10-Q filed 2025-05-01</title>
+    <title>SANTANDER HOLDINGS USA, INC.: 2 reported figures changed in a 10-Q filed 2025-05-01</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811830/000081183025000023/0000811830-25-000023-index.htm" />
     <published>2025-05-01T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment for 2024-12-31, $2.46B to $2.50B.</summary>
-    <content type="html">&lt;p&gt;SANTANDER HOLDINGS USA, INC. filed a 10-Q on 2025-05-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$2.46B&lt;/td&gt;&lt;td&gt;$2.50B&lt;/td&gt;&lt;td&gt;+1.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811830.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment for 2024-12-31, $2.46B to $2.50B.</summary>
+    <content type="html">&lt;p&gt;SANTANDER HOLDINGS USA, INC. filed a 10-Q on 2025-05-01 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$2.46B&lt;/td&gt;&lt;td&gt;$2.50B&lt;/td&gt;&lt;td&gt;+1.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restricted Cash&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$5.37B&lt;/td&gt;&lt;td&gt;$5.40B&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811830.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811830:0000811830-25-000012</id>
+    <title>SANTANDER HOLDINGS USA, INC.: 2 reported figures changed in a 10-K filed 2025-03-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811830/000081183025000012/0000811830-25-000012-index.htm" />
+    <published>2025-03-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Payment for Origination, Loan, Mortgage, Held-for-Sale for 2023-12-31, $0 to $18.77M.</summary>
+    <content type="html">&lt;p&gt;SANTANDER HOLDINGS USA, INC. filed a 10-K on 2025-03-03 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payment for Origination, Loan, Mortgage, Held-for-Sale&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$18.77M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restricted Cash&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$6.35B&lt;/td&gt;&lt;td&gt;$6.30B&lt;/td&gt;&lt;td&gt;-0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811830.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811830:0000811830-24-000043</id>
+    <title>SANTANDER HOLDINGS USA, INC.: 1 reported figure changed in a 10-Q filed 2024-08-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811830/000081183024000043/0000811830-24-000043-index.htm" />
+    <published>2024-08-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Restricted Cash for 2023-06-30, $6.15B to $6.20B.</summary>
+    <content type="html">&lt;p&gt;SANTANDER HOLDINGS USA, INC. filed a 10-Q on 2024-08-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restricted Cash&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$6.15B&lt;/td&gt;&lt;td&gt;$6.20B&lt;/td&gt;&lt;td&gt;+0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811830.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811830:0000811830-24-000020</id>
+    <title>SANTANDER HOLDINGS USA, INC.: 3 reported figures changed in a 10-Q filed 2024-05-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811830/000081183024000020/0000811830-24-000020-index.htm" />
+    <published>2024-05-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Proceeds from Issuance of Other Long-Term Debt for 2023-03-31, $4.79B to $7.31B.</summary>
+    <content type="html">&lt;p&gt;SANTANDER HOLDINGS USA, INC. filed a 10-Q on 2024-05-06 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Other Long-Term Debt&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$4.79B&lt;/td&gt;&lt;td&gt;$7.31B&lt;/td&gt;&lt;td&gt;+52.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Other Investments&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$551.17M&lt;/td&gt;&lt;td&gt;$602.32M&lt;/td&gt;&lt;td&gt;+9.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Equipment on Lease&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$1.53B&lt;/td&gt;&lt;td&gt;$1.43B&lt;/td&gt;&lt;td&gt;-6.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811830.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811830:0000811830-24-000010</id>
+    <title>SANTANDER HOLDINGS USA, INC.: 10 reported figures changed in a 10-K filed 2024-03-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811830/000081183024000010/0000811830-24-000010-index.htm" />
+    <published>2024-03-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>10 changes (recast_in_later_report). Largest: Payments to Acquire Other Investments for 2021-12-31, $325.49M to $508.85M.</summary>
+    <content type="html">&lt;p&gt;SANTANDER HOLDINGS USA, INC. filed a 10-K on 2024-03-04 that changed 10 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Other Investments&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$325.49M&lt;/td&gt;&lt;td&gt;$508.85M&lt;/td&gt;&lt;td&gt;+56.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Other Investments&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.02B&lt;/td&gt;&lt;td&gt;$1.33B&lt;/td&gt;&lt;td&gt;+31.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Sale of Other Investments&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$429.54M&lt;/td&gt;&lt;td&gt;$509.46M&lt;/td&gt;&lt;td&gt;+18.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Sale of Other Investments&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$64.29M&lt;/td&gt;&lt;td&gt;$72.39M&lt;/td&gt;&lt;td&gt;+12.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Other Long-Term Debt&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$38.90B&lt;/td&gt;&lt;td&gt;$42.90B&lt;/td&gt;&lt;td&gt;+10.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Equipment on Lease&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$6.06B&lt;/td&gt;&lt;td&gt;$5.79B&lt;/td&gt;&lt;td&gt;-4.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Equipment on Lease&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$7.69B&lt;/td&gt;&lt;td&gt;$7.37B&lt;/td&gt;&lt;td&gt;-4.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Other Long-Term Debt&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$32.28B&lt;/td&gt;&lt;td&gt;$33.18B&lt;/td&gt;&lt;td&gt;+2.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.10B&lt;/td&gt;&lt;td&gt;$2.06B&lt;/td&gt;&lt;td&gt;-2.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Other Long-Term Debt&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$40.58B&lt;/td&gt;&lt;td&gt;$40.83B&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811830.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:811830:0000811830-23-000015</id>
+    <title>SANTANDER HOLDINGS USA, INC.: 1 reported figure changed in a 10-Q filed 2023-05-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/811830/000081183023000015/0000811830-23-000015-index.htm" />
+    <published>2023-05-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment for 2022-12-31, $2.06B to $2.10B.</summary>
+    <content type="html">&lt;p&gt;SANTANDER HOLDINGS USA, INC. filed a 10-Q on 2023-05-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Depreciation, Depletion and Amortization, Property, Plant, and Equipment&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.06B&lt;/td&gt;&lt;td&gt;$2.10B&lt;/td&gt;&lt;td&gt;+2.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/811830.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

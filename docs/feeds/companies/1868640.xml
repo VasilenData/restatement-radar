@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1868640</id>
   <title>Restatement Radar: ROADZEN INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1868640.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1868640.json" />
   <author>
@@ -26,5 +26,59 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>5 changes (recast_in_later_report). Largest: Long-Term Debt, Excluding Current Maturities for 2025-09-30, $147,874 to $4.85M.</summary>
     <content type="html">&lt;p&gt;ROADZEN INC. filed a 10-Q on 2026-02-12 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Long-Term Debt, Excluding Current Maturities&lt;/td&gt;&lt;td&gt;2025-09-30&lt;/td&gt;&lt;td&gt;$147,874&lt;/td&gt;&lt;td&gt;$4.85M&lt;/td&gt;&lt;td&gt;+3178.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$190,818&lt;/td&gt;&lt;td&gt;-$512,342&lt;/td&gt;&lt;td&gt;-168.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Long-Term Debt, Current Maturities&lt;/td&gt;&lt;td&gt;2025-09-30&lt;/td&gt;&lt;td&gt;$2.83M&lt;/td&gt;&lt;td&gt;$5.76M&lt;/td&gt;&lt;td&gt;+103.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$29.92M&lt;/td&gt;&lt;td&gt;-$29.22M&lt;/td&gt;&lt;td&gt;+2.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$33.79M&lt;/td&gt;&lt;td&gt;-$33.09M&lt;/td&gt;&lt;td&gt;+2.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1868640.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1868640:0001641172-25-016647</id>
+    <title>ROADZEN INC.: 4 reported figures changed in a 10-K filed 2025-06-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1868640/000164117225016647/0001641172-25-016647-index.htm" />
+    <published>2025-06-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Operating cash flow for 2024-03-31, -$15.43M to -$19.22M.</summary>
+    <content type="html">&lt;p&gt;ROADZEN INC. filed a 10-K on 2025-06-26 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$15.43M&lt;/td&gt;&lt;td&gt;-$19.22M&lt;/td&gt;&lt;td&gt;-24.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Repayments of) Short-Term Debt&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$13.04M&lt;/td&gt;&lt;td&gt;$15.47M&lt;/td&gt;&lt;td&gt;+18.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$21.57M&lt;/td&gt;&lt;td&gt;$25.36M&lt;/td&gt;&lt;td&gt;+17.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$23.86M&lt;/td&gt;&lt;td&gt;$27.65M&lt;/td&gt;&lt;td&gt;+15.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1868640.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1868640:0000950170-24-126367</id>
+    <title>ROADZEN INC.: 1 reported figure changed in a 10-Q filed 2024-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1868640/000095017024126367/0000950170-24-126367-index.htm" />
+    <published>2024-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accounts Payable and Accrued Liabilities, Current for 2024-03-31, $29.57M to $38.49M.</summary>
+    <content type="html">&lt;p&gt;ROADZEN INC. filed a 10-Q on 2024-11-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$29.57M&lt;/td&gt;&lt;td&gt;$38.49M&lt;/td&gt;&lt;td&gt;+30.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1868640.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1868640:0000950170-24-096284</id>
+    <title>ROADZEN INC.: 4 reported figures changed in a 10-Q filed 2024-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1868640/000095017024096284/0000950170-24-096284-index.htm" />
+    <published>2024-08-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation for 2023-06-30, $77,197 to $19.22M.</summary>
+    <content type="html">&lt;p&gt;ROADZEN INC. filed a 10-Q on 2024-08-13 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$77,197&lt;/td&gt;&lt;td&gt;$19.22M&lt;/td&gt;&lt;td&gt;+24794.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$2.23M&lt;/td&gt;&lt;td&gt;-$155,524&lt;/td&gt;&lt;td&gt;-107.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Property, Plant and Equipment, Net&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$232,493&lt;/td&gt;&lt;td&gt;$454,589&lt;/td&gt;&lt;td&gt;+95.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$2.14M&lt;/td&gt;&lt;td&gt;$2.60M&lt;/td&gt;&lt;td&gt;+21.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1868640.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1868640:0000950170-24-013887</id>
+    <title>ROADZEN INC.: 2 reported figures changed in a 10-Q filed 2024-02-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1868640/000095017024013887/0000950170-24-013887-index.htm" />
+    <published>2024-02-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation for 2022-12-31, $50,963 to $1.93M.</summary>
+    <content type="html">&lt;p&gt;ROADZEN INC. filed a 10-Q on 2024-02-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$50,963&lt;/td&gt;&lt;td&gt;$1.93M&lt;/td&gt;&lt;td&gt;+3677.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$7.76M&lt;/td&gt;&lt;td&gt;-$46.40M&lt;/td&gt;&lt;td&gt;-498.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1868640.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1868640:0000950170-23-063100</id>
+    <title>ROADZEN INC.: 15 reported figures changed in a 10-Q filed 2023-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1868640/000095017023063100/0000950170-23-063100-index.htm" />
+    <published>2023-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>15 changes (recast_in_later_report). Largest: Net income for 2023-06-30, $25,737 to -$4.04M.</summary>
+    <content type="html">&lt;p&gt;ROADZEN INC. filed a 10-Q on 2023-11-13 that changed 15 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$25,737&lt;/td&gt;&lt;td&gt;-$4.04M&lt;/td&gt;&lt;td&gt;-15794.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$89,914&lt;/td&gt;&lt;td&gt;-$2.58M&lt;/td&gt;&lt;td&gt;-2767.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$265,167&lt;/td&gt;&lt;td&gt;$5.37M&lt;/td&gt;&lt;td&gt;+1924.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$174,419&lt;/td&gt;&lt;td&gt;$1.13M&lt;/td&gt;&lt;td&gt;+548.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;-$5.91M&lt;/td&gt;&lt;td&gt;-$36.88M&lt;/td&gt;&lt;td&gt;-523.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;-$6.27M&lt;/td&gt;&lt;td&gt;-$38.30M&lt;/td&gt;&lt;td&gt;-510.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$9.87M&lt;/td&gt;&lt;td&gt;-$51.45M&lt;/td&gt;&lt;td&gt;-421.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$9.87M&lt;/td&gt;&lt;td&gt;-$50.85M&lt;/td&gt;&lt;td&gt;-415.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$3.61M&lt;/td&gt;&lt;td&gt;$16.68M&lt;/td&gt;&lt;td&gt;+362.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$13.44M&lt;/td&gt;&lt;td&gt;-$54.92M&lt;/td&gt;&lt;td&gt;-308.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2022-03-31&lt;/td&gt;&lt;td&gt;$290,843&lt;/td&gt;&lt;td&gt;$1.09M&lt;/td&gt;&lt;td&gt;+273.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$209.56M&lt;/td&gt;&lt;td&gt;$15.18M&lt;/td&gt;&lt;td&gt;-92.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;3 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1868640.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1868640:0001193125-23-214342</id>
+    <title>ROADZEN INC.: 1 reported figure changed in a 10-Q filed 2023-08-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1868640/000119312523214342/0001193125-23-214342-index.htm" />
+    <published>2023-08-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation for 2021-12-31, $935,802 to $953,802.</summary>
+    <content type="html">&lt;p&gt;ROADZEN INC. filed a 10-Q on 2023-08-16 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$935,802&lt;/td&gt;&lt;td&gt;$953,802&lt;/td&gt;&lt;td&gt;+1.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1868640.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

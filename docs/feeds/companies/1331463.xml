@@ -2,11 +2,56 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1331463</id>
   <title>Restatement Radar: FEDERAL HOME LOAN BANK OF BOSTON</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1331463.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1331463.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1331463:0001331463-25-000051</id>
+    <title>FEDERAL HOME LOAN BANK OF BOSTON: 3 reported figures changed in a 10-K filed 2025-03-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1331463/000133146325000051/0001331463-25-000051-index.htm" />
+    <published>2025-03-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Noninterest Income, Other Operating Income for 2022-12-31, $238,000 to -$554,000.</summary>
+    <content type="html">&lt;p&gt;FEDERAL HOME LOAN BANK OF BOSTON filed a 10-K on 2025-03-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$238,000&lt;/td&gt;&lt;td&gt;-$554,000&lt;/td&gt;&lt;td&gt;-332.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$860,000&lt;/td&gt;&lt;td&gt;$749,000&lt;/td&gt;&lt;td&gt;-12.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$4.80M&lt;/td&gt;&lt;td&gt;-$5.23M&lt;/td&gt;&lt;td&gt;-9.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1331463.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1331463:0001331463-24-000220</id>
+    <title>FEDERAL HOME LOAN BANK OF BOSTON: 2 reported figures changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1331463/000133146324000220/0001331463-24-000220-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Noninterest Income, Other Operating Income for 2023-09-30, $488,000 to -$555,000.</summary>
+    <content type="html">&lt;p&gt;FEDERAL HOME LOAN BANK OF BOSTON filed a 10-Q on 2024-11-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$488,000&lt;/td&gt;&lt;td&gt;-$555,000&lt;/td&gt;&lt;td&gt;-213.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$608,000&lt;/td&gt;&lt;td&gt;-$1.35M&lt;/td&gt;&lt;td&gt;-122.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1331463.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1331463:0001331463-24-000160</id>
+    <title>FEDERAL HOME LOAN BANK OF BOSTON: 2 reported figures changed in a 10-Q filed 2024-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1331463/000133146324000160/0001331463-24-000160-index.htm" />
+    <published>2024-08-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Noninterest Income, Other Operating Income for 2023-06-30, $611,000 to $165,000.</summary>
+    <content type="html">&lt;p&gt;FEDERAL HOME LOAN BANK OF BOSTON filed a 10-Q on 2024-08-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$611,000&lt;/td&gt;&lt;td&gt;$165,000&lt;/td&gt;&lt;td&gt;-73.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$1.10M&lt;/td&gt;&lt;td&gt;$796,000&lt;/td&gt;&lt;td&gt;-27.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1331463.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1331463:0001331463-24-000093</id>
+    <title>FEDERAL HOME LOAN BANK OF BOSTON: 1 reported figure changed in a 10-Q filed 2024-05-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1331463/000133146324000093/0001331463-24-000093-index.htm" />
+    <published>2024-05-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Noninterest Income, Other Operating Income for 2023-03-31, $485,000 to $631,000.</summary>
+    <content type="html">&lt;p&gt;FEDERAL HOME LOAN BANK OF BOSTON filed a 10-Q on 2024-05-10 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$485,000&lt;/td&gt;&lt;td&gt;$631,000&lt;/td&gt;&lt;td&gt;+30.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1331463.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1331463:0001331463-24-000054</id>
+    <title>FEDERAL HOME LOAN BANK OF BOSTON: 3 reported figures changed in a 10-K filed 2024-03-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1331463/000133146324000054/0001331463-24-000054-index.htm" />
+    <published>2024-03-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Noninterest Income, Other Operating Income for 2022-12-31, $898,000 to $238,000.</summary>
+    <content type="html">&lt;p&gt;FEDERAL HOME LOAN BANK OF BOSTON filed a 10-K on 2024-03-15 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$898,000&lt;/td&gt;&lt;td&gt;$238,000&lt;/td&gt;&lt;td&gt;-73.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noninterest Income, Other Operating Income&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$703,000&lt;/td&gt;&lt;td&gt;$932,000&lt;/td&gt;&lt;td&gt;+32.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$3.06M&lt;/td&gt;&lt;td&gt;-$2.78M&lt;/td&gt;&lt;td&gt;+9.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1331463.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

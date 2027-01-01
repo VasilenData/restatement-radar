@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1698991</id>
   <title>Restatement Radar: ACCEL ENTERTAINMENT, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1698991.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1698991.json" />
   <author>
@@ -20,12 +20,12 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1698991:0001698991-25-000051</id>
-    <title>ACCEL ENTERTAINMENT, INC.: 1 reported figure changed in a 10-Q filed 2025-11-04</title>
+    <title>ACCEL ENTERTAINMENT, INC.: 2 reported figures changed in a 10-Q filed 2025-11-04</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1698991/000169899125000051/0001698991-25-000051-index.htm" />
     <published>2025-11-04T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Other Assets, Current for 2024-12-31, $10.88M to $9.25M.</summary>
-    <content type="html">&lt;p&gt;ACCEL ENTERTAINMENT, INC. filed a 10-Q on 2025-11-04 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$10.88M&lt;/td&gt;&lt;td&gt;$9.25M&lt;/td&gt;&lt;td&gt;-15.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1698991.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Assets, Current for 2024-12-31, $10.88M to $9.25M.</summary>
+    <content type="html">&lt;p&gt;ACCEL ENTERTAINMENT, INC. filed a 10-Q on 2025-11-04 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$10.88M&lt;/td&gt;&lt;td&gt;$9.25M&lt;/td&gt;&lt;td&gt;-15.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$3.56M&lt;/td&gt;&lt;td&gt;-$3.28M&lt;/td&gt;&lt;td&gt;+7.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1698991.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1698991:0001698991-25-000034</id>
@@ -35,5 +35,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Other Assets, Miscellaneous, Noncurrent for 2024-12-31, $17.70M to $18.18M.</summary>
     <content type="html">&lt;p&gt;ACCEL ENTERTAINMENT, INC. filed a 10-Q on 2025-08-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Miscellaneous, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$17.70M&lt;/td&gt;&lt;td&gt;$18.18M&lt;/td&gt;&lt;td&gt;+2.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1698991.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1698991:0001698991-25-000011</id>
+    <title>ACCEL ENTERTAINMENT, INC.: 3 reported figures changed in a 10-K filed 2025-03-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1698991/000169899125000011/0001698991-25-000011-index.htm" />
+    <published>2025-03-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Assets, Current for 2023-12-31, $8.85M to $15.41M.</summary>
+    <content type="html">&lt;p&gt;ACCEL ENTERTAINMENT, INC. filed a 10-K on 2025-03-03 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$8.85M&lt;/td&gt;&lt;td&gt;$15.41M&lt;/td&gt;&lt;td&gt;+74.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Miscellaneous, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$17.02M&lt;/td&gt;&lt;td&gt;$14.21M&lt;/td&gt;&lt;td&gt;-16.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Intangible Assets, Net&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$20.54M&lt;/td&gt;&lt;td&gt;$23.35M&lt;/td&gt;&lt;td&gt;+13.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1698991.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1698991:0001698991-24-000037</id>
+    <title>ACCEL ENTERTAINMENT, INC.: 2 reported figures changed in a 10-Q filed 2024-07-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1698991/000169899124000037/0001698991-24-000037-index.htm" />
+    <published>2024-07-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Assets, Current for 2023-12-31, $15.41M to $8.85M.</summary>
+    <content type="html">&lt;p&gt;ACCEL ENTERTAINMENT, INC. filed a 10-Q on 2024-07-30 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$15.41M&lt;/td&gt;&lt;td&gt;$8.85M&lt;/td&gt;&lt;td&gt;-42.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$3.16M&lt;/td&gt;&lt;td&gt;$3.53M&lt;/td&gt;&lt;td&gt;+11.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1698991.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1698991:0001698991-24-000025</id>
+    <title>ACCEL ENTERTAINMENT, INC.: 1 reported figure changed in a 10-Q filed 2024-05-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1698991/000169899124000025/0001698991-24-000025-index.htm" />
+    <published>2024-05-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets for 2023-03-31, -$581,000 to -$1.12M.</summary>
+    <content type="html">&lt;p&gt;ACCEL ENTERTAINMENT, INC. filed a 10-Q on 2024-05-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$581,000&lt;/td&gt;&lt;td&gt;-$1.12M&lt;/td&gt;&lt;td&gt;-92.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1698991.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1698991:0001698991-24-000007</id>
+    <title>ACCEL ENTERTAINMENT, INC.: 6 reported figures changed in a 10-K filed 2024-02-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1698991/000169899124000007/0001698991-24-000007-index.htm" />
+    <published>2024-02-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets for 2021-12-31, $44,000 to -$3.30M.</summary>
+    <content type="html">&lt;p&gt;ACCEL ENTERTAINMENT, INC. filed a 10-K on 2024-02-28 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$44,000&lt;/td&gt;&lt;td&gt;-$3.30M&lt;/td&gt;&lt;td&gt;-7593.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Lines of Credit&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$19.00M&lt;/td&gt;&lt;td&gt;$44.62M&lt;/td&gt;&lt;td&gt;+134.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Lines of Credit&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$140.00M&lt;/td&gt;&lt;td&gt;$240.00M&lt;/td&gt;&lt;td&gt;+71.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Repayments of Lines of Credit&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$42.00M&lt;/td&gt;&lt;td&gt;$55.69M&lt;/td&gt;&lt;td&gt;+32.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Lines of Credit&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$42.00M&lt;/td&gt;&lt;td&gt;$54.34M&lt;/td&gt;&lt;td&gt;+29.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$5.02M&lt;/td&gt;&lt;td&gt;$5.37M&lt;/td&gt;&lt;td&gt;+6.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1698991.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1698991:0001698991-23-000049</id>
+    <title>ACCEL ENTERTAINMENT, INC.: 1 reported figure changed in a 10-Q filed 2023-11-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1698991/000169899123000049/0001698991-23-000049-index.htm" />
+    <published>2023-11-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Current for 2022-12-31, $8.43M to $8.96M.</summary>
+    <content type="html">&lt;p&gt;ACCEL ENTERTAINMENT, INC. filed a 10-Q on 2023-11-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$8.43M&lt;/td&gt;&lt;td&gt;$8.96M&lt;/td&gt;&lt;td&gt;+6.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1698991.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

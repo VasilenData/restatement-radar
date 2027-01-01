@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1210708</id>
   <title>Restatement Radar: STAR EQUITY HOLDINGS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1210708.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json" />
   <author>
@@ -38,20 +38,92 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1210708:0001210708-25-000131</id>
-    <title>STAR EQUITY HOLDINGS, INC.: 3 reported figures changed in a 10-Q filed 2025-11-14</title>
+    <title>STAR EQUITY HOLDINGS, INC.: 7 reported figures changed in a 10-Q filed 2025-11-14</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1210708/000121070825000131/0001210708-25-000131-index.htm" />
     <published>2025-11-14T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>3 changes (recast_in_later_report). Largest: Treasury Stock, Value, Acquired, Cost Method for 2024-06-30, $1.18M to $1.46M.</summary>
-    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-Q on 2025-11-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Treasury Stock, Value, Acquired, Cost Method&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.18M&lt;/td&gt;&lt;td&gt;$1.46M&lt;/td&gt;&lt;td&gt;+23.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$4.50M&lt;/td&gt;&lt;td&gt;$4.38M&lt;/td&gt;&lt;td&gt;-2.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$40.43M&lt;/td&gt;&lt;td&gt;$39.47M&lt;/td&gt;&lt;td&gt;-2.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Operating Expenses for 2024-09-30, $110.14M to $56.23M.</summary>
+    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-Q on 2025-11-14 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$110.14M&lt;/td&gt;&lt;td&gt;$56.23M&lt;/td&gt;&lt;td&gt;-48.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$37.31M&lt;/td&gt;&lt;td&gt;$19.06M&lt;/td&gt;&lt;td&gt;-48.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Treasury Stock, Value, Acquired, Cost Method&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.18M&lt;/td&gt;&lt;td&gt;$1.46M&lt;/td&gt;&lt;td&gt;+23.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$24.48M&lt;/td&gt;&lt;td&gt;$20.09M&lt;/td&gt;&lt;td&gt;-17.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$57.15M&lt;/td&gt;&lt;td&gt;$52.58M&lt;/td&gt;&lt;td&gt;-8.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$4.50M&lt;/td&gt;&lt;td&gt;$4.38M&lt;/td&gt;&lt;td&gt;-2.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$40.43M&lt;/td&gt;&lt;td&gt;$39.47M&lt;/td&gt;&lt;td&gt;-2.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1210708:0001210708-25-000048</id>
-    <title>STAR EQUITY HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2025-08-08</title>
+    <title>STAR EQUITY HOLDINGS, INC.: 3 reported figures changed in a 10-Q filed 2025-08-08</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1210708/000121070825000048/0001210708-25-000048-index.htm" />
     <published>2025-08-08T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Shareholders' equity for 2025-03-31, $39.47M to $40.43M.</summary>
-    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-Q on 2025-08-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$39.47M&lt;/td&gt;&lt;td&gt;$40.43M&lt;/td&gt;&lt;td&gt;+2.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Accounts Receivable, after Allowance for Credit Loss, Current for 2024-06-30, $24.51M to $20.09M.</summary>
+    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-Q on 2025-08-08 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$24.51M&lt;/td&gt;&lt;td&gt;$20.09M&lt;/td&gt;&lt;td&gt;-18.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$56.13M&lt;/td&gt;&lt;td&gt;$52.58M&lt;/td&gt;&lt;td&gt;-6.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$39.47M&lt;/td&gt;&lt;td&gt;$40.43M&lt;/td&gt;&lt;td&gt;+2.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1210708:0001210708-25-000028</id>
+    <title>STAR EQUITY HOLDINGS, INC.: 2 reported figures changed in a 10-Q filed 2025-05-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1210708/000121070825000028/0001210708-25-000028-index.htm" />
+    <published>2025-05-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Total assets for 2024-03-31, $59.20M to $52.58M.</summary>
+    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-Q on 2025-05-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$59.20M&lt;/td&gt;&lt;td&gt;$52.58M&lt;/td&gt;&lt;td&gt;-11.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$20.97M&lt;/td&gt;&lt;td&gt;$20.09M&lt;/td&gt;&lt;td&gt;-4.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1210708:0001210708-24-000081</id>
+    <title>STAR EQUITY HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1210708/000121070824000081/0001210708-24-000081-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accounts Receivable, after Allowance for Credit Loss, Current for 2023-09-30, $24.89M to $19.71M.</summary>
+    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-Q on 2024-11-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$24.89M&lt;/td&gt;&lt;td&gt;$19.71M&lt;/td&gt;&lt;td&gt;-20.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1210708:0001210708-24-000065</id>
+    <title>STAR EQUITY HOLDINGS, INC.: 2 reported figures changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1210708/000121070824000065/0001210708-24-000065-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Accounts Receivable, after Allowance for Credit Loss, Current for 2023-06-30, $27.46M to $19.71M.</summary>
+    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-Q on 2024-08-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$27.46M&lt;/td&gt;&lt;td&gt;$19.71M&lt;/td&gt;&lt;td&gt;-28.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$65.75M&lt;/td&gt;&lt;td&gt;$60.96M&lt;/td&gt;&lt;td&gt;-7.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1210708:0001210708-24-000032</id>
+    <title>STAR EQUITY HOLDINGS, INC.: 3 reported figures changed in a 10-Q filed 2024-05-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1210708/000121070824000032/0001210708-24-000032-index.htm" />
+    <published>2024-05-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Retained Earnings (Accumulated Deficit) for 2022-12-31, -$427.39M to -$51,000.</summary>
+    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-Q on 2024-05-10 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$427.39M&lt;/td&gt;&lt;td&gt;-$51,000&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$27.36M&lt;/td&gt;&lt;td&gt;$19.71M&lt;/td&gt;&lt;td&gt;-28.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$65.47M&lt;/td&gt;&lt;td&gt;$60.96M&lt;/td&gt;&lt;td&gt;-6.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1210708:0001210708-24-000013</id>
+    <title>STAR EQUITY HOLDINGS, INC.: 3 reported figures changed in a 10-K filed 2024-03-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1210708/000121070824000013/0001210708-24-000013-index.htm" />
+    <published>2024-03-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Accounts Payable and Accrued Liabilities for 2022-12-31, $1.58M to $2.12M.</summary>
+    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-K on 2024-03-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.58M&lt;/td&gt;&lt;td&gt;$2.12M&lt;/td&gt;&lt;td&gt;+34.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$6.27M&lt;/td&gt;&lt;td&gt;$6.35M&lt;/td&gt;&lt;td&gt;+1.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Salaries, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$11.58M&lt;/td&gt;&lt;td&gt;$11.51M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1210708:0001210708-23-000112</id>
+    <title>STAR EQUITY HOLDINGS, INC.: 2 reported figures changed in a 10-Q filed 2023-11-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1210708/000121070823000112/0001210708-23-000112-index.htm" />
+    <published>2023-11-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Accounts Receivable, after Allowance for Credit Loss, Current for 2022-09-30, $29.15M to $26.27M.</summary>
+    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-Q on 2023-11-13 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$29.15M&lt;/td&gt;&lt;td&gt;$26.27M&lt;/td&gt;&lt;td&gt;-9.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;$66.96M&lt;/td&gt;&lt;td&gt;$67.94M&lt;/td&gt;&lt;td&gt;+1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1210708:0001210708-23-000087</id>
+    <title>STAR EQUITY HOLDINGS, INC.: 2 reported figures changed in a 10-Q filed 2023-08-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1210708/000121070823000087/0001210708-23-000087-index.htm" />
+    <published>2023-08-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Accounts Receivable, after Allowance for Credit Loss, Current for 2022-06-30, $31.65M to $26.27M.</summary>
+    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-Q on 2023-08-10 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;$31.65M&lt;/td&gt;&lt;td&gt;$26.27M&lt;/td&gt;&lt;td&gt;-17.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;$71.66M&lt;/td&gt;&lt;td&gt;$67.94M&lt;/td&gt;&lt;td&gt;-5.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1210708:0001210708-23-000069</id>
+    <title>STAR EQUITY HOLDINGS, INC.: 2 reported figures changed in a 10-Q filed 2023-05-11</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1210708/000121070823000069/0001210708-23-000069-index.htm" />
+    <published>2023-05-11T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Accrued Liabilities, Current for 2022-12-31, $6.35M to $6.27M.</summary>
+    <content type="html">&lt;p&gt;STAR EQUITY HOLDINGS, INC. filed a 10-Q on 2023-05-11 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$6.35M&lt;/td&gt;&lt;td&gt;$6.27M&lt;/td&gt;&lt;td&gt;-1.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Salaries, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$11.51M&lt;/td&gt;&lt;td&gt;$11.58M&lt;/td&gt;&lt;td&gt;+0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1210708.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

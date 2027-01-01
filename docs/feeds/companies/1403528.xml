@@ -2,11 +2,47 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1403528</id>
   <title>Restatement Radar: BROOKFIELD OAKTREE HOLDINGS, LLC</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1403528.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1403528.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1403528:0001403528-25-000039</id>
+    <title>BROOKFIELD OAKTREE HOLDINGS, LLC: 6 reported figures changed in a 10-Q filed 2025-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1403528/000140352825000039/0001403528-25-000039-index.htm" />
+    <published>2025-08-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Revenue from contracts with customers for 2024-06-30, $2.20M to $155.11M.</summary>
+    <content type="html">&lt;p&gt;BROOKFIELD OAKTREE HOLDINGS, LLC filed a 10-Q on 2025-08-13 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue from contracts with customers&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$2.20M&lt;/td&gt;&lt;td&gt;$155.11M&lt;/td&gt;&lt;td&gt;+6950.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue from contracts with customers&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$117.53M&lt;/td&gt;&lt;td&gt;$410.06M&lt;/td&gt;&lt;td&gt;+248.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$19.13M&lt;/td&gt;&lt;td&gt;$48.07M&lt;/td&gt;&lt;td&gt;+151.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$156.53M&lt;/td&gt;&lt;td&gt;$32.56M&lt;/td&gt;&lt;td&gt;-79.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$69.61M&lt;/td&gt;&lt;td&gt;$120.77M&lt;/td&gt;&lt;td&gt;+73.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$339.63M&lt;/td&gt;&lt;td&gt;$98.26M&lt;/td&gt;&lt;td&gt;-71.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1403528.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1403528:0001403528-25-000023</id>
+    <title>BROOKFIELD OAKTREE HOLDINGS, LLC: 3 reported figures changed in a 10-Q filed 2025-05-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1403528/000140352825000023/0001403528-25-000023-index.htm" />
+    <published>2025-05-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Revenue from contracts with customers for 2024-03-31, $115.33M to $254.95M.</summary>
+    <content type="html">&lt;p&gt;BROOKFIELD OAKTREE HOLDINGS, LLC filed a 10-Q on 2025-05-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue from contracts with customers&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$115.33M&lt;/td&gt;&lt;td&gt;$254.95M&lt;/td&gt;&lt;td&gt;+121.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$183.11M&lt;/td&gt;&lt;td&gt;$65.70M&lt;/td&gt;&lt;td&gt;-64.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$50.48M&lt;/td&gt;&lt;td&gt;$72.70M&lt;/td&gt;&lt;td&gt;+44.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1403528.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1403528:0001403528-25-000013</id>
+    <title>BROOKFIELD OAKTREE HOLDINGS, LLC: 7 reported figures changed in a 10-K filed 2025-03-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1403528/000140352825000013/0001403528-25-000013-index.htm" />
+    <published>2025-03-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Revenue from contracts with customers for 2023-12-31, $267.32M to $688.79M.</summary>
+    <content type="html">&lt;p&gt;BROOKFIELD OAKTREE HOLDINGS, LLC filed a 10-K on 2025-03-20 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue from contracts with customers&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$267.32M&lt;/td&gt;&lt;td&gt;$688.79M&lt;/td&gt;&lt;td&gt;+157.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue from contracts with customers&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$492.59M&lt;/td&gt;&lt;td&gt;$1.10B&lt;/td&gt;&lt;td&gt;+123.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$332.57M&lt;/td&gt;&lt;td&gt;-$28.14M&lt;/td&gt;&lt;td&gt;-108.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$479.68M&lt;/td&gt;&lt;td&gt;$108.48M&lt;/td&gt;&lt;td&gt;-77.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$347.14M&lt;/td&gt;&lt;td&gt;$595.54M&lt;/td&gt;&lt;td&gt;+71.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$3.12B&lt;/td&gt;&lt;td&gt;$1.96B&lt;/td&gt;&lt;td&gt;-37.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$206.84M&lt;/td&gt;&lt;td&gt;$257.11M&lt;/td&gt;&lt;td&gt;+24.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1403528.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1403528:0001403528-24-000054</id>
+    <title>BROOKFIELD OAKTREE HOLDINGS, LLC: 8 reported figures changed in a 10-Q filed 2024-11-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1403528/000140352824000054/0001403528-24-000054-index.htm" />
+    <published>2024-11-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report). Largest: Revenue from contracts with customers for 2023-09-30, $5,000 to $112.45M.</summary>
+    <content type="html">&lt;p&gt;BROOKFIELD OAKTREE HOLDINGS, LLC filed a 10-Q on 2024-11-12 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue from contracts with customers&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$5,000&lt;/td&gt;&lt;td&gt;$112.45M&lt;/td&gt;&lt;td&gt;+2248880.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue from contracts with customers&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$61.48M&lt;/td&gt;&lt;td&gt;$343.70M&lt;/td&gt;&lt;td&gt;+459.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$111.22M&lt;/td&gt;&lt;td&gt;$4.69M&lt;/td&gt;&lt;td&gt;-95.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$276.69M&lt;/td&gt;&lt;td&gt;$29.10M&lt;/td&gt;&lt;td&gt;-89.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$8.92B&lt;/td&gt;&lt;td&gt;$3.12B&lt;/td&gt;&lt;td&gt;-65.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$2.97B&lt;/td&gt;&lt;td&gt;$1.33B&lt;/td&gt;&lt;td&gt;-55.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$16.98M&lt;/td&gt;&lt;td&gt;$22.90M&lt;/td&gt;&lt;td&gt;+34.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Costs and Expenses&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$103.63M&lt;/td&gt;&lt;td&gt;$138.26M&lt;/td&gt;&lt;td&gt;+33.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1403528.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

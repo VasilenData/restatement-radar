@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1903382</id>
   <title>Restatement Radar: BLUEROCK HOMES TRUST, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1903382.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903382.json" />
   <author>
@@ -47,11 +47,38 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1903382:0001410578-25-001745</id>
-    <title>BLUEROCK HOMES TRUST, INC.: 4 reported figures changed in a 10-Q filed 2025-08-13</title>
+    <title>BLUEROCK HOMES TRUST, INC.: 5 reported figures changed in a 10-Q filed 2025-08-13</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903382/000141057825001745/0001410578-25-001745-index.htm" />
     <published>2025-08-13T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>4 changes (recast_in_later_report). Largest: Liabilities for 2025-03-31, $364.40M to $2.67M.</summary>
-    <content type="html">&lt;p&gt;BLUEROCK HOMES TRUST, INC. filed a 10-Q on 2025-08-13 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$364.40M&lt;/td&gt;&lt;td&gt;$2.67M&lt;/td&gt;&lt;td&gt;-99.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$134.75M&lt;/td&gt;&lt;td&gt;$3.03M&lt;/td&gt;&lt;td&gt;-97.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$964.37M&lt;/td&gt;&lt;td&gt;$186.24M&lt;/td&gt;&lt;td&gt;-80.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$964.37M&lt;/td&gt;&lt;td&gt;$186.24M&lt;/td&gt;&lt;td&gt;-80.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903382.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report, sign_flip). Largest: Stock Issued During Period, Value, Conversion of Convertible Securities for 2024-06-30, $25,000 to -$25,000.</summary>
+    <content type="html">&lt;p&gt;BLUEROCK HOMES TRUST, INC. filed a 10-Q on 2025-08-13 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Conversion of Convertible Securities&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$25,000&lt;/td&gt;&lt;td&gt;-$25,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$364.40M&lt;/td&gt;&lt;td&gt;$2.67M&lt;/td&gt;&lt;td&gt;-99.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$134.75M&lt;/td&gt;&lt;td&gt;$3.03M&lt;/td&gt;&lt;td&gt;-97.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$964.37M&lt;/td&gt;&lt;td&gt;$186.24M&lt;/td&gt;&lt;td&gt;-80.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$964.37M&lt;/td&gt;&lt;td&gt;$186.24M&lt;/td&gt;&lt;td&gt;-80.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903382.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1903382:0001410578-25-000400</id>
+    <title>BLUEROCK HOMES TRUST, INC.: 1 reported figure changed in a 10-K filed 2025-03-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903382/000141057825000400/0001410578-25-000400-index.htm" />
+    <published>2025-03-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accounts and Other Receivables, Net, Current for 2023-12-31, $19.69M to $21.38M.</summary>
+    <content type="html">&lt;p&gt;BLUEROCK HOMES TRUST, INC. filed a 10-K on 2025-03-20 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts and Other Receivables, Net, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$19.69M&lt;/td&gt;&lt;td&gt;$21.38M&lt;/td&gt;&lt;td&gt;+8.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903382.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1903382:0001410578-24-001224</id>
+    <title>BLUEROCK HOMES TRUST, INC.: 2 reported figures changed in a 10-Q filed 2024-08-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903382/000141057824001224/0001410578-24-001224-index.htm" />
+    <published>2024-08-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Accounts and Other Receivables, Net, Current for 2023-12-31, $21.38M to $19.69M.</summary>
+    <content type="html">&lt;p&gt;BLUEROCK HOMES TRUST, INC. filed a 10-Q on 2024-08-08 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts and Other Receivables, Net, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$21.38M&lt;/td&gt;&lt;td&gt;$19.69M&lt;/td&gt;&lt;td&gt;-7.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity Method Investments&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$81.16M&lt;/td&gt;&lt;td&gt;$82.85M&lt;/td&gt;&lt;td&gt;+2.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903382.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1903382:0001410578-24-000698</id>
+    <title>BLUEROCK HOMES TRUST, INC.: 3 reported figures changed in a 10-Q filed 2024-05-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1903382/000141057824000698/0001410578-24-000698-index.htm" />
+    <published>2024-05-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Cash Provided by (Used in) Financing Activity, Including Discontinued Operation for 2023-03-31, -$6.23M to -$11.28M.</summary>
+    <content type="html">&lt;p&gt;BLUEROCK HOMES TRUST, INC. filed a 10-Q on 2024-05-09 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$6.23M&lt;/td&gt;&lt;td&gt;-$11.28M&lt;/td&gt;&lt;td&gt;-81.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$11.04M&lt;/td&gt;&lt;td&gt;-$5.99M&lt;/td&gt;&lt;td&gt;+45.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest Income (Expense), Nonoperating&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$3.27M&lt;/td&gt;&lt;td&gt;-$3.40M&lt;/td&gt;&lt;td&gt;-3.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1903382.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1360901</id>
   <title>Restatement Radar: EVERCORE INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1360901.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1360901.json" />
   <author>
@@ -26,5 +26,32 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>4 changes (recast_in_later_report). Largest: Communications and Information Technology for 2023-12-31, $71.60M to $106.66M.</summary>
     <content type="html">&lt;p&gt;EVERCORE INC. filed a 10-K on 2026-02-20 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Communications and Information Technology&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$71.60M&lt;/td&gt;&lt;td&gt;$106.66M&lt;/td&gt;&lt;td&gt;+49.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Communications and Information Technology&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$81.47M&lt;/td&gt;&lt;td&gt;$121.00M&lt;/td&gt;&lt;td&gt;+48.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$108.80M&lt;/td&gt;&lt;td&gt;$73.74M&lt;/td&gt;&lt;td&gt;-32.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$135.73M&lt;/td&gt;&lt;td&gt;$96.20M&lt;/td&gt;&lt;td&gt;-29.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1360901.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1360901:0001360901-25-000025</id>
+    <title>EVERCORE INC.: 4 reported figures changed in a 10-Q filed 2025-11-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1360901/000136090125000025/0001360901-25-000025-index.htm" />
+    <published>2025-11-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Communications and Information Technology for 2024-09-30, $21.24M to $31.71M.</summary>
+    <content type="html">&lt;p&gt;EVERCORE INC. filed a 10-Q on 2025-11-05 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Communications and Information Technology&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$21.24M&lt;/td&gt;&lt;td&gt;$31.71M&lt;/td&gt;&lt;td&gt;+49.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Communications and Information Technology&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$59.99M&lt;/td&gt;&lt;td&gt;$89.32M&lt;/td&gt;&lt;td&gt;+48.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$32.31M&lt;/td&gt;&lt;td&gt;$21.85M&lt;/td&gt;&lt;td&gt;-32.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$97.82M&lt;/td&gt;&lt;td&gt;$68.50M&lt;/td&gt;&lt;td&gt;-30.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1360901.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1360901:0001360901-25-000018</id>
+    <title>EVERCORE INC.: 4 reported figures changed in a 10-Q filed 2025-08-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1360901/000136090125000018/0001360901-25-000018-index.htm" />
+    <published>2025-08-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Communications and Information Technology for 2024-06-30, $19.59M to $29.44M.</summary>
+    <content type="html">&lt;p&gt;EVERCORE INC. filed a 10-Q on 2025-08-07 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Communications and Information Technology&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$19.59M&lt;/td&gt;&lt;td&gt;$29.44M&lt;/td&gt;&lt;td&gt;+50.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Communications and Information Technology&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$38.75M&lt;/td&gt;&lt;td&gt;$57.61M&lt;/td&gt;&lt;td&gt;+48.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$65.51M&lt;/td&gt;&lt;td&gt;$46.65M&lt;/td&gt;&lt;td&gt;-28.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$34.29M&lt;/td&gt;&lt;td&gt;$24.44M&lt;/td&gt;&lt;td&gt;-28.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1360901.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1360901:0001360901-25-000005</id>
+    <title>EVERCORE INC.: 2 reported figures changed in a 10-K filed 2025-02-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1360901/000136090125000005/0001360901-25-000005-index.htm" />
+    <published>2025-02-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Significant Noncash Transaction, Value of Consideration Given for 2022-12-31, $1.08M to $9.19M.</summary>
+    <content type="html">&lt;p&gt;EVERCORE INC. filed a 10-K on 2025-02-21 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Significant Noncash Transaction, Value of Consideration Given&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.08M&lt;/td&gt;&lt;td&gt;$9.19M&lt;/td&gt;&lt;td&gt;+748.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noncash or Part Noncash Divestiture, Amount of Consideration Received&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$9.19M&lt;/td&gt;&lt;td&gt;$1.08M&lt;/td&gt;&lt;td&gt;-88.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1360901.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

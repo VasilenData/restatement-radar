@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1410187</id>
+  <title>Restatement Radar: CANNONAU CORP.</title>
+  <updated>2027-01-01T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1410187.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1410187.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1410187:0001377469-24-000003</id>
+    <title>CANNONAU CORP.: 7 reported figures changed in a 10-K/A filed 2024-07-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1410187/000137746924000003/0001377469-24-000003-index.htm" />
+    <published>2024-07-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (amendment). Largest: Operating cash flow for 2023-12-31, -$157 to -$32,275.</summary>
+    <content type="html">&lt;p&gt;CANNONAU CORP. filed a 10-K/A on 2024-07-26 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$157&lt;/td&gt;&lt;td&gt;-$32,275&lt;/td&gt;&lt;td&gt;-20457.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$17,439&lt;/td&gt;&lt;td&gt;-$2,102&lt;/td&gt;&lt;td&gt;+87.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional Fees&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$21,027&lt;/td&gt;&lt;td&gt;$26,803&lt;/td&gt;&lt;td&gt;+27.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$24,397&lt;/td&gt;&lt;td&gt;$30,173&lt;/td&gt;&lt;td&gt;+23.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$24,397&lt;/td&gt;&lt;td&gt;-$30,173&lt;/td&gt;&lt;td&gt;-23.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Expenses&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$362,633&lt;/td&gt;&lt;td&gt;$368,409&lt;/td&gt;&lt;td&gt;+1.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Debt Instrument, Decrease, Forgiveness&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$372,564&lt;/td&gt;&lt;td&gt;$377,338&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1410187.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

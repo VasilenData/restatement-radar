@@ -2,11 +2,74 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1870143</id>
   <title>Restatement Radar: PERCEPTION CAPITAL CORP. IV</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1870143.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1870143.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1870143:0001013762-25-003565</id>
+    <title>PERCEPTION CAPITAL CORP. IV: 1 reported figure changed in a 10-K filed 2025-03-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1870143/000101376225003565/0001013762-25-003565-index.htm" />
+    <published>2025-03-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Adjustments to Additional Paid in Capital, Other for 2023-12-31, -$2.70M to $5.90M.</summary>
+    <content type="html">&lt;p&gt;PERCEPTION CAPITAL CORP. IV filed a 10-K on 2025-03-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustments to Additional Paid in Capital, Other&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$2.70M&lt;/td&gt;&lt;td&gt;$5.90M&lt;/td&gt;&lt;td&gt;+318.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1870143.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1870143:0001213900-24-109796</id>
+    <title>PERCEPTION CAPITAL CORP. IV: 3 reported figures changed in a 10-Q filed 2024-12-17</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1870143/000121390024109796/0001213900-24-109796-index.htm" />
+    <published>2024-12-17T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Net income for 2023-09-30, $6.78M to $2.48M.</summary>
+    <content type="html">&lt;p&gt;PERCEPTION CAPITAL CORP. IV filed a 10-Q on 2024-12-17 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$6.78M&lt;/td&gt;&lt;td&gt;$2.48M&lt;/td&gt;&lt;td&gt;-63.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$4.69M&lt;/td&gt;&lt;td&gt;$2.74M&lt;/td&gt;&lt;td&gt;-41.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$11.02M&lt;/td&gt;&lt;td&gt;-$15.32M&lt;/td&gt;&lt;td&gt;-39.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1870143.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1870143:0001213900-24-077828</id>
+    <title>PERCEPTION CAPITAL CORP. IV: 4 reported figures changed in a 10-Q filed 2024-09-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1870143/000121390024077828/0001213900-24-077828-index.htm" />
+    <published>2024-09-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Net income for 2023-06-30, $552,924 to -$792,076.</summary>
+    <content type="html">&lt;p&gt;PERCEPTION CAPITAL CORP. IV filed a 10-Q on 2024-09-12 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$552,924&lt;/td&gt;&lt;td&gt;-$792,076&lt;/td&gt;&lt;td&gt;-243.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$2.09M&lt;/td&gt;&lt;td&gt;-$256,288&lt;/td&gt;&lt;td&gt;-112.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$10.37M&lt;/td&gt;&lt;td&gt;-$2.32M&lt;/td&gt;&lt;td&gt;+77.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$13.02M&lt;/td&gt;&lt;td&gt;-$15.36M&lt;/td&gt;&lt;td&gt;-18.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1870143.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1870143:0001213900-24-074112</id>
+    <title>PERCEPTION CAPITAL CORP. IV: 8 reported figures changed in a 10-K/A filed 2024-08-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1870143/000121390024074112/0001213900-24-074112-index.htm" />
+    <published>2024-08-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (amendment). Largest: Adjustments to Additional Paid in Capital, Other for 2023-12-31, $5.90M to -$2.70M.</summary>
+    <content type="html">&lt;p&gt;PERCEPTION CAPITAL CORP. IV filed a 10-K/A on 2024-08-30 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustments to Additional Paid in Capital, Other&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$5.90M&lt;/td&gt;&lt;td&gt;-$2.70M&lt;/td&gt;&lt;td&gt;-145.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$9.21M&lt;/td&gt;&lt;td&gt;$1.16M&lt;/td&gt;&lt;td&gt;-87.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$9.61M&lt;/td&gt;&lt;td&gt;-$1.56M&lt;/td&gt;&lt;td&gt;+83.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$10.34M&lt;/td&gt;&lt;td&gt;$2.29M&lt;/td&gt;&lt;td&gt;-77.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$13.07M&lt;/td&gt;&lt;td&gt;-$5.02M&lt;/td&gt;&lt;td&gt;+61.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$720,077&lt;/td&gt;&lt;td&gt;$409,845&lt;/td&gt;&lt;td&gt;-43.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$4.74M&lt;/td&gt;&lt;td&gt;$5.15M&lt;/td&gt;&lt;td&gt;+8.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$9.30M&lt;/td&gt;&lt;td&gt;$9.71M&lt;/td&gt;&lt;td&gt;+4.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1870143.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1870143:0001213900-24-046340</id>
+    <title>PERCEPTION CAPITAL CORP. IV: 3 reported figures changed in a 10-Q filed 2024-05-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1870143/000121390024046340/0001213900-24-046340-index.htm" />
+    <published>2024-05-23T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Net income for 2023-03-31, $1.54M to $535,788.</summary>
+    <content type="html">&lt;p&gt;PERCEPTION CAPITAL CORP. IV filed a 10-Q on 2024-05-23 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$1.54M&lt;/td&gt;&lt;td&gt;$535,788&lt;/td&gt;&lt;td&gt;-65.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$2.85M&lt;/td&gt;&lt;td&gt;$1.85M&lt;/td&gt;&lt;td&gt;-35.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$10.92M&lt;/td&gt;&lt;td&gt;-$11.92M&lt;/td&gt;&lt;td&gt;-9.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1870143.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1870143:0001213900-23-083553</id>
+    <title>PERCEPTION CAPITAL CORP. IV: 1 reported figure changed in a 10-Q filed 2023-11-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1870143/000121390023083553/0001213900-23-083553-index.htm" />
+    <published>2023-11-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Shareholders' equity for 2023-03-31, -$5.03M to -$10.92M.</summary>
+    <content type="html">&lt;p&gt;PERCEPTION CAPITAL CORP. IV filed a 10-Q on 2023-11-03 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$5.03M&lt;/td&gt;&lt;td&gt;-$10.92M&lt;/td&gt;&lt;td&gt;-117.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1870143.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1870143:0001213900-23-067065</id>
+    <title>PERCEPTION CAPITAL CORP. IV: 3 reported figures changed in a 10-Q filed 2023-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1870143/000121390023067065/0001213900-23-067065-index.htm" />
+    <published>2023-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Shareholders' equity for 2022-12-31, -$6.56M to -$9.91M.</summary>
+    <content type="html">&lt;p&gt;PERCEPTION CAPITAL CORP. IV filed a 10-Q on 2023-08-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$6.56M&lt;/td&gt;&lt;td&gt;-$9.91M&lt;/td&gt;&lt;td&gt;-50.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$6.57M&lt;/td&gt;&lt;td&gt;-$9.91M&lt;/td&gt;&lt;td&gt;-50.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Carrying Amount, Attributable to Parent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$234.60M&lt;/td&gt;&lt;td&gt;$237.94M&lt;/td&gt;&lt;td&gt;+1.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1870143.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

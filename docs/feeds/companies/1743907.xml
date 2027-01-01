@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1743907</id>
   <title>Restatement Radar: SUN COUNTRY AIRLINES HOLDINGS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1743907.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1743907.json" />
   <author>
@@ -28,12 +28,75 @@
     <content type="html">&lt;p&gt;SUN COUNTRY AIRLINES HOLDINGS, INC. filed a 10-K on 2026-02-12 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$367,000&lt;/td&gt;&lt;td&gt;-$2.08M&lt;/td&gt;&lt;td&gt;-466.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$1.59M&lt;/td&gt;&lt;td&gt;$832,000&lt;/td&gt;&lt;td&gt;+152.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$2.87M&lt;/td&gt;&lt;td&gt;$476,000&lt;/td&gt;&lt;td&gt;+116.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$393.50M&lt;/td&gt;&lt;td&gt;$15.00M&lt;/td&gt;&lt;td&gt;-96.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$2.27M&lt;/td&gt;&lt;td&gt;$1.30M&lt;/td&gt;&lt;td&gt;-42.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1743907.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1743907:0001743907-25-000069</id>
+    <title>SUN COUNTRY AIRLINES HOLDINGS, INC.: 2 reported figures changed in a 10-Q filed 2025-10-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1743907/000174390725000069/0001743907-25-000069-index.htm" />
+    <published>2025-10-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2024-09-30, -$2.96M to $387,000.</summary>
+    <content type="html">&lt;p&gt;SUN COUNTRY AIRLINES HOLDINGS, INC. filed a 10-Q on 2025-10-30 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$2.96M&lt;/td&gt;&lt;td&gt;$387,000&lt;/td&gt;&lt;td&gt;+113.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$11.46M&lt;/td&gt;&lt;td&gt;-$842,000&lt;/td&gt;&lt;td&gt;+92.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1743907.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1743907:0001743907-25-000029</id>
+    <title>SUN COUNTRY AIRLINES HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2025-08-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1743907/000174390725000029/0001743907-25-000029-index.htm" />
+    <published>2025-08-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Proceeds from (Payment for) Other Financing Activity for 2024-06-30, -$2.91M to $443,000.</summary>
+    <content type="html">&lt;p&gt;SUN COUNTRY AIRLINES HOLDINGS, INC. filed a 10-Q on 2025-08-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$2.91M&lt;/td&gt;&lt;td&gt;$443,000&lt;/td&gt;&lt;td&gt;+115.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1743907.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1743907:0001743907-25-000021</id>
-    <title>SUN COUNTRY AIRLINES HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2025-05-02</title>
+    <title>SUN COUNTRY AIRLINES HOLDINGS, INC.: 2 reported figures changed in a 10-Q filed 2025-05-02</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1743907/000174390725000021/0001743907-25-000021-index.htm" />
     <published>2025-05-02T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Other Assets, Noncurrent for 2024-12-31, $15.00M to $393.50M.</summary>
-    <content type="html">&lt;p&gt;SUN COUNTRY AIRLINES HOLDINGS, INC. filed a 10-Q on 2025-05-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$15.00M&lt;/td&gt;&lt;td&gt;$393.50M&lt;/td&gt;&lt;td&gt;+2523.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1743907.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Assets, Noncurrent for 2024-12-31, $15.00M to $393.50M.</summary>
+    <content type="html">&lt;p&gt;SUN COUNTRY AIRLINES HOLDINGS, INC. filed a 10-Q on 2025-05-02 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$15.00M&lt;/td&gt;&lt;td&gt;$393.50M&lt;/td&gt;&lt;td&gt;+2523.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from (Payment for) Other Financing Activity&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$3.32M&lt;/td&gt;&lt;td&gt;$26,000&lt;/td&gt;&lt;td&gt;+100.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1743907.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1743907:0001743907-25-000005</id>
+    <title>SUN COUNTRY AIRLINES HOLDINGS, INC.: 1 reported figure changed in a 10-K filed 2025-02-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1743907/000174390725000005/0001743907-25-000005-index.htm" />
+    <published>2025-02-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Noncurrent for 2023-12-31, $383.30M to $8.37M.</summary>
+    <content type="html">&lt;p&gt;SUN COUNTRY AIRLINES HOLDINGS, INC. filed a 10-K on 2025-02-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$383.30M&lt;/td&gt;&lt;td&gt;$8.37M&lt;/td&gt;&lt;td&gt;-97.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1743907.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1743907:0001743907-24-000015</id>
+    <title>SUN COUNTRY AIRLINES HOLDINGS, INC.: 4 reported figures changed in a 10-Q filed 2024-08-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1743907/000174390724000015/0001743907-24-000015-index.htm" />
+    <published>2024-08-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Other Operating Income (Expense), Net for 2023-06-30, -$48.98M to -$54.53M.</summary>
+    <content type="html">&lt;p&gt;SUN COUNTRY AIRLINES HOLDINGS, INC. filed a 10-Q on 2024-08-02 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$48.98M&lt;/td&gt;&lt;td&gt;-$54.53M&lt;/td&gt;&lt;td&gt;-11.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$25.36M&lt;/td&gt;&lt;td&gt;-$27.95M&lt;/td&gt;&lt;td&gt;-10.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Airline, Landing Fee and Other Rent Expenses&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$25.01M&lt;/td&gt;&lt;td&gt;$22.89M&lt;/td&gt;&lt;td&gt;-8.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Airline, Landing Fee and Other Rent Expenses&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$12.96M&lt;/td&gt;&lt;td&gt;$11.94M&lt;/td&gt;&lt;td&gt;-7.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1743907.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1743907:0001743907-24-000009</id>
+    <title>SUN COUNTRY AIRLINES HOLDINGS, INC.: 3 reported figures changed in a 10-Q filed 2024-05-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1743907/000174390724000009/0001743907-24-000009-index.htm" />
+    <published>2024-05-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Assets, Noncurrent for 2023-12-31, $8.37M to $383.30M.</summary>
+    <content type="html">&lt;p&gt;SUN COUNTRY AIRLINES HOLDINGS, INC. filed a 10-Q on 2024-05-07 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$8.37M&lt;/td&gt;&lt;td&gt;$383.30M&lt;/td&gt;&lt;td&gt;+4482.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Operating Income (Expense), Net&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$23.61M&lt;/td&gt;&lt;td&gt;-$26.59M&lt;/td&gt;&lt;td&gt;-12.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Airline, Landing Fee and Other Rent Expenses&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$12.05M&lt;/td&gt;&lt;td&gt;$10.95M&lt;/td&gt;&lt;td&gt;-9.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1743907.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1743907:0001743907-24-000005</id>
+    <title>SUN COUNTRY AIRLINES HOLDINGS, INC.: 1 reported figure changed in a 10-K filed 2024-02-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1743907/000174390724000005/0001743907-24-000005-index.htm" />
+    <published>2024-02-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Assets, Noncurrent for 2022-12-31, $393.25M to $9.22M.</summary>
+    <content type="html">&lt;p&gt;SUN COUNTRY AIRLINES HOLDINGS, INC. filed a 10-K on 2024-02-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$393.25M&lt;/td&gt;&lt;td&gt;$9.22M&lt;/td&gt;&lt;td&gt;-97.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1743907.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1743907:0001743907-23-000013</id>
+    <title>SUN COUNTRY AIRLINES HOLDINGS, INC.: 3 reported figures changed in a 10-Q filed 2023-04-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1743907/000174390723000013/0001743907-23-000013-index.htm" />
+    <published>2023-04-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Other Assets, Noncurrent for 2022-12-31, $9.22M to $393.25M.</summary>
+    <content type="html">&lt;p&gt;SUN COUNTRY AIRLINES HOLDINGS, INC. filed a 10-Q on 2023-04-28 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$9.22M&lt;/td&gt;&lt;td&gt;$393.25M&lt;/td&gt;&lt;td&gt;+4166.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.69M&lt;/td&gt;&lt;td&gt;$3.73M&lt;/td&gt;&lt;td&gt;+38.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$12.98M&lt;/td&gt;&lt;td&gt;$14.52M&lt;/td&gt;&lt;td&gt;+11.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1743907.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

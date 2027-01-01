@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1677897</id>
   <title>Restatement Radar: UPAY</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1677897.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1677897.json" />
   <author>
@@ -29,11 +29,65 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1677897:0001575872-25-000048</id>
-    <title>UPAY: 1 reported figure changed in a 10-Q filed 2025-01-13</title>
+    <title>UPAY: 3 reported figures changed in a 10-Q filed 2025-01-13</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1677897/000157587225000048/0001575872-25-000048-index.htm" />
     <published>2025-01-13T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Gain (Loss) on Termination of Lease for 2023-04-30, $1,042 to $1,052.</summary>
-    <content type="html">&lt;p&gt;UPAY filed a 10-Q on 2025-01-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Termination of Lease&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$1,042&lt;/td&gt;&lt;td&gt;$1,052&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1677897.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Stock Issued During Period, Value, New Issues for 2023-08-31, $100,000 to $200,000.</summary>
+    <content type="html">&lt;p&gt;UPAY filed a 10-Q on 2025-01-13 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;$100,000&lt;/td&gt;&lt;td&gt;$200,000&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;-$275,975&lt;/td&gt;&lt;td&gt;-$175,975&lt;/td&gt;&lt;td&gt;+36.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Termination of Lease&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$1,042&lt;/td&gt;&lt;td&gt;$1,052&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1677897.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1677897:0001575872-25-000047</id>
+    <title>UPAY: 1 reported figure changed in a 10-K/A filed 2025-01-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1677897/000157587225000047/0001575872-25-000047-index.htm" />
+    <published>2025-01-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (amendment). Largest: Gain (Loss) on Termination of Lease for 2023-04-30, $1,052 to $1,042.</summary>
+    <content type="html">&lt;p&gt;UPAY filed a 10-K/A on 2025-01-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Termination of Lease&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$1,052&lt;/td&gt;&lt;td&gt;$1,042&lt;/td&gt;&lt;td&gt;-1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1677897.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1677897:0001575872-24-001087</id>
+    <title>UPAY: 2 reported figures changed in a 10-Q filed 2024-10-17</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1677897/000157587224001087/0001575872-24-001087-index.htm" />
+    <published>2024-10-17T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Shareholders' equity for 2023-08-31, -$175,975 to -$275,975.</summary>
+    <content type="html">&lt;p&gt;UPAY filed a 10-Q on 2024-10-17 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;-$175,975&lt;/td&gt;&lt;td&gt;-$275,975&lt;/td&gt;&lt;td&gt;-56.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;$200,000&lt;/td&gt;&lt;td&gt;$100,000&lt;/td&gt;&lt;td&gt;-50.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1677897.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1677897:0001575872-24-000776</id>
+    <title>UPAY: 2 reported figures changed in a 10-Q filed 2024-07-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1677897/000157587224000776/0001575872-24-000776-index.htm" />
+    <published>2024-07-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from Notes Payable for 2023-05-31, $0 to $4,000.</summary>
+    <content type="html">&lt;p&gt;UPAY filed a 10-Q on 2024-07-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Notes Payable&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$4,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Termination of Lease&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$1,042&lt;/td&gt;&lt;td&gt;$1,052&lt;/td&gt;&lt;td&gt;+1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1677897.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1677897:0001575872-24-000650</id>
+    <title>UPAY: 3 reported figures changed in a 10-K filed 2024-06-11</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1677897/000157587224000650/0001575872-24-000650-index.htm" />
+    <published>2024-06-11T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Proceeds from Related Party Debt for 2023-02-28, $0 to $40,000.</summary>
+    <content type="html">&lt;p&gt;UPAY filed a 10-K on 2024-06-11 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Related Party Debt&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$40,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Taxes Paid, Net&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$15,126&lt;/td&gt;&lt;td&gt;$17,851&lt;/td&gt;&lt;td&gt;+18.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Termination of Lease&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$1,052&lt;/td&gt;&lt;td&gt;$1,042&lt;/td&gt;&lt;td&gt;-1.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1677897.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1677897:0001575872-24-000076</id>
+    <title>UPAY: 3 reported figures changed in a 10-Q filed 2024-01-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1677897/000157587224000076/0001575872-24-000076-index.htm" />
+    <published>2024-01-22T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report, sign_flip). Largest: Increase (Decrease) in Accounts Payable and Accrued Liabilities for 2022-11-30, $545,492 to -$545,492.</summary>
+    <content type="html">&lt;p&gt;UPAY filed a 10-Q on 2024-01-22 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$545,492&lt;/td&gt;&lt;td&gt;-$545,492&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;$100,000&lt;/td&gt;&lt;td&gt;$200,000&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;-$275,975&lt;/td&gt;&lt;td&gt;-$175,975&lt;/td&gt;&lt;td&gt;+36.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1677897.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1677897:0001575872-23-001038</id>
+    <title>UPAY: 3 reported figures changed in a 10-K filed 2023-06-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1677897/000157587223001038/0001575872-23-001038-index.htm" />
+    <published>2023-06-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Due to related parties current for 2022-02-28, $53,151 to $3,151.</summary>
+    <content type="html">&lt;p&gt;UPAY filed a 10-K on 2023-06-26 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Due to related parties current&lt;/td&gt;&lt;td&gt;2022-02-28&lt;/td&gt;&lt;td&gt;$53,151&lt;/td&gt;&lt;td&gt;$3,151&lt;/td&gt;&lt;td&gt;-94.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Notes Payable, Noncurrent&lt;/td&gt;&lt;td&gt;2022-02-28&lt;/td&gt;&lt;td&gt;$128,300&lt;/td&gt;&lt;td&gt;$143,800&lt;/td&gt;&lt;td&gt;+12.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-02-28&lt;/td&gt;&lt;td&gt;$1.50M&lt;/td&gt;&lt;td&gt;$1.52M&lt;/td&gt;&lt;td&gt;+1.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1677897.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

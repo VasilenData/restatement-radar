@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1967649</id>
   <title>Restatement Radar: VESTIS CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1967649.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1967649.json" />
   <author>
@@ -38,12 +38,12 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1967649:0001628280-25-054597</id>
-    <title>VESTIS CORP: 3 reported figures changed in a 10-K filed 2025-12-02</title>
+    <title>VESTIS CORP: 7 reported figures changed in a 10-K filed 2025-12-02</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1967649/000162828025054597/0001628280-25-054597-index.htm" />
     <published>2025-12-02T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>3 changes (recast_in_later_report). Largest: Other Assets, Current for 2024-09-30, $18.10M to $43.98M.</summary>
-    <content type="html">&lt;p&gt;VESTIS CORP filed a 10-K on 2025-12-02 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$18.10M&lt;/td&gt;&lt;td&gt;$43.98M&lt;/td&gt;&lt;td&gt;+143.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$223.99M&lt;/td&gt;&lt;td&gt;$198.11M&lt;/td&gt;&lt;td&gt;-11.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$787.39M&lt;/td&gt;&lt;td&gt;$813.27M&lt;/td&gt;&lt;td&gt;+3.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1967649.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Current Assets for 2024-09-30, $836,000 to $2.68M.</summary>
+    <content type="html">&lt;p&gt;VESTIS CORP filed a 10-K on 2025-12-02 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Current Assets&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$836,000&lt;/td&gt;&lt;td&gt;$2.68M&lt;/td&gt;&lt;td&gt;+221.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$18.10M&lt;/td&gt;&lt;td&gt;$43.98M&lt;/td&gt;&lt;td&gt;+143.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Noncurrent Assets&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$11.33M&lt;/td&gt;&lt;td&gt;$9.48M&lt;/td&gt;&lt;td&gt;-16.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$223.99M&lt;/td&gt;&lt;td&gt;$198.11M&lt;/td&gt;&lt;td&gt;-11.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Current Assets&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$1.05M&lt;/td&gt;&lt;td&gt;-$952,000&lt;/td&gt;&lt;td&gt;+9.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$787.39M&lt;/td&gt;&lt;td&gt;$813.27M&lt;/td&gt;&lt;td&gt;+3.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Noncurrent Assets&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$8.81M&lt;/td&gt;&lt;td&gt;$8.71M&lt;/td&gt;&lt;td&gt;-1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1967649.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1967649:0001967649-25-000031</id>
@@ -53,5 +53,14 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Equity Method Investment, Realized Gain (Loss) on Disposal for 2024-12-31, -$2.15M to -$2.20M.</summary>
     <content type="html">&lt;p&gt;VESTIS CORP filed a 10-Q on 2025-05-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity Method Investment, Realized Gain (Loss) on Disposal&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$2.15M&lt;/td&gt;&lt;td&gt;-$2.20M&lt;/td&gt;&lt;td&gt;-2.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1967649.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1967649:0001967649-25-000014</id>
+    <title>VESTIS CORP: 1 reported figure changed in a 10-Q filed 2025-02-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1967649/000196764925000014/0001967649-25-000014-index.htm" />
+    <published>2025-02-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item for 2023-12-31, $958,000 to -$37,000.</summary>
+    <content type="html">&lt;p&gt;VESTIS CORP filed a 10-Q on 2025-02-05 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Adjustment to Reconcile Net Income to Cash Provided by (Used in) Operating Activity, Other Item&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$958,000&lt;/td&gt;&lt;td&gt;-$37,000&lt;/td&gt;&lt;td&gt;-103.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1967649.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

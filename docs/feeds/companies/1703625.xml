@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1703625</id>
   <title>Restatement Radar: NAPC DEFENSE, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1703625.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json" />
   <author>
@@ -46,12 +46,84 @@
     <content type="html">&lt;p&gt;NAPC DEFENSE, INC. filed a 10-Q on 2025-12-15 that changed 9 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$41,080&lt;/td&gt;&lt;td&gt;$18,740&lt;/td&gt;&lt;td&gt;-54.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;-$249,191&lt;/td&gt;&lt;td&gt;-$131,235&lt;/td&gt;&lt;td&gt;+47.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;-$428,022&lt;/td&gt;&lt;td&gt;-$287,726&lt;/td&gt;&lt;td&gt;+32.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$204,730&lt;/td&gt;&lt;td&gt;$182,390&lt;/td&gt;&lt;td&gt;-10.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;-$204,730&lt;/td&gt;&lt;td&gt;-$182,390&lt;/td&gt;&lt;td&gt;+10.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;-$346,369&lt;/td&gt;&lt;td&gt;-$362,679&lt;/td&gt;&lt;td&gt;-4.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$359,288&lt;/td&gt;&lt;td&gt;$375,598&lt;/td&gt;&lt;td&gt;+4.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;-$461,762&lt;/td&gt;&lt;td&gt;-$452,233&lt;/td&gt;&lt;td&gt;+2.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$529,229&lt;/td&gt;&lt;td&gt;$519,700&lt;/td&gt;&lt;td&gt;-1.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703625:0001199835-25-000342</id>
+    <title>NAPC DEFENSE, INC.: 4 reported figures changed in a 10-Q filed 2025-10-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703625/000119983525000342/0001199835-25-000342-index.htm" />
+    <published>2025-10-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report, sign_flip). Largest: Increase (Decrease) in Accounts Receivable for 2024-07-31, -$67,467 to $67,467.</summary>
+    <content type="html">&lt;p&gt;NAPC DEFENSE, INC. filed a 10-Q on 2025-10-09 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$67,467&lt;/td&gt;&lt;td&gt;$67,467&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$178,831&lt;/td&gt;&lt;td&gt;-$156,491&lt;/td&gt;&lt;td&gt;+12.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;-$257,032&lt;/td&gt;&lt;td&gt;-$247,503&lt;/td&gt;&lt;td&gt;+3.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-07-31&lt;/td&gt;&lt;td&gt;$324,499&lt;/td&gt;&lt;td&gt;$314,970&lt;/td&gt;&lt;td&gt;-2.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1703625:0001199835-25-000330</id>
-    <title>NAPC DEFENSE, INC.: 1 reported figure changed in a 10-K/A filed 2025-09-19</title>
+    <title>NAPC DEFENSE, INC.: 4 reported figures changed in a 10-K/A filed 2025-09-19</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703625/000119983525000330/0001199835-25-000330-index.htm" />
     <published>2025-09-19T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (amendment). Largest: Short-Term Debt for 2024-04-30, $86,716 to $2,700.</summary>
-    <content type="html">&lt;p&gt;NAPC DEFENSE, INC. filed a 10-K/A on 2025-09-19 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Short-Term Debt&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$86,716&lt;/td&gt;&lt;td&gt;$2,700&lt;/td&gt;&lt;td&gt;-96.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (amendment). Largest: Short-Term Debt for 2024-04-30, $86,716 to $2,700.</summary>
+    <content type="html">&lt;p&gt;NAPC DEFENSE, INC. filed a 10-K/A on 2025-09-19 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Short-Term Debt&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$86,716&lt;/td&gt;&lt;td&gt;$2,700&lt;/td&gt;&lt;td&gt;-96.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$583,720&lt;/td&gt;&lt;td&gt;$384,007&lt;/td&gt;&lt;td&gt;-34.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;-$583,720&lt;/td&gt;&lt;td&gt;-$384,007&lt;/td&gt;&lt;td&gt;+34.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, Issued for Services&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$193,201&lt;/td&gt;&lt;td&gt;$247,800&lt;/td&gt;&lt;td&gt;+28.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703625:0001199835-25-000067</id>
+    <title>NAPC DEFENSE, INC.: 4 reported figures changed in a 10-Q/A filed 2025-03-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703625/000119983525000067/0001199835-25-000067-index.htm" />
+    <published>2025-03-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (amendment). Largest: Convertible Notes Payable, Current for 2023-10-31, $563,641 to $483,641.</summary>
+    <content type="html">&lt;p&gt;NAPC DEFENSE, INC. filed a 10-Q/A on 2025-03-10 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Current&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;$563,641&lt;/td&gt;&lt;td&gt;$483,641&lt;/td&gt;&lt;td&gt;-14.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$714,672&lt;/td&gt;&lt;td&gt;$769,271&lt;/td&gt;&lt;td&gt;+7.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$1.76M&lt;/td&gt;&lt;td&gt;$1.81M&lt;/td&gt;&lt;td&gt;+3.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2024-04-30&lt;/td&gt;&lt;td&gt;$1.76M&lt;/td&gt;&lt;td&gt;$1.81M&lt;/td&gt;&lt;td&gt;+3.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703625:0001199835-24-000433</id>
+    <title>NAPC DEFENSE, INC.: 3 reported figures changed in a 10-Q/A filed 2024-10-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703625/000119983524000433/0001199835-24-000433-index.htm" />
+    <published>2024-10-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (amendment, sign_flip). Largest: Interest expense for 2023-07-31, $14,591 to -$14,591.</summary>
+    <content type="html">&lt;p&gt;NAPC DEFENSE, INC. filed a 10-Q/A on 2024-10-02 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest expense&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;$14,591&lt;/td&gt;&lt;td&gt;-$14,591&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;-$14,591&lt;/td&gt;&lt;td&gt;$14,591&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Current&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;$563,641&lt;/td&gt;&lt;td&gt;$483,641&lt;/td&gt;&lt;td&gt;-14.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703625:0001199835-24-000315</id>
+    <title>NAPC DEFENSE, INC.: 1 reported figure changed in a 10-K filed 2024-08-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703625/000119983524000315/0001199835-24-000315-index.htm" />
+    <published>2024-08-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Payment for Contingent Consideration Liability, Financing Activities for 2023-04-30, $50,000 to -$50,000.</summary>
+    <content type="html">&lt;p&gt;NAPC DEFENSE, INC. filed a 10-K on 2024-08-13 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payment for Contingent Consideration Liability, Financing Activities&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$50,000&lt;/td&gt;&lt;td&gt;-$50,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703625:0001199835-24-000125</id>
+    <title>NAPC DEFENSE, INC.: 2 reported figures changed in a 10-Q filed 2024-03-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703625/000119983524000125/0001199835-24-000125-index.htm" />
+    <published>2024-03-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Stock Issued During Period, Value, New Issues for 2022-10-31, $135,000 to $114,290.</summary>
+    <content type="html">&lt;p&gt;NAPC DEFENSE, INC. filed a 10-Q on 2024-03-25 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2022-10-31&lt;/td&gt;&lt;td&gt;$135,000&lt;/td&gt;&lt;td&gt;$114,290&lt;/td&gt;&lt;td&gt;-15.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-10-31&lt;/td&gt;&lt;td&gt;-$986,468&lt;/td&gt;&lt;td&gt;-$1.01M&lt;/td&gt;&lt;td&gt;-2.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703625:0001199835-23-000621</id>
+    <title>NAPC DEFENSE, INC.: 2 reported figures changed in a 10-Q/A filed 2023-12-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703625/000119983523000621/0001199835-23-000621-index.htm" />
+    <published>2023-12-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (amendment). Largest: Stock Issued During Period, Value, New Issues for 2022-10-31, $114,290 to $135,000.</summary>
+    <content type="html">&lt;p&gt;NAPC DEFENSE, INC. filed a 10-Q/A on 2023-12-21 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2022-10-31&lt;/td&gt;&lt;td&gt;$114,290&lt;/td&gt;&lt;td&gt;$135,000&lt;/td&gt;&lt;td&gt;+18.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-10-31&lt;/td&gt;&lt;td&gt;-$1.01M&lt;/td&gt;&lt;td&gt;-$986,468&lt;/td&gt;&lt;td&gt;+2.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703625:0001199835-23-000466</id>
+    <title>NAPC DEFENSE, INC.: 1 reported figure changed in a 10-K/A filed 2023-09-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703625/000119983523000466/0001199835-23-000466-index.htm" />
+    <published>2023-09-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (amendment). Largest: Convertible Notes Payable, Current for 2022-04-30, $774,552 to $724,552.</summary>
+    <content type="html">&lt;p&gt;NAPC DEFENSE, INC. filed a 10-K/A on 2023-09-07 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Convertible Notes Payable, Current&lt;/td&gt;&lt;td&gt;2022-04-30&lt;/td&gt;&lt;td&gt;$774,552&lt;/td&gt;&lt;td&gt;$724,552&lt;/td&gt;&lt;td&gt;-6.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703625:0001199835-23-000161</id>
+    <title>NAPC DEFENSE, INC.: 2 reported figures changed in a 10-Q filed 2023-03-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703625/000119983523000161/0001199835-23-000161-index.htm" />
+    <published>2023-03-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Stock Issued During Period, Value, New Issues for 2022-10-31, $135,000 to $114,290.</summary>
+    <content type="html">&lt;p&gt;NAPC DEFENSE, INC. filed a 10-Q on 2023-03-21 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued During Period, Value, New Issues&lt;/td&gt;&lt;td&gt;2022-10-31&lt;/td&gt;&lt;td&gt;$135,000&lt;/td&gt;&lt;td&gt;$114,290&lt;/td&gt;&lt;td&gt;-15.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-10-31&lt;/td&gt;&lt;td&gt;-$986,468&lt;/td&gt;&lt;td&gt;-$1.01M&lt;/td&gt;&lt;td&gt;-2.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703625.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

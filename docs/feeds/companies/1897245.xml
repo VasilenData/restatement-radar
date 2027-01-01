@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1897245</id>
   <title>Restatement Radar: HWH INTERNATIONAL INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1897245.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1897245.json" />
   <author>
@@ -47,11 +47,56 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1897245:0001641172-25-010939</id>
-    <title>HWH INTERNATIONAL INC.: 2 reported figures changed in a 10-Q filed 2025-05-15</title>
+    <title>HWH INTERNATIONAL INC.: 4 reported figures changed in a 10-Q filed 2025-05-15</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1897245/000164117225010939/0001641172-25-010939-index.htm" />
     <published>2025-05-15T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>2 changes (recast_in_later_report). Largest: Accumulated Other Comprehensive Income (Loss), Net of Tax for 2024-12-31, -$416,861 to -$257,598.</summary>
-    <content type="html">&lt;p&gt;HWH INTERNATIONAL INC. filed a 10-Q on 2025-05-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$416,861&lt;/td&gt;&lt;td&gt;-$257,598&lt;/td&gt;&lt;td&gt;+38.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$6.16M&lt;/td&gt;&lt;td&gt;-$6.32M&lt;/td&gt;&lt;td&gt;-2.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1897245.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Accumulated Other Comprehensive Income (Loss), Net of Tax for 2024-12-31, -$416,861 to -$257,598.</summary>
+    <content type="html">&lt;p&gt;HWH INTERNATIONAL INC. filed a 10-Q on 2025-05-15 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$416,861&lt;/td&gt;&lt;td&gt;-$257,598&lt;/td&gt;&lt;td&gt;+38.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Receivables&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$106,723&lt;/td&gt;&lt;td&gt;-$98,089&lt;/td&gt;&lt;td&gt;+8.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;-$6.16M&lt;/td&gt;&lt;td&gt;-$6.32M&lt;/td&gt;&lt;td&gt;-2.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$262,732&lt;/td&gt;&lt;td&gt;$267,792&lt;/td&gt;&lt;td&gt;+1.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1897245.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1897245:0001641172-25-001707</id>
+    <title>HWH INTERNATIONAL INC.: 7 reported figures changed in a 10-K filed 2025-03-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1897245/000164117225001707/0001641172-25-001707-index.htm" />
+    <published>2025-03-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Additional Paid in Capital for 2023-12-31, $9 to $155,984.</summary>
+    <content type="html">&lt;p&gt;HWH INTERNATIONAL INC. filed a 10-K on 2025-03-31 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$9&lt;/td&gt;&lt;td&gt;$155,984&lt;/td&gt;&lt;td&gt;+1733055.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Preferred Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-90.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$2.77M&lt;/td&gt;&lt;td&gt;-$3.57M&lt;/td&gt;&lt;td&gt;-29.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1.81M&lt;/td&gt;&lt;td&gt;-$1.38M&lt;/td&gt;&lt;td&gt;+23.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity, Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$2.95M&lt;/td&gt;&lt;td&gt;-$3.60M&lt;/td&gt;&lt;td&gt;-21.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$2.96M&lt;/td&gt;&lt;td&gt;-$3.61M&lt;/td&gt;&lt;td&gt;-21.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Temporary Equity, Carrying Amount, Attributable to Parent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$20.46M&lt;/td&gt;&lt;td&gt;$21.10M&lt;/td&gt;&lt;td&gt;+3.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1897245.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1897245:0001493152-24-031379</id>
+    <title>HWH INTERNATIONAL INC.: 1 reported figure changed in a 10-Q filed 2024-08-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1897245/000149315224031379/0001493152-24-031379-index.htm" />
+    <published>2024-08-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation for 2022-12-31, $91.18M to $2.79M.</summary>
+    <content type="html">&lt;p&gt;HWH INTERNATIONAL INC. filed a 10-Q on 2024-08-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$91.18M&lt;/td&gt;&lt;td&gt;$2.79M&lt;/td&gt;&lt;td&gt;-96.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1897245.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1897245:0001493152-24-008191</id>
+    <title>HWH INTERNATIONAL INC.: 1 reported figure changed in a 10-K filed 2024-02-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1897245/000149315224008191/0001493152-24-008191-index.htm" />
+    <published>2024-02-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Loans Payable for 2023-05-31, $68,928 to $205,305.</summary>
+    <content type="html">&lt;p&gt;HWH INTERNATIONAL INC. filed a 10-K on 2024-02-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Loans Payable&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;$68,928&lt;/td&gt;&lt;td&gt;$205,305&lt;/td&gt;&lt;td&gt;+197.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1897245.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1897245:0001493152-23-037349</id>
+    <title>HWH INTERNATIONAL INC.: 1 reported figure changed in a 10-Q filed 2023-10-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1897245/000149315223037349/0001493152-23-037349-index.htm" />
+    <published>2023-10-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Loans Payable for 2023-05-31, $67,219 to $68,928.</summary>
+    <content type="html">&lt;p&gt;HWH INTERNATIONAL INC. filed a 10-Q on 2023-10-16 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Loans Payable&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;$67,219&lt;/td&gt;&lt;td&gt;$68,928&lt;/td&gt;&lt;td&gt;+2.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1897245.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1897245:0001493152-23-024729</id>
+    <title>HWH INTERNATIONAL INC.: 1 reported figure changed in a 10-Q filed 2023-07-17</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1897245/000149315223024729/0001493152-23-024729-index.htm" />
+    <published>2023-07-17T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Shareholders' equity for 2022-02-28, -$1.37M to -$1.43M.</summary>
+    <content type="html">&lt;p&gt;HWH INTERNATIONAL INC. filed a 10-Q on 2023-07-17 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-02-28&lt;/td&gt;&lt;td&gt;-$1.37M&lt;/td&gt;&lt;td&gt;-$1.43M&lt;/td&gt;&lt;td&gt;-4.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1897245.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

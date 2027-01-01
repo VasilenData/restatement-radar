@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1703956</id>
   <title>Restatement Radar: CONCRETE PUMPING HOLDINGS, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1703956.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703956.json" />
   <author>
@@ -26,5 +26,41 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Employee-related Liabilities, Current for 2023-10-31, $14.52M to $14.30M.</summary>
     <content type="html">&lt;p&gt;CONCRETE PUMPING HOLDINGS, INC. filed a 10-Q on 2025-03-11 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Employee-related Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;$14.52M&lt;/td&gt;&lt;td&gt;$14.30M&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703956.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703956:0001437749-24-007002</id>
+    <title>CONCRETE PUMPING HOLDINGS, INC.: 2 reported figures changed in a 10-Q filed 2024-03-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703956/000143774924007002/0001437749-24-007002-index.htm" />
+    <published>2024-03-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Income Taxes Receivable, Current for 2023-10-31, $0 to $62.98M.</summary>
+    <content type="html">&lt;p&gt;CONCRETE PUMPING HOLDINGS, INC. filed a 10-Q on 2024-03-07 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income Taxes Receivable, Current&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$62.98M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$10.41M&lt;/td&gt;&lt;td&gt;-$10.48M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703956.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703956:0001437749-24-001415</id>
+    <title>CONCRETE PUMPING HOLDINGS, INC.: 1 reported figure changed in a 10-K filed 2024-01-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703956/000143774924001415/0001437749-24-001415-index.htm" />
+    <published>2024-01-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Accrued Liabilities for 2022-10-31, $8.94M to $5.21M.</summary>
+    <content type="html">&lt;p&gt;CONCRETE PUMPING HOLDINGS, INC. filed a 10-K on 2024-01-16 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities&lt;/td&gt;&lt;td&gt;2022-10-31&lt;/td&gt;&lt;td&gt;$8.94M&lt;/td&gt;&lt;td&gt;$5.21M&lt;/td&gt;&lt;td&gt;-41.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703956.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703956:0001437749-23-017000</id>
+    <title>CONCRETE PUMPING HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2023-06-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703956/000143774923017000/0001437749-23-017000-index.htm" />
+    <published>2023-06-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Accrued Liabilities and Other Liabilities for 2023-01-31, $30.08M to $23.32M.</summary>
+    <content type="html">&lt;p&gt;CONCRETE PUMPING HOLDINGS, INC. filed a 10-Q on 2023-06-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities and Other Liabilities&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$30.08M&lt;/td&gt;&lt;td&gt;$23.32M&lt;/td&gt;&lt;td&gt;-22.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703956.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1703956:0001437749-23-006082</id>
+    <title>CONCRETE PUMPING HOLDINGS, INC.: 1 reported figure changed in a 10-Q filed 2023-03-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1703956/000143774923006082/0001437749-23-006082-index.htm" />
+    <published>2023-03-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Intangible Assets, Net (Excluding Goodwill) for 2021-10-31, $158.54M to $137.75M.</summary>
+    <content type="html">&lt;p&gt;CONCRETE PUMPING HOLDINGS, INC. filed a 10-Q on 2023-03-10 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Intangible Assets, Net (Excluding Goodwill)&lt;/td&gt;&lt;td&gt;2021-10-31&lt;/td&gt;&lt;td&gt;$158.54M&lt;/td&gt;&lt;td&gt;$137.75M&lt;/td&gt;&lt;td&gt;-13.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1703956.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

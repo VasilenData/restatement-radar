@@ -760,5 +760,137 @@
     },
     "status": "pass",
     "total_seconds": 231.7
+  },
+  {
+    "run_at": "2027-01-01T04:57:17Z",
+    "trigger": "workflow_dispatch",
+    "orchestrator": "airflow",
+    "run_url": "https://github.com/VasilenData/restatement-radar/actions/runs/53090633554",
+    "commit": "725cb5d",
+    "quarters": [
+      "2023q1",
+      "2023q2",
+      "2023q3",
+      "2023q4",
+      "2024q1",
+      "2024q2",
+      "2024q3",
+      "2024q4",
+      "2025q1",
+      "2025q2",
+      "2025q3",
+      "2025q4",
+      "2026q1",
+      "2026q2",
+      "2026q3"
+    ],
+    "quarter_rows": {
+      "2023q1": 3428670,
+      "2023q2": 3393990,
+      "2023q3": 3572434,
+      "2023q4": 3699124,
+      "2024q1": 3428694,
+      "2024q2": 3426170,
+      "2024q3": 3521878,
+      "2024q4": 3705078,
+      "2025q1": 3658551,
+      "2025q2": 3409930,
+      "2025q3": 3720081,
+      "2025q4": 3832977,
+      "2026q1": 3690955,
+      "2026q2": 3608711,
+      "2026q3": 3905397
+    },
+    "source_rows": 54002640,
+    "quarantined_rows": 0,
+    "material_changes": 215590,
+    "companies_with_material_change": 6047,
+    "dbt": {
+      "pass": 51,
+      "warn": 0,
+      "error": 0
+    },
+    "equivalence": {
+      "rows": 16645833,
+      "digest": "5301472417a47cb4c8813d46f77943a3",
+      "identical": true
+    },
+    "crosscheck": {
+      "sampled": 100,
+      "confirmed": 95
+    },
+    "restatement_recall": {
+      "detectable": 175,
+      "caught": 170,
+      "recall_pct": 97.1,
+      "amendment_recall_pct": 56.0,
+      "source": "sec_full_text_search"
+    },
+    "api": {
+      "pass": true,
+      "counts": {
+        "mart_material_changes": 215590,
+        "parquet_rows": 215590,
+        "parquet_distinct_ids": 215590,
+        "csv_rows": 215590,
+        "company_files": 7729,
+        "mart_companies": 7729,
+        "company_file_changes": 215590,
+        "index_changes": 215590,
+        "feed_files": 7729,
+        "feeds_with_wrong_entry_count": 0,
+        "latest_feed_entries": 200,
+        "sampled_companies": 25,
+        "sample_mismatches": 0
+      },
+      "problems": [],
+      "new_since_previous": 158768,
+      "withdrawn_since_previous": 0,
+      "label_source": "SEC tag.txt (2026q3), majority label across taxonomy years"
+    },
+    "step_seconds": {
+      "discover": 0.9,
+      "ingest": 107.4,
+      "notices": 13.6,
+      "dbt_build": 49.9,
+      "equivalence": 121.3,
+      "crosscheck": 45.0,
+      "recall": 3.1,
+      "export": 0.4,
+      "publish": 17.8,
+      "api_contract": 40.1
+    },
+    "gates": {
+      "quarantine": {
+        "pass": true,
+        "detail": "0 rows (0.0000%)"
+      },
+      "dbt": {
+        "pass": true,
+        "detail": "PASS=51 ERROR=0"
+      },
+      "volume": {
+        "pass": true,
+        "detail": "unchanged for quarters seen before"
+      },
+      "equivalence": {
+        "pass": true,
+        "detail": "16,645,833 rows, digest 5301472417a47cb4c8813d46f77943a3"
+      },
+      "crosscheck": {
+        "pass": true,
+        "detail": "95 of 100 confirmed"
+      },
+      "restatement_recall": {
+        "pass": true,
+        "detail": "170 of 175 Item 4.02 companies flagged"
+      },
+      "api_contract": {
+        "pass": true,
+        "detail": "215,590 changes, 7,729 company files, 25 re-derived"
+      }
+    },
+    "status": "pass",
+    "total_seconds": 400.6
   }
 ]

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:917273</id>
   <title>Restatement Radar: RAMBUS INC</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/917273.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/917273.json" />
   <author>
@@ -29,20 +29,65 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:917273:0000950170-25-099621</id>
-    <title>RAMBUS INC: 1 reported figure changed in a 10-Q filed 2025-07-29</title>
+    <title>RAMBUS INC: 3 reported figures changed in a 10-Q filed 2025-07-29</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/917273/000095017025099621/0000950170-25-099621-index.htm" />
     <published>2025-07-29T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Other Liabilities, Noncurrent for 2024-12-31, $6.71M to $5.13M.</summary>
-    <content type="html">&lt;p&gt;RAMBUS INC filed a 10-Q on 2025-07-29 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$6.71M&lt;/td&gt;&lt;td&gt;$5.13M&lt;/td&gt;&lt;td&gt;-23.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/917273.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report, sign_flip). Largest: Stock Repurchased and Retired During Period, Value for 2024-06-30, -$12.56M to $12.56M.</summary>
+    <content type="html">&lt;p&gt;RAMBUS INC filed a 10-Q on 2025-07-29 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Repurchased and Retired During Period, Value&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$12.56M&lt;/td&gt;&lt;td&gt;$12.56M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Repurchased and Retired During Period, Value&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$63.37M&lt;/td&gt;&lt;td&gt;$63.37M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$6.71M&lt;/td&gt;&lt;td&gt;$5.13M&lt;/td&gt;&lt;td&gt;-23.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/917273.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:917273:0000917273-25-000075</id>
-    <title>RAMBUS INC: 1 reported figure changed in a 10-Q filed 2025-04-29</title>
+    <title>RAMBUS INC: 2 reported figures changed in a 10-Q filed 2025-04-29</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/917273/000091727325000075/0000917273-25-000075-index.htm" />
     <published>2025-04-29T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Other Accrued Liabilities, Current for 2024-12-31, $17.31M to $10.14M.</summary>
-    <content type="html">&lt;p&gt;RAMBUS INC filed a 10-Q on 2025-04-29 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$17.31M&lt;/td&gt;&lt;td&gt;$10.14M&lt;/td&gt;&lt;td&gt;-41.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/917273.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report, sign_flip). Largest: Stock Repurchased and Retired During Period, Value for 2024-03-31, -$50.81M to $50.81M.</summary>
+    <content type="html">&lt;p&gt;RAMBUS INC filed a 10-Q on 2025-04-29 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Repurchased and Retired During Period, Value&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$50.81M&lt;/td&gt;&lt;td&gt;$50.81M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$17.31M&lt;/td&gt;&lt;td&gt;$10.14M&lt;/td&gt;&lt;td&gt;-41.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/917273.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:917273:0000917273-24-000107</id>
+    <title>RAMBUS INC: 5 reported figures changed in a 10-Q filed 2024-10-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/917273/000091727324000107/0000917273-24-000107-index.htm" />
+    <published>2024-10-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report, sign_flip). Largest: Other Assets, Noncurrent for 2023-12-31, $1.61M to $6.04M.</summary>
+    <content type="html">&lt;p&gt;RAMBUS INC filed a 10-Q on 2024-10-30 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$1.61M&lt;/td&gt;&lt;td&gt;$6.04M&lt;/td&gt;&lt;td&gt;+274.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Repurchased and Retired During Period, Value&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$100.52M&lt;/td&gt;&lt;td&gt;$100.52M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Repurchased and Retired During Period, Value&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;-$100.52M&lt;/td&gt;&lt;td&gt;$100.52M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noncash or Part Noncash Acquisition, Fixed Assets Acquired&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$26.01M&lt;/td&gt;&lt;td&gt;$375,000&lt;/td&gt;&lt;td&gt;-98.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$21.34M&lt;/td&gt;&lt;td&gt;$25.80M&lt;/td&gt;&lt;td&gt;+20.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/917273.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:917273:0000917273-24-000100</id>
+    <title>RAMBUS INC: 2 reported figures changed in a 10-Q filed 2024-07-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/917273/000091727324000100/0000917273-24-000100-index.htm" />
+    <published>2024-07-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Noncash or Part Noncash Acquisition, Fixed Assets Acquired for 2023-06-30, $33.26M to $4.23M.</summary>
+    <content type="html">&lt;p&gt;RAMBUS INC filed a 10-Q on 2024-07-31 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noncash or Part Noncash Acquisition, Fixed Assets Acquired&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$33.26M&lt;/td&gt;&lt;td&gt;$4.23M&lt;/td&gt;&lt;td&gt;-87.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$449,000&lt;/td&gt;&lt;td&gt;$421,000&lt;/td&gt;&lt;td&gt;-6.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/917273.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:917273:0000917273-24-000088</id>
+    <title>RAMBUS INC: 3 reported figures changed in a 10-Q filed 2024-05-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/917273/000091727324000088/0000917273-24-000088-index.htm" />
+    <published>2024-05-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Noncash or Part Noncash Acquisition, Fixed Assets Acquired for 2023-03-31, $37.53M to $4.25M.</summary>
+    <content type="html">&lt;p&gt;RAMBUS INC filed a 10-Q on 2024-05-02 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Noncash or Part Noncash Acquisition, Fixed Assets Acquired&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$37.53M&lt;/td&gt;&lt;td&gt;$4.25M&lt;/td&gt;&lt;td&gt;-88.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Derivative, Gain (Loss) on Derivative, Net&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$200,000&lt;/td&gt;&lt;td&gt;-$240,000&lt;/td&gt;&lt;td&gt;-20.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$3.29M&lt;/td&gt;&lt;td&gt;$2.90M&lt;/td&gt;&lt;td&gt;-11.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/917273.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:917273:0000917273-24-000028</id>
+    <title>RAMBUS INC: 2 reported figures changed in a 10-K filed 2024-02-23</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/917273/000091727324000028/0000917273-24-000028-index.htm" />
+    <published>2024-02-23T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Prepaid Expense and Other Assets for 2022-12-31, $707,000 to $89,000.</summary>
+    <content type="html">&lt;p&gt;RAMBUS INC filed a 10-K on 2024-02-23 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$707,000&lt;/td&gt;&lt;td&gt;$89,000&lt;/td&gt;&lt;td&gt;-87.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$6.66M&lt;/td&gt;&lt;td&gt;-$6.90M&lt;/td&gt;&lt;td&gt;-3.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/917273.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:917273:0000917273-23-000028</id>
+    <title>RAMBUS INC: 2 reported figures changed in a 10-Q filed 2023-11-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/917273/000091727323000028/0000917273-23-000028-index.htm" />
+    <published>2023-11-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Assets, Noncurrent for 2022-12-31, $3.81M to $2.75M.</summary>
+    <content type="html">&lt;p&gt;RAMBUS INC filed a 10-Q on 2023-11-03 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3.81M&lt;/td&gt;&lt;td&gt;$2.75M&lt;/td&gt;&lt;td&gt;-27.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Derivative, Gain (Loss) on Derivative, Net&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;-$240,000&lt;/td&gt;&lt;td&gt;-$200,000&lt;/td&gt;&lt;td&gt;+16.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/917273.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

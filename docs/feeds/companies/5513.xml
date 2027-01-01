@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:5513</id>
   <title>Restatement Radar: UNUM GROUP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/5513.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/5513.json" />
   <author>
@@ -17,5 +17,59 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Gain (Loss) on Investments for 2025-03-31, -$206.80M to $0.</summary>
     <content type="html">&lt;p&gt;UNUM GROUP filed a 10-Q on 2026-04-29 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Investments&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$206.80M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Interest and Debt Expense&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;$52.00M&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/5513.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:5513:0000005513-25-000059</id>
+    <title>UNUM GROUP: 1 reported figure changed in a 10-Q filed 2025-04-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/5513/000000551325000059/0000005513-25-000059-index.htm" />
+    <published>2025-04-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax for 2024-03-31, $9.40M to -$9.40M.</summary>
+    <content type="html">&lt;p&gt;UNUM GROUP filed a 10-Q on 2025-04-30 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive (Income) Loss, Defined Benefit Plan, after Reclassification Adjustment, Tax&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$9.40M&lt;/td&gt;&lt;td&gt;-$9.40M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/5513.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:5513:0000005513-24-000142</id>
+    <title>UNUM GROUP: 1 reported figure changed in a 10-Q filed 2024-07-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/5513/000000551324000142/0000005513-24-000142-index.htm" />
+    <published>2024-07-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Deferred Policy Acquisition Costs for 2023-06-30, $314.20M to $84.60M.</summary>
+    <content type="html">&lt;p&gt;UNUM GROUP filed a 10-Q on 2024-07-31 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Deferred Policy Acquisition Costs&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$314.20M&lt;/td&gt;&lt;td&gt;$84.60M&lt;/td&gt;&lt;td&gt;-73.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/5513.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:5513:0000005513-24-000095</id>
+    <title>UNUM GROUP: 1 reported figure changed in a 10-Q filed 2024-05-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/5513/000000551324000095/0000005513-24-000095-index.htm" />
+    <published>2024-05-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Increase (Decrease) in Deferred Policy Acquisition Costs for 2023-03-31, $157.70M to $41.80M.</summary>
+    <content type="html">&lt;p&gt;UNUM GROUP filed a 10-Q on 2024-05-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Deferred Policy Acquisition Costs&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$157.70M&lt;/td&gt;&lt;td&gt;$41.80M&lt;/td&gt;&lt;td&gt;-73.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/5513.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:5513:0000005513-24-000015</id>
+    <title>UNUM GROUP: 37 reported figures changed in a 10-K filed 2024-02-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/5513/000000551324000015/0000005513-24-000015-index.htm" />
+    <published>2024-02-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>37 changes (recast_in_later_report). Largest: Other Comprehensive Income (Loss), Net of Tax for 2021-12-31, -$20.10M to $1.15B.</summary>
+    <content type="html">&lt;p&gt;UNUM GROUP filed a 10-K on 2024-02-20 that changed 37 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;-$20.10M&lt;/td&gt;&lt;td&gt;$1.15B&lt;/td&gt;&lt;td&gt;+5799.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1.80B&lt;/td&gt;&lt;td&gt;$3.12B&lt;/td&gt;&lt;td&gt;+273.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$804.10M&lt;/td&gt;&lt;td&gt;$2.13B&lt;/td&gt;&lt;td&gt;+164.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Expense (Benefit)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$26.00M&lt;/td&gt;&lt;td&gt;$66.80M&lt;/td&gt;&lt;td&gt;+156.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$3.11B&lt;/td&gt;&lt;td&gt;$1.72B&lt;/td&gt;&lt;td&gt;+155.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Deferred Policy Acquisition Costs&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$508.10M&lt;/td&gt;&lt;td&gt;$71.10M&lt;/td&gt;&lt;td&gt;-86.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Deferred Policy Acquisition Costs&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$556.90M&lt;/td&gt;&lt;td&gt;$135.80M&lt;/td&gt;&lt;td&gt;-75.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Insurance Liabilities&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$74.20M&lt;/td&gt;&lt;td&gt;$37.70M&lt;/td&gt;&lt;td&gt;-49.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$11.42B&lt;/td&gt;&lt;td&gt;$6.03B&lt;/td&gt;&lt;td&gt;-47.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Income Taxes Payable&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$58.80M&lt;/td&gt;&lt;td&gt;-$31.30M&lt;/td&gt;&lt;td&gt;+46.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Policy Acquisition Costs, Amortization Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$591.00M&lt;/td&gt;&lt;td&gt;$421.10M&lt;/td&gt;&lt;td&gt;-28.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Policy Acquisition Costs, Amortization Expense&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$586.10M&lt;/td&gt;&lt;td&gt;$452.10M&lt;/td&gt;&lt;td&gt;-22.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;25 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/5513.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:5513:0000005513-23-000179</id>
+    <title>UNUM GROUP: 1 reported figure changed in a 10-Q filed 2023-08-02</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/5513/000000551323000179/0000005513-23-000179-index.htm" />
+    <published>2023-08-02T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Deferred Policy Acquisition Cost for 2020-12-31, $2.27B to $2.36B.</summary>
+    <content type="html">&lt;p&gt;UNUM GROUP filed a 10-Q on 2023-08-02 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Policy Acquisition Cost&lt;/td&gt;&lt;td&gt;2020-12-31&lt;/td&gt;&lt;td&gt;$2.27B&lt;/td&gt;&lt;td&gt;$2.36B&lt;/td&gt;&lt;td&gt;+3.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/5513.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:5513:0000005513-23-000126</id>
+    <title>UNUM GROUP: 11 reported figures changed in a 10-Q filed 2023-05-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/5513/000000551323000126/0000005513-23-000126-index.htm" />
+    <published>2023-05-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>11 changes (recast_in_later_report). Largest: Accumulated Other Comprehensive Income (Loss), Net of Tax for 2021-12-31, $354.10M to -$5.16B.</summary>
+    <content type="html">&lt;p&gt;UNUM GROUP filed a 10-Q on 2023-05-03 that changed 11 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$354.10M&lt;/td&gt;&lt;td&gt;-$5.16B&lt;/td&gt;&lt;td&gt;-1558.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Liabilities, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$9.20M&lt;/td&gt;&lt;td&gt;$25.20M&lt;/td&gt;&lt;td&gt;+173.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Assets, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$449.80M&lt;/td&gt;&lt;td&gt;$586.00M&lt;/td&gt;&lt;td&gt;+30.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accumulated Other Comprehensive Income (Loss), Net of Tax&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$2.76B&lt;/td&gt;&lt;td&gt;-$3.45B&lt;/td&gt;&lt;td&gt;-25.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Policy Acquisition Cost&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.25B&lt;/td&gt;&lt;td&gt;$2.56B&lt;/td&gt;&lt;td&gt;+13.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1.79B&lt;/td&gt;&lt;td&gt;$1.67B&lt;/td&gt;&lt;td&gt;-6.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Reinsurance Recoverables, Including Reinsurance Premium Paid&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$10.22B&lt;/td&gt;&lt;td&gt;$9.61B&lt;/td&gt;&lt;td&gt;-6.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$9.20B&lt;/td&gt;&lt;td&gt;$8.73B&lt;/td&gt;&lt;td&gt;-5.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Unearned Premiums&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$352.70M&lt;/td&gt;&lt;td&gt;$365.50M&lt;/td&gt;&lt;td&gt;+3.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$12.91B&lt;/td&gt;&lt;td&gt;$13.14B&lt;/td&gt;&lt;td&gt;+1.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$11.85B&lt;/td&gt;&lt;td&gt;$11.99B&lt;/td&gt;&lt;td&gt;+1.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/5513.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

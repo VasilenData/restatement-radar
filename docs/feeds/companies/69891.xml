@@ -2,11 +2,47 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:69891</id>
   <title>Restatement Radar: NATIONAL BEVERAGE CORP</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/69891.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/69891.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:69891:0001437749-25-006467</id>
+    <title>NATIONAL BEVERAGE CORP: 2 reported figures changed in a 10-Q filed 2025-03-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/69891/000143774925006467/0001437749-25-006467-index.htm" />
+    <published>2025-03-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2024-01-31, $42 to $0.</summary>
+    <content type="html">&lt;p&gt;NATIONAL BEVERAGE CORP filed a 10-Q on 2025-03-06 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;$42&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-99.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;$42&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-99.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/69891.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:69891:0001437749-24-028554</id>
+    <title>NATIONAL BEVERAGE CORP: 3 reported figures changed in a 10-Q filed 2024-09-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/69891/000143774924028554/0001437749-24-028554-index.htm" />
+    <published>2024-09-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2023-07-31, $53 to $1.</summary>
+    <content type="html">&lt;p&gt;NATIONAL BEVERAGE CORP filed a 10-Q on 2024-09-05 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;$53&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-99.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;$53&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;-99.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;-$3.33M&lt;/td&gt;&lt;td&gt;-$3.30M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/69891.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:69891:0001437749-24-021311</id>
+    <title>NATIONAL BEVERAGE CORP: 26 reported figures changed in a 10-K filed 2024-06-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/69891/000143774924021311/0001437749-24-021311-index.htm" />
+    <published>2024-06-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>26 changes (recast_in_later_report). Largest: Increase (Decrease) in Operating Lease Liability for 2023-07-31, $287,000 to -$3.33M.</summary>
+    <content type="html">&lt;p&gt;NATIONAL BEVERAGE CORP filed a 10-K on 2024-06-26 that changed 26 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2023-07-31&lt;/td&gt;&lt;td&gt;$287,000&lt;/td&gt;&lt;td&gt;-$3.33M&lt;/td&gt;&lt;td&gt;-1259.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;$600,000&lt;/td&gt;&lt;td&gt;$6.42M&lt;/td&gt;&lt;td&gt;+969.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;$3.59M&lt;/td&gt;&lt;td&gt;-$8.29M&lt;/td&gt;&lt;td&gt;-331.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;$3.19M&lt;/td&gt;&lt;td&gt;$11.79M&lt;/td&gt;&lt;td&gt;+269.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;$10.28M&lt;/td&gt;&lt;td&gt;-$13.21M&lt;/td&gt;&lt;td&gt;-228.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$9.63M&lt;/td&gt;&lt;td&gt;-$9.91M&lt;/td&gt;&lt;td&gt;-202.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2022-04-30&lt;/td&gt;&lt;td&gt;$5.08M&lt;/td&gt;&lt;td&gt;$13.80M&lt;/td&gt;&lt;td&gt;+171.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-04-30&lt;/td&gt;&lt;td&gt;-$4.26M&lt;/td&gt;&lt;td&gt;$2.94M&lt;/td&gt;&lt;td&gt;+169.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2022-10-31&lt;/td&gt;&lt;td&gt;$9.60M&lt;/td&gt;&lt;td&gt;-$6.54M&lt;/td&gt;&lt;td&gt;-168.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;$16.63M&lt;/td&gt;&lt;td&gt;-$11.28M&lt;/td&gt;&lt;td&gt;-167.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accrued Liabilities and Other Operating Liabilities&lt;/td&gt;&lt;td&gt;2023-10-31&lt;/td&gt;&lt;td&gt;-$4.21M&lt;/td&gt;&lt;td&gt;$1.61M&lt;/td&gt;&lt;td&gt;+138.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Operating Lease Liability&lt;/td&gt;&lt;td&gt;2022-01-31&lt;/td&gt;&lt;td&gt;-$4.25M&lt;/td&gt;&lt;td&gt;-$10.08M&lt;/td&gt;&lt;td&gt;-137.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;14 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/69891.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:69891:0001437749-24-006969</id>
+    <title>NATIONAL BEVERAGE CORP: 2 reported figures changed in a 10-Q filed 2024-03-07</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/69891/000143774924006969/0001437749-24-006969-index.htm" />
+    <published>2024-03-07T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Earnings Per Share, Basic for 2023-01-31, $0 to $37.</summary>
+    <content type="html">&lt;p&gt;NATIONAL BEVERAGE CORP filed a 10-Q on 2024-03-07 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$37&lt;/td&gt;&lt;td&gt;+9900.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Diluted&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$37&lt;/td&gt;&lt;td&gt;+9900.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/69891.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

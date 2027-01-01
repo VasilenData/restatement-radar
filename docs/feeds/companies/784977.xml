@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:784977</id>
   <title>Restatement Radar: PORTLAND GENERAL ELECTRIC CO /OR/</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/784977.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784977.json" />
   <author>
@@ -28,12 +28,66 @@
     <content type="html">&lt;p&gt;PORTLAND GENERAL ELECTRIC CO /OR/ filed a 10-K on 2026-02-17 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$16.00M&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;-87.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Energy Related Inventory&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$114.00M&lt;/td&gt;&lt;td&gt;$22.00M&lt;/td&gt;&lt;td&gt;-80.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$34.00M&lt;/td&gt;&lt;td&gt;$15.00M&lt;/td&gt;&lt;td&gt;-55.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784977.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784977:0000784977-25-000172</id>
+    <title>PORTLAND GENERAL ELECTRIC CO /OR/: 1 reported figure changed in a 10-Q filed 2025-10-31</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784977/000078497725000172/0000784977-25-000172-index.htm" />
+    <published>2025-10-31T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2024-09-30, -$59.00M to -$63.00M.</summary>
+    <content type="html">&lt;p&gt;PORTLAND GENERAL ELECTRIC CO /OR/ filed a 10-Q on 2025-10-31 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$59.00M&lt;/td&gt;&lt;td&gt;-$63.00M&lt;/td&gt;&lt;td&gt;-6.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784977.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784977:0000784977-25-000136</id>
+    <title>PORTLAND GENERAL ELECTRIC CO /OR/: 1 reported figure changed in a 10-Q filed 2025-07-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784977/000078497725000136/0000784977-25-000136-index.htm" />
+    <published>2025-07-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2024-06-30, -$39.00M to -$42.00M.</summary>
+    <content type="html">&lt;p&gt;PORTLAND GENERAL ELECTRIC CO /OR/ filed a 10-Q on 2025-07-25 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$39.00M&lt;/td&gt;&lt;td&gt;-$42.00M&lt;/td&gt;&lt;td&gt;-7.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784977.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:784977:0000784977-25-000074</id>
-    <title>PORTLAND GENERAL ELECTRIC CO /OR/: 1 reported figure changed in a 10-Q filed 2025-04-25</title>
+    <title>PORTLAND GENERAL ELECTRIC CO /OR/: 2 reported figures changed in a 10-Q filed 2025-04-25</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784977/000078497725000074/0000784977-25-000074-index.htm" />
     <published>2025-04-25T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Energy Related Inventory for 2024-12-31, $22.00M to $114.00M.</summary>
-    <content type="html">&lt;p&gt;PORTLAND GENERAL ELECTRIC CO /OR/ filed a 10-Q on 2025-04-25 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Energy Related Inventory&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$22.00M&lt;/td&gt;&lt;td&gt;$114.00M&lt;/td&gt;&lt;td&gt;+418.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784977.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Energy Related Inventory for 2024-12-31, $22.00M to $114.00M.</summary>
+    <content type="html">&lt;p&gt;PORTLAND GENERAL ELECTRIC CO /OR/ filed a 10-Q on 2025-04-25 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Energy Related Inventory&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$22.00M&lt;/td&gt;&lt;td&gt;$114.00M&lt;/td&gt;&lt;td&gt;+418.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$23.00M&lt;/td&gt;&lt;td&gt;-$22.00M&lt;/td&gt;&lt;td&gt;+4.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784977.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784977:0000784977-25-000012</id>
+    <title>PORTLAND GENERAL ELECTRIC CO /OR/: 1 reported figure changed in a 10-K filed 2025-02-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784977/000078497725000012/0000784977-25-000012-index.htm" />
+    <published>2025-02-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Energy Related Inventory for 2023-12-31, $113.00M to $30.00M.</summary>
+    <content type="html">&lt;p&gt;PORTLAND GENERAL ELECTRIC CO /OR/ filed a 10-K on 2025-02-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Energy Related Inventory&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$113.00M&lt;/td&gt;&lt;td&gt;$30.00M&lt;/td&gt;&lt;td&gt;-73.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784977.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784977:0000784977-24-000085</id>
+    <title>PORTLAND GENERAL ELECTRIC CO /OR/: 1 reported figure changed in a 10-Q filed 2024-04-26</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784977/000078497724000085/0000784977-24-000085-index.htm" />
+    <published>2024-04-26T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Energy Related Inventory for 2023-12-31, $30.00M to $113.00M.</summary>
+    <content type="html">&lt;p&gt;PORTLAND GENERAL ELECTRIC CO /OR/ filed a 10-Q on 2024-04-26 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Energy Related Inventory&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$30.00M&lt;/td&gt;&lt;td&gt;$113.00M&lt;/td&gt;&lt;td&gt;+276.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784977.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784977:0000784977-24-000034</id>
+    <title>PORTLAND GENERAL ELECTRIC CO /OR/: 7 reported figures changed in a 10-K filed 2024-02-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784977/000078497724000034/0000784977-24-000034-index.htm" />
+    <published>2024-02-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (recast_in_later_report). Largest: Other Noncash Income (Expense) for 2021-12-31, $10.00M to -$23.00M.</summary>
+    <content type="html">&lt;p&gt;PORTLAND GENERAL ELECTRIC CO /OR/ filed a 10-K on 2024-02-20 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$10.00M&lt;/td&gt;&lt;td&gt;-$23.00M&lt;/td&gt;&lt;td&gt;-330.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$5.00M&lt;/td&gt;&lt;td&gt;-$8.00M&lt;/td&gt;&lt;td&gt;-260.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Energy Related Inventory&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$95.00M&lt;/td&gt;&lt;td&gt;$32.00M&lt;/td&gt;&lt;td&gt;-66.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$45.00M&lt;/td&gt;&lt;td&gt;$19.00M&lt;/td&gt;&lt;td&gt;-57.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$40.00M&lt;/td&gt;&lt;td&gt;$19.00M&lt;/td&gt;&lt;td&gt;-52.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Noncash Income (Expense)&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$54.00M&lt;/td&gt;&lt;td&gt;-$40.00M&lt;/td&gt;&lt;td&gt;+25.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments for (Proceeds from) Other Investing Activities&lt;/td&gt;&lt;td&gt;2021-12-31&lt;/td&gt;&lt;td&gt;$26.00M&lt;/td&gt;&lt;td&gt;$22.00M&lt;/td&gt;&lt;td&gt;-15.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784977.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:784977:0000784977-23-000066</id>
+    <title>PORTLAND GENERAL ELECTRIC CO /OR/: 1 reported figure changed in a 10-Q filed 2023-04-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/784977/000078497723000066/0000784977-23-000066-index.htm" />
+    <published>2023-04-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Energy Related Inventory for 2022-12-31, $32.00M to $95.00M.</summary>
+    <content type="html">&lt;p&gt;PORTLAND GENERAL ELECTRIC CO /OR/ filed a 10-Q on 2023-04-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Energy Related Inventory&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$32.00M&lt;/td&gt;&lt;td&gt;$95.00M&lt;/td&gt;&lt;td&gt;+196.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/784977.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

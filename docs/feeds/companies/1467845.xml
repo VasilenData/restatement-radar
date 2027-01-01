@@ -2,11 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1467845</id>
   <title>Restatement Radar: KASHIN, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1467845.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467845.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1467845:0001683168-25-001999</id>
+    <title>KASHIN, INC.: 1 reported figure changed in a 10-Q filed 2025-03-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1467845/000168316825001999/0001683168-25-001999-index.htm" />
+    <published>2025-03-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Revenue (Revenues) for 2024-01-31, $7,000 to $0.</summary>
+    <content type="html">&lt;p&gt;KASHIN, INC. filed a 10-Q on 2025-03-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue (Revenues)&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;$7,000&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467845.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1467845:0001683168-23-006587</id>
+    <title>KASHIN, INC.: 2 reported figures changed in a 10-Q filed 2023-09-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1467845/000168316823006587/0001683168-23-006587-index.htm" />
+    <published>2023-09-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Professional and Contract Services Expense for 2022-07-31, $0 to $25,000.</summary>
+    <content type="html">&lt;p&gt;KASHIN, INC. filed a 10-Q on 2023-09-21 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional and Contract Services Expense&lt;/td&gt;&lt;td&gt;2022-07-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$25,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2022-07-31&lt;/td&gt;&lt;td&gt;$27,207&lt;/td&gt;&lt;td&gt;$2,207&lt;/td&gt;&lt;td&gt;-91.9%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467845.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1467845:0001683168-23-006098</id>
+    <title>KASHIN, INC.: 1 reported figure changed in a 10-K filed 2023-08-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1467845/000168316823006098/0001683168-23-006098-index.htm" />
+    <published>2023-08-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Long-Term Debt, Current Maturities for 2022-04-30, $28,501 to $0.</summary>
+    <content type="html">&lt;p&gt;KASHIN, INC. filed a 10-K on 2023-08-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Long-Term Debt, Current Maturities&lt;/td&gt;&lt;td&gt;2022-04-30&lt;/td&gt;&lt;td&gt;$28,501&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467845.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1467845:0001683168-23-004267</id>
+    <title>KASHIN, INC.: 18 reported figures changed in a 10-Q/A filed 2023-06-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1467845/000168316823004267/0001683168-23-004267-index.htm" />
+    <published>2023-06-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>18 changes (amendment). Largest: Long-Term Debt, Current Maturities for 2022-04-30, $0 to $28,501.</summary>
+    <content type="html">&lt;p&gt;KASHIN, INC. filed a 10-Q/A on 2023-06-20 that changed 18 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Long-Term Debt, Current Maturities&lt;/td&gt;&lt;td&gt;2022-04-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$28,501&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Financing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$25,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$25,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Issuance of Common Stock&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$25,000&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Professional and Contract Services Expense&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$30,375&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$3,850&lt;/td&gt;&lt;td&gt;-$33,556&lt;/td&gt;&lt;td&gt;-771.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$3,850&lt;/td&gt;&lt;td&gt;$33,556&lt;/td&gt;&lt;td&gt;+771.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$28,561&lt;/td&gt;&lt;td&gt;$53,561&lt;/td&gt;&lt;td&gt;+87.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$357&lt;/td&gt;&lt;td&gt;$457&lt;/td&gt;&lt;td&gt;+28.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;-$357&lt;/td&gt;&lt;td&gt;-$457&lt;/td&gt;&lt;td&gt;-28.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$357&lt;/td&gt;&lt;td&gt;$457&lt;/td&gt;&lt;td&gt;+28.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Long-Term Debt, Current Maturities&lt;/td&gt;&lt;td&gt;2023-01-31&lt;/td&gt;&lt;td&gt;$34,911&lt;/td&gt;&lt;td&gt;$40,386&lt;/td&gt;&lt;td&gt;+15.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;6 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467845.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1467845:0001683168-23-004265</id>
+    <title>KASHIN, INC.: 1 reported figure changed in a 10-Q/A filed 2023-06-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1467845/000168316823004265/0001683168-23-004265-index.htm" />
+    <published>2023-06-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (amendment). Largest: Net income for 2022-10-31, -$517 to -$5,892.</summary>
+    <content type="html">&lt;p&gt;KASHIN, INC. filed a 10-Q/A on 2023-06-20 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-10-31&lt;/td&gt;&lt;td&gt;-$517&lt;/td&gt;&lt;td&gt;-$5,892&lt;/td&gt;&lt;td&gt;-1039.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467845.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1467845:0001683168-23-004263</id>
+    <title>KASHIN, INC.: 2 reported figures changed in a 10-Q/A filed 2023-06-20</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1467845/000168316823004263/0001683168-23-004263-index.htm" />
+    <published>2023-06-20T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (amendment). Largest: Net income for 2022-07-31, -$2,207 to -$27,207.</summary>
+    <content type="html">&lt;p&gt;KASHIN, INC. filed a 10-Q/A on 2023-06-20 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-07-31&lt;/td&gt;&lt;td&gt;-$2,207&lt;/td&gt;&lt;td&gt;-$27,207&lt;/td&gt;&lt;td&gt;-1132.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Long-Term Debt, Current Maturities&lt;/td&gt;&lt;td&gt;2022-04-30&lt;/td&gt;&lt;td&gt;$28,501&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1467845.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

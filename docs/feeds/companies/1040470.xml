@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1040470</id>
   <title>Restatement Radar: AEHR TEST SYSTEMS</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1040470.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1040470.json" />
   <author>
@@ -17,5 +17,68 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (sign_flip). Largest: Net Income (Loss), Including Portion Attributable to Noncontrolling Interest for 2024-11-30, $368,000 to -$368,000.</summary>
     <content type="html">&lt;p&gt;AEHR TEST SYSTEMS filed a 10-Q on 2026-01-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-11-30&lt;/td&gt;&lt;td&gt;$368,000&lt;/td&gt;&lt;td&gt;-$368,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1040470.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1040470:0001654954-25-011582</id>
+    <title>AEHR TEST SYSTEMS: 1 reported figure changed in a 10-Q filed 2025-10-08</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1040470/000165495425011582/0001654954-25-011582-index.htm" />
+    <published>2025-10-08T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Net Income (Loss), Including Portion Attributable to Noncontrolling Interest for 2024-08-31, -$660,000 to $660,000.</summary>
+    <content type="html">&lt;p&gt;AEHR TEST SYSTEMS filed a 10-Q on 2025-10-08 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;-$660,000&lt;/td&gt;&lt;td&gt;$660,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1040470.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1040470:0001654954-25-004120</id>
+    <title>AEHR TEST SYSTEMS: 7 reported figures changed in a 10-Q filed 2025-04-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1040470/000165495425004120/0001654954-25-004120-index.htm" />
+    <published>2025-04-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>7 changes (sign_flip). Largest: Accretion (Amortization) of Discounts and Premiums, Investments for 2024-02-29, -$130,000 to $130,000.</summary>
+    <content type="html">&lt;p&gt;AEHR TEST SYSTEMS filed a 10-Q on 2025-04-10 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accretion (Amortization) of Discounts and Premiums, Investments&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;-$130,000&lt;/td&gt;&lt;td&gt;$130,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$1.48M&lt;/td&gt;&lt;td&gt;-$1.48M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;-$9.30M&lt;/td&gt;&lt;td&gt;$9.30M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Earnings Per Share, Basic&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$0&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$11.13M&lt;/td&gt;&lt;td&gt;-$11.13M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;-$14.18M&lt;/td&gt;&lt;td&gt;$14.18M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;-$600,000&lt;/td&gt;&lt;td&gt;$600,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1040470.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1040470:0001654954-25-000285</id>
+    <title>AEHR TEST SYSTEMS: 4 reported figures changed in a 10-Q filed 2025-01-13</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1040470/000165495425000285/0001654954-25-000285-index.htm" />
+    <published>2025-01-13T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (sign_flip). Largest: Accretion (Amortization) of Discounts and Premiums, Investments for 2023-11-30, -$130,000 to $130,000.</summary>
+    <content type="html">&lt;p&gt;AEHR TEST SYSTEMS filed a 10-Q on 2025-01-13 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accretion (Amortization) of Discounts and Premiums, Investments&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;-$130,000&lt;/td&gt;&lt;td&gt;$130,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Accounts Receivable&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$12.04M&lt;/td&gt;&lt;td&gt;-$12.04M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;-$10.00M&lt;/td&gt;&lt;td&gt;$10.00M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;-$2.25M&lt;/td&gt;&lt;td&gt;$2.25M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1040470.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1040470:0001654954-24-012913</id>
+    <title>AEHR TEST SYSTEMS: 3 reported figures changed in a 10-Q filed 2024-10-11</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1040470/000165495424012913/0001654954-24-012913-index.htm" />
+    <published>2024-10-11T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (sign_flip). Largest: Accretion (Amortization) of Discounts and Premiums, Investments for 2023-08-31, -$130,000 to $130,000.</summary>
+    <content type="html">&lt;p&gt;AEHR TEST SYSTEMS filed a 10-Q on 2024-10-11 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accretion (Amortization) of Discounts and Premiums, Investments&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;-$130,000&lt;/td&gt;&lt;td&gt;$130,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Foreign Currency Transaction and Translation Gain (Loss) Arising During Period, Net of Tax&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;$3,000&lt;/td&gt;&lt;td&gt;-$3,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;OCI, Debt Securities, Available-for-Sale, Unrealized Holding Gain (Loss), before Adjustment, after Tax&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;-$17,000&lt;/td&gt;&lt;td&gt;$17,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1040470.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1040470:0001654954-24-009642</id>
+    <title>AEHR TEST SYSTEMS: 3 reported figures changed in a 10-K filed 2024-07-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1040470/000165495424009642/0001654954-24-009642-index.htm" />
+    <published>2024-07-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (sign_flip). Largest: Accretion (Amortization) of Discounts and Premiums, Investments for 2023-05-31, -$576,000 to $576,000.</summary>
+    <content type="html">&lt;p&gt;AEHR TEST SYSTEMS filed a 10-K on 2024-07-30 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accretion (Amortization) of Discounts and Premiums, Investments&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;-$576,000&lt;/td&gt;&lt;td&gt;$576,000&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2022-05-31&lt;/td&gt;&lt;td&gt;-$6.67M&lt;/td&gt;&lt;td&gt;$6.67M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;-$9.47M&lt;/td&gt;&lt;td&gt;$9.47M&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1040470.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1040470:0001654954-24-004455</id>
+    <title>AEHR TEST SYSTEMS: 4 reported figures changed in a 10-Q filed 2024-04-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1040470/000165495424004455/0001654954-24-004455-index.htm" />
+    <published>2024-04-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (sign_flip). Largest: Accretion (Amortization) of Discounts and Premiums, Investments for 2023-02-28, $305,000 to -$305,000.</summary>
+    <content type="html">&lt;p&gt;AEHR TEST SYSTEMS filed a 10-Q on 2024-04-10 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accretion (Amortization) of Discounts and Premiums, Investments&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$305,000&lt;/td&gt;&lt;td&gt;-$305,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$8.39M&lt;/td&gt;&lt;td&gt;-$8.39M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$4.12M&lt;/td&gt;&lt;td&gt;-$4.12M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$6.78M&lt;/td&gt;&lt;td&gt;-$6.78M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1040470.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1040470:0001654954-24-000525</id>
+    <title>AEHR TEST SYSTEMS: 3 reported figures changed in a 10-Q filed 2024-01-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1040470/000165495424000525/0001654954-24-000525-index.htm" />
+    <published>2024-01-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report, sign_flip). Largest: Accretion (Amortization) of Discounts and Premiums, Investments for 2022-11-30, $64,000 to -$64,000.</summary>
+    <content type="html">&lt;p&gt;AEHR TEST SYSTEMS filed a 10-Q on 2024-01-12 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accretion (Amortization) of Discounts and Premiums, Investments&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$64,000&lt;/td&gt;&lt;td&gt;-$64,000&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Inventories&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$3.09M&lt;/td&gt;&lt;td&gt;-$3.09M&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Depletion and Amortization, Nonproduction&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$191,000&lt;/td&gt;&lt;td&gt;$225,000&lt;/td&gt;&lt;td&gt;+17.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1040470.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

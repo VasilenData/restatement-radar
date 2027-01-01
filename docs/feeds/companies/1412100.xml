@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1412100</id>
   <title>Restatement Radar: MAIDEN HOLDINGS, LTD.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1412100.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1412100.json" />
   <author>
@@ -11,11 +11,20 @@
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1412100:0001412100-25-000043</id>
-    <title>MAIDEN HOLDINGS, LTD.: 1 reported figure changed in a 10-Q filed 2025-05-12</title>
+    <title>MAIDEN HOLDINGS, LTD.: 3 reported figures changed in a 10-Q filed 2025-05-12</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1412100/000141210025000043/0001412100-25-000043-index.htm" />
     <published>2025-05-12T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation for 2024-12-31, $48.08M to $34.73M.</summary>
-    <content type="html">&lt;p&gt;MAIDEN HOLDINGS, LTD. filed a 10-Q on 2025-05-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$48.08M&lt;/td&gt;&lt;td&gt;$34.73M&lt;/td&gt;&lt;td&gt;-27.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1412100.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation for 2024-12-31, $48.08M to $34.73M.</summary>
+    <content type="html">&lt;p&gt;MAIDEN HOLDINGS, LTD. filed a 10-Q on 2025-05-12 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$48.08M&lt;/td&gt;&lt;td&gt;$34.73M&lt;/td&gt;&lt;td&gt;-27.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Sale of Equity Method Investments&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$1.62M&lt;/td&gt;&lt;td&gt;$1.74M&lt;/td&gt;&lt;td&gt;+7.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Equity Method Investments&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;$2.73M&lt;/td&gt;&lt;td&gt;$2.85M&lt;/td&gt;&lt;td&gt;+4.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1412100.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1412100:0001412100-25-000011</id>
+    <title>MAIDEN HOLDINGS, LTD.: 5 reported figures changed in a 10-K filed 2025-03-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1412100/000141210025000011/0001412100-25-000011-index.htm" />
+    <published>2025-03-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Payments to Acquire Equity Securities, FV-NI for 2023-12-31, $6.32M to $2.77M.</summary>
+    <content type="html">&lt;p&gt;MAIDEN HOLDINGS, LTD. filed a 10-K on 2025-03-10 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Equity Securities, FV-NI&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$6.32M&lt;/td&gt;&lt;td&gt;$2.77M&lt;/td&gt;&lt;td&gt;-56.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity Securities, FV-NI, Cost&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$43.44M&lt;/td&gt;&lt;td&gt;$39.89M&lt;/td&gt;&lt;td&gt;-8.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Equity Securities, FV-NI, Current&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$45.30M&lt;/td&gt;&lt;td&gt;$41.72M&lt;/td&gt;&lt;td&gt;-7.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Payments to Acquire Other Investments&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$45.32M&lt;/td&gt;&lt;td&gt;$48.87M&lt;/td&gt;&lt;td&gt;+7.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Investments&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$182.81M&lt;/td&gt;&lt;td&gt;$186.39M&lt;/td&gt;&lt;td&gt;+2.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1412100.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

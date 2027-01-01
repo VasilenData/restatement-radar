@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:276720</id>
   <title>Restatement Radar: PURE CYCLE CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/276720.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/276720.json" />
   <author>
@@ -38,12 +38,12 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:276720:0001104659-25-110312</id>
-    <title>PURE CYCLE CORP: 4 reported figures changed in a 10-K filed 2025-11-12</title>
+    <title>PURE CYCLE CORP: 8 reported figures changed in a 10-K filed 2025-11-12</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/276720/000110465925110312/0001104659-25-110312-index.htm" />
     <published>2025-11-12T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>4 changes (recast_in_later_report). Largest: Common Stock, Par or Stated Value Per Share for 2024-08-31, $0 to $0.</summary>
-    <content type="html">&lt;p&gt;PURE CYCLE CORP filed a 10-K on 2025-11-12 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+900.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$1.16M&lt;/td&gt;&lt;td&gt;$1.85M&lt;/td&gt;&lt;td&gt;+58.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restricted Cash, Noncurrent&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$3.41M&lt;/td&gt;&lt;td&gt;$3.25M&lt;/td&gt;&lt;td&gt;-4.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$21.95M&lt;/td&gt;&lt;td&gt;$22.11M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/276720.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report). Largest: Common Stock, Par or Stated Value Per Share for 2024-08-31, $0 to $0.</summary>
+    <content type="html">&lt;p&gt;PURE CYCLE CORP filed a 10-K on 2025-11-12 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;+900.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Interest&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$1.11M&lt;/td&gt;&lt;td&gt;$2.84M&lt;/td&gt;&lt;td&gt;+156.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$1.16M&lt;/td&gt;&lt;td&gt;$1.85M&lt;/td&gt;&lt;td&gt;+58.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Contract with Customer, Liability&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$512,000&lt;/td&gt;&lt;td&gt;$443,000&lt;/td&gt;&lt;td&gt;-13.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restricted Cash, Noncurrent&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$3.41M&lt;/td&gt;&lt;td&gt;$3.25M&lt;/td&gt;&lt;td&gt;-4.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating cash flow&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$2.21M&lt;/td&gt;&lt;td&gt;$2.31M&lt;/td&gt;&lt;td&gt;+4.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash Provided by (Used in) Investing Activity, Including Discontinued Operation&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;-$4.73M&lt;/td&gt;&lt;td&gt;-$4.83M&lt;/td&gt;&lt;td&gt;-2.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$21.95M&lt;/td&gt;&lt;td&gt;$22.11M&lt;/td&gt;&lt;td&gt;+0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/276720.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:276720:0001558370-25-009148</id>
@@ -53,5 +53,14 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Restricted Cash, Noncurrent for 2024-08-31, $3.25M to $3.41M.</summary>
     <content type="html">&lt;p&gt;PURE CYCLE CORP filed a 10-Q on 2025-07-09 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Restricted Cash, Noncurrent&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$3.25M&lt;/td&gt;&lt;td&gt;$3.41M&lt;/td&gt;&lt;td&gt;+5.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$22.11M&lt;/td&gt;&lt;td&gt;$21.95M&lt;/td&gt;&lt;td&gt;-0.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/276720.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:276720:0001558370-24-004922</id>
+    <title>PURE CYCLE CORP: 1 reported figure changed in a 10-Q filed 2024-04-10</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/276720/000155837024004922/0001558370-24-004922-index.htm" />
+    <published>2024-04-10T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Cost of Revenue for 2023-02-28, $1.40M to $1.41M.</summary>
+    <content type="html">&lt;p&gt;PURE CYCLE CORP filed a 10-Q on 2024-04-10 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Revenue&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$1.40M&lt;/td&gt;&lt;td&gt;$1.41M&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/276720.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

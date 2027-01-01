@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:862692</id>
   <title>Restatement Radar: CRYO CELL INTERNATIONAL INC</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/862692.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/862692.json" />
   <author>
@@ -20,11 +20,29 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:862692:0000950170-25-053767</id>
-    <title>CRYO CELL INTERNATIONAL INC: 1 reported figure changed in a 10-Q filed 2025-04-14</title>
+    <title>CRYO CELL INTERNATIONAL INC: 3 reported figures changed in a 10-Q filed 2025-04-14</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/862692/000095017025053767/0000950170-25-053767-index.htm" />
     <published>2025-04-14T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Total assets for 2023-11-30, $61.22M to $64.68M.</summary>
-    <content type="html">&lt;p&gt;CRYO CELL INTERNATIONAL INC filed a 10-Q on 2025-04-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$61.22M&lt;/td&gt;&lt;td&gt;$64.68M&lt;/td&gt;&lt;td&gt;+5.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/862692.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Total assets for 2023-11-30, $61.22M to $64.68M.</summary>
+    <content type="html">&lt;p&gt;CRYO CELL INTERNATIONAL INC filed a 10-Q on 2025-04-14 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$61.22M&lt;/td&gt;&lt;td&gt;$64.68M&lt;/td&gt;&lt;td&gt;+5.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Goods and Services Sold&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$2.16M&lt;/td&gt;&lt;td&gt;$2.07M&lt;/td&gt;&lt;td&gt;-4.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$4.34M&lt;/td&gt;&lt;td&gt;$4.43M&lt;/td&gt;&lt;td&gt;+2.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/862692.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:862692:0000950170-25-030138</id>
+    <title>CRYO CELL INTERNATIONAL INC: 2 reported figures changed in a 10-K filed 2025-02-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/862692/000095017025030138/0000950170-25-030138-index.htm" />
+    <published>2025-02-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Business Combination, Contingent Consideration, Change in Contingent Consideration, Liability, Increase (Decrease) for 2022-11-30, $435,333 to -$1.05M.</summary>
+    <content type="html">&lt;p&gt;CRYO CELL INTERNATIONAL INC filed a 10-K on 2025-02-28 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Business Combination, Contingent Consideration, Change in Contingent Consideration, Liability, Increase (Decrease)&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$435,333&lt;/td&gt;&lt;td&gt;-$1.05M&lt;/td&gt;&lt;td&gt;-341.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cost of Goods and Services Sold&lt;/td&gt;&lt;td&gt;2023-11-30&lt;/td&gt;&lt;td&gt;$8.44M&lt;/td&gt;&lt;td&gt;$8.39M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/862692.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:862692:0000950170-23-013868</id>
+    <title>CRYO CELL INTERNATIONAL INC: 3 reported figures changed in a 10-Q filed 2023-04-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/862692/000095017023013868/0000950170-23-013868-index.htm" />
+    <published>2023-04-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Operating Lease, Liability, Noncurrent for 2021-11-30, $610,989 to $242,039.</summary>
+    <content type="html">&lt;p&gt;CRYO CELL INTERNATIONAL INC filed a 10-Q on 2023-04-21 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Liability, Noncurrent&lt;/td&gt;&lt;td&gt;2021-11-30&lt;/td&gt;&lt;td&gt;$610,989&lt;/td&gt;&lt;td&gt;$242,039&lt;/td&gt;&lt;td&gt;-60.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Right-of-Use Asset&lt;/td&gt;&lt;td&gt;2021-11-30&lt;/td&gt;&lt;td&gt;$916,493&lt;/td&gt;&lt;td&gt;$526,710&lt;/td&gt;&lt;td&gt;-42.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Lease, Liability, Current&lt;/td&gt;&lt;td&gt;2021-11-30&lt;/td&gt;&lt;td&gt;$312,067&lt;/td&gt;&lt;td&gt;$288,902&lt;/td&gt;&lt;td&gt;-7.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/862692.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

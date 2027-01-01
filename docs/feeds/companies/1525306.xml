@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1525306</id>
   <title>Restatement Radar: FIRST AMERICA RESOURCES CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1525306.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json" />
   <author>
@@ -38,20 +38,101 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1525306:0001477932-25-008371</id>
-    <title>FIRST AMERICA RESOURCES CORP: 2 reported figures changed in a 10-Q filed 2025-11-17</title>
+    <title>FIRST AMERICA RESOURCES CORP: 8 reported figures changed in a 10-Q filed 2025-11-17</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1525306/000147793225008371/0001477932-25-008371-index.htm" />
     <published>2025-11-17T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>2 changes (recast_in_later_report). Largest: Net income for 2024-09-30, -$1,250 to $379,918.</summary>
-    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-Q on 2025-11-17 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1,250&lt;/td&gt;&lt;td&gt;$379,918&lt;/td&gt;&lt;td&gt;+30493.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$173,888&lt;/td&gt;&lt;td&gt;-$1.07M&lt;/td&gt;&lt;td&gt;-515.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>8 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-09-30, $0 to -$24,857.</summary>
+    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-Q on 2025-11-17 that changed 8 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-$24,857&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Revenue (Revenues)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$4.58M&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$1,250&lt;/td&gt;&lt;td&gt;$2.22M&lt;/td&gt;&lt;td&gt;+177439.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$1,250&lt;/td&gt;&lt;td&gt;$524,102&lt;/td&gt;&lt;td&gt;+41828.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1,250&lt;/td&gt;&lt;td&gt;$404,775&lt;/td&gt;&lt;td&gt;+32482.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$1,250&lt;/td&gt;&lt;td&gt;$379,918&lt;/td&gt;&lt;td&gt;+30493.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$34,207&lt;/td&gt;&lt;td&gt;$511,663&lt;/td&gt;&lt;td&gt;+1395.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$173,888&lt;/td&gt;&lt;td&gt;-$1.07M&lt;/td&gt;&lt;td&gt;-515.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1525306:0001477932-25-007146</id>
-    <title>FIRST AMERICA RESOURCES CORP: 20 reported figures changed in a 10-Q filed 2025-09-29</title>
+    <title>FIRST AMERICA RESOURCES CORP: 21 reported figures changed in a 10-Q filed 2025-09-29</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1525306/000147793225007146/0001477932-25-007146-index.htm" />
     <published>2025-09-29T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>20 changes (recast_in_later_report). Largest: Prepaid Expense, Current for 2024-12-31, $0 to $230,460.</summary>
-    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-Q on 2025-09-29 that changed 20 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$230,460&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$25,049&lt;/td&gt;&lt;td&gt;$6.87M&lt;/td&gt;&lt;td&gt;+27339.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$25,049&lt;/td&gt;&lt;td&gt;$6.87M&lt;/td&gt;&lt;td&gt;+27339.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$3,912&lt;/td&gt;&lt;td&gt;$1.04M&lt;/td&gt;&lt;td&gt;+26422.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$25,049&lt;/td&gt;&lt;td&gt;$2.68M&lt;/td&gt;&lt;td&gt;+10585.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$6,084&lt;/td&gt;&lt;td&gt;$225,129&lt;/td&gt;&lt;td&gt;+3800.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$232,845&lt;/td&gt;&lt;td&gt;$8.24M&lt;/td&gt;&lt;td&gt;+3439.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$232,845&lt;/td&gt;&lt;td&gt;$6.10M&lt;/td&gt;&lt;td&gt;+2517.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$25,049&lt;/td&gt;&lt;td&gt;$459,022&lt;/td&gt;&lt;td&gt;+1732.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$7,400&lt;/td&gt;&lt;td&gt;$105,383&lt;/td&gt;&lt;td&gt;+1524.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$156,939&lt;/td&gt;&lt;td&gt;-$1.90M&lt;/td&gt;&lt;td&gt;-1110.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$7,964&lt;/td&gt;&lt;td&gt;$87,964&lt;/td&gt;&lt;td&gt;+1004.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;8 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>21 changes (recast_in_later_report). Largest: Prepaid Expense, Current for 2024-12-31, $0 to $230,460.</summary>
+    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-Q on 2025-09-29 that changed 21 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$230,460&lt;/td&gt;&lt;td&gt;from 0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$25,049&lt;/td&gt;&lt;td&gt;$6.87M&lt;/td&gt;&lt;td&gt;+27339.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$25,049&lt;/td&gt;&lt;td&gt;$6.87M&lt;/td&gt;&lt;td&gt;+27339.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$3,912&lt;/td&gt;&lt;td&gt;$1.04M&lt;/td&gt;&lt;td&gt;+26422.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$25,049&lt;/td&gt;&lt;td&gt;$2.68M&lt;/td&gt;&lt;td&gt;+10585.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2025-03-31&lt;/td&gt;&lt;td&gt;-$6,084&lt;/td&gt;&lt;td&gt;$225,129&lt;/td&gt;&lt;td&gt;+3800.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$232,845&lt;/td&gt;&lt;td&gt;$8.24M&lt;/td&gt;&lt;td&gt;+3439.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$232,845&lt;/td&gt;&lt;td&gt;$6.10M&lt;/td&gt;&lt;td&gt;+2517.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$25,049&lt;/td&gt;&lt;td&gt;$459,022&lt;/td&gt;&lt;td&gt;+1732.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-03-31&lt;/td&gt;&lt;td&gt;-$7,400&lt;/td&gt;&lt;td&gt;$105,383&lt;/td&gt;&lt;td&gt;+1524.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;-$156,939&lt;/td&gt;&lt;td&gt;-$1.90M&lt;/td&gt;&lt;td&gt;-1110.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$7,964&lt;/td&gt;&lt;td&gt;$87,964&lt;/td&gt;&lt;td&gt;+1004.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;9 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1525306:0001477932-24-007525</id>
+    <title>FIRST AMERICA RESOURCES CORP: 1 reported figure changed in a 10-Q filed 2024-11-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1525306/000147793224007525/0001477932-24-007525-index.htm" />
+    <published>2024-11-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Liabilities, Current for 2024-06-30, $3,512 to $232,445.</summary>
+    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-Q on 2024-11-21 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$3,512&lt;/td&gt;&lt;td&gt;$232,445&lt;/td&gt;&lt;td&gt;+6518.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1525306:0001477932-24-006019</id>
+    <title>FIRST AMERICA RESOURCES CORP: 2 reported figures changed in a 10-K filed 2024-09-30</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1525306/000147793224006019/0001477932-24-006019-index.htm" />
+    <published>2024-09-30T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Net income for 2023-06-30, -$19,121 to $81,379.</summary>
+    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-K on 2024-09-30 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;-$19,121&lt;/td&gt;&lt;td&gt;$81,379&lt;/td&gt;&lt;td&gt;+525.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$229,033&lt;/td&gt;&lt;td&gt;$100&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1525306:0001477932-24-003060</id>
+    <title>FIRST AMERICA RESOURCES CORP: 2 reported figures changed in a 10-Q filed 2024-05-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1525306/000147793224003060/0001477932-24-003060-index.htm" />
+    <published>2024-05-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report, sign_flip). Largest: Net Income (Loss), Including Portion Attributable to Noncontrolling Interest for 2023-03-31, $14,068 to -$14,068.</summary>
+    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-Q on 2024-05-16 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$14,068&lt;/td&gt;&lt;td&gt;-$14,068&lt;/td&gt;&lt;td&gt;-200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$7,773&lt;/td&gt;&lt;td&gt;-$7,873&lt;/td&gt;&lt;td&gt;-1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1525306:0001477932-24-002044</id>
+    <title>FIRST AMERICA RESOURCES CORP: 2 reported figures changed in a 10-Q/A filed 2024-04-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1525306/000147793224002044/0001477932-24-002044-index.htm" />
+    <published>2024-04-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (amendment). Largest: Liabilities, Current for 2023-06-30, $100 to $229,033.</summary>
+    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-Q/A on 2024-04-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$100&lt;/td&gt;&lt;td&gt;$229,033&lt;/td&gt;&lt;td&gt;+228933.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$7,873&lt;/td&gt;&lt;td&gt;-$7,773&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1525306:0001477932-24-002043</id>
+    <title>FIRST AMERICA RESOURCES CORP: 2 reported figures changed in a 10-K/A filed 2024-04-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1525306/000147793224002043/0001477932-24-002043-index.htm" />
+    <published>2024-04-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (amendment). Largest: Liabilities, Current for 2022-06-30, $229,033 to $100.</summary>
+    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-K/A on 2024-04-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;$229,033&lt;/td&gt;&lt;td&gt;$100&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$229,033&lt;/td&gt;&lt;td&gt;$100&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1525306:0001477932-24-001067</id>
+    <title>FIRST AMERICA RESOURCES CORP: 1 reported figure changed in a 10-Q/A filed 2024-03-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1525306/000147793224001067/0001477932-24-001067-index.htm" />
+    <published>2024-03-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (amendment). Largest: Liabilities, Current for 2022-06-30, $100 to $229,033.</summary>
+    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-Q/A on 2024-03-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;$100&lt;/td&gt;&lt;td&gt;$229,033&lt;/td&gt;&lt;td&gt;+228933.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1525306:0001477932-24-000725</id>
+    <title>FIRST AMERICA RESOURCES CORP: 1 reported figure changed in a 10-Q filed 2024-02-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1525306/000147793224000725/0001477932-24-000725-index.htm" />
+    <published>2024-02-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Net income for 2022-09-30, -$7,773 to -$7,873.</summary>
+    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-Q on 2024-02-14 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$7,773&lt;/td&gt;&lt;td&gt;-$7,873&lt;/td&gt;&lt;td&gt;-1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1525306:0001477932-23-008839</id>
+    <title>FIRST AMERICA RESOURCES CORP: 2 reported figures changed in a 10-Q filed 2023-11-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1525306/000147793223008839/0001477932-23-008839-index.htm" />
+    <published>2023-11-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Liabilities, Current for 2023-06-30, $100 to $229,033.</summary>
+    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-Q on 2023-11-29 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$100&lt;/td&gt;&lt;td&gt;$229,033&lt;/td&gt;&lt;td&gt;+228933.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-09-30&lt;/td&gt;&lt;td&gt;-$7,873&lt;/td&gt;&lt;td&gt;-$7,773&lt;/td&gt;&lt;td&gt;+1.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1525306:0001477932-23-007434</id>
+    <title>FIRST AMERICA RESOURCES CORP: 1 reported figure changed in a 10-K filed 2023-10-06</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1525306/000147793223007434/0001477932-23-007434-index.htm" />
+    <published>2023-10-06T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Liabilities, Current for 2022-06-30, $229,033 to $100.</summary>
+    <content type="html">&lt;p&gt;FIRST AMERICA RESOURCES CORP filed a 10-K on 2023-10-06 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-06-30&lt;/td&gt;&lt;td&gt;$229,033&lt;/td&gt;&lt;td&gt;$100&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1525306.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

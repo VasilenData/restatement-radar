@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:vasilendata.github.io,2026:restatement-radar:1627014</id>
+  <title>Restatement Radar: BLACK KNIGHT, INC.</title>
+  <updated>2027-01-01T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1627014.xml" />
+  <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1627014.json" />
+  <author>
+    <name>Restatement Radar</name>
+  </author>
+  <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1627014:0001558370-23-017617</id>
+    <title>BLACK KNIGHT, INC.: 17 reported figures changed in a 10-Q filed 2023-11-03</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1627014/000155837023017617/0001558370-23-017617-index.htm" />
+    <published>2023-11-03T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>17 changes (recast_in_later_report). Largest: Finite-Lived Intangible Assets, Net for 2022-12-31, $470.10M to $87.50M.</summary>
+    <content type="html">&lt;p&gt;BLACK KNIGHT, INC. filed a 10-Q on 2023-11-03 that changed 17 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Finite-Lived Intangible Assets, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$470.10M&lt;/td&gt;&lt;td&gt;$87.50M&lt;/td&gt;&lt;td&gt;-81.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$246.20M&lt;/td&gt;&lt;td&gt;$150.10M&lt;/td&gt;&lt;td&gt;-39.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Capitalized Contract Cost, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$192.60M&lt;/td&gt;&lt;td&gt;$123.10M&lt;/td&gt;&lt;td&gt;-36.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$3.75B&lt;/td&gt;&lt;td&gt;$2.43B&lt;/td&gt;&lt;td&gt;-35.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Income Tax Liabilities, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$227.50M&lt;/td&gt;&lt;td&gt;$150.60M&lt;/td&gt;&lt;td&gt;-33.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Capitalized Computer Software, Net&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$443.70M&lt;/td&gt;&lt;td&gt;$303.40M&lt;/td&gt;&lt;td&gt;-31.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Employee-related Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$82.80M&lt;/td&gt;&lt;td&gt;$63.80M&lt;/td&gt;&lt;td&gt;-22.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Receivable, after Allowance for Credit Loss, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$193.50M&lt;/td&gt;&lt;td&gt;$150.30M&lt;/td&gt;&lt;td&gt;-22.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Other Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$66.50M&lt;/td&gt;&lt;td&gt;$55.40M&lt;/td&gt;&lt;td&gt;-16.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$132.10M&lt;/td&gt;&lt;td&gt;$117.40M&lt;/td&gt;&lt;td&gt;-11.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Deferred Revenue, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$59.90M&lt;/td&gt;&lt;td&gt;$54.30M&lt;/td&gt;&lt;td&gt;-9.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Noncurrent&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$47.90M&lt;/td&gt;&lt;td&gt;$44.20M&lt;/td&gt;&lt;td&gt;-7.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;5 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1627014.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1627014:0001558370-23-007986</id>
+    <title>BLACK KNIGHT, INC.: 2 reported figures changed in a 10-Q filed 2023-05-04</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1627014/000155837023007986/0001558370-23-007986-index.htm" />
+    <published>2023-05-04T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), after Reclassification, Tax for 2022-12-31, $2.80M to $1.40M.</summary>
+    <content type="html">&lt;p&gt;BLACK KNIGHT, INC. filed a 10-Q on 2023-05-04 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), after Reclassification, Tax&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$2.80M&lt;/td&gt;&lt;td&gt;$1.40M&lt;/td&gt;&lt;td&gt;-50.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, Tax&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;-$1.60M&lt;/td&gt;&lt;td&gt;-$1.10M&lt;/td&gt;&lt;td&gt;+31.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1627014.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

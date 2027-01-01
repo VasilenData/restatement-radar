@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1687919</id>
   <title>Restatement Radar: FORGE INNOVATION DEVELOPMENT CORP.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1687919.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1687919.json" />
   <author>
@@ -11,12 +11,12 @@
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1687919:0001493152-25-024746</id>
-    <title>FORGE INNOVATION DEVELOPMENT CORP.: 7 reported figures changed in a 10-Q filed 2025-11-24</title>
+    <title>FORGE INNOVATION DEVELOPMENT CORP.: 18 reported figures changed in a 10-Q filed 2025-11-24</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1687919/000149315225024746/0001493152-25-024746-index.htm" />
     <published>2025-11-24T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>7 changes (recast_in_later_report). Largest: Assets, Current for 2024-12-31, $200,269 to $8.17M.</summary>
-    <content type="html">&lt;p&gt;FORGE INNOVATION DEVELOPMENT CORP. filed a 10-Q on 2025-11-24 that changed 7 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$200,269&lt;/td&gt;&lt;td&gt;$8.17M&lt;/td&gt;&lt;td&gt;+3978.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.37M&lt;/td&gt;&lt;td&gt;$6.41M&lt;/td&gt;&lt;td&gt;+366.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$8.01M&lt;/td&gt;&lt;td&gt;$47,320&lt;/td&gt;&lt;td&gt;-99.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$278,906&lt;/td&gt;&lt;td&gt;$1,727&lt;/td&gt;&lt;td&gt;-99.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$32,403&lt;/td&gt;&lt;td&gt;$405&lt;/td&gt;&lt;td&gt;-98.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Loans Payable, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$498,888&lt;/td&gt;&lt;td&gt;$11,023&lt;/td&gt;&lt;td&gt;-97.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$20,126&lt;/td&gt;&lt;td&gt;$3,561&lt;/td&gt;&lt;td&gt;-82.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1687919.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>18 changes (recast_in_later_report). Largest: Assets, Current for 2024-12-31, $200,269 to $8.17M.</summary>
+    <content type="html">&lt;p&gt;FORGE INNOVATION DEVELOPMENT CORP. filed a 10-Q on 2025-11-24 that changed 18 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$200,269&lt;/td&gt;&lt;td&gt;$8.17M&lt;/td&gt;&lt;td&gt;+3978.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$1.37M&lt;/td&gt;&lt;td&gt;$6.41M&lt;/td&gt;&lt;td&gt;+366.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$74,991&lt;/td&gt;&lt;td&gt;$1,760&lt;/td&gt;&lt;td&gt;+102.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;-$387,661&lt;/td&gt;&lt;td&gt;$4,671&lt;/td&gt;&lt;td&gt;+101.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Noncurrent&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$8.01M&lt;/td&gt;&lt;td&gt;$47,320&lt;/td&gt;&lt;td&gt;-99.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$278,906&lt;/td&gt;&lt;td&gt;$1,727&lt;/td&gt;&lt;td&gt;-99.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Cash and equivalents&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$32,403&lt;/td&gt;&lt;td&gt;$405&lt;/td&gt;&lt;td&gt;-98.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Loans Payable, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$498,888&lt;/td&gt;&lt;td&gt;$11,023&lt;/td&gt;&lt;td&gt;-97.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Nonproduction&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$78,167&lt;/td&gt;&lt;td&gt;$5,007&lt;/td&gt;&lt;td&gt;-93.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Nonproduction&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$234,694&lt;/td&gt;&lt;td&gt;$15,214&lt;/td&gt;&lt;td&gt;-93.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$20,126&lt;/td&gt;&lt;td&gt;$3,561&lt;/td&gt;&lt;td&gt;-82.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$208,907&lt;/td&gt;&lt;td&gt;$37,279&lt;/td&gt;&lt;td&gt;-82.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;6 more in the API.&lt;/p&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1687919.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1687919:0001641172-25-011707</id>
@@ -26,5 +26,50 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>1 change (recast_in_later_report). Largest: Accounts Payable and Other Accrued Liabilities, Current for 2024-12-31, $203,406 to $278,906.</summary>
     <content type="html">&lt;p&gt;FORGE INNOVATION DEVELOPMENT CORP. filed a 10-Q on 2025-05-20 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Other Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$203,406&lt;/td&gt;&lt;td&gt;$278,906&lt;/td&gt;&lt;td&gt;+37.1%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1687919.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1687919:0001641172-25-004791</id>
+    <title>FORGE INNOVATION DEVELOPMENT CORP.: 2 reported figures changed in a 10-K filed 2025-04-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1687919/000164117225004791/0001641172-25-004791-index.htm" />
+    <published>2025-04-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Proceeds from Related Party Debt for 2023-12-31, $150,000 to $364,575.</summary>
+    <content type="html">&lt;p&gt;FORGE INNOVATION DEVELOPMENT CORP. filed a 10-K on 2025-04-15 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Proceeds from Related Party Debt&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$150,000&lt;/td&gt;&lt;td&gt;$364,575&lt;/td&gt;&lt;td&gt;+143.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Stock Issued&lt;/td&gt;&lt;td&gt;2023-12-31&lt;/td&gt;&lt;td&gt;$2.70M&lt;/td&gt;&lt;td&gt;$1.38M&lt;/td&gt;&lt;td&gt;-49.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1687919.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1687919:0001493152-24-020419</id>
+    <title>FORGE INNOVATION DEVELOPMENT CORP.: 1 reported figure changed in a 10-Q filed 2024-05-17</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1687919/000149315224020419/0001493152-24-020419-index.htm" />
+    <published>2024-05-17T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Selling, General and Administrative Expense for 2023-03-31, $42,524 to $36,311.</summary>
+    <content type="html">&lt;p&gt;FORGE INNOVATION DEVELOPMENT CORP. filed a 10-Q on 2024-05-17 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$42,524&lt;/td&gt;&lt;td&gt;$36,311&lt;/td&gt;&lt;td&gt;-14.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1687919.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1687919:0001493152-24-014817</id>
+    <title>FORGE INNOVATION DEVELOPMENT CORP.: 1 reported figure changed in a 10-K filed 2024-04-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1687919/000149315224014817/0001493152-24-014817-index.htm" />
+    <published>2024-04-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Selling, General and Administrative Expense for 2022-12-31, $127,637 to $112,016.</summary>
+    <content type="html">&lt;p&gt;FORGE INNOVATION DEVELOPMENT CORP. filed a 10-K on 2024-04-16 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Selling, General and Administrative Expense&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$127,637&lt;/td&gt;&lt;td&gt;$112,016&lt;/td&gt;&lt;td&gt;-12.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1687919.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1687919:0001493152-23-028624</id>
+    <title>FORGE INNOVATION DEVELOPMENT CORP.: 2 reported figures changed in a 10-Q filed 2023-08-14</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1687919/000149315223028624/0001493152-23-028624-index.htm" />
+    <published>2023-08-14T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Common Stock, Par or Stated Value Per Share for 2022-12-31, $1 to $0.</summary>
+    <content type="html">&lt;p&gt;FORGE INNOVATION DEVELOPMENT CORP. filed a 10-Q on 2023-08-14 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Preferred Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;-100.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1687919.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1687919:0001493152-23-016924</id>
+    <title>FORGE INNOVATION DEVELOPMENT CORP.: 3 reported figures changed in a 10-Q filed 2023-05-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1687919/000149315223016924/0001493152-23-016924-index.htm" />
+    <published>2023-05-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Common Stock, Par or Stated Value Per Share for 2022-12-31, $0 to $1.</summary>
+    <content type="html">&lt;p&gt;FORGE INNOVATION DEVELOPMENT CORP. filed a 10-Q on 2023-05-15 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;+999900.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Preferred Stock, Par or Stated Value Per Share&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;td&gt;$1&lt;/td&gt;&lt;td&gt;+999900.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Liabilities, Current&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$4,029&lt;/td&gt;&lt;td&gt;$60,000&lt;/td&gt;&lt;td&gt;+1389.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1687919.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

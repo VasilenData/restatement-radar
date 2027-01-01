@@ -2,11 +2,92 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1231339</id>
   <title>Restatement Radar: ASTRA ENERGY, INC.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1231339.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1231339.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1231339:0001477932-25-005057</id>
+    <title>ASTRA ENERGY, INC.: 1 reported figure changed in a 10-Q filed 2025-07-15</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1231339/000147793225005057/0001477932-25-005057-index.htm" />
+    <published>2025-07-15T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (sign_flip). Largest: Net Income (Loss), Including Portion Attributable to Noncontrolling Interest for 2024-05-31, -$791,861 to $791,861.</summary>
+    <content type="html">&lt;p&gt;ASTRA ENERGY, INC. filed a 10-Q on 2025-07-15 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net Income (Loss), Including Portion Attributable to Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;-$791,861&lt;/td&gt;&lt;td&gt;$791,861&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1231339.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1231339:0001477932-25-002884</id>
+    <title>ASTRA ENERGY, INC.: 6 reported figures changed in a 10-Q filed 2025-04-22</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1231339/000147793225002884/0001477932-25-002884-index.htm" />
+    <published>2025-04-22T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>6 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-02-29, -$27,646 to -$4,845.</summary>
+    <content type="html">&lt;p&gt;ASTRA ENERGY, INC. filed a 10-Q on 2025-04-22 that changed 6 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;-$27,646&lt;/td&gt;&lt;td&gt;-$4,845&lt;/td&gt;&lt;td&gt;+82.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;-$36,082&lt;/td&gt;&lt;td&gt;-$13,281&lt;/td&gt;&lt;td&gt;+63.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$367,989&lt;/td&gt;&lt;td&gt;$390,790&lt;/td&gt;&lt;td&gt;+6.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;-$367,989&lt;/td&gt;&lt;td&gt;-$390,790&lt;/td&gt;&lt;td&gt;-6.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating Expenses&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$675,344&lt;/td&gt;&lt;td&gt;$698,145&lt;/td&gt;&lt;td&gt;+3.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Operating income&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;-$675,344&lt;/td&gt;&lt;td&gt;-$698,145&lt;/td&gt;&lt;td&gt;-3.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1231339.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1231339:0001477932-24-008111</id>
+    <title>ASTRA ENERGY, INC.: 2 reported figures changed in a 10-K filed 2024-12-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1231339/000147793224008111/0001477932-24-008111-index.htm" />
+    <published>2024-12-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report, sign_flip). Largest: Gain (Loss) on Extinguishment of Debt for 2023-08-31, -$151,812 to $151,812.</summary>
+    <content type="html">&lt;p&gt;ASTRA ENERGY, INC. filed a 10-K on 2024-12-16 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Gain (Loss) on Extinguishment of Debt&lt;/td&gt;&lt;td&gt;2023-08-31&lt;/td&gt;&lt;td&gt;-$151,812&lt;/td&gt;&lt;td&gt;$151,812&lt;/td&gt;&lt;td&gt;+200.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$26.97M&lt;/td&gt;&lt;td&gt;-$53,900&lt;/td&gt;&lt;td&gt;-100.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1231339.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1231339:0001477932-24-004204</id>
+    <title>ASTRA ENERGY, INC.: 2 reported figures changed in a 10-Q filed 2024-07-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1231339/000147793224004204/0001477932-24-004204-index.htm" />
+    <published>2024-07-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Shareholders' equity for 2022-11-30, -$8.63M to $35.38M.</summary>
+    <content type="html">&lt;p&gt;ASTRA ENERGY, INC. filed a 10-Q on 2024-07-12 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;-$8.63M&lt;/td&gt;&lt;td&gt;$35.38M&lt;/td&gt;&lt;td&gt;+509.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;$18.73M&lt;/td&gt;&lt;td&gt;$36.06M&lt;/td&gt;&lt;td&gt;+92.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1231339.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1231339:0001477932-24-001934</id>
+    <title>ASTRA ENERGY, INC.: 3 reported figures changed in a 10-Q filed 2024-04-09</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1231339/000147793224001934/0001477932-24-001934-index.htm" />
+    <published>2024-04-09T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Shareholders' equity for 2022-08-31, -$53,900 to $26.97M.</summary>
+    <content type="html">&lt;p&gt;ASTRA ENERGY, INC. filed a 10-Q on 2024-04-09 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;-$53,900&lt;/td&gt;&lt;td&gt;$26.97M&lt;/td&gt;&lt;td&gt;+50140.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;-$1.05M&lt;/td&gt;&lt;td&gt;-$2.65M&lt;/td&gt;&lt;td&gt;-152.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$18.87M&lt;/td&gt;&lt;td&gt;$36.19M&lt;/td&gt;&lt;td&gt;+91.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1231339.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1231339:0001477932-24-000492</id>
+    <title>ASTRA ENERGY, INC.: 1 reported figure changed in a 10-Q filed 2024-02-01</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1231339/000147793224000492/0001477932-24-000492-index.htm" />
+    <published>2024-02-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Shareholders' equity for 2022-11-30, $35.38M to -$8.63M.</summary>
+    <content type="html">&lt;p&gt;ASTRA ENERGY, INC. filed a 10-Q on 2024-02-01 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-11-30&lt;/td&gt;&lt;td&gt;$35.38M&lt;/td&gt;&lt;td&gt;-$8.63M&lt;/td&gt;&lt;td&gt;-124.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1231339.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1231339:0001477932-24-000210</id>
+    <title>ASTRA ENERGY, INC.: 5 reported figures changed in a 10-K filed 2024-01-16</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1231339/000147793224000210/0001477932-24-000210-index.htm" />
+    <published>2024-01-16T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Shareholders' equity for 2022-08-31, $9.65M to -$53,900.</summary>
+    <content type="html">&lt;p&gt;ASTRA ENERGY, INC. filed a 10-K on 2024-01-16 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$9.65M&lt;/td&gt;&lt;td&gt;-$53,900&lt;/td&gt;&lt;td&gt;-100.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$10.09M&lt;/td&gt;&lt;td&gt;$393,419&lt;/td&gt;&lt;td&gt;-96.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$10.09M&lt;/td&gt;&lt;td&gt;$393,419&lt;/td&gt;&lt;td&gt;-96.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$10.09M&lt;/td&gt;&lt;td&gt;$393,419&lt;/td&gt;&lt;td&gt;-96.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;-$32.52M&lt;/td&gt;&lt;td&gt;-$42.22M&lt;/td&gt;&lt;td&gt;-29.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1231339.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1231339:0001477932-23-005392</id>
+    <title>ASTRA ENERGY, INC.: 9 reported figures changed in a 10-Q filed 2023-07-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1231339/000147793223005392/0001477932-23-005392-index.htm" />
+    <published>2023-07-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>9 changes (recast_in_later_report). Largest: Shareholders' equity for 2022-08-31, $26.97M to $9.65M.</summary>
+    <content type="html">&lt;p&gt;ASTRA ENERGY, INC. filed a 10-Q on 2023-07-18 that changed 9 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$26.97M&lt;/td&gt;&lt;td&gt;$9.65M&lt;/td&gt;&lt;td&gt;-64.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$27.03M&lt;/td&gt;&lt;td&gt;$9.70M&lt;/td&gt;&lt;td&gt;-64.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Total assets&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$27.42M&lt;/td&gt;&lt;td&gt;$10.09M&lt;/td&gt;&lt;td&gt;-63.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Assets, Current&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$27.42M&lt;/td&gt;&lt;td&gt;$10.09M&lt;/td&gt;&lt;td&gt;-63.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities and Equity&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$27.42M&lt;/td&gt;&lt;td&gt;$10.09M&lt;/td&gt;&lt;td&gt;-63.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;-$2.65M&lt;/td&gt;&lt;td&gt;-$1.05M&lt;/td&gt;&lt;td&gt;+60.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$36.19M&lt;/td&gt;&lt;td&gt;$18.87M&lt;/td&gt;&lt;td&gt;-47.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Additional Paid in Capital&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$59.42M&lt;/td&gt;&lt;td&gt;$42.10M&lt;/td&gt;&lt;td&gt;-29.1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Common Stock, Value, Issued&lt;/td&gt;&lt;td&gt;2022-08-31&lt;/td&gt;&lt;td&gt;$57,856&lt;/td&gt;&lt;td&gt;$50,356&lt;/td&gt;&lt;td&gt;-13.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1231339.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1231339:0001477932-23-002764</id>
+    <title>ASTRA ENERGY, INC.: 1 reported figure changed in a 10-Q filed 2023-04-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1231339/000147793223002764/0001477932-23-002764-index.htm" />
+    <published>2023-04-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Net income for 2021-11-30, -$473,692 to -$512,692.</summary>
+    <content type="html">&lt;p&gt;ASTRA ENERGY, INC. filed a 10-Q on 2023-04-19 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2021-11-30&lt;/td&gt;&lt;td&gt;-$473,692&lt;/td&gt;&lt;td&gt;-$512,692&lt;/td&gt;&lt;td&gt;-8.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1231339.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

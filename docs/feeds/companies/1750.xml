@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1750</id>
   <title>Restatement Radar: AAR CORP</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1750.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1750.json" />
   <author>
@@ -47,29 +47,47 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1750:0001104659-25-092589</id>
-    <title>AAR CORP: 2 reported figures changed in a 10-Q filed 2025-09-23</title>
+    <title>AAR CORP: 4 reported figures changed in a 10-Q filed 2025-09-23</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1750/000110465925092589/0001104659-25-092589-index.htm" />
     <published>2025-09-23T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>2 changes (recast_in_later_report). Largest: Prepaid Expense and Other Assets, Current for 2025-05-31, $52.60M to $97.10M.</summary>
-    <content type="html">&lt;p&gt;AAR CORP filed a 10-Q on 2025-09-23 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2025-05-31&lt;/td&gt;&lt;td&gt;$52.60M&lt;/td&gt;&lt;td&gt;$97.10M&lt;/td&gt;&lt;td&gt;+84.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2025-05-31&lt;/td&gt;&lt;td&gt;$245.80M&lt;/td&gt;&lt;td&gt;$251.60M&lt;/td&gt;&lt;td&gt;+2.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1750.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Prepaid Expense and Other Assets, Current for 2025-05-31, $52.60M to $97.10M.</summary>
+    <content type="html">&lt;p&gt;AAR CORP filed a 10-Q on 2025-09-23 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2025-05-31&lt;/td&gt;&lt;td&gt;$52.60M&lt;/td&gt;&lt;td&gt;$97.10M&lt;/td&gt;&lt;td&gt;+84.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Depletion and Amortization&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;$14.20M&lt;/td&gt;&lt;td&gt;$13.50M&lt;/td&gt;&lt;td&gt;-4.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2025-05-31&lt;/td&gt;&lt;td&gt;$245.80M&lt;/td&gt;&lt;td&gt;$251.60M&lt;/td&gt;&lt;td&gt;+2.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2024-08-31&lt;/td&gt;&lt;td&gt;-$15.70M&lt;/td&gt;&lt;td&gt;-$15.80M&lt;/td&gt;&lt;td&gt;-0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1750.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1750:0001410578-25-001475</id>
-    <title>AAR CORP: 1 reported figure changed in a 10-K filed 2025-07-22</title>
+    <title>AAR CORP: 5 reported figures changed in a 10-K filed 2025-07-22</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1750/000141057825001475/0001410578-25-001475-index.htm" />
     <published>2025-07-22T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Prepaid Expense and Other Assets, Current for 2024-05-31, $45.70M to $58.60M.</summary>
-    <content type="html">&lt;p&gt;AAR CORP filed a 10-K on 2025-07-22 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;$45.70M&lt;/td&gt;&lt;td&gt;$58.60M&lt;/td&gt;&lt;td&gt;+28.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1750.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets and Liabilities, Net for 2024-05-31, $8.00M to $11.60M.</summary>
+    <content type="html">&lt;p&gt;AAR CORP filed a 10-K on 2025-07-22 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;$8.00M&lt;/td&gt;&lt;td&gt;$11.60M&lt;/td&gt;&lt;td&gt;+45.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;$45.70M&lt;/td&gt;&lt;td&gt;$58.60M&lt;/td&gt;&lt;td&gt;+28.2%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;$18.30M&lt;/td&gt;&lt;td&gt;$22.30M&lt;/td&gt;&lt;td&gt;+21.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Depletion and Amortization&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;$27.90M&lt;/td&gt;&lt;td&gt;$27.20M&lt;/td&gt;&lt;td&gt;-2.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Depletion and Amortization&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;$41.20M&lt;/td&gt;&lt;td&gt;$40.20M&lt;/td&gt;&lt;td&gt;-2.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1750.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1750:0001410578-25-000519</id>
-    <title>AAR CORP: 1 reported figure changed in a 10-Q filed 2025-03-28</title>
+    <title>AAR CORP: 3 reported figures changed in a 10-Q filed 2025-03-28</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1750/000141057825000519/0001410578-25-000519-index.htm" />
     <published>2025-03-28T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>1 change (recast_in_later_report). Largest: Prepaid Expense and Other Assets, Current for 2024-05-31, $58.60M to $45.70M.</summary>
-    <content type="html">&lt;p&gt;AAR CORP filed a 10-Q on 2025-03-28 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;$58.60M&lt;/td&gt;&lt;td&gt;$45.70M&lt;/td&gt;&lt;td&gt;-22.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1750.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets and Liabilities, Net for 2024-02-29, $2.00M to $25.80M.</summary>
+    <content type="html">&lt;p&gt;AAR CORP filed a 10-Q on 2025-03-28 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$2.00M&lt;/td&gt;&lt;td&gt;$25.80M&lt;/td&gt;&lt;td&gt;+1190.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-05-31&lt;/td&gt;&lt;td&gt;$58.60M&lt;/td&gt;&lt;td&gt;$45.70M&lt;/td&gt;&lt;td&gt;-22.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Depreciation, Depletion and Amortization&lt;/td&gt;&lt;td&gt;2024-02-29&lt;/td&gt;&lt;td&gt;$25.90M&lt;/td&gt;&lt;td&gt;$25.50M&lt;/td&gt;&lt;td&gt;-1.5%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1750.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1750:0001104659-24-080890</id>
+    <title>AAR CORP: 2 reported figures changed in a 10-K filed 2024-07-19</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1750/000110465924080890/0001104659-24-080890-index.htm" />
+    <published>2024-07-19T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets and Liabilities, Net for 2022-05-31, $3.00M to $1.30M.</summary>
+    <content type="html">&lt;p&gt;AAR CORP filed a 10-K on 2024-07-19 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2022-05-31&lt;/td&gt;&lt;td&gt;$3.00M&lt;/td&gt;&lt;td&gt;$1.30M&lt;/td&gt;&lt;td&gt;-56.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2023-05-31&lt;/td&gt;&lt;td&gt;$19.00M&lt;/td&gt;&lt;td&gt;$18.30M&lt;/td&gt;&lt;td&gt;-3.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1750.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1750:0001104659-24-037408</id>
+    <title>AAR CORP: 3 reported figures changed in a 10-Q filed 2024-03-21</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1750/000110465924037408/0001104659-24-037408-index.htm" />
+    <published>2024-03-21T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>3 changes (recast_in_later_report). Largest: Increase (Decrease) in Other Operating Assets and Liabilities, Net for 2023-02-28, $26.00M to $21.60M.</summary>
+    <content type="html">&lt;p&gt;AAR CORP filed a 10-Q on 2024-03-21 that changed 3 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Increase (Decrease) in Other Operating Assets and Liabilities, Net&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$26.00M&lt;/td&gt;&lt;td&gt;$21.60M&lt;/td&gt;&lt;td&gt;-16.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Goodwill&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$60.50M&lt;/td&gt;&lt;td&gt;$63.80M&lt;/td&gt;&lt;td&gt;+5.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Inventory, Net&lt;/td&gt;&lt;td&gt;2023-02-28&lt;/td&gt;&lt;td&gt;$570.70M&lt;/td&gt;&lt;td&gt;$574.10M&lt;/td&gt;&lt;td&gt;+0.6%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1750.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

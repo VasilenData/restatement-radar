@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1946573</id>
   <title>Restatement Radar: NAKAMOTO INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1946573.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1946573.json" />
   <author>
@@ -38,11 +38,20 @@
   </entry>
   <entry>
     <id>tag:vasilendata.github.io,2026:restatement-radar:1946573:0001493152-25-024260</id>
-    <title>NAKAMOTO INC.: 2 reported figures changed in a 10-Q filed 2025-11-19</title>
+    <title>NAKAMOTO INC.: 4 reported figures changed in a 10-Q filed 2025-11-19</title>
     <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1946573/000149315225024260/0001493152-25-024260-index.htm" />
     <published>2025-11-19T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <summary>2 changes (recast_in_later_report). Largest: Prepaid Expense and Other Assets, Current for 2024-12-31, $190,878 to $232,028.</summary>
-    <content type="html">&lt;p&gt;NAKAMOTO INC. filed a 10-Q on 2025-11-19 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$190,878&lt;/td&gt;&lt;td&gt;$232,028&lt;/td&gt;&lt;td&gt;+21.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$323,725&lt;/td&gt;&lt;td&gt;$326,000&lt;/td&gt;&lt;td&gt;+0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1946573.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Prepaid Expense and Other Assets, Current for 2024-12-31, $190,878 to $232,028.</summary>
+    <content type="html">&lt;p&gt;NAKAMOTO INC. filed a 10-Q on 2025-11-19 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Prepaid Expense and Other Assets, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$190,878&lt;/td&gt;&lt;td&gt;$232,028&lt;/td&gt;&lt;td&gt;+21.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Salary and Wage, NonOfficer, Excluding Cost of Good and Service Sold&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$2.97M&lt;/td&gt;&lt;td&gt;$2.65M&lt;/td&gt;&lt;td&gt;-10.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-09-30&lt;/td&gt;&lt;td&gt;$1.31M&lt;/td&gt;&lt;td&gt;$1.26M&lt;/td&gt;&lt;td&gt;-4.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Accounts Payable and Accrued Liabilities, Current&lt;/td&gt;&lt;td&gt;2024-12-31&lt;/td&gt;&lt;td&gt;$323,725&lt;/td&gt;&lt;td&gt;$326,000&lt;/td&gt;&lt;td&gt;+0.7%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1946573.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1946573:0001641172-25-022128</id>
+    <title>NAKAMOTO INC.: 4 reported figures changed in a 10-Q filed 2025-08-05</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1946573/000164117225022128/0001641172-25-022128-index.htm" />
+    <published>2025-08-05T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>4 changes (recast_in_later_report). Largest: Salary and Wage, NonOfficer, Excluding Cost of Good and Service Sold for 2024-06-30, $1.13M to $802,287.</summary>
+    <content type="html">&lt;p&gt;NAKAMOTO INC. filed a 10-Q on 2025-08-05 that changed 4 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Salary and Wage, NonOfficer, Excluding Cost of Good and Service Sold&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.13M&lt;/td&gt;&lt;td&gt;$802,287&lt;/td&gt;&lt;td&gt;-28.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Salary and Wage, NonOfficer, Excluding Cost of Good and Service Sold&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$1.83M&lt;/td&gt;&lt;td&gt;$1.51M&lt;/td&gt;&lt;td&gt;-17.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$787,222&lt;/td&gt;&lt;td&gt;$734,097&lt;/td&gt;&lt;td&gt;-6.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;General and Administrative Expense&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$461,677&lt;/td&gt;&lt;td&gt;$443,969&lt;/td&gt;&lt;td&gt;-3.8%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1946573.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

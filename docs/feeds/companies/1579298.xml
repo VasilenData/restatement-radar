@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1579298</id>
   <title>Restatement Radar: BURLINGTON STORES, INC.</title>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1579298.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1579298.json" />
   <author>
@@ -35,5 +35,23 @@
     <updated>2026-12-29T00:00:00Z</updated>
     <summary>2 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2025-01-31, $48.21M to $16.69M.</summary>
     <content type="html">&lt;p&gt;BURLINGTON STORES, INC. filed a 10-K on 2026-03-19 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2025-01-31&lt;/td&gt;&lt;td&gt;$48.21M&lt;/td&gt;&lt;td&gt;$16.69M&lt;/td&gt;&lt;td&gt;-65.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-01-31&lt;/td&gt;&lt;td&gt;$40.88M&lt;/td&gt;&lt;td&gt;$16.25M&lt;/td&gt;&lt;td&gt;-60.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1579298.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1579298:0001193125-25-297249</id>
+    <title>BURLINGTON STORES, INC.: 2 reported figures changed in a 10-Q filed 2025-11-25</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1579298/000119312525297249/0001193125-25-297249-index.htm" />
+    <published>2025-11-25T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Other Nonoperating Income (Expense) for 2024-10-31, $33.18M to $12.03M.</summary>
+    <content type="html">&lt;p&gt;BURLINGTON STORES, INC. filed a 10-Q on 2025-11-25 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$33.18M&lt;/td&gt;&lt;td&gt;$12.03M&lt;/td&gt;&lt;td&gt;-63.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-10-31&lt;/td&gt;&lt;td&gt;$12.82M&lt;/td&gt;&lt;td&gt;$5.87M&lt;/td&gt;&lt;td&gt;-54.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1579298.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1579298:0000950170-25-040472</id>
+    <title>BURLINGTON STORES, INC.: 5 reported figures changed in a 10-K filed 2025-03-17</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1579298/000095017025040472/0000950170-25-040472-index.htm" />
+    <published>2025-03-17T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>5 changes (recast_in_later_report). Largest: Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), before Reclassification, after Tax for 2022-01-31, $7.93M to $27.73M.</summary>
+    <content type="html">&lt;p&gt;BURLINGTON STORES, INC. filed a 10-K on 2025-03-17 that changed 5 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), before Reclassification, after Tax&lt;/td&gt;&lt;td&gt;2022-01-31&lt;/td&gt;&lt;td&gt;$7.93M&lt;/td&gt;&lt;td&gt;$27.73M&lt;/td&gt;&lt;td&gt;+249.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Net of Tax, Portion Attributable to Parent&lt;/td&gt;&lt;td&gt;2022-01-31&lt;/td&gt;&lt;td&gt;$18.57M&lt;/td&gt;&lt;td&gt;$33.19M&lt;/td&gt;&lt;td&gt;+78.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), Reclassification, after Tax&lt;/td&gt;&lt;td&gt;2022-01-31&lt;/td&gt;&lt;td&gt;-$10.64M&lt;/td&gt;&lt;td&gt;-$5.46M&lt;/td&gt;&lt;td&gt;+48.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2022-01-31&lt;/td&gt;&lt;td&gt;$408.84M&lt;/td&gt;&lt;td&gt;$230.12M&lt;/td&gt;&lt;td&gt;-43.7%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Comprehensive Income (Loss), Net of Tax, Attributable to Parent&lt;/td&gt;&lt;td&gt;2022-01-31&lt;/td&gt;&lt;td&gt;$427.41M&lt;/td&gt;&lt;td&gt;$263.31M&lt;/td&gt;&lt;td&gt;-38.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1579298.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

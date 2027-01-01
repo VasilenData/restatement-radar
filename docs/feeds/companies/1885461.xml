@@ -2,11 +2,56 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>tag:vasilendata.github.io,2026:restatement-radar:1885461</id>
   <title>Restatement Radar: SHOULDERUP TECHNOLOGY ACQUISITION CORP.</title>
-  <updated>2026-09-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://vasilendata.github.io/restatement-radar/feeds/companies/1885461.xml" />
   <link rel="alternate" type="text/html" href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1885461.json" />
   <author>
     <name>Restatement Radar</name>
   </author>
   <generator uri="https://github.com/VasilenData/restatement-radar">radar.publish</generator>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1885461:0001213900-24-103660</id>
+    <title>SHOULDERUP TECHNOLOGY ACQUISITION CORP.: 2 reported figures changed in a 10-Q filed 2024-11-29</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1885461/000121390024103660/0001213900-24-103660-index.htm" />
+    <published>2024-11-29T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Investment Income, Interest for 2023-09-30, $154 to $5.37M.</summary>
+    <content type="html">&lt;p&gt;SHOULDERUP TECHNOLOGY ACQUISITION CORP. filed a 10-Q on 2024-11-29 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Interest&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$154&lt;/td&gt;&lt;td&gt;$5.37M&lt;/td&gt;&lt;td&gt;+3485005.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Interest&lt;/td&gt;&lt;td&gt;2023-09-30&lt;/td&gt;&lt;td&gt;$84&lt;/td&gt;&lt;td&gt;$566,050&lt;/td&gt;&lt;td&gt;+673769.0%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1885461.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1885461:0001213900-24-103417</id>
+    <title>SHOULDERUP TECHNOLOGY ACQUISITION CORP.: 11 reported figures changed in a 10-Q/A filed 2024-11-27</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1885461/000121390024103417/0001213900-24-103417-index.htm" />
+    <published>2024-11-27T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>11 changes (amendment). Largest: Nonoperating Income (Expense) for 2024-06-30, $157,988 to $205,988.</summary>
+    <content type="html">&lt;p&gt;SHOULDERUP TECHNOLOGY ACQUISITION CORP. filed a 10-Q/A on 2024-11-27 that changed 11 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$157,988&lt;/td&gt;&lt;td&gt;$205,988&lt;/td&gt;&lt;td&gt;+30.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Nonoperating Income (Expense)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$172,455&lt;/td&gt;&lt;td&gt;$220,455&lt;/td&gt;&lt;td&gt;+27.8%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$174,200&lt;/td&gt;&lt;td&gt;-$126,200&lt;/td&gt;&lt;td&gt;+27.6%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Derivative Liability, Noncurrent&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$10.90M&lt;/td&gt;&lt;td&gt;$8.23M&lt;/td&gt;&lt;td&gt;-24.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$222,793&lt;/td&gt;&lt;td&gt;-$174,793&lt;/td&gt;&lt;td&gt;+21.5%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Fair Value Adjustment of Warrants&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$319,680&lt;/td&gt;&lt;td&gt;$271,680&lt;/td&gt;&lt;td&gt;-15.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Retained Earnings (Accumulated Deficit)&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$26.01M&lt;/td&gt;&lt;td&gt;-$23.34M&lt;/td&gt;&lt;td&gt;+10.3%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Shareholders&amp;#x27; equity&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$26.61M&lt;/td&gt;&lt;td&gt;-$23.94M&lt;/td&gt;&lt;td&gt;+10.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Liabilities&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;$26.97M&lt;/td&gt;&lt;td&gt;$24.30M&lt;/td&gt;&lt;td&gt;-9.9%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$570,202&lt;/td&gt;&lt;td&gt;-$522,202&lt;/td&gt;&lt;td&gt;+8.4%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Net income&lt;/td&gt;&lt;td&gt;2024-06-30&lt;/td&gt;&lt;td&gt;-$662,778&lt;/td&gt;&lt;td&gt;-$614,778&lt;/td&gt;&lt;td&gt;+7.2%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1885461.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1885461:0001213900-24-073354</id>
+    <title>SHOULDERUP TECHNOLOGY ACQUISITION CORP.: 2 reported figures changed in a 10-Q filed 2024-08-28</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1885461/000121390024073354/0001213900-24-073354-index.htm" />
+    <published>2024-08-28T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>2 changes (recast_in_later_report). Largest: Investment Income, Interest for 2023-06-30, $70 to $4.80M.</summary>
+    <content type="html">&lt;p&gt;SHOULDERUP TECHNOLOGY ACQUISITION CORP. filed a 10-Q on 2024-08-28 that changed 2 figures it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Interest&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$70&lt;/td&gt;&lt;td&gt;$4.80M&lt;/td&gt;&lt;td&gt;+6858490.0%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Interest&lt;/td&gt;&lt;td&gt;2023-06-30&lt;/td&gt;&lt;td&gt;$63&lt;/td&gt;&lt;td&gt;$1.51M&lt;/td&gt;&lt;td&gt;+2404414.3%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1885461.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1885461:0001213900-24-052101</id>
+    <title>SHOULDERUP TECHNOLOGY ACQUISITION CORP.: 1 reported figure changed in a 10-Q filed 2024-06-12</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1885461/000121390024052101/0001213900-24-052101-index.htm" />
+    <published>2024-06-12T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Investment Income, Interest for 2023-03-31, $7 to $3.29M.</summary>
+    <content type="html">&lt;p&gt;SHOULDERUP TECHNOLOGY ACQUISITION CORP. filed a 10-Q on 2024-06-12 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Interest&lt;/td&gt;&lt;td&gt;2023-03-31&lt;/td&gt;&lt;td&gt;$7&lt;/td&gt;&lt;td&gt;$3.29M&lt;/td&gt;&lt;td&gt;+46945171.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1885461.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:vasilendata.github.io,2026:restatement-radar:1885461:0001213900-24-034104</id>
+    <title>SHOULDERUP TECHNOLOGY ACQUISITION CORP.: 1 reported figure changed in a 10-K filed 2024-04-18</title>
+    <link rel="alternate" type="text/html" href="https://www.sec.gov/Archives/edgar/data/1885461/000121390024034104/0001213900-24-034104-index.htm" />
+    <published>2024-04-18T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>1 change (recast_in_later_report). Largest: Investment Income, Interest for 2022-12-31, $70 to $4.41M.</summary>
+    <content type="html">&lt;p&gt;SHOULDERUP TECHNOLOGY ACQUISITION CORP. filed a 10-K on 2024-04-18 that changed 1 figure it had reported earlier by 0.5% or more.&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Figure&lt;/th&gt;&lt;th&gt;Period end&lt;/th&gt;&lt;th&gt;As first reported&lt;/th&gt;&lt;th&gt;Now&lt;/th&gt;&lt;th&gt;Change&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Investment Income, Interest&lt;/td&gt;&lt;td&gt;2022-12-31&lt;/td&gt;&lt;td&gt;$70&lt;/td&gt;&lt;td&gt;$4.41M&lt;/td&gt;&lt;td&gt;+6299881.4%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;&lt;a href="https://vasilendata.github.io/restatement-radar/api/v1/companies/1885461.json"&gt;All changes (JSON)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
 </feed>

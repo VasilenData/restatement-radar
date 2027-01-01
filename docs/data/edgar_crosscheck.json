@@ -1,7 +1,82 @@
 {
   "sampled": 100,
-  "confirmed_by_companyfacts_api": 92,
+  "confirmed_by_companyfacts_api": 95,
   "results": [
+    {
+      "cik": 1512673,
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "period_end": "2023-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001628280-23-027248",
+        -150924000.0
+      ],
+      "rereported": [
+        "0001628280-24-034157",
+        -38822000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1038357,
+      "tag": "OtherOperatingActivitiesCashFlowStatement",
+      "period_end": "2022-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001038357-23-000039",
+        144000000.0
+      ],
+      "rereported": [
+        "0001038357-24-000020",
+        126000000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1697500,
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "period_end": "2023-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001697500-23-000022",
+        66341000.0
+      ],
+      "rereported": [
+        "0001697500-24-000052",
+        64678000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 811830,
+      "tag": "RestrictedCash",
+      "period_end": "2023-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0000811830-23-000027",
+        6154130000.0
+      ],
+      "rereported": [
+        "0000811830-24-000043",
+        6200000000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1040130,
+      "tag": "IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities",
+      "period_end": "2022-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001040130-23-000013",
+        536000.0
+      ],
+      "rereported": [
+        "0001040130-24-000019",
+        -1133000.0
+      ],
+      "confirmed": true
+    },
     {
       "cik": 1433660,
       "tag": "ProceedsFromIssuanceOfUnsecuredDebt",
@@ -14,6 +89,66 @@
       "rereported": [
         "0001628280-26-030756",
         898000000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1234006,
+      "tag": "NetIncomeLossAvailableToCommonStockholdersBasic",
+      "period_end": "2022-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001234006-23-000003",
+        -3039000.0
+      ],
+      "rereported": [
+        "0001234006-23-000011",
+        -1529000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1435064,
+      "tag": "IncomeLossFromContinuingOperationsPerDilutedShare",
+      "period_end": "2024-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001493152-24-032245",
+        -0.29
+      ],
+      "rereported": [
+        "0001493152-25-011969",
+        -605.49
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 818677,
+      "tag": "ProceedsFromStockPlans",
+      "period_end": "2023-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001437749-23-023254",
+        20323.0
+      ],
+      "rereported": [
+        "0001437749-24-025690",
+        20000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1880613,
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "period_end": "2023-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001558370-23-018620",
+        4674423.0
+      ],
+      "rereported": [
+        "0001558370-24-013317",
+        4481000.0
       ],
       "confirmed": true
     },
@@ -48,6 +183,81 @@
       "confirmed": true
     },
     {
+      "cik": 1401914,
+      "tag": "EarningsPerShareBasic",
+      "period_end": "2023-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001401914-23-000048",
+        -0.09
+      ],
+      "rereported": [
+        "0001401914-24-000041",
+        -1.09
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1825452,
+      "tag": "StockholdersEquity",
+      "period_end": "2023-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001654954-24-014446",
+        5342368.0
+      ],
+      "rereported": [
+        "0001654954-25-004315",
+        4337123.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 910267,
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "period_end": "2023-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001829126-23-007422",
+        -4846000.0
+      ],
+      "rereported": [
+        "0001829126-24-002110",
+        -5252000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1040470,
+      "tag": "IncreaseDecreaseInInventories",
+      "period_end": "2022-11-30",
+      "change_type": "sign_flip",
+      "original": [
+        "0001654954-23-000431",
+        3094000.0
+      ],
+      "rereported": [
+        "0001654954-24-000525",
+        -3094000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1124105,
+      "tag": "IncreaseDecreaseInAccountsPayable",
+      "period_end": "2023-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0000950170-23-042218",
+        -189000.0
+      ],
+      "rereported": [
+        "0000950170-24-096159",
+        39000.0
+      ],
+      "confirmed": true
+    },
+    {
       "cik": 744452,
       "tag": "DepreciationDepletionAndAmortization",
       "period_end": "2025-03-31",
@@ -59,6 +269,51 @@
       "rereported": [
         "0001104659-26-062596",
         130028.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1615165,
+      "tag": "IncreaseDecreaseInOtherOperatingLiabilities",
+      "period_end": "2023-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0000950170-24-038819",
+        -1820000.0
+      ],
+      "rereported": [
+        "0000950170-25-048602",
+        -1675000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1825452,
+      "tag": "ProfitLoss",
+      "period_end": "2023-06-30",
+      "change_type": "sign_flip",
+      "original": [
+        "0001654954-23-010649",
+        2578200.0
+      ],
+      "rereported": [
+        "0001654954-24-010636",
+        -2578200.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1609809,
+      "tag": "ResearchAndDevelopmentExpense",
+      "period_end": "2023-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0000950170-24-025464",
+        145860000.0
+      ],
+      "rereported": [
+        "0000950170-25-038427",
+        117597000.0
       ],
       "confirmed": true
     },
@@ -78,6 +333,51 @@
       "confirmed": true
     },
     {
+      "cik": 1711279,
+      "tag": "OtherComprehensiveIncomeUnrealizedHoldingGainLossOnSecuritiesArisingDuringPeriodNetOfTax",
+      "period_end": "2023-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001711279-25-000008",
+        1366000.0
+      ],
+      "rereported": [
+        "0001711279-26-000016",
+        1432000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 5272,
+      "tag": "NetInvestmentIncome",
+      "period_end": "2023-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0000005272-23-000033",
+        7104000000.0
+      ],
+      "rereported": [
+        "0000005272-24-000079",
+        1681000000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 40729,
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "period_end": "2024-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0000040729-24-000023",
+        3908000000.0
+      ],
+      "rereported": [
+        "0000040729-25-000006",
+        3577000000.0
+      ],
+      "confirmed": true
+    },
+    {
       "cik": 1774675,
       "tag": "ContractWithCustomerLiabilityCurrent",
       "period_end": "2026-01-31",
@@ -93,17 +393,32 @@
       "confirmed": true
     },
     {
-      "cik": 72971,
-      "tag": "PaymentsForOriginationAndPurchasesOfLoansHeldForSale",
-      "period_end": "2023-12-31",
+      "cik": 1849867,
+      "tag": "InterestIncomeExpenseNet",
+      "period_end": "2023-09-30",
       "change_type": "recast_in_later_report",
       "original": [
-        "0000072971-25-000066",
-        30365000000.0
+        "0001558370-23-018479",
+        1972000.0
       ],
       "rereported": [
-        "0000072971-26-000133",
-        29973000000.0
+        "0001558370-24-015502",
+        1948000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1517228,
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "period_end": "2022-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0000950170-23-017336",
+        2001500000.0
+      ],
+      "rereported": [
+        "0000950170-23-061320",
+        2381400000.0
       ],
       "confirmed": true
     },
@@ -138,6 +453,36 @@
       "confirmed": true
     },
     {
+      "cik": 1668370,
+      "tag": "Assets",
+      "period_end": "2023-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001575872-23-001805",
+        64532850.0
+      ],
+      "rereported": [
+        "0001213900-24-111385",
+        72574598.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 721371,
+      "tag": "GainLossRelatedToLitigationSettlement",
+      "period_end": "2024-03-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0000721371-24-000038",
+        -81000000.0
+      ],
+      "rereported": [
+        "0000721371-24-000056",
+        -80000000.0
+      ],
+      "confirmed": true
+    },
+    {
       "cik": 1840102,
       "tag": "NotesIssued1",
       "period_end": "2025-03-31",
@@ -153,17 +498,62 @@
       "confirmed": true
     },
     {
-      "cik": 1101302,
-      "tag": "ProceedsFromPaymentsForOtherFinancingActivities",
-      "period_end": "2023-12-31",
+      "cik": 1109116,
+      "tag": "BusinessCombinationContingentConsiderationArrangementsChangeInAmountOfContingentConsiderationLiability1",
+      "period_end": "2023-09-30",
       "change_type": "recast_in_later_report",
       "original": [
-        "0001101302-25-000015",
-        -1391000.0
+        "0000950170-23-058238",
+        -5997000.0
       ],
       "rereported": [
-        "0001101302-26-000012",
-        -1400000.0
+        "0000950170-24-123278",
+        -100000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 893949,
+      "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+      "period_end": "2023-12-31",
+      "change_type": "sign_flip",
+      "original": [
+        "0000950170-24-016794",
+        2214000.0
+      ],
+      "rereported": [
+        "0000950170-24-053922",
+        -2214000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 4457,
+      "tag": "IncreaseDecreaseInDueFromRelatedPartiesCurrent",
+      "period_end": "2023-09-30",
+      "change_type": "sign_flip",
+      "original": [
+        "0000004457-23-000084",
+        -7403000.0
+      ],
+      "rereported": [
+        "0000950170-24-122403",
+        7403000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1627475,
+      "tag": "OtherNonoperatingIncomeExpense",
+      "period_end": "2023-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001627475-23-000057",
+        55273000.0
+      ],
+      "rereported": [
+        "0001627475-24-000043",
+        52748000.0
       ],
       "confirmed": true
     },
@@ -198,17 +588,47 @@
       "confirmed": true
     },
     {
-      "cik": 1140536,
-      "tag": "OtherNonoperatingIncomeExpense",
-      "period_end": "2023-12-31",
+      "cik": 1829311,
+      "tag": "ProceedsFromDivestitureOfInterestInJointVenture",
+      "period_end": "2024-08-31",
       "change_type": "recast_in_later_report",
       "original": [
-        "0000950170-25-026278",
-        149000000.0
+        "0001683168-25-002276",
+        8408.0
       ],
       "rereported": [
-        "0001193125-26-069307",
-        146000000.0
+        "0001493152-25-024679",
+        8000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 842717,
+      "tag": "NetIncomeLoss",
+      "period_end": "2023-03-31",
+      "change_type": "amendment",
+      "original": [
+        "0000950170-23-020480",
+        1604000.0
+      ],
+      "rereported": [
+        "0000950170-23-063770",
+        3970000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1693577,
+      "tag": "NoninterestExpense",
+      "period_end": "2024-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001437749-24-026291",
+        24991000.0
+      ],
+      "rereported": [
+        "0001437749-25-025595",
+        25316000.0
       ],
       "confirmed": true
     },
@@ -258,17 +678,62 @@
       "confirmed": true
     },
     {
-      "cik": 1749723,
-      "tag": "NetCashProvidedByUsedInInvestingActivities",
-      "period_end": "2024-06-30",
-      "change_type": "recast_in_later_report",
+      "cik": 1615063,
+      "tag": "PropertyPlantAndEquipmentNet",
+      "period_end": "2022-12-31",
+      "change_type": "amendment",
       "original": [
-        "0001749723-25-000123",
-        -882715000.0
+        "0001493152-23-027734",
+        44700000.0
       ],
       "rereported": [
-        "0001749723-26-000032",
-        -664294000.0
+        "0001493152-24-007973",
+        45100000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 867773,
+      "tag": "EarningsPerShareBasic",
+      "period_end": "2022-06-30",
+      "change_type": "amendment",
+      "original": [
+        "0000867773-23-000081",
+        -0.53
+      ],
+      "rereported": [
+        "0000867773-23-000125",
+        -0.55
+      ],
+      "confirmed": false
+    },
+    {
+      "cik": 1473334,
+      "tag": "GeneralAndAdministrativeExpense",
+      "period_end": "2023-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001493152-23-028483",
+        1260484.0
+      ],
+      "rereported": [
+        "0001493152-24-032235",
+        1250458.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1807616,
+      "tag": "CostsAndExpensesRelatedParty",
+      "period_end": "2024-03-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001213900-24-047699",
+        2263.0
+      ],
+      "rereported": [
+        "0001213900-25-051694",
+        2610.0
       ],
       "confirmed": true
     },
@@ -288,17 +753,47 @@
       "confirmed": true
     },
     {
-      "cik": 1111335,
-      "tag": "IncomeTaxExpenseBenefit",
-      "period_end": "2023-12-31",
+      "cik": 1437958,
+      "tag": "InterestIncomeExpenseNet",
+      "period_end": "2023-09-30",
       "change_type": "recast_in_later_report",
       "original": [
-        "0001111335-25-000006",
-        -248000000.0
+        "0001437958-24-000161",
+        179070000.0
       ],
       "rereported": [
-        "0001111335-26-000006",
-        -330000000.0
+        "0001437958-25-000058",
+        175102000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1615063,
+      "tag": "CapitalizedComputerSoftwareNet",
+      "period_end": "2023-03-31",
+      "change_type": "amendment",
+      "original": [
+        "0001493152-23-016180",
+        38100000.0
+      ],
+      "rereported": [
+        "0001493152-24-007974",
+        19500000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1437491,
+      "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+      "period_end": "2022-03-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001213900-23-088761",
+        85073.0
+      ],
+      "rereported": [
+        "0001214659-24-003164",
+        78723.0
       ],
       "confirmed": true
     },
@@ -318,17 +813,182 @@
       "confirmed": true
     },
     {
-      "cik": 929351,
-      "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
-      "period_end": "2024-03-31",
+      "cik": 914208,
+      "tag": "GeneralAndAdministrativeExpense",
+      "period_end": "2023-09-30",
       "change_type": "recast_in_later_report",
       "original": [
-        "0000929351-25-000005",
-        116000000.0
+        "0000914208-23-000479",
+        117200000.0
       ],
       "rereported": [
-        "0000929351-25-000038",
-        19200000.0
+        "0000914208-24-000427",
+        146000000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1158449,
+      "tag": "AdjustmentsToAdditionalPaidInCapitalShareBasedCompensationRestrictedStockUnitsRequisiteServicePeriodRecognition",
+      "period_end": "2024-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001158449-24-000238",
+        10910000.0
+      ],
+      "rereported": [
+        "0001628280-25-047523",
+        11000000.0
+      ],
+      "confirmed": false
+    },
+    {
+      "cik": 1822993,
+      "tag": "ReinsuranceRecoverables",
+      "period_end": "2022-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001822993-23-000009",
+        29641000000.0
+      ],
+      "rereported": [
+        "0001822993-23-000024",
+        29046000000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 884219,
+      "tag": "NetIncomeLossAttributableToRedeemableNoncontrollingInterest",
+      "period_end": "2024-03-31",
+      "change_type": "sign_flip",
+      "original": [
+        "0000950170-24-052502",
+        -203000.0
+      ],
+      "rereported": [
+        "0000950170-25-068127",
+        203000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1282980,
+      "tag": "NetIncomeLoss",
+      "period_end": "2023-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001387131-23-009779",
+        -81265.0
+      ],
+      "rereported": [
+        "0001999371-23-000407",
+        -285782.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 8504,
+      "tag": "AccountsReceivableNetCurrent",
+      "period_end": "2022-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001493152-24-047969",
+        2213040.0
+      ],
+      "rereported": [
+        "0001641172-25-001563",
+        2200000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1674440,
+      "tag": "OperatingIncomeLoss",
+      "period_end": "2024-04-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001493152-24-028975",
+        -6443155.0
+      ],
+      "rereported": [
+        "0001641172-25-023612",
+        3854505.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1069202,
+      "tag": "DeferredIncomeTaxesAndTaxCredits",
+      "period_end": "2023-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001628280-25-004859",
+        -26000000.0
+      ],
+      "rereported": [
+        "0001069202-26-000028",
+        -25700000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1693577,
+      "tag": "OtherComprehensiveIncomeUnrealizedHoldingGainLossOnSecuritiesArisingDuringPeriodTax",
+      "period_end": "2023-09-30",
+      "change_type": "sign_flip",
+      "original": [
+        "0001437749-23-031495",
+        687000.0
+      ],
+      "rereported": [
+        "0001437749-24-034841",
+        -687000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 935703,
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "period_end": "2024-01-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0000935703-24-000011",
+        -988700000.0
+      ],
+      "rereported": [
+        "0000935703-25-000015",
+        1661900000.0
+      ],
+      "confirmed": false
+    },
+    {
+      "cik": 1173313,
+      "tag": "AdditionalPaidInCapital",
+      "period_end": "2023-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001213900-24-097840",
+        82636966.0
+      ],
+      "rereported": [
+        "0001213900-25-032118",
+        73978380.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1731289,
+      "tag": "EarningsPerShareBasic",
+      "period_end": "2023-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001731289-24-000053",
+        -1.21
+      ],
+      "rereported": [
+        "0001731289-25-000065",
+        -36.23
       ],
       "confirmed": true
     },
@@ -363,6 +1023,51 @@
       "confirmed": true
     },
     {
+      "cik": 1584509,
+      "tag": "IncreaseDecreaseInAccountsReceivable",
+      "period_end": "2023-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001584509-23-000237",
+        201485000.0
+      ],
+      "rereported": [
+        "0001584509-24-000212",
+        177873000.0
+      ],
+      "confirmed": false
+    },
+    {
+      "cik": 1622536,
+      "tag": "ProceedsFromSaleOfOtherAssetsInvestingActivities",
+      "period_end": "2024-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001628280-24-047751",
+        1000000.0
+      ],
+      "rereported": [
+        "0001622536-25-000032",
+        0.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 834365,
+      "tag": "IncomeLossFromContinuingOperationsPerDilutedShare",
+      "period_end": "2024-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001628280-24-036470",
+        -0.25
+      ],
+      "rereported": [
+        "0000834365-25-000016",
+        -0.19
+      ],
+      "confirmed": true
+    },
+    {
       "cik": 1649094,
       "tag": "OtherNonoperatingIncomeExpense",
       "period_end": "2024-12-31",
@@ -374,6 +1079,66 @@
       "rereported": [
         "0001649094-26-000007",
         -4375000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1843656,
+      "tag": "IncreaseDecreaseInAccountsReceivableRelatedParties",
+      "period_end": "2024-06-30",
+      "change_type": "sign_flip",
+      "original": [
+        "0001477932-24-004891",
+        -93758.0
+      ],
+      "rereported": [
+        "0001477932-24-007839",
+        93758.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1442492,
+      "tag": "LiabilitiesNoncurrent",
+      "period_end": "2023-11-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001199835-24-000042",
+        991879.0
+      ],
+      "rereported": [
+        "0001199835-25-000025",
+        1078247.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1803901,
+      "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "period_end": "2024-03-31",
+      "change_type": "sign_flip",
+      "original": [
+        "0000950170-24-056301",
+        1301000.0
+      ],
+      "rereported": [
+        "0000950170-25-067550",
+        -1301000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1737193,
+      "tag": "Liabilities",
+      "period_end": "2022-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001683168-23-005789",
+        81000.0
+      ],
+      "rereported": [
+        "0001683168-23-008325",
+        78179.0
       ],
       "confirmed": true
     },
@@ -408,6 +1173,36 @@
       "confirmed": true
     },
     {
+      "cik": 1676163,
+      "tag": "NetIncomeLoss",
+      "period_end": "2022-09-30",
+      "change_type": "amendment",
+      "original": [
+        "0001213900-23-085569",
+        -1040525.0
+      ],
+      "rereported": [
+        "0001213900-25-003409",
+        -2185674.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1817511,
+      "tag": "OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentNetOfTax",
+      "period_end": "2023-03-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001607062-23-000393",
+        -541988.0
+      ],
+      "rereported": [
+        "0001213900-24-043774",
+        -400416.0
+      ],
+      "confirmed": true
+    },
+    {
       "cik": 1739445,
       "tag": "IncomeTaxExpenseBenefit",
       "period_end": "2025-03-31",
@@ -423,17 +1218,107 @@
       "confirmed": true
     },
     {
-      "cik": 1823239,
-      "tag": "CostsAndExpenses",
+      "cik": 1117057,
+      "tag": "IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare",
+      "period_end": "2024-06-30",
+      "change_type": "amendment",
+      "original": [
+        "0001213900-24-068899",
+        1.07
+      ],
+      "rereported": [
+        "0001213900-24-082956",
+        0.05
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1425627,
+      "tag": "NetIncomeLoss",
+      "period_end": "2024-03-31",
+      "change_type": "sign_flip",
+      "original": [
+        "0001477932-24-004685",
+        -2505921.0
+      ],
+      "rereported": [
+        "0001477932-25-003898",
+        2505921.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1706509,
+      "tag": "RetainedEarningsAccumulatedDeficit",
+      "period_end": "2022-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001213900-23-093999",
+        -130555579.0
+      ],
+      "rereported": [
+        "0001213900-24-033527",
+        -128107220.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1341317,
+      "tag": "IncreaseDecreaseInOperatingAssets",
+      "period_end": "2022-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001558370-24-002663",
+        14080000.0
+      ],
+      "rereported": [
+        "0001558370-25-002317",
+        13318000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1559865,
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "period_end": "2023-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001559865-23-000037",
+        126238000.0
+      ],
+      "rereported": [
+        "0001559865-24-000044",
+        120651000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 863894,
+      "tag": "PrepaidExpenseAndOtherAssetsCurrent",
       "period_end": "2024-09-30",
       "change_type": "recast_in_later_report",
       "original": [
-        "0001823239-25-000034",
-        400542000.0
+        "0001437749-25-026072",
+        1547928.0
       ],
       "rereported": [
-        "0001823239-25-000120",
-        286834000.0
+        "0001437749-25-038089",
+        805633.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1864531,
+      "tag": "AccountsReceivableNetCurrent",
+      "period_end": "2023-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001558370-24-015753",
+        628480.0
+      ],
+      "rereported": [
+        "0001558370-25-011813",
+        603480.0
       ],
       "confirmed": true
     },
@@ -449,6 +1334,66 @@
       "rereported": [
         "0001193125-26-133385",
         7614215.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 10048,
+      "tag": "CostsAndExpenses",
+      "period_end": "2024-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0000010048-24-000016",
+        21786000.0
+      ],
+      "rereported": [
+        "0000010048-25-000025",
+        17668000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 748592,
+      "tag": "EarningsPerShareBasic",
+      "period_end": "2024-09-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001493152-24-044841",
+        -7.17
+      ],
+      "rereported": [
+        "0001493152-25-021287",
+        -107.45
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1347858,
+      "tag": "EarningsPerShareBasic",
+      "period_end": "2023-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001558370-23-014688",
+        -1.4
+      ],
+      "rereported": [
+        "0001558370-24-011967",
+        -23.81
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1376321,
+      "tag": "EarningsPerShareBasic",
+      "period_end": "2023-12-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001171843-24-003699",
+        -0.83
+      ],
+      "rereported": [
+        "0001171843-25-002214",
+        -3.11
       ],
       "confirmed": true
     },
@@ -483,6 +1428,36 @@
       "confirmed": true
     },
     {
+      "cik": 707179,
+      "tag": "InvestmentIncomeNetAmortizationOfDiscountAndPremium",
+      "period_end": "2024-06-30",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0000707179-24-000013",
+        -3493000.0
+      ],
+      "rereported": [
+        "0000707179-25-000018",
+        9590000.0
+      ],
+      "confirmed": true
+    },
+    {
+      "cik": 1443646,
+      "tag": "ProceedsFromStockOptionsExercised",
+      "period_end": "2023-03-31",
+      "change_type": "recast_in_later_report",
+      "original": [
+        "0001443646-24-000075",
+        11384000.0
+      ],
+      "rereported": [
+        "0001443646-25-000076",
+        11000000.0
+      ],
+      "confirmed": true
+    },
+    {
       "cik": 1838406,
       "tag": "AssetsCurrent",
       "period_end": "2024-12-31",
@@ -498,1007 +1473,32 @@
       "confirmed": true
     },
     {
-      "cik": 1825079,
-      "tag": "EarningsPerShareBasic",
-      "period_end": "2025-09-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001193125-25-277471",
-        -0.69
-      ],
-      "rereported": [
-        "0001193125-26-134997",
-        -0.65
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1703157,
-      "tag": "StockholdersEquity",
-      "period_end": "2025-06-30",
-      "change_type": "amendment",
-      "original": [
-        "0001017386-25-000115",
-        10405704.0
-      ],
-      "rereported": [
-        "0001017386-26-000097",
-        10639883.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1807887,
-      "tag": "GrossProfit",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001641172-25-017657",
-        1139766.0
-      ],
-      "rereported": [
-        "0001493152-26-028310",
-        900491.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1722556,
-      "tag": "ProfitLoss",
-      "period_end": "2026-02-28",
-      "change_type": "amendment",
-      "original": [
-        "0001722556-26-000016",
-        -1001.0
-      ],
-      "rereported": [
-        "0001722556-26-000021",
-        -85755.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1158449,
-      "tag": "OtherNoncashIncomeExpense",
-      "period_end": "2023-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001158449-25-000064",
-        -3267000.0
-      ],
-      "rereported": [
-        "0001193125-26-051305",
-        -3000000.0
-      ],
-      "confirmed": false
-    },
-    {
-      "cik": 1138118,
-      "tag": "ComprehensiveIncomeNetOfTaxAttributableToNoncontrollingInterest",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001138118-25-000019",
-        36000000.0
-      ],
-      "rereported": [
-        "0001138118-26-000024",
-        37000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1530721,
-      "tag": "GrossProfit",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001530721-25-000052",
-        2826000000.0
-      ],
-      "rereported": [
-        "0001530721-26-000047",
-        2251000000.0
-      ],
-      "confirmed": false
-    },
-    {
-      "cik": 1111741,
-      "tag": "DepreciationAndAmortization",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000950170-25-075277",
-        162566.0
-      ],
-      "rereported": [
-        "0001193125-26-226208",
-        0.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1992243,
-      "tag": "IncomeLossFromDiscontinuedOperationsNetOfTax",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001992243-25-000029",
-        -12104000.0
-      ],
-      "rereported": [
-        "0001992243-26-000014",
-        -9978000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 847942,
-      "tag": "Assets",
-      "period_end": "2024-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001493152-25-020422",
-        24146.0
-      ],
-      "rereported": [
-        "0001493152-26-015204",
-        24799.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1849820,
-      "tag": "GeneralAndAdministrativeExpense",
-      "period_end": "2024-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001849820-25-000108",
-        13370486.0
-      ],
-      "rereported": [
-        "0001849820-26-000051",
-        13570486.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1287750,
-      "tag": "TaxBasisOfInvestmentsGrossUnrealizedDepreciation",
-      "period_end": "2024-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001287750-25-000046",
-        1700000000.0
-      ],
-      "rereported": [
-        "0001287750-26-000006",
-        1500000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1625297,
-      "tag": "IncreaseDecreaseInInventories",
-      "period_end": "2023-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001625297-25-000016",
-        15000000.0
-      ],
-      "rereported": [
-        "0001625297-25-000030",
-        6000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1482554,
-      "tag": "EarningsPerShareDiluted",
-      "period_end": "2025-01-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001493152-25-017647",
-        0.0
-      ],
-      "rereported": [
-        "0001493152-26-010073",
-        0.01
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1500881,
-      "tag": "DepreciationDepletionAndAmortization",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001500881-25-000005",
-        2159000.0
-      ],
-      "rereported": [
-        "0001628280-26-035003",
-        1149000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 769520,
-      "tag": "IncreaseDecreaseInAccountsPayable",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000769520-25-000025",
-        17662000.0
-      ],
-      "rereported": [
-        "0000769520-26-000047",
-        16331000.0
-      ],
-      "confirmed": false
-    },
-    {
-      "cik": 1655923,
-      "tag": "OperatingIncomeLoss",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001213900-25-044163",
-        -3686432.0
-      ],
-      "rereported": [
-        "0001213900-26-056588",
-        -3404962.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 764065,
-      "tag": "ProfitLoss",
-      "period_end": "2023-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000764065-25-000058",
-        450000000.0
-      ],
-      "rereported": [
-        "0000764065-26-000025",
-        436000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 83350,
-      "tag": "IncreaseDecreaseInReceivables",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000083350-25-000012",
-        801237.0
-      ],
-      "rereported": [
-        "0000083350-26-000008",
-        -591.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1953984,
-      "tag": "IncreaseDecreaseInOtherOperatingAssets",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001410578-25-001337",
-        324000.0
-      ],
-      "rereported": [
-        "0001104659-26-062580",
-        322000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1805284,
-      "tag": "IncomeTaxExpenseBenefit",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001805284-25-000088",
-        -9827000.0
-      ],
-      "rereported": [
-        "0001628280-26-054577",
-        -10000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 315958,
-      "tag": "OperatingExpenses",
-      "period_end": "2025-03-31",
-      "change_type": "amendment",
-      "original": [
-        "0001140361-26-020775",
-        4846045.0
-      ],
-      "rereported": [
-        "0001140361-26-033730",
-        4982640.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1919246,
-      "tag": "EarningsPerShareDiluted",
-      "period_end": "2026-03-31",
-      "change_type": "amendment",
-      "original": [
-        "0001919246-26-000070",
-        -3.09
-      ],
-      "rereported": [
-        "0001919246-26-000111",
-        -7.57
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1759186,
-      "tag": "IncreaseDecreaseInAccruedLiabilities",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001683168-25-006173",
-        -320675.0
-      ],
-      "rereported": [
-        "0001185185-26-003508",
-        0.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1838406,
-      "tag": "DeferredIncomeTaxExpenseBenefit",
-      "period_end": "2024-12-31",
-      "change_type": "amendment",
-      "original": [
-        "0001628280-26-015661",
-        -44811000.0
-      ],
-      "rereported": [
-        "0001104659-26-098821",
-        -43639000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1490161,
-      "tag": "SellingGeneralAndAdministrativeExpense",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000950170-25-108449",
-        7444940.0
-      ],
-      "rereported": [
-        "0001213900-26-091752",
-        2726722.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 43920,
-      "tag": "OperatingLeaseLiabilityCurrent",
-      "period_end": "2024-10-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000043920-25-000025",
-        56500000.0
-      ],
-      "rereported": [
-        "0000043920-25-000048",
-        46900000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 310522,
-      "tag": "GainLossOnInvestments",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000310522-25-000235",
-        0.0
-      ],
-      "rereported": [
-        "0000310522-26-000040",
-        -1000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1804745,
-      "tag": "IncomeLossFromContinuingOperationsPerDilutedShare",
-      "period_end": "2024-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001804745-25-000050",
-        0.07
-      ],
-      "rereported": [
-        "0001804745-26-000048",
-        0.06
-      ],
-      "confirmed": false
-    },
-    {
-      "cik": 1692115,
-      "tag": "ComprehensiveIncomeNetOfTaxIncludingPortionAttributableToNoncontrollingInterest",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001692115-25-000141",
-        -3351000.0
-      ],
-      "rereported": [
-        "0001692115-26-000062",
-        -30622000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 2051380,
-      "tag": "EarningsPerShareBasic",
-      "period_end": "2025-09-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001193125-25-280161",
-        -0.12
-      ],
-      "rereported": [
-        "0001193125-26-104172",
-        -0.14
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1634117,
-      "tag": "IncreaseDecreaseInOtherCurrentAssetsAndLiabilitiesNet",
-      "period_end": "2024-01-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001634117-25-000004",
-        114011000.0
-      ],
-      "rereported": [
-        "0001634117-25-000038",
-        97096000.0
-      ],
-      "confirmed": false
-    },
-    {
-      "cik": 730272,
-      "tag": "SellingGeneralAndAdministrativeExpense",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000950170-25-060156",
-        71255000.0
-      ],
-      "rereported": [
-        "0001193125-26-208954",
-        70706000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 898173,
-      "tag": "CommonStockValue",
-      "period_end": "2024-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000898173-25-000029",
-        575000.0
-      ],
-      "rereported": [
-        "0000898173-25-000049",
-        8622000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1804745,
-      "tag": "DeferredIncomeTaxesAndTaxCredits",
-      "period_end": "2024-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001804745-25-000075",
-        5036000.0
-      ],
-      "rereported": [
-        "0001804745-26-000048",
-        -367000.0
-      ],
-      "confirmed": false
-    },
-    {
-      "cik": 785956,
-      "tag": "OperatingLeaseLiabilityCurrent",
-      "period_end": "2024-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001437749-25-003041",
-        20077000.0
-      ],
-      "rereported": [
-        "0001437749-26-003214",
-        21624000.0
-      ],
-      "confirmed": false
-    },
-    {
-      "cik": 81018,
-      "tag": "OtherComprehensiveIncomeLossReclassificationAdjustmentFromAOCIPensionAndOtherPostretirementBenefitPlansNetOfTax",
-      "period_end": "2023-12-31",
-      "change_type": "sign_flip",
-      "original": [
-        "0000081018-25-000004",
-        -1000000.0
-      ],
-      "rereported": [
-        "0000081018-26-000003",
-        1000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1603145,
-      "tag": "InterestIncomeExpenseNonoperatingNet",
-      "period_end": "2024-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001603145-25-000006",
-        -170000000.0
-      ],
-      "rereported": [
-        "0001603145-26-000007",
-        -145000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1603978,
-      "tag": "InterestPaidDiscontinuedOperations",
-      "period_end": "2024-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001603978-25-000014",
-        107260.0
-      ],
-      "rereported": [
-        "0001603978-26-000029",
-        566389.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 51253,
-      "tag": "GrossProfit",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000051253-26-000006",
-        1030000000.0
-      ],
-      "rereported": [
-        "0000051253-26-000030",
-        824000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1792509,
-      "tag": "IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001792509-25-000021",
-        3167000.0
-      ],
-      "rereported": [
-        "0001792509-26-000017",
-        2744000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1722731,
-      "tag": "GeneralAndAdministrativeExpense",
-      "period_end": "2024-09-30",
-      "change_type": "amendment",
-      "original": [
-        "0001493152-25-022191",
-        2754088.0
-      ],
-      "rereported": [
-        "0001493152-26-027770",
-        2707832.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 30305,
-      "tag": "IncreaseDecreaseInInventories",
-      "period_end": "2024-12-31",
-      "change_type": "amendment",
-      "original": [
-        "0001628280-26-011952",
-        -2320000.0
-      ],
-      "rereported": [
-        "0001628280-26-032536",
-        -2211000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1794669,
-      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-      "period_end": "2023-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001794669-25-000011",
-        13700000.0
-      ],
-      "rereported": [
-        "0001794669-26-000010",
-        14000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1868275,
-      "tag": "PaymentsForProceedsFromOtherInvestingActivities",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001868275-25-000073",
-        6000000.0
-      ],
-      "rereported": [
-        "0001868275-26-000104",
-        16000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 930245,
-      "tag": "IncreaseDecreaseInAccountsPayableAndAccruedLiabilities",
-      "period_end": "2025-03-31",
-      "change_type": "sign_flip",
-      "original": [
-        "0001472375-25-000051",
-        -23676.0
-      ],
-      "rereported": [
-        "0001472375-26-000143",
-        23676.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1973266,
-      "tag": "LongTermDebtCurrent",
-      "period_end": "2024-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000950170-25-027778",
-        26513000.0
-      ],
-      "rereported": [
-        "0000950170-25-067220",
-        26977000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 2035989,
-      "tag": "IncreaseDecreaseInOtherOperatingLiabilities",
-      "period_end": "2026-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0002035989-26-000057",
-        -136000000.0
-      ],
-      "rereported": [
-        "0002035989-26-000067",
-        -150000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1051512,
-      "tag": "NetIncomeLoss",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001051512-25-000062",
-        12000000.0
-      ],
-      "rereported": [
-        "0001051512-26-000063",
-        11571000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1800373,
-      "tag": "OperatingExpenses",
-      "period_end": "2025-09-30",
-      "change_type": "amendment",
-      "original": [
-        "0001477932-25-008837",
-        30885.0
-      ],
-      "rereported": [
-        "0001477932-26-004067",
-        25795.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1787740,
-      "tag": "AdditionalPaidInCapital",
-      "period_end": "2025-09-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001437749-25-035216",
-        55206000.0
-      ],
-      "rereported": [
-        "0001437749-26-010343",
-        53029000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1386044,
-      "tag": "Liabilities",
+      "cik": 1088034,
+      "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
       "period_end": "2024-09-30",
       "change_type": "recast_in_later_report",
       "original": [
-        "0001477932-25-006204",
-        6369698.0
+        "0001437749-24-033606",
+        37175305.0
       ],
       "rereported": [
-        "0001477932-26-002310",
-        7466293.0
+        "0001437749-25-034425",
+        96724869.0
       ],
       "confirmed": true
     },
     {
-      "cik": 1077183,
-      "tag": "OtherOperatingActivitiesCashFlowStatement",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001077183-25-000076",
-        37000.0
-      ],
-      "rereported": [
-        "0001077183-26-000023",
-        772000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1748790,
-      "tag": "EarningsPerShareBasic",
-      "period_end": "2024-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001748790-25-000010",
-        0.245
-      ],
-      "rereported": [
-        "0001748790-26-000006",
-        1.22
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 719413,
-      "tag": "EmployeeRelatedLiabilitiesCurrent",
-      "period_end": "2025-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001193125-26-055059",
-        38119000.0
-      ],
-      "rereported": [
-        "0001193125-26-206810",
-        30228000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 2038118,
-      "tag": "OtherOperatingActivitiesCashFlowStatement",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0002038118-25-000016",
-        11000000.0
-      ],
-      "rereported": [
-        "0002038118-26-000024",
-        8000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1658551,
-      "tag": "IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
-      "period_end": "2025-03-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000950170-25-066363",
-        -666000.0
-      ],
-      "rereported": [
-        "0001193125-26-210292",
-        -879000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1518715,
-      "tag": "NoninterestIncomeOtherOperatingIncome",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001518715-25-000110",
-        4190000.0
-      ],
-      "rereported": [
-        "0001518715-26-000060",
-        5846000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 783412,
-      "tag": "IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001437749-25-026968",
-        236000.0
-      ],
-      "rereported": [
-        "0001437749-26-027344",
-        333000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1039828,
-      "tag": "PremiumsEarnedNet",
-      "period_end": "2023-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001039828-25-000010",
-        3521000000.0
-      ],
-      "rereported": [
-        "0001039828-26-000004",
-        1669000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 912562,
-      "tag": "AllowanceForDoubtfulAccountsReceivableCurrent",
-      "period_end": "2022-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000912562-25-000007",
-        3527000.0
-      ],
-      "rereported": [
-        "0000912562-26-000025",
-        2180000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1070423,
-      "tag": "CostOfGoodsAndServicesSold",
-      "period_end": "2023-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001070423-25-000006",
-        44531000000.0
-      ],
-      "rereported": [
-        "0001070423-26-000014",
-        43937000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 2054696,
-      "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+      "cik": 1609809,
+      "tag": "GeneralAndAdministrativeExpense",
       "period_end": "2024-06-30",
       "change_type": "recast_in_later_report",
       "original": [
-        "0002054696-25-000012",
-        875900000.0
+        "0000950170-24-095821",
+        16059000.0
       ],
       "rereported": [
-        "0001628280-25-051838",
-        713800000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1778129,
-      "tag": "PaymentsOfFinancingCosts",
-      "period_end": "2024-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0000950170-25-034600",
-        400000.0
-      ],
-      "rereported": [
-        "0001193125-26-104092",
-        276000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1840776,
-      "tag": "IncreaseDecreaseInOtherOperatingCapitalNet",
-      "period_end": "2024-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001840776-25-000033",
-        65593000.0
-      ],
-      "rereported": [
-        "0001840776-26-000013",
-        57438000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1794669,
-      "tag": "IncreaseDecreaseInPrepaidExpensesOther",
-      "period_end": "2025-06-30",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001794669-25-000027",
-        -1300000.0
-      ],
-      "rereported": [
-        "0001794669-26-000045",
-        -1000000.0
-      ],
-      "confirmed": true
-    },
-    {
-      "cik": 1880661,
-      "tag": "OtherNoncashIncomeExpense",
-      "period_end": "2023-12-31",
-      "change_type": "recast_in_later_report",
-      "original": [
-        "0001880661-25-000014",
-        -52955000.0
-      ],
-      "rereported": [
-        "0001880661-26-000011",
-        -29081000.0
+        "0000950170-25-103611",
+        13065000.0
       ],
       "confirmed": true
     }
