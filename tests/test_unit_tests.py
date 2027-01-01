@@ -20,6 +20,7 @@ UNIT_TESTS = [
     "incremental_run_rebuilds_only_touched_facts",
     "keeps_only_comparable_us_dollar_values",
     "keeps_only_periodic_reports",
+    "recall_cohort_needs_two_years_of_history",
 ]
 
 # (model file, original text, broken text, unit test that must fail)
@@ -81,6 +82,20 @@ MUTATIONS = [
         "where form is not null",
         "keeps_only_periodic_reports",
         id="non-periodic-forms-kept",
+    ),
+    pytest.param(
+        "marts/mart_restatement_recall.sql",
+        "{{ dbt.dateadd('day', var('recall_lookback_days'), 'min(filed_date)') }} as cohort_start",
+        "min(filed_date) as cohort_start",
+        "recall_cohort_needs_two_years_of_history",
+        id="recall-cohort-without-lookback",
+    ),
+    pytest.param(
+        "marts/mart_restatement_recall.sql",
+        "    cross join window_bounds w\n    where n.notice_date between w.cohort_start and w.last_filed\n),\n\nnotices as (\n    select cik, notice_date, notice_adsh, notice_form, notices_in_window\n    from ranked\n    where rn = 1\n",
+        "    cross join window_bounds w\n),\n\nnotices as (\n    select cik, notice_date, notice_adsh, notice_form, notices_in_window\n    from ranked, window_bounds w\n    where rn = 1 and notice_date between w.cohort_start and w.last_filed\n",
+        "recall_cohort_needs_two_years_of_history",
+        id="first-notice-ranked-before-the-cohort-window",
     ),
 ]
 
