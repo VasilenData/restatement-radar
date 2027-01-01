@@ -131,3 +131,41 @@ unit_tests:
       rows:
         - {adsh: annual, cik: 320193, form: 10-K, is_amendment: false, filed_date: 2025-10-31, period_end: 2025-09-30, was_later_amended: false}
         - {adsh: quarterly_amended, cik: 320193, form: 10-Q/A, is_amendment: true, filed_date: 2026-01-15, period_end: 2025-12-31, was_later_amended: true}
+
+  - name: recall_cohort_needs_two_years_of_history
+    description: >
+      A company joins the recall cohort only if its first Item 4.02 notice comes at least
+      recall_lookback_days (730) after the first filing in the data, so the radar has two years
+      of earlier reports to compare against: 729 days is out, 730 is in. A notice before that
+      line does not count as the company's first, and a notice after the last filing is out.
+    model: mart_restatement_recall
+    overrides:
+      vars:
+        recall_lookback_days: 730
+    given:
+      - input: ref('stg_sec__submissions')
+        rows:
+          - {adsh: data_starts, cik: 1, filed_date: 2023-01-03}
+          - {adsh: data_ends, cik: 1, filed_date: 2026-09-30}
+          - {adsh: later_report, cik: 4, filed_date: 2025-05-01}
+      - input: ref('stg_sec__item_402_notices')
+        rows:
+          - {cik: 2, notice_date: 2025-01-01, notice_adsh: day_729, notice_form: 8-K}
+          - {cik: 3, notice_date: 2025-01-02, notice_adsh: day_730, notice_form: 8-K}
+          - {cik: 4, notice_date: 2024-06-10, notice_adsh: too_early, notice_form: 8-K}
+          - {cik: 4, notice_date: 2025-03-05, notice_adsh: first_in_cohort, notice_form: 8-K/A}
+          - {cik: 5, notice_date: 2026-10-15, notice_adsh: after_data, notice_form: 8-K}
+      - input: ref('dim_companies')
+        rows:
+          - {cik: 2, company_name: DAY 729 INC}
+          - {cik: 3, company_name: DAY 730 INC}
+          - {cik: 4, company_name: LATE NOTICE INC}
+          - {cik: 5, company_name: AFTER DATA INC}
+      - input: ref('fct_reported_changes')
+        rows: []
+      - input: ref('fct_fact_versions')
+        rows: []
+    expect:
+      rows:
+        - {cik: 3, notice_adsh: day_730, notices_in_window: 1, later_reports: 0, status: no_later_report}
+        - {cik: 4, notice_adsh: first_in_cohort, notices_in_window: 1, later_reports: 1, status: nothing_rereported}
