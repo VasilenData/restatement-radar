@@ -9,6 +9,9 @@ macro-paths: ["macros"]
 vars:
   # A re-reported value counts as a material change when it moves by at least this share.
   materiality_threshold: 0.005
+  # A company enters the recall cohort only if its first Item 4.02 notice comes at least this many days
+  # after the first filing in the data, so the radar holds two years of earlier reports to compare against.
+  recall_lookback_days: 730
 models:
   restatement_radar:
     staging:
