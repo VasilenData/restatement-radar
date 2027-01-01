@@ -21,8 +21,20 @@ def built(tmp_path_factory):
     shutil.copyfile(FIXTURES / "item_402_notices.csv", data / "item_402_notices.csv")
     db = data / "radar.duckdb"
     env = {**os.environ, "RADAR_DATA": str(data), "RADAR_DB": str(db)}
+    # The fixture holds 7 quarters, so no notice in it has two years of earlier filings before it.
+    # Build the recall mart with no lookback here; the unit test recall_cohort_needs_two_years_of_history
+    # holds the production rule (730 days, dbt_project.yml).
     r = subprocess.run(
-        ["dbt", "build", "--profiles-dir", ".", "--target-path", str(data / "target")],
+        [
+            "dbt",
+            "build",
+            "--profiles-dir",
+            ".",
+            "--target-path",
+            str(data / "target"),
+            "--vars",
+            "{recall_lookback_days: 0}",
+        ],
         cwd=ROOT / "dbt",
         env=env,
         check=False,
