@@ -38,7 +38,7 @@ Comparing versions only makes sense if the fact means the same thing each time, 
 | `mart_company_changes` | company | `cik` | table |
 | `mart_concept_change_rates` | headline concept from the seed | `tag` unique, not null | table |
 | `stg_sec__item_402_notices` | 8-K Item 4.02 notice and company | `notice_adsh, cik` unique | view |
-| `mart_restatement_recall` | company whose first Item 4.02 notice is in the window | `cik` unique; `status` in an accepted list | table |
+| `mart_restatement_recall` | company whose first Item 4.02 notice is in the cohort window | `cik` unique; `status` in an accepted list | table |
 
 Keys and tests: [schema.yml](../dbt/models/schema.yml). Five singular tests check what column tests cannot ([dbt/tests](../dbt/tests/)):
 
@@ -50,9 +50,9 @@ Keys and tests: [schema.yml](../dbt/models/schema.yml). Five singular tests chec
 
 ## Recall against the SEC's own restatement list
 
-`stg_sec__item_402_notices` holds the 8-K filings in which a company said its earlier statements should no longer be relied upon (Item 4.02), fetched by [radar/restatements.py](../radar/restatements.py). `mart_restatement_recall` takes each company's first notice inside the filing window and looks forward: a material change, in a report filed on or after the notice, to a period that ended before it, counts as caught. Companies that were not caught get the most specific status the data supports: `changed_below_threshold`, `rereported_unchanged` or `nothing_rereported`; `no_later_report` and `not_in_data` are left out of the recall denominator.
+`stg_sec__item_402_notices` holds the 8-K filings in which a company said its earlier statements should no longer be relied upon (Item 4.02), fetched by [radar/restatements.py](../radar/restatements.py). `mart_restatement_recall` takes each company's first notice inside the cohort window, which starts `recall_lookback_days` (730) after the first loaded filing so every company has two years of earlier reports, and looks forward: a material change, in a report filed on or after the notice, to a period that ended before it, counts as caught. Companies that were not caught get the most specific status the data supports: `changed_below_threshold`, `rereported_unchanged` or `nothing_rereported`; `no_later_report` and `not_in_data` are left out of the recall denominator.
 
-On 28 Dec 2026: 160 of 175 detectable companies caught (91.4%), 83 of them through a 10-K/A or 10-Q/A. The script then asks the SEC company-facts API why each of the 15 misses happened and writes the answer next to the row ([restatement_recall.json](data/restatement_recall.json)).
+With 15 quarters (1 Jan 2027): 170 of 175 detectable companies caught (97.1%), 98 of them through a 10-K/A or 10-Q/A; with seven quarters (28 Dec 2026) the same cohort gave 160 (91.4%). The script then asks the SEC company-facts API why each of the 5 misses happened and writes the answer next to the row ([restatement_recall.json](data/restatement_recall.json)).
 
 ## How history is kept
 
@@ -82,7 +82,7 @@ Change types come from simple, ordered rules in [fct_reported_changes.sql](../db
 
 ## Limits
 
-- Seven quarters (2025 Q1 to 2026 Q3). A value first reported before 2025 Q1 starts at version 1 inside this window.
+- Fifteen quarters (2023 Q1 to 2026 Q3). A value first reported before 2023 Q1 starts at version 1 inside this window.
 - Standard tags only. A company that moves a figure to its own extension tag drops out of the comparison.
 - `dim_companies` keeps the latest name only; name history is not tracked.
 - The 0.5% threshold is a choice, set in `dbt_project.yml`.
