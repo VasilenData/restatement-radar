@@ -1,7 +1,11 @@
 -- Recall against the SEC's own record: one row per company whose first Item 4.02 notice falls inside the
--- filing window, with whether the radar flagged it and, if not, what the data shows instead.
+-- cohort window, with whether the radar flagged it and, if not, what the data shows instead.
+-- The cohort window starts recall_lookback_days after the first filing in the data, so every notice in it
+-- has two years of earlier reports the radar can compare a restated figure against.
 with window_bounds as (
-    select min(filed_date) as first_filed, max(filed_date) as last_filed
+    select
+        {{ dbt.dateadd('day', var('recall_lookback_days'), 'min(filed_date)') }} as cohort_start,
+        max(filed_date) as last_filed
     from {{ ref('stg_sec__submissions') }}
 ),
 
@@ -12,7 +16,7 @@ ranked as (
         count(*) over (partition by n.cik) as notices_in_window
     from {{ ref('stg_sec__item_402_notices') }} n
     cross join window_bounds w
-    where n.notice_date between w.first_filed and w.last_filed
+    where n.notice_date between w.cohort_start and w.last_filed
 ),
 
 notices as (
