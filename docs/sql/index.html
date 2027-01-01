@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQL console: query every restated SEC figure in your browser · Restatement Radar</title>
+<meta name="description" content="Run SQL on every material change Restatement Radar found in SEC 10-K and 10-Q filings. DuckDB runs in the page; the published Parquet file is the table.">
+<meta property="og:title" content="Restatement Radar SQL console">
+<meta property="og:description" content="Query every material change to previously reported SEC figures with SQL, in the browser. No server, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vasilendata.github.io/restatement-radar/sql/">
+<meta property="og:image" content="https://vasilendata.github.io/restatement-radar/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,750&family=JetBrains+Mono:wght@400;600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#EDF0F2;--surface:#F8FAFB;--ink:#0E1A2B;--muted:#445568;--rule:#C6D0D9;--signal:#E8470F;--signal-ink:#B93208;--teal:#0F6B6E;--teal-soft:#BFD9DA;
+--display:'Bricolage Grotesque',system-ui,sans-serif;--body:'Public Sans',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--body)}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:40px 0 24px;border-bottom:1px solid var(--rule)}
+.eyebrow{font:600 13px/1 var(--mono);letter-spacing:.04em;color:var(--muted);text-transform:uppercase;margin:0 0 14px}
+.eyebrow a{color:inherit}
+h1{font:750 clamp(28px,4.4vw,46px)/1.06 var(--display);margin:0 0 14px;max-width:22ch;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--signal-ink)}
+.lede{max-width:64ch;color:var(--muted);margin:0}
+h2{font:600 22px/1.2 var(--display);margin:0 0 10px}
+section{padding:28px 0;border-bottom:1px solid var(--rule)}
+.examples{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:0;list-style:none}
+.examples button{font:600 13px/1.2 var(--mono);padding:8px 10px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer}
+.examples button:hover{border-color:var(--teal);color:var(--teal)}
+.examples button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:var(--surface)}
+label.ed{display:block;font:600 13px var(--mono);color:var(--muted);margin:0 0 6px}
+textarea{display:block;width:100%;min-height:190px;resize:vertical;font:14px/1.55 var(--mono);padding:12px 14px;border:1px solid var(--muted);background:var(--surface);color:var(--ink);tab-size:2}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:10px}
+.run{font:600 15px var(--body);padding:10px 18px;border:0;background:var(--signal-ink);color:#fff;cursor:pointer}
+.run:disabled{background:var(--muted);cursor:wait}
+.ghost{font:600 14px var(--body);padding:9px 14px;border:1px solid var(--muted);background:transparent;color:var(--ink);cursor:pointer}
+.ghost:disabled{opacity:.5;cursor:not-allowed}
+kbd{font:12px var(--mono);border:1px solid var(--rule);border-bottom-width:2px;padding:1px 5px;background:var(--surface)}
+.status{font:13px/1.5 var(--mono);color:var(--muted);margin:0}
+.status.err{color:var(--signal-ink);white-space:pre-wrap}
+.scroll{overflow:auto;max-height:70vh;border:1px solid var(--rule);background:var(--surface);margin-top:14px}
+table{border-collapse:collapse;font-size:14px;min-width:100%}
+th{position:sticky;top:0;background:var(--surface);text-align:left;font:600 12px/1.2 var(--mono);color:var(--muted);padding:8px 10px;border-bottom:2px solid var(--ink);white-space:nowrap}
+td{padding:7px 10px;border-bottom:1px solid var(--rule);vertical-align:top;white-space:nowrap;max-width:36ch;overflow:hidden;text-overflow:ellipsis}
+td.n{font-family:var(--mono);text-align:right}
+td.null{color:var(--muted)}
+.schema{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.schema h3{font:600 15px var(--mono);margin:0 0 4px}
+.schema p{margin:0 0 8px;color:var(--muted);font-size:14px}
+.schema code{font:13px/1.7 var(--mono)}
+.schema ul{margin:0;padding:0;list-style:none;columns:2;column-gap:16px}
+.schema li{break-inside:avoid}
+.notes{margin:0;padding-left:20px;color:var(--muted);max-width:76ch}
+.notes li{margin-bottom:6px}
+footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
+@media (max-width:640px){.schema ul{columns:1}td{max-width:24ch}}
+@media (prefers-reduced-motion:no-preference){.examples button,.run,.ghost{transition:background-color .15s,border-color .15s,color .15s}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<p class="eyebrow"><a href="../">Restatement Radar</a> · SQL console</p>
+<h1>Query all <em class="n-changes">215,590</em> changed figures with SQL.</h1>
+<p class="lede">DuckDB runs inside this page as WebAssembly and reads the same open data the explorer uses: the published Parquet file, the Item 4.02 recall check and the SEC notice list. Queries run on your machine; nothing is sent to a server and there is nothing to sign up for.</p>
+</div>
+</header>
+<main>
+<section aria-labelledby="q-h">
+<div class="wrap">
+<h2 id="q-h">Ask a question</h2>
+<ul class="examples" aria-label="Example queries">
+<li><button type="button" data-sql="-- Scale errors: a figure re-reported 1,000 or 1,000,000 times bigger or smaller
+select company, tickers, label, period_end, before_amount, after_amount, after_form, after_filed
+from changes
+where change_type = 'scale_error'
+order by abs(change_amount) desc
+limit 25;">Largest scale errors</button></li>
+<li><button type="button" data-sql="-- How changes arrive, by the year of the filing that made them
+select year(after_filed) as filed_year,
+       count(*) as changes,
+       count(*) filter (where change_type = 'amendment') as amendments,
+       count(*) filter (where change_type = 'recast_in_later_report') as recasts,
+       count(*) filter (where change_type = 'sign_flip') as sign_flips,
+       count(*) filter (where change_type = 'scale_error') as scale_errors
+from changes
+group by all
+order by filed_year;">Changes by year and type</button></li>
+<li><button type="button" data-sql="-- Companies whose amendments (10-K/A, 10-Q/A) changed the most figures
+select cik, company, tickers,
+       count(*) as amended_figures,
+       count(distinct after_accession) as amendment_filings,
+       min(after_filed) as first_amendment
+from changes
+where is_amendment
+group by all
+order by amended_figures desc
+limit 25;">Most amended companies</button></li>
+<li><button type="button" data-sql="-- Revenue re-reported at least 10% away from the first report
+select company, tickers, period_end, duration_quarters,
+       before_amount, after_amount, round(100 * change_pct, 1) as change_pct,
+       change_type, after_form, after_filed
+from changes
+where label ilike 'revenue%' and abs(change_pct) >= 0.10
+order by abs(change_amount) desc
+limit 50;">Revenue moved 10%+</button></li>
+<li><button type="button" data-sql="-- Companies that told investors not to rely on earlier statements (8-K Item 4.02):
+-- did the radar flag them, and how fast?
+select status, count(*) as companies, median(days_to_flag) as median_days_to_flag
+from recall
+group by all
+order by companies desc;">Item 4.02 recall</button></li>
+<li><button type="button" data-sql="-- What the radar found for companies with an Item 4.02 notice, by kind of change
+select c.change_type, count(*) as changes, count(distinct c.cik) as companies
+from changes c
+where c.cik in (select cik from notices)
+group by all
+order by changes desc;">Changes at notice filers</button></li>
+</ul>
+<label class="ed" for="sql">SQL (DuckDB dialect)</label>
+<textarea id="sql" spellcheck="false" autocapitalize="off" autocomplete="off">-- Scale errors: a figure re-reported 1,000 or 1,000,000 times bigger or smaller
+select company, tickers, label, period_end, before_amount, after_amount, after_form, after_filed
+from changes
+where change_type = 'scale_error'
+order by abs(change_amount) desc
+limit 25;</textarea>
+<div class="bar">
+<button class="run" id="run" type="button" disabled>Run query</button>
+<span class="status"><kbd>Ctrl</kbd> + <kbd>Enter</kbd> runs</span>
+<button class="ghost" id="csv" type="button" disabled>Download CSV</button>
+</div>
+<p class="status" id="status" role="status" aria-live="polite">Loading DuckDB…</p>
+<div class="scroll" id="out" hidden><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+</div>
+</section>
+<section aria-labelledby="t-h">
+<div class="wrap">
+<h2 id="t-h">Tables</h2>
+<div class="schema">
+<div>
+<h3>changes</h3>
+<p>One row per material change (0.5% or more), from <a href="../api/v1/changes.parquet">api/v1/changes.parquet</a>. Amounts are in the figure's unit, usually USD; <code>change_pct</code> is a share (0.1 = 10%).</p>
+<ul><li><code>change_id</code></li><li><code>cik</code></li><li><code>company</code></li><li><code>tickers</code></li><li><code>tag</code></li><li><code>label</code></li><li><code>period_end</code></li><li><code>duration_quarters</code></li><li><code>before_amount</code></li><li><code>before_form</code></li><li><code>before_filed</code></li><li><code>before_accession</code></li><li><code>after_amount</code></li><li><code>after_form</code></li><li><code>after_filed</code></li><li><code>after_accession</code></li><li><code>change_amount</code></li><li><code>change_pct</code></li><li><code>change_type</code></li><li><code>is_amendment</code></li><li><code>first_published</code></li></ul>
+</div>
+<div>
+<h3>recall</h3>
+<p>One row per company whose first Item 4.02 notice falls in the recall cohort, from <a href="../data/restatement_recall.json">restatement_recall.json</a>.</p>
+<ul><li><code>cik</code></li><li><code>company_name</code></li><li><code>notice_date</code></li><li><code>notice_adsh</code></li><li><code>notice_form</code></li><li><code>notices_in_window</code></li><li><code>first_later_report</code></li><li><code>later_reports</code></li><li><code>material_changes</code></li><li><code>amendment_changes</code></li><li><code>first_flag_date</code></li><li><code>days_to_flag</code></li><li><code>rereported_values</code></li><li><code>changed_values</code></li><li><code>status</code></li><li><code>miss_reason</code></li></ul>
+</div>
+<div>
+<h3>notices</h3>
+<p>Every 8-K Item 4.02 non-reliance filing found by EDGAR full-text search, from <a href="../data/item_402_notices.csv">item_402_notices.csv</a>.</p>
+<ul><li><code>notice_adsh</code></li><li><code>cik</code></li><li><code>notice_date</code></li><li><code>notice_form</code></li></ul>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="n-h">
+<div class="wrap">
+<h2 id="n-h">Notes</h2>
+<ul class="notes">
+<li>The first visit downloads DuckDB (a few MB, cached by the browser afterwards) and the data files (about <span data-size="changes.parquet">8 MB</span> of Parquet).</li>
+<li>The table shows the first 1,000 rows; Download CSV saves up to 100,000.</li>
+<li>The data is rebuilt every Monday by the same pipeline that feeds the explorer. A change is not an error: see the explorer's <a href="../#limits">limits</a> before drawing conclusions.</li>
+<li>The example queries are run against the published files by the test suite on every push (<a href="https://github.com/VasilenData/restatement-radar/blob/main/tests/test_sql_console.py">test_sql_console.py</a>).</li>
+</ul>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap"><a href="../">Explorer</a> · <a href="https://github.com/VasilenData/restatement-radar">Code and tests</a> · Source: <a href="https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets">SEC Financial Statement Data Sets</a>. Built by <a href="https://vasilendata.github.io/">Vasilen Kanchev</a>.</div>
+</footer>
+<script type="application/sql" id="views">
+create view changes as select * from read_parquet('changes.parquet');
+create view recall as select * exclude (miss_example) from (select unnest(c) from (select unnest(companies) as c from read_json('recall.json', maximum_object_size = 16777216)));
+create view notices as select * from read_csv('notices.csv', header = true);
+</script>
+<script type="module">
+import * as duckdb from 'https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@1.32.0/+esm';
+const $=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('en-US');
+const FILES={'changes.parquet':'api/v1/changes.parquet','recall.json':'data/restatement_recall.json','notices.csv':'data/item_402_notices.csv'};
+const SHOW=1000,CSV_MAX=100000;
+let conn=null,last=null,busy=false;
+const say=(t,err=false)=>{const s=$('status');s.textContent=t;s.classList.toggle('err',err)};
+const base=new URL('../',location.href);
+
+fetch(new URL('api/v1/meta.json',base)).then(r=>r.json()).then(m=>{
+  document.querySelectorAll('.n-changes').forEach(el=>el.textContent=fmt(m.material_changes));
+  const b=m.files['changes.parquet'].bytes;document.querySelectorAll('[data-size="changes.parquet"]').forEach(el=>el.textContent=(b/1e6).toFixed(1)+' MB');
+}).catch(()=>{});
+
+async function boot(){
+  const bundle=await duckdb.selectBundle(duckdb.getJsDelivrBundles());
+  const wurl=URL.createObjectURL(new Blob([`importScripts("${bundle.mainWorker}");`],{type:'text/javascript'}));
+  const db=new duckdb.AsyncDuckDB(new duckdb.VoidLogger(),new Worker(wurl));
+  await db.instantiate(bundle.mainModule,bundle.pthreadWorker);
+  URL.revokeObjectURL(wurl);
+  await db.open({query:{castBigIntToDouble:false,castDecimalToDouble:true,castTimestampToDate:true}});
+  say('Loading the data…');
+  await Promise.all(Object.entries(FILES).map(async([name,path])=>{
+    const r=await fetch(new URL(path,base));
+    if(!r.ok)throw new Error(`${path}: HTTP ${r.status}`);
+    await db.registerFileBuffer(name,new Uint8Array(await r.arrayBuffer()));
+  }));
+  conn=await db.connect();
+  for(const stmt of $('views').textContent.split(';').map(s=>s.trim()).filter(Boolean))await conn.query(stmt);
+  const n=(await conn.query('select count(*)::int as n from changes')).toArray()[0].n;
+  say(`Ready: ${fmt(n)} changes loaded. Pick an example or write your own query.`);
+  $('run').disabled=false;
+}
+
+const isNum=t=>/^(Int|Uint|Float|Decimal)/.test(String(t));
+const isDate=t=>/^Date/.test(String(t));
+const isTs=t=>/^Timestamp/.test(String(t));
+function cell(v,t){
+  if(v===null||v===undefined)return null;
+  if(typeof v==='bigint')return v.toString();
+  if(isDate(t))return new Date(Number(v)).toISOString().slice(0,10);
+  if(isTs(t))return new Date(Number(v)).toISOString().replace('T',' ').slice(0,19);
+  if(typeof v==='number')return Number.isInteger(v)?String(v):String(Math.round(v*1e6)/1e6);
+  if(typeof v==='object')return JSON.stringify(v,(k,x)=>typeof x==='bigint'?x.toString():x);
+  return String(v);
+}
+function render(res){
+  const fields=res.schema.fields,rows=res.toArray(),n=rows.length;
+  const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  $('thead').innerHTML='<tr>'+fields.map(f=>`<th scope="col">${esc(f.name)}</th>`).join('')+'</tr>';
+  $('tbody').innerHTML=rows.slice(0,SHOW).map(r=>'<tr>'+fields.map(f=>{const v=cell(r[f.name],f.type);return v===null?'<td class="null">null</td>':`<td${isNum(f.type)?' class="n"':''} title="${esc(v)}">${esc(v)}</td>`}).join('')+'</tr>').join('');
+  $('out').hidden=false;
+  last={fields,rows};
+  $('csv').disabled=n===0;
+  return n;
+}
+async function run(){
+  if(!conn||busy)return;
+  const sql=$('sql').value.trim();if(!sql)return;
+  busy=true;$('run').disabled=true;say('Running…');
+  const t0=performance.now();
+  try{
+    const res=await conn.query(sql);
+    const n=render(res),ms=Math.round(performance.now()-t0);
+    say(`${fmt(n)} ${n===1?'row':'rows'} in ${fmt(ms)} ms${n>SHOW?`; showing the first ${fmt(SHOW)}`:''}.`);
+  }catch(e){
+    say(String(e.message||e),true);
+  }finally{busy=false;$('run').disabled=false}
+}
+function csv(){
+  if(!last)return;
+  const q=v=>v===null?'':/[",\n]/.test(v)?`"${v.replace(/"/g,'""')}"`:v;
+  const lines=[last.fields.map(f=>q(f.name)).join(',')];
+  for(const r of last.rows.slice(0,CSV_MAX))lines.push(last.fields.map(f=>q(cell(r[f.name],f.type))).join(','));
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([lines.join('\n')+'\n'],{type:'text/csv'}));
+  a.download='restatement-radar-query.csv';a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+document.querySelectorAll('.examples button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.examples button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  $('sql').value=b.dataset.sql;run();
+}));
+$('run').addEventListener('click',run);
+$('csv').addEventListener('click',csv);
+$('sql').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();run()}});
+boot().catch(e=>say(`Could not start DuckDB in this browser: ${e.message||e}`,true));
+</script>
+</body>
+</html>
